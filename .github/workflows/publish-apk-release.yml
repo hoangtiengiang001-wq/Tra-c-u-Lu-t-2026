@@ -1,0 +1,116 @@
+name: Phát hành & Đồng bộ APK qua GitHub Releases
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Số phiên bản mới (VD: 2.3.0)'
+        required: true
+        default: '2.3.0'
+      version_code:
+        description: 'Mã build versionCode (số nguyên tăng dần, VD: 13)'
+        required: true
+        default: '13'
+      release_notes:
+        description: 'Ghi chú thay đổi của phiên bản'
+        required: false
+        default: 'Cập nhật tính năng mới & sửa lỗi cho ứng dụng Tra cứu Luật 2026.'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-apk-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout mã nguồn
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Tạo GitHub Release từ TraCuuLuat2026.apk (khi chạy thủ công)
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REL_VER: ${{ github.event.inputs.version }}
+          REL_NOTES: ${{ github.event.inputs.release_notes }}
+        run: |
+          if [ ! -f "TraCuuLuat2026.apk" ]; then
+            echo "Không tìm thấy TraCuuLuat2026.apk ở thư mục gốc repo!"
+            exit 1
+          fi
+          SHA=$(sha256sum TraCuuLuat2026.apk | awk '{print $1}')
+          TAG="v${REL_VER#v}"
+          NOTES_FULL="${REL_NOTES}\n\n- Tệp cài đặt: \`TraCuuLuat2026.apk\`\n- SHA-256: \`${SHA}\`"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" TraCuuLuat2026.apk --clobber
+            gh release edit "$TAG" --notes "$(printf '%b' "$NOTES_FULL")"
+          else
+            gh release create "$TAG" TraCuuLuat2026.apk --title "Tra cứu Luật 2026 ${TAG}" --notes "$(printf '%b' "$NOTES_FULL")"
+          fi
+
+      - name: Đồng bộ appRelease vào updates/manifest.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_VER: ${{ github.event.inputs.version }}
+          INPUT_CODE: ${{ github.event.inputs.version_code }}
+          INPUT_NOTES: ${{ github.event.inputs.release_notes }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, subprocess
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          repo = os.environ["REPO"]
+          man_path = Path("updates/manifest.json")
+          manifest = json.loads(man_path.read_text(encoding="utf-8"))
+
+          raw = subprocess.check_output(
+              ["gh", "api", f"repos/{repo}/releases/latest"],
+              text=True,
+          )
+          rel = json.loads(raw)
+          ver_name = str(rel.get("tag_name", "")).lstrip("vV").strip()
+          assets = rel.get("assets") or []
+          apk_asset = next((a for a in assets if str(a.get("name", "")).lower().endswith(".apk")), None)
+
+          prev_code = int((manifest.get("appRelease") or {}).get("versionCode") or 0)
+          if os.environ.get("INPUT_CODE"):
+              ver_code = int(os.environ["INPUT_CODE"])
+          else:
+              ver_code = prev_code + 1 if ver_name != (manifest.get("appRelease") or {}).get("versionName") else max(prev_code, 13)
+
+          apk_sha = ""
+          local_apk = Path("TraCuuLuat2026.apk")
+          if local_apk.exists():
+              apk_sha = hashlib.sha256(local_apk.read_bytes()).hexdigest()
+
+          manifest["appRelease"] = {
+              "versionName": ver_name or os.environ.get("INPUT_VER", "2.3.0").lstrip("vV"),
+              "versionCode": ver_code,
+              "releasedAt": rel.get("published_at") or datetime.now(timezone.utc).isoformat(),
+              "apkUrl": (apk_asset or {}).get("browser_download_url") or f"https://github.com/{repo}/releases/latest/download/TraCuuLuat2026.apk",
+              "apkName": (apk_asset or {}).get("name") or "TraCuuLuat2026.apk",
+              "apkSizeBytes": int((apk_asset or {}).get("size") or (local_apk.stat().st_size if local_apk.exists() else 0)),
+              "apkSha256": apk_sha,
+              "releasePageUrl": rel.get("html_url") or f"https://github.com/{repo}/releases/latest",
+              "notes": (rel.get("body") or os.environ.get("INPUT_NOTES") or "").strip()[:1000],
+          }
+          man_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print("Updated updates/manifest.json appRelease ->", manifest["appRelease"]["versionName"])
+          PY
+
+      - name: Commit cập nhật manifest.json lên main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet updates/manifest.json; then
+            git add updates/manifest.json
+            git commit -m "chore(release): đồng bộ appRelease vào updates/manifest.json"
+            git push origin HEAD:main
+          fi
+
