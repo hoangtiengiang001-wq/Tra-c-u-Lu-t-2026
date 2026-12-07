@@ -19,9 +19,9 @@ UPDATES_DIR = ROOT_DIR / "updates"
 MANIFEST_PATH = UPDATES_DIR / "manifest.json"
 
 
-def load_manifest() -> dict:
-    if MANIFEST_PATH.exists():
-        return json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+def load_manifest(manifest_path: Path = MANIFEST_PATH) -> dict:
+    if manifest_path.exists():
+        return json.loads(manifest_path.read_text(encoding="utf-8"))
     return {
         "schemaVersion": "2.0",
         "appName": "Tra cứu Luật 2026",
@@ -43,24 +43,30 @@ def next_version(cur_ver: str) -> str:
     return f"{prefix}.1"
 
 
-def publish_approved(doc_ids: list) -> dict:
-    APPROVED_DIR.mkdir(parents=True, exist_ok=True)
-    UPDATES_DIR.mkdir(parents=True, exist_ok=True)
+def publish_approved(
+    doc_ids: list,
+    staging_dir: Path = STAGING_DIR,
+    approved_dir: Path = APPROVED_DIR,
+    updates_dir: Path = UPDATES_DIR,
+    manifest_path: Path = MANIFEST_PATH,
+) -> dict:
+    approved_dir.mkdir(parents=True, exist_ok=True)
+    updates_dir.mkdir(parents=True, exist_ok=True)
 
     docs_to_pack = []
     for did in doc_ids:
-        src = STAGING_DIR / f"{did}.json"
+        src = staging_dir / f"{did}.json"
         if not src.exists():
             raise FileNotFoundError(f"Staged document not found: {src}")
         doc = json.loads(src.read_text(encoding="utf-8"))
         docs_to_pack.append(doc)
-        shutil.move(str(src), str(APPROVED_DIR / f"{did}.json"))
+        shutil.move(str(src), str(approved_dir / f"{did}.json"))
 
     if not docs_to_pack:
         print("No staged documents selected for approval.")
-        return load_manifest()
+        return load_manifest(manifest_path)
 
-    manifest = load_manifest()
+    manifest = load_manifest(manifest_path)
     ver = next_version(manifest.get("version", "2026.12.0"))
     pack_filename = f"delta-{ver}.json"
     pack_payload = {
@@ -70,7 +76,7 @@ def publish_approved(doc_ids: list) -> dict:
     }
     pack_bytes = json.dumps(pack_payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     pack_sha256 = hashlib.sha256(pack_bytes).hexdigest()
-    (UPDATES_DIR / pack_filename).write_bytes(pack_bytes)
+    (updates_dir / pack_filename).write_bytes(pack_bytes)
 
     target_summary = sorted({tc for d in docs_to_pack for tc in d.get("targetCodes", [])})
     manifest["version"] = ver
@@ -84,11 +90,11 @@ def publish_approved(doc_ids: list) -> dict:
         "docCodes": [d["code"] for d in docs_to_pack],
         "targetCodes": target_summary
     })
-    MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Refresh staging/index.json
-    from crawl_and_stage import refresh_staging_index
-    refresh_staging_index()
+    if staging_dir == STAGING_DIR:
+        from crawl_and_stage import refresh_staging_index
+        refresh_staging_index()
 
     print(f"[PUBLISHED] OTA pack {pack_filename} (sha256={pack_sha256[:16]}..., docs={len(docs_to_pack)})")
     return manifest

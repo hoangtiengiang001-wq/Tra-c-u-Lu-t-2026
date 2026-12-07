@@ -1,0 +1,366 @@
+{
+  "id": "ttlt-05-2025-ttlt-bca-bqp-vksndtc-tandtc",
+  "code": "TTLT 05/2025/TTLT-BCA-BQP-VKSNDTC-TANDTC",
+  "category": "nghi_quyet",
+  "docType": "thong_tu_lt",
+  "docTypeLabel": "Thông tư liên tịch",
+  "issuingBody": "Liên ngành: Tòa án nhân dân tối cao - Viện kiểm sát nhân dân tối cao - Bộ Công an - Bộ Quốc phòng",
+  "issuedDate": "2025-07-01",
+  "effectiveDate": "2025-07-01",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 01/07/2025",
+  "title": "THÔNG TƯ LIÊN TỊCH Quy định về phối hợp giữa các cơ quan tiến hành tố tụng trong điều tra, truy tố, xét xử vắng mặt bị can, bị cáo",
+  "subtitle": "Liên ngành: Tòa án nhân dân tối cao - Viện kiểm sát nhân dân tối cao - Bộ Công an - Bộ Quốc phòng · Hiệu lực từ 01/07/2025 · Liên kết 24 mục điều khoản",
+  "sourceUrl": "inbox://TT_05-2025-BCA-BQP-VKSNDTC-TANDTC_1752050964639.pdf",
+  "targetCodes": [
+    "bltths"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "bltths",
+      "articleId": "233",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết khoản 2 và khoản 3 Điều 233, khoản 2 và khoản 3 Điều 243, điểm a và điểm b khoản 2 Điều 290 Bộ luật Tố tụng hình sự.",
+      "excerpt": "Thông tư liên tịch này quy định về phối hợp giữa các cơ quan tiến hành tố tụng trong thực hiện trình tự, thủ tục điều tra, truy tố, xét xử vắng mặt bị can, bị cáo theo quy định tại khoản 2 và khoản 3 Điều 233, khoản 2 và khoản 3 Điều 243, điểm a và điểm b khoản 2 Điều 290 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "243",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết khoản 2 và khoản 3 Điều 233, khoản 2 và khoản 3 Điều 243, điểm a và điểm b khoản 2 Điều 290 Bộ luật Tố tụng hình sự.",
+      "excerpt": "Thông tư liên tịch này quy định về phối hợp giữa các cơ quan tiến hành tố tụng trong thực hiện trình tự, thủ tục điều tra, truy tố, xét xử vắng mặt bị can, bị cáo theo quy định tại khoản 2 và khoản 3 Điều 233, khoản 2 và khoản 3 Điều 243, điểm a và điểm b khoản 2 Điều 290 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "290",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết khoản 2 và khoản 3 Điều 233, khoản 2 và khoản 3 Điều 243, điểm a và điểm b khoản 2 Điều 290 Bộ luật Tố tụng hình sự.",
+      "excerpt": "Thông tư liên tịch này quy định về phối hợp giữa các cơ quan tiến hành tố tụng trong thực hiện trình tự, thủ tục điều tra, truy tố, xét xử vắng mặt bị can, bị cáo theo quy định tại khoản 2 và khoản 3 Điều 233, khoản 2 và khoản 3 Điều 243, điểm a và điểm b khoản 2 Điều 290 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "290",
+      "sourceRef": "Điều 4 (Trường hợp, điều kiện ban hành bản kết luận điều tra đề nghị truy tố, )",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết điểm a và điểm b khoản 2 Điều 290 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Cơ quan điều tra áp dụng quy định tại khoản 2 Điều 233, Viện kiểm sát áp dụng quy định tại khoản 2 Điều 243, Toà án áp dụng quy định tại điểm a và điểm b khoản 2 Điều 290 của Bộ luật Tố tụng hình sự để điều tra, truy tố, xét xử vắng mặt bị can, bị cáo trong các trường hợp sau:"
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "85",
+      "sourceRef": "Điều 4 (Trường hợp, điều kiện ban hành bản kết luận điều tra đề nghị truy tố, )",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết Điều 85 Bộ luật Tố tụng hình sự.",
+      "excerpt": "a) Đã thu thập đủ chứng cứ, tài liệu để làm rõ các vấn đề phải chứng minh trong vụ án theo quy định tại Điều 85 của Bộ luật Tố tụng hình sự và đủ căn cứ xác định bị can, bị cáo đã thực hiện tội phạm bị khởi tố, điều tra, truy tố, xét xử;"
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "16",
+      "sourceRef": "Điều 4 (Trường hợp, điều kiện ban hành bản kết luận điều tra đề nghị truy tố, )",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết các điều 16, 291, 351 và Chương V Bộ luật Tố tụng hình sự.",
+      "excerpt": "b) Bảo đảm quyền bào chữa cho bị can, bị cáo vắng mặt theo quy định tại các điều 16, 291, 351 và Chương V của Bộ luật Tố tụng hình sự. Cơ quan tiến hành tố tụng đang thụ lý, giải quyết vụ án phải thông báo về quyền nhờ người bào chữa cho người đại diện hoặc người thân thích của bị can, bị cáo để họ nhờ người bào chữa. Trường hợp người đại diện hoặc người thân thích của bị can, "
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "291",
+      "sourceRef": "Điều 4 (Trường hợp, điều kiện ban hành bản kết luận điều tra đề nghị truy tố, )",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết các điều 16, 291, 351 và Chương V Bộ luật Tố tụng hình sự.",
+      "excerpt": "b) Bảo đảm quyền bào chữa cho bị can, bị cáo vắng mặt theo quy định tại các điều 16, 291, 351 và Chương V của Bộ luật Tố tụng hình sự. Cơ quan tiến hành tố tụng đang thụ lý, giải quyết vụ án phải thông báo về quyền nhờ người bào chữa cho người đại diện hoặc người thân thích của bị can, bị cáo để họ nhờ người bào chữa. Trường hợp người đại diện hoặc người thân thích của bị can, "
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "351",
+      "sourceRef": "Điều 4 (Trường hợp, điều kiện ban hành bản kết luận điều tra đề nghị truy tố, )",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết các điều 16, 291, 351 và Chương V Bộ luật Tố tụng hình sự.",
+      "excerpt": "b) Bảo đảm quyền bào chữa cho bị can, bị cáo vắng mặt theo quy định tại các điều 16, 291, 351 và Chương V của Bộ luật Tố tụng hình sự. Cơ quan tiến hành tố tụng đang thụ lý, giải quyết vụ án phải thông báo về quyền nhờ người bào chữa cho người đại diện hoặc người thân thích của bị can, bị cáo để họ nhờ người bào chữa. Trường hợp người đại diện hoặc người thân thích của bị can, "
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "76",
+      "sourceRef": "Điều 4 (Trường hợp, điều kiện ban hành bản kết luận điều tra đề nghị truy tố, )",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết Điều 76 Bộ luật Tố tụng hình sự.",
+      "excerpt": "b) Bảo đảm quyền bào chữa cho bị can, bị cáo vắng mặt theo quy định tại các điều 16, 291, 351 và Chương V của Bộ luật Tố tụng hình sự. Cơ quan tiến hành tố tụng đang thụ lý, giải quyết vụ án phải thông báo về quyền nhờ người bào chữa cho người đại diện hoặc người thân thích của bị can, bị cáo để họ nhờ người bào chữa. Trường hợp người đại diện hoặc người thân thích của bị can, "
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "233",
+      "sourceRef": "Điều 5 (Kết luận điều tra đề nghị truy tố vắng mặt bị can)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết khoản 2 Điều 233 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Cơ quan điều tra phải tiến hành các hoạt động điều tra, xác minh để xác định trường hợp và điều kiện ban hành bản kết luận điều tra đề nghị truy tố trong trường hợp vắng mặt bị can theo quy định tại khoản 2 Điều 233 của Bộ luật Tố tụng hình sự và Điều 4 của Thông tư liên tịch này. Các tài liệu xác định bị can vắng mặt được đưa vào hồ sơ vụ án và chuyển cho Viện kiểm sát để k"
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "229",
+      "sourceRef": "Điều 5 (Kết luận điều tra đề nghị truy tố vắng mặt bị can)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết Điều 229 Bộ luật Tố tụng hình sự.",
+      "excerpt": "3. Trường hợp không biết bị can đang ở đâu và việc truy nã không có kết quả theo điểm a khoản 1 Điều 4 của Thông tư liên tịch này mà hết thời hạn điều tra, nhưng không đủ điều kiện ra kết luận điều tra đề nghị truy tố vắng mặt bị can quy định tại khoản 2 Điều 4 của Thông tư liên tịch này, Cơ quan điều tra phải ra quyết định tạm đình chỉ điều tra vụ án hoặc quyết định tạm đình c"
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "243",
+      "sourceRef": "Điều 6 (Truy tố vắng mặt bị can)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết khoản 2 Điều 243 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Trường hợp Cơ quan điều tra kết luận điều tra đề nghị truy tố trong trường hợp vắng mặt bị can thì Viện kiểm sát phải tiến hành các hoạt động để xác định trường hợp và điều kiện ban hành bản cáo trạng truy tố trong trường hợp vắng mặt bị can theo quy định tại khoản 2 Điều 243 của Bộ luật Tố tụng hình sự và Điều 4 của Thông tư liên tịch này. Các tài liệu xác định bị can vắng "
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "290",
+      "sourceRef": "Điều 7 (Xét xử vắng mặt bị cáo)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết điểm b khoản 2 Điều 290 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Trường hợp đã có quyết định truy tố vắng mặt bị can, Toà án phải kiểm tra tài liệu, chứng cứ trong hồ sơ vụ án, nếu có đủ căn cứ, điều kiện quy định tại Điều 4 của Thông tư liên tịch này thì hết thời hạn chuẩn bị xét xử, Toà án căn cứ quy định tại điểm a hoặc điểm b khoản 2 Điều 290 của Bộ luật Tố tụng hình sự để xem xét, quyết định đưa vụ án ra xét xử vắng mặt bị cáo."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "280",
+      "sourceRef": "Điều 7 (Xét xử vắng mặt bị cáo)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết khoản 1 Điều 280 Bộ luật Tố tụng hình sự.",
+      "excerpt": "4. Trường hợp đã có cáo trạng truy tố vắng mặt bị can, nhưng Toà án xét thấy không có đủ căn cứ, điều kiện quy định tại khoản 2 Điều 4 của Thông tư liên tịch này và có căn cứ quy định tại khoản 1 Điều 280 của Bộ luật Tố tụng hình sự thì Toà án quyết định trả hồ sơ vụ án cho Viện kiểm sát để điều tra bổ sung hoặc Toà án quyết định tạm đình chỉ vụ án. Sau khi điều tra bổ sung the"
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "137",
+      "sourceRef": "Điều 8 (Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định,)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Việc giao, gửi, thông báo kết luận điều tra đề nghị truy tố, cáo trạng, bản án, quyết định của Toà án được thực hiện theo quy định tại các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "138",
+      "sourceRef": "Điều 8 (Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định,)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Việc giao, gửi, thông báo kết luận điều tra đề nghị truy tố, cáo trạng, bản án, quyết định của Toà án được thực hiện theo quy định tại các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "141",
+      "sourceRef": "Điều 8 (Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định,)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Việc giao, gửi, thông báo kết luận điều tra đề nghị truy tố, cáo trạng, bản án, quyết định của Toà án được thực hiện theo quy định tại các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "142",
+      "sourceRef": "Điều 8 (Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định,)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Việc giao, gửi, thông báo kết luận điều tra đề nghị truy tố, cáo trạng, bản án, quyết định của Toà án được thực hiện theo quy định tại các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "232",
+      "sourceRef": "Điều 8 (Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định,)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Việc giao, gửi, thông báo kết luận điều tra đề nghị truy tố, cáo trạng, bản án, quyết định của Toà án được thực hiện theo quy định tại các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "240",
+      "sourceRef": "Điều 8 (Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định,)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Việc giao, gửi, thông báo kết luận điều tra đề nghị truy tố, cáo trạng, bản án, quyết định của Toà án được thực hiện theo quy định tại các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "262",
+      "sourceRef": "Điều 8 (Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định,)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 Bộ luật Tố tụng hình sự.",
+      "excerpt": "1. Việc giao, gửi, thông báo kết luận điều tra đề nghị truy tố, cáo trạng, bản án, quyết định của Toà án được thực hiện theo quy định tại các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "140",
+      "sourceRef": "Điều 8 (Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định,)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết Điều 140, khoản 3 Điều 233, khoản 3 Điều 243 và khoản 1 Điều 262 Bộ luật Tố tụng hình sự.",
+      "excerpt": "2. Trường hợp không thể giao kết luận điều tra đề nghị truy tố, bản cáo trạng, bản án, quyết định của Toà án cho bị can, bị cáo, thì Cơ quan điều tra, Viện kiểm sát, Toà án thực hiện việc niêm yết công khai các văn bản tố tụng này theo quy định tại Điều 140, khoản 3 Điều 233, khoản 3 Điều 243 và khoản 1 Điều 262 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "233",
+      "sourceRef": "Điều 8 (Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định,)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết Điều 140, khoản 3 Điều 233, khoản 3 Điều 243 và khoản 1 Điều 262 Bộ luật Tố tụng hình sự.",
+      "excerpt": "2. Trường hợp không thể giao kết luận điều tra đề nghị truy tố, bản cáo trạng, bản án, quyết định của Toà án cho bị can, bị cáo, thì Cơ quan điều tra, Viện kiểm sát, Toà án thực hiện việc niêm yết công khai các văn bản tố tụng này theo quy định tại Điều 140, khoản 3 Điều 233, khoản 3 Điều 243 và khoản 1 Điều 262 của Bộ luật Tố tụng hình sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "243",
+      "sourceRef": "Điều 8 (Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định,)",
+      "relation": "huong_dan_thi_hanh",
+      "summary": "Hướng dẫn / quy định chi tiết Điều 140, khoản 3 Điều 233, khoản 3 Điều 243 và khoản 1 Điều 262 Bộ luật Tố tụng hình sự.",
+      "excerpt": "2. Trường hợp không thể giao kết luận điều tra đề nghị truy tố, bản cáo trạng, bản án, quyết định của Toà án cho bị can, bị cáo, thì Cơ quan điều tra, Viện kiểm sát, Toà án thực hiện việc niêm yết công khai các văn bản tố tụng này theo quy định tại Điều 140, khoản 3 Điều 233, khoản 3 Điều 243 và khoản 1 Điều 262 của Bộ luật Tố tụng hình sự."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "bltths",
+      "num": "233",
+      "label": "Đ.233 (BLTTHS)"
+    },
+    {
+      "code": "bltths",
+      "num": "243",
+      "label": "Đ.243 (BLTTHS)"
+    },
+    {
+      "code": "bltths",
+      "num": "290",
+      "label": "Đ.290 (BLTTHS)"
+    },
+    {
+      "code": "bltths",
+      "num": "85",
+      "label": "Đ.85 (BLTTHS)"
+    },
+    {
+      "code": "bltths",
+      "num": "16",
+      "label": "Đ.16 (BLTTHS)"
+    },
+    {
+      "code": "bltths",
+      "num": "291",
+      "label": "Đ.291 (BLTTHS)"
+    },
+    {
+      "code": "bltths",
+      "num": "351",
+      "label": "Đ.351 (BLTTHS)"
+    },
+    {
+      "code": "bltths",
+      "num": "76",
+      "label": "Đ.76 (BLTTHS)"
+    },
+    {
+      "code": "bltths",
+      "num": "229",
+      "label": "Đ.229 (BLTTHS)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "BỘ CÔNG AN - BỘ QUỐC PHÒNG - VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO - TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Số: 05/2025/TTLT-BCA-BQP-VKSNDTC-TANDTC",
+    "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "Độc lập - Tự do - Hạnh phúc",
+    "Hà Nội, ngày 01 tháng 7 năm 2025",
+    "THÔNG TƯ LIÊN TỊCH",
+    "Quy định về phối hợp giữa các cơ quan tiến hành tố tụng trong điều tra, truy tố, xét xử vắng mặt bị can, bị cáo",
+    "Căn cứ Bộ luật Tố tụng hình sự số 101/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 02/2021/QH15, Luật số 34/2024/QH15, Luật số 59/2024/QH15 và Luật số 99/2025/QH15;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15;",
+    "Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng, Viện trưởng Viện kiểm sát nhân dân tối cao, Chánh án Tòa án nhân dân tối cao liên tịch ban hành quy định về phối hợp giữa các cơ quan tiến hành tố tụng trong điều tra, truy tố, xét xử vắng mặt bị can, bị cáo.",
+    "Chương I",
+    "QUY ĐỊNH CHUNG",
+    "Điều 1. Phạm vi điều chỉnh",
+    "Thông tư liên tịch này quy định về phối hợp giữa các cơ quan tiến hành tố tụng trong thực hiện trình tự, thủ tục điều tra, truy tố, xét xử vắng mặt bị can, bị cáo theo quy định tại khoản 2 và khoản 3 Điều 233, khoản 2 và khoản 3 Điều 243, điểm a và điểm b khoản 2 Điều 290 của Bộ luật Tố tụng hình sự.",
+    "Điều 2. Đối tượng áp dụng",
+    "Thông tư liên tịch này áp dụng đối với:",
+    "1. Cơ quan điều tra của Công an nhân dân, Cơ quan điều tra trong Quân đội nhân dân, Cơ quan điều tra của Viện kiểm sát nhân dân tối cao (sau đây viết tắt là Cơ quan điều tra);",
+    "2. Viện kiểm sát nhân dân, Viện kiểm sát quân sự các cấp (sau đây viết tắt là Viện kiểm sát);",
+    "3. Toà án nhân dân, Toà án quân sự các cấp (sau đây viết tắt là Toà án);",
+    "4. Người tiến hành tố tụng thuộc các cơ quan quy định tại các khoản 1, 2 và 3 Điều này;",
+    "5. Bị can, bị cáo;",
+    "6. Người bào chữa, người đại diện, người thân thích của bị can, bị cáo vắng mặt;",
+    "7. Cơ quan, tổ chức, cá nhân khác có liên quan đến hoạt động điều tra, truy tố, xét xử vắng mặt bị can, bị cáo.",
+    "Điều 3. Nguyên tắc thực hiện",
+    "1. Tuân thủ Hiến pháp, pháp luật của nước Cộng hoà xã hội chủ nghĩa Việt Nam và phù hợp với điều ước quốc tế mà nước Cộng hoà xã hội chủ nghĩa Việt Nam là thành viên; tôn trọng, bảo đảm quyền con người, quyền bào chữa, quyền và lợi ích hợp pháp của bị can, bị cáo.",
+    "2. Bảo đảm thận trọng, khách quan, chặt chẽ, không để xảy ra vi phạm, lạm dụng; chỉ kết luận điều tra, quyết định truy tố, xét xử vắng mặt bị can, bị cáo khi thuộc các trường hợp và đủ điều kiện theo quy định của Bộ luật Tố tụng hình sự và Thông tư liên tịch này.",
+    "3. Bảo đảm tuân thủ đúng chức năng, nhiệm vụ, quyền hạn của mỗi cơ quan theo quy định của pháp luật.",
+    "Chương II",
+    "TRÌNH TỰ, THỦ TỤC VÀ VIỆC PHỐI HỢP TRONG ĐIỀU TRA, TRUY TỐ, XÉT XỬ VẮNG MẶT BỊ CAN, BỊ CÁO",
+    "Điều 4. Trường hợp, điều kiện ban hành bản kết luận điều tra đề nghị truy tố, bản cáo trạng và xét xử vắng mặt bị can, bị cáo",
+    "1. Cơ quan điều tra áp dụng quy định tại khoản 2 Điều 233, Viện kiểm sát áp dụng quy định tại khoản 2 Điều 243, Toà án áp dụng quy định tại điểm a và điểm b khoản 2 Điều 290 của Bộ luật Tố tụng hình sự để điều tra, truy tố, xét xử vắng mặt bị can, bị cáo trong các trường hợp sau:",
+    "a) Bị can, bị cáo trốn hoặc không biết bị can, bị cáo ở đâu và việc truy nã không có kết quả.",
+    "Bị can, bị cáo trốn là trường hợp bị can, bị cáo cố ý trốn tránh, vắng mặt, cơ quan tiến hành tố tụng không giao được giấy triệu tập cho bị can, bị cáo hoặc đã giao giấy triệu tập nhưng bị can, bị cáo không chấp hành, trình diện theo giấy triệu tập mà không vì lý do bất khả kháng, trở ngại khách quan hoặc che giấu tung tích, nơi cư trú, nơi làm việc, nơi học tập nhằm không chấp hành quyết định, yêu cầu của cơ quan tiến hành tố tụng, người tiến hành tố tụng.",
+    "Không biết bị can, bị cáo ở đâu là trường hợp cơ quan tiến hành tố tụng, người tiến hành tố tụng đã tiến hành các hoạt động xác minh theo quy định pháp luật nhưng không xác định được bị can, bị cáo ở đâu.",
+    "Việc truy nã không có kết quả là trường hợp Cơ quan điều tra đã ra quyết định truy nã bị can, bị cáo, áp dụng các biện pháp xác minh, truy bắt bị can, bị cáo nhưng đến khi hết thời hạn điều tra, hết thời hạn truy tố, hết thời hạn chuẩn bị xét xử hoặc hết thời hạn theo quy định tại khoản 3 Điều 7 của Thông tư liên tịch này mà bị can, bị cáo không đầu thú hoặc không bắt được bị can, bị cáo.",
+    "b) Bị can, bị cáo đang ở nước ngoài mà không thể triệu tập để phục vụ hoạt động điều tra, truy tố, xét xử.",
+    "Bị can, bị cáo đang ở nước ngoài mà không thể triệu tập để phục vụ hoạt động điều tra, truy tố, xét xử là trường hợp có căn cứ xác định bị can, bị cáo đã xuất cảnh nhưng chưa có thông tin nhập cảnh và không xác định được nơi đang sinh sống, làm việc, học tập của bị can, bị cáo ở nước ngoài, không triệu tập, dẫn độ được bị can, bị cáo để phục vụ hoạt động điều tra, truy tố, xét xử hoặc trường hợp cơ quan tiến hành tố tụng có căn cứ xác định nơi đang sinh sống, làm việc, học tập của bị can, bị cáo ở nước ngoài, đã triệu tập, đã yêu cầu dẫn độ nhưng không thể đưa được bị can, bị cáo trở về Việt Nam để phục vụ hoạt động điều tra, truy tố, xét xử.",
+    "2. Cơ quan điều tra, Viện kiểm sát, Toà án có thể ban hành bản kết luận điều tra đề nghị truy tố, bản cáo trạng, xét xử vắng mặt bị can, bị cáo trong các trường hợp quy định tại khoản 1 Điều này khi có đủ các điều kiện sau:",
+    "a) Đã thu thập đủ chứng cứ, tài liệu để làm rõ các vấn đề phải chứng minh trong vụ án theo quy định tại Điều 85 của Bộ luật Tố tụng hình sự và đủ căn cứ xác định bị can, bị cáo đã thực hiện tội phạm bị khởi tố, điều tra, truy tố, xét xử;",
+    "b) Bảo đảm quyền bào chữa cho bị can, bị cáo vắng mặt theo quy định tại các điều 16, 291, 351 và Chương V của Bộ luật Tố tụng hình sự. Cơ quan tiến hành tố tụng đang thụ lý, giải quyết vụ án phải thông báo về quyền nhờ người bào chữa cho người đại diện hoặc người thân thích của bị can, bị cáo để họ nhờ người bào chữa. Trường hợp người đại diện hoặc người thân thích của bị can, bị cáo không nhờ người bào chữa thì cơ quan tiến hành tố tụng phải chỉ định người bào chữa cho bị can, bị cáo vắng mặt theo quy định tại Điều 76 của Bộ luật Tố tụng hình sự.",
+    "Điều 5. Kết luận điều tra đề nghị truy tố vắng mặt bị can",
+    "1. Cơ quan điều tra phải tiến hành các hoạt động điều tra, xác minh để xác định trường hợp và điều kiện ban hành bản kết luận điều tra đề nghị truy tố trong trường hợp vắng mặt bị can theo quy định tại khoản 2 Điều 233 của Bộ luật Tố tụng hình sự và Điều 4 của Thông tư liên tịch này. Các tài liệu xác định bị can vắng mặt được đưa vào hồ sơ vụ án và chuyển cho Viện kiểm sát để kiểm sát theo quy định.",
+    "2. Chậm nhất 20 ngày trước khi kết thúc điều tra vụ án có bị can vắng mặt, Cơ quan điều tra và Viện kiểm sát phải phối hợp, tổ chức họp thống nhất đánh giá toàn bộ chứng cứ, tài liệu và các thủ tục tố tụng của vụ án, nếu thấy có đủ căn cứ, điều kiện để kết thúc điều tra, kết luận điều tra đề nghị truy tố trong trường hợp vắng mặt bị can theo quy định tại khoản 2 Điều 233 của Bộ luật Tố tụng",
+    "hình sự và Điều 4 của Thông tư liên tịch này thì Cơ quan điều tra ban hành bản kết luận điều tra đề nghị truy tố.",
+    "Việc thống nhất đánh giá chứng cứ, tài liệu và các thủ tục tố tụng của vụ án phải được lập biên bản, đưa vào hồ sơ vụ án.",
+    "3. Trường hợp không biết bị can đang ở đâu và việc truy nã không có kết quả theo điểm a khoản 1 Điều 4 của Thông tư liên tịch này mà hết thời hạn điều tra, nhưng không đủ điều kiện ra kết luận điều tra đề nghị truy tố vắng mặt bị can quy định tại khoản 2 Điều 4 của Thông tư liên tịch này, Cơ quan điều tra phải ra quyết định tạm đình chỉ điều tra vụ án hoặc quyết định tạm đình chỉ điều tra bị can theo quy định tại Điều 229 của Bộ luật Tố tụng hình sự; việc giải quyết vụ án thực hiện theo thủ tục chung.",
+    "4. Bản kết luận điều tra đề nghị truy tố trong trường hợp vắng mặt bị can phải có các nội dung quy định tại Điều 233 của Bộ luật Tố tụng hình sự; lý do và căn cứ để kết luận điều tra đề nghị truy tố vắng mặt bị can.",
+    "Điều 6. Truy tố vắng mặt bị can",
+    "1. Trường hợp Cơ quan điều tra kết luận điều tra đề nghị truy tố trong trường hợp vắng mặt bị can thì Viện kiểm sát phải tiến hành các hoạt động để xác định trường hợp và điều kiện ban hành bản cáo trạng truy tố trong trường hợp vắng mặt bị can theo quy định tại khoản 2 Điều 243 của Bộ luật Tố tụng hình sự và Điều 4 của Thông tư liên tịch này. Các tài liệu xác định bị can vắng mặt được đưa vào hồ sơ vụ án.",
+    "2. Trường hợp Cơ quan điều tra kết thúc điều tra theo thủ tục chung nhưng trong giai đoạn truy tố thì bị can trốn hoặc không biết bị can ở đâu, Viện kiểm sát đề nghị Cơ quan điều tra ra quyết định truy nã bị can. Nếu hết thời hạn truy tố mà việc truy nã không có kết quả thì Viện kiểm sát xem xét, quyết định truy tố vắng mặt bị can nếu có đủ căn cứ, điều kiện quy định tại khoản 2 Điều 243 của Bộ luật Tố tụng hình sự và Điều 4 của Thông tư liên tịch này.",
+    "3. Trường hợp Cơ quan điều tra kết luận điều tra đề nghị truy tố trong trường hợp vắng mặt bị can nhưng đến giai đoạn truy tố, bị can trở về, đầu thú hoặc bắt được bị can hoặc trường hợp Viện kiểm sát xác định không đủ căn cứ, điều kiện để quyết định truy tố vắng mặt bị can theo quy định tại khoản 2 Điều 243 của Bộ luật Tố tụng hình sự và Điều 4 của Thông tư liên tịch này thì Viện kiểm sát giải quyết vụ án theo thủ tục chung.",
+    "4. Bản cáo trạng truy tố trong trường hợp vắng mặt bị can phải có các nội dung quy định tại Điều 243 của Bộ luật Tố tụng hình sự; lý do và căn cứ để truy tố vắng mặt bị can.",
+    "Điều 7. Xét xử vắng mặt bị cáo",
+    "1. Trường hợp đã có quyết định truy tố vắng mặt bị can, Toà án phải kiểm tra tài liệu, chứng cứ trong hồ sơ vụ án, nếu có đủ căn cứ, điều kiện quy định tại Điều 4 của Thông tư liên tịch này thì hết thời hạn chuẩn bị xét xử, Toà án căn cứ quy định tại điểm a hoặc điểm b khoản 2 Điều 290 của Bộ luật Tố tụng hình sự để xem xét, quyết định đưa vụ án ra xét xử vắng mặt bị cáo.",
+    "Trường hợp trong giai đoạn chuẩn bị xét xử hoặc giai đoạn xét xử, bị can, bị cáo trở về, đầu thú hoặc bắt được bị can, bị cáo thì Toà án giải quyết vụ án theo thủ tục chung.",
+    "2. Trường hợp Viện kiểm sát quyết định việc truy tố theo thủ tục chung, nhưng trong giai đoạn chuẩn bị xét xử không biết rõ bị can, bị cáo đang ở đâu thì Thẩm phán chủ tọa phiên tòa yêu cầu Cơ quan điều tra ra quyết định truy nã bị can, bị cáo. Sau khi hết thời hạn chuẩn bị xét xử mà việc truy nã không có kết quả thì Cơ quan điều tra đã ra quyết định truy nã phải thông báo cho Toà án biết để xem xét, quyết định đưa vụ án ra xét xử vắng mặt bị can, bị cáo nếu có đủ căn cứ, điều kiện theo quy định tại điểm a khoản 2 Điều 290 của Bộ luật Tố tụng hình sự và Điều 4 của Thông tư liên tịch này.",
+    "3. Trường hợp Viện kiểm sát quyết định việc truy tố theo thủ tục chung, sau khi đã có quyết định đưa vụ án ra xét xử mà bị cáo trốn thì Hội đồng xét xử tạm đình chỉ vụ án và yêu cầu Cơ quan điều tra truy nã bị cáo theo quy định tại khoản 1 Điều 290 của Bộ luật Tố tụng hình sự. Hết thời hạn 15 ngày kể từ ngày có quyết định truy nã mà việc truy nã không có kết quả thì Cơ quan điều tra ra quyết định truy nã phải thông báo cho Toà án biết để xem xét, quyết định phục hồi vụ án và quyết định đưa vụ án ra xét xử vắng mặt bị cáo nếu đủ căn cứ, điều kiện quy định tại điểm a khoản 2 Điều 290 của Bộ luật Tố tụng hình sự và Điều 4 của Thông tư liên tịch này. Trường hợp không đủ căn cứ, điều kiện để xét xử vắng mặt thì Toà án giải quyết vụ án theo thủ tục chung.",
+    "4. Trường hợp đã có cáo trạng truy tố vắng mặt bị can, nhưng Toà án xét thấy không có đủ căn cứ, điều kiện quy định tại khoản 2 Điều 4 của Thông tư liên tịch này và có căn cứ quy định tại khoản 1 Điều 280 của Bộ luật Tố tụng hình sự thì Toà án quyết định trả hồ sơ vụ án cho Viện kiểm sát để điều tra bổ sung hoặc Toà án quyết định tạm đình chỉ vụ án. Sau khi điều tra bổ sung theo yêu cầu của Toà án và có đủ căn cứ, điều kiện theo quy định tại khoản 2 Điều 4 của Thông tư liên tịch này thì Toà án xem xét, quyết định đưa vụ án ra xét xử vắng mặt bị cáo.",
+    "5. Trình tự, thủ tục tại phiên toà khi xét xử vắng mặt bị cáo được thực hiện theo quy định tại Chương XXI và Chương XXII của Bộ luật Tố tụng hình sự và các thủ tục sau đây:",
+    "a) Hội đồng xét xử công bố lý do xét xử vắng mặt bị cáo, lý lịch; phổ biến quyền và nghĩa vụ của bị cáo vắng mặt; kêu gọi bị cáo đầu thú, có mặt tại phiên toà để thực hiện quyền tự bào chữa và được hưởng các tình tiết giảm nhẹ, khoan hồng theo quy định của pháp luật;",
+    "b) Người bào chữa, người đại diện hoặc người thân thích của bị cáo vắng mặt phát biểu ý kiến, đưa ra tài liệu, chứng cứ để bảo vệ quyền và lợi ích hợp pháp của bị cáo; đọc bản tự bào chữa của bị cáo, nếu có.",
+    "Điều 8. Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các lệnh, quyết định, văn bản tố tụng đối với bị can, bị cáo vắng mặt",
+    "1. Việc giao, gửi, thông báo kết luận điều tra đề nghị truy tố, cáo trạng, bản án, quyết định của Toà án được thực hiện theo quy định tại các điều 137, 138, 141, 142, khoản 4 Điều 232, khoản 2 Điều 240 và Điều 262 của Bộ luật Tố tụng hình sự.",
+    "2. Trường hợp không thể giao kết luận điều tra đề nghị truy tố, bản cáo trạng, bản án, quyết định của Toà án cho bị can, bị cáo, thì Cơ quan điều tra, Viện kiểm sát, Toà án thực hiện việc niêm yết công khai các văn bản tố tụng này theo quy định tại Điều 140, khoản 3 Điều 233, khoản 3 Điều 243 và khoản 1 Điều 262 của Bộ luật Tố tụng hình sự.",
+    "Trường hợp vụ án có nhiều bị can, bị cáo hoặc khi xét thấy cần thiết, Cơ quan điều tra, Viện kiểm sát, Toà án có thể xem xét, quyết định việc niêm yết phần nội dung trong bản kết luận điều tra, bản cáo trạng, bản án, quyết định của Toà án liên quan đến bị can, bị cáo vắng mặt.",
+    "3. Việc cấp, giao, chuyển, gửi, niêm yết, thông báo các văn bản tố tụng khác được thực hiện theo quy định của Bộ luật Tố tụng hình sự và quy định khác của pháp luật có liên quan.",
+    "Chương III",
+    "ĐIỀU KHOẢN THI HÀNH",
+    "Điều 9. Hiệu lực thi hành",
+    "Thông tư liên tịch này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2025.",
+    "Điều 10. Tổ chức thực hiện",
+    "Bộ Công an, Bộ Quốc phòng, Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao chịu trách nhiệm tổ chức thực hiện Thông tư liên tịch này.",
+    "Trong quá trình thực hiện Thông tư liên tịch này, nếu có vướng mắc, các cơ quan, đơn vị phản ánh về Bộ Công an, Bộ Quốc phòng, Viện kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao để giải quyết./.",
+    "KT. BỘ TRƯỞNG",
+    "BỘ QUỐC PHÒNG",
+    "THỨ TRƯỞNG",
+    "Thượng tướng Võ Minh Lương",
+    "KT. BỘ TRƯỞNG",
+    "BỘ CÔNG AN",
+    "THỨ TRƯỞNG",
+    "Thượng tướng Nguyễn Văn Long",
+    "KT. CHÁNH ÁN",
+    "TOÀ ÁN NHÂN DÂN TỐI CAO",
+    "PHÓ CHÁNH ÁN THƯỜNG TRỰC",
+    "Nguyễn Trí Tuệ",
+    "KT. VIỆN TRƯỞNG",
+    "VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO",
+    "PHÓ VIỆN TRƯỞNG",
+    "Hồ Đức Anh",
+    "Nơi nhận:",
+    "- Ủy ban Thường vụ Quốc hội;",
+    "- Ban Chỉ đạo Cải cách tư pháp Trung ương;",
+    "- Văn phòng Trung ương Đảng;",
+    "- Văn phòng Chủ tịch nước;",
+    "- Văn phòng Chính phủ;",
+    "- Văn phòng Quốc hội;",
+    "- Ủy ban Pháp luật và Tư pháp của Quốc hội;",
+    "- Viện kiểm sát nhân dân tối cao;",
+    "- Tòa án nhân dân tối cao;",
+    "- Các Bộ: Công an, Quốc phòng, Tư pháp;",
+    "- Lưu: VT (BCA, BQP, VKSNDTC, TANDTC), C03(P4), 100 bản."
+  ],
+  "searchKey": "ttlt 05/2025/ttlt-bca-bqp-vksndtc-tandtc thong tu lien tich quy dinh ve phoi hop giua cac co quan tien hanh to tung trong dieu tra, truy to, xet xu vang mat bi can, bi cao lien nganh: toa an nhan dan toi cao - vien kiem sat nhan dan toi cao - bo cong an - bo quoc phong · hieu luc tu 01/07/2025 · lien ket 24 muc dieu khoan",
+  "bodySearch": "ttlt 05/2025/ttlt-bca-bqp-vksndtc-tandtc thong tu lien tich quy dinh ve phoi hop giua cac co quan tien hanh to tung trong dieu tra, truy to, xet xu vang mat bi can, bi cao lien nganh: toa an nhan dan toi cao - vien kiem sat nhan dan toi cao - bo cong an - bo quoc phong · hieu luc tu 01/07/2025 · lien ket 24 muc dieu khoan thong tu lien tich bo cong an - bo quoc phong - vien kiem sat nhan dan toi cao - toa an nhan dan toi cao so: 05/2025/ttlt-bca-bqp-vksndtc-tandtc cong hoa xa hoi chu nghia viet nam doc lap - tu do - hanh phuc ha noi, ngay 01 thang 7 nam 2025 thong tu lien tich quy dinh ve phoi hop giua cac co quan tien hanh to tung trong dieu tra, truy to, xet xu vang mat bi can, bi cao can cu bo luat to tung hinh su so 101/2015/qh13 da duoc sua doi, bo sung mot so dieu theo luat so 02/2021/qh15, luat so 34/2024/qh15, luat so 59/2024/qh15 va luat so 99/2025/qh15; can cu luat ban hanh van ban quy pham phap luat so 64/2025/qh15; bo truong bo cong an, bo truong bo quoc phong, vien truong vien kiem sat nhan dan toi cao, chanh an toa an nhan dan toi cao lien tich ban hanh quy dinh ve phoi hop giua cac co quan tien hanh to tung trong dieu tra, truy to, xet xu vang mat bi can, bi cao. chuong i quy dinh chung dieu 1. pham vi dieu chinh thong tu lien tich nay quy dinh ve phoi hop giua cac co quan tien hanh to tung trong thuc hien trinh tu, thu tuc dieu tra, truy to, xet xu vang mat bi can, bi cao theo quy dinh tai khoan 2 va khoan 3 dieu 233, khoan 2 va khoan 3 dieu 243, diem a va diem b khoan 2 dieu 290 cua bo luat to tung hinh su. dieu 2. doi tuong ap dung thong tu lien tich nay ap dung doi voi: 1. co quan dieu tra cua cong an nhan dan, co quan dieu tra trong quan doi nhan dan, co quan dieu tra cua vien kiem sat nhan dan toi cao (sau day viet tat la co quan dieu tra); 2. vien kiem sat nhan dan, vien kiem sat quan su cac cap (sau day viet tat la vien kiem sat); 3. toa an nhan dan, toa an quan su cac cap (sau day viet tat la toa an); 4. nguoi tien hanh to tung thuoc cac co quan quy dinh tai cac khoan 1, 2 va 3 dieu nay; 5. bi can, bi cao; 6. nguoi bao chua, nguoi dai dien, nguoi than thich cua bi can, bi cao vang mat; 7. co quan, to chuc, ca nhan khac co lien quan den hoat dong dieu tra, truy to, xet xu vang mat bi can, bi cao. dieu 3. nguyen tac thuc hien 1. tuan thu hien phap, phap luat cua nuoc cong hoa xa hoi chu nghia viet nam va phu hop voi dieu uoc quoc te ma nuoc cong hoa xa hoi chu nghia viet nam la thanh vien; ton trong, bao dam quyen con nguoi, quyen bao chua, quyen va loi ich hop phap cua bi can, bi cao. 2. bao dam than trong, khach quan, chat che, khong de xay ra vi pham, lam dung; chi ket luan dieu tra, quyet dinh truy to, xet xu vang mat bi can, bi cao khi thuoc cac truong hop va du dieu kien theo quy dinh cua bo luat to tung hinh su va thong tu lien tich nay. 3. bao dam tuan thu dung chuc nang, nhiem vu, quyen han cua moi co quan theo quy dinh cua phap luat. chuong ii trinh tu, thu tuc va viec phoi hop trong dieu tra, truy to, xet xu vang mat bi can, bi cao dieu 4. truong hop, dieu kien ban hanh ban ket luan dieu tra de nghi truy to, ban cao trang va xet xu vang mat bi can, bi cao 1. co quan dieu tra ap dung quy dinh tai khoan 2 dieu 233, vien kiem sat ap dung quy dinh tai khoan 2 dieu 243, toa an ap dung quy dinh tai diem a va diem b khoan 2 dieu 290 cua bo luat to tung hinh su de dieu tra, truy to, xet xu vang mat bi can, bi cao trong cac truong hop sau: a) bi can, bi cao tron hoac khong biet bi can, bi cao o dau va viec truy na khong co ket qua. bi can, bi cao tron la truong hop bi can, bi cao co y tron tranh, vang mat, co quan tien hanh to tung khong giao duoc giay trieu tap cho bi can, bi cao hoac da giao giay trieu tap nhung bi can, bi cao khong chap hanh, trinh dien theo giay trieu tap ma khong vi ly do bat kha khang, tro ngai khach quan hoac che giau tung tich, noi cu tru, noi lam viec, noi hoc tap nham khong chap hanh quyet dinh, yeu cau cua co quan tien hanh to tung, nguoi tien hanh to tung. khong biet bi can, bi cao o dau la truong hop co quan tien hanh to tung, nguoi tien hanh to tung da tien hanh cac hoat dong xac minh theo quy dinh phap luat nhung khong xac dinh duoc bi can, bi cao o dau. viec truy na khong co ket qua la truong hop co quan dieu tra da ra quyet dinh truy na bi can, bi cao, ap dung cac bien phap xac minh, truy bat bi can, bi cao nhung den khi het thoi han dieu tra, het thoi han truy to, het thoi han chuan bi xet xu hoac het thoi han theo quy dinh tai khoan 3 dieu 7 cua thong tu lien tich nay ma bi can, bi cao khong dau thu hoac khong bat duoc bi can, bi cao. b) bi can, bi cao dang o nuoc ngoai ma khong the trieu tap de phuc vu hoat dong dieu tra, truy to, xet xu. bi can, bi cao dang o nuoc ngoai ma khong the trieu tap de phuc vu hoat dong dieu tra, truy to, xet xu la truong hop co can cu xac dinh bi can, bi cao da xuat canh nhung chua co thong tin nhap canh va khong xac dinh duoc noi dang sinh song, lam viec, hoc tap cua bi can, bi cao o nuoc ngoai, khong trieu tap, dan do duoc bi can, bi cao de phuc vu hoat dong dieu tra, truy to, xet xu hoac truong hop co quan tien hanh to tung co can cu xac dinh noi dang sinh song, lam viec, hoc tap cua bi can, bi cao o nuoc ngoai, da trieu tap, da yeu cau dan do nhung khong the dua duoc bi can, bi cao tro ve viet nam de phuc vu hoat dong dieu tra, truy to, xet xu. 2. co quan dieu tra, vien kiem sat, toa an co the ban hanh ban ket luan dieu tra de nghi truy to, ban cao trang, xet xu vang mat bi can, bi cao trong cac truong hop quy dinh tai khoan 1 dieu nay khi co du cac dieu kien sau: a) da thu thap du chung cu, tai lieu de lam ro cac van de phai chung minh trong vu an theo quy dinh tai dieu 85 cua bo luat to tung hinh su va du can cu xac dinh bi can, bi cao da thuc hien toi pham bi khoi to, dieu tra, truy to, xet xu; b) bao dam quyen bao chua cho bi can, bi cao vang mat theo quy dinh tai cac dieu 16, 291, 351 va chuong v cua bo luat to tung hinh su. co quan tien hanh to tung dang thu ly, giai quyet vu an phai thong bao ve quyen nho nguoi bao chua cho nguoi dai dien hoac nguoi than thich cua bi can, bi cao de ho nho nguoi bao chua. truong hop nguoi dai dien hoac nguoi than thich cua bi can, bi cao khong nho nguoi bao chua thi co quan tien hanh to tung phai chi dinh nguoi bao chua cho bi can, bi cao vang mat theo quy dinh tai dieu 76 cua bo luat to tung hinh su. dieu 5. ket luan dieu tra de nghi truy to vang mat bi can 1. co quan dieu tra phai tien hanh cac hoat dong dieu tra, xac minh de xac dinh truong hop va dieu kien ban hanh ban ket luan dieu tra de nghi truy to trong truong hop vang mat bi can theo quy dinh tai khoan 2 dieu 233 cua bo luat to tung hinh su va dieu 4 cua thong tu lien tich nay. cac tai lieu xac dinh bi can vang mat duoc dua vao ho so vu an va chuyen cho vien kiem sat de kiem sat theo quy dinh. 2. cham nhat 20 ngay truoc khi ket thuc dieu tra vu an co bi can vang mat, co quan dieu tra va vien kiem sat phai phoi hop, to chuc hop thong nhat danh gia toan bo chung cu, tai lieu va cac thu tuc to tung cua vu an, neu thay co du can cu, dieu kien de ket thuc dieu tra, ket luan dieu tra de nghi truy to trong truong hop vang mat bi can theo quy dinh tai khoan 2 dieu 233 cua bo luat to tung hinh su va dieu 4 cua thong tu lien tich nay thi co quan dieu tra ban hanh ban ket luan dieu tra de nghi truy to. viec thong nhat danh gia chung cu, tai lieu va cac thu tuc to tung cua vu an phai duoc lap bien ban, dua vao ho so vu an. 3. truong hop khong biet bi can dang o dau va viec truy na khong co ket qua theo diem a khoan 1 dieu 4 cua thong tu lien tich nay ma het thoi han dieu tra, nhung khong du dieu kien ra ket luan dieu tra de nghi truy to vang mat bi can quy dinh tai khoan 2 dieu 4 cua thong tu lien tich nay, co quan dieu tra phai ra quyet dinh tam dinh chi dieu tra vu an hoac quyet dinh tam dinh chi dieu tra bi can theo quy dinh tai dieu 229 cua bo luat to tung hinh su; viec giai quyet vu an thuc hien theo thu tuc chung. 4. ban ket luan dieu tra de nghi truy to trong truong hop vang mat bi can phai co cac noi dung quy dinh tai dieu 233 cua bo luat to tung hinh su; ly do va can cu de ket luan dieu tra de nghi truy to vang mat bi can. dieu 6. truy to vang mat bi can 1. truong hop co quan dieu tra ket luan dieu tra de nghi truy to trong truong hop vang mat bi can thi vien kiem sat phai tien hanh cac hoat dong de xac dinh truong hop va dieu kien ban hanh ban cao trang truy to trong truong hop vang mat bi can theo quy dinh tai khoan 2 dieu 243 cua bo luat to tung hinh su va dieu 4 cua thong tu lien tich nay. cac tai lieu xac dinh bi can vang mat duoc dua vao ho so vu an. 2. truong hop co quan dieu tra ket thuc dieu tra theo thu tuc chung nhung trong giai doan truy to thi bi can tron hoac khong biet bi can o dau, vien kiem sat de nghi co quan dieu tra ra quyet dinh truy na bi can. neu het thoi han truy to ma viec truy na khong co ket qua thi vien kiem sat xem xet, quyet dinh truy to vang mat bi can neu co du can cu, dieu kien quy dinh tai khoan 2 dieu 243 cua bo luat to tung hinh su va dieu 4 cua thong tu lien tich nay. 3. truong hop co quan dieu tra ket luan dieu tra de nghi truy to trong truong hop vang mat bi can nhung den giai doan truy to, bi can tro ve, dau thu hoac bat duoc bi can hoac truong hop vien kiem sat xac dinh khong du can cu, dieu kien de quyet dinh truy to vang mat bi can theo quy dinh tai khoan 2 dieu 243 cua bo luat to tung hinh su va dieu 4 cua thong tu lien tich nay thi vien kiem sat giai quyet vu an theo thu tuc chung. 4. ban cao trang truy to trong truong hop vang mat bi can phai co cac noi dung quy dinh tai dieu 243 cua bo luat to tung hinh su; ly do va can cu de truy to vang mat bi can. dieu 7. xet xu vang mat bi cao 1. truong hop da co quyet dinh truy to vang mat bi can, toa an phai kiem tra tai lieu, chung cu trong ho so vu an, neu co du can cu, dieu kien quy dinh tai dieu 4 cua thong tu lien tich nay thi het thoi han chuan bi xet xu, toa an can cu quy dinh tai diem a hoac diem b khoan 2 dieu 290 cua bo luat to tung hinh su de xem xet, quyet dinh dua vu an ra xet xu vang mat bi cao. truong hop trong giai doan chuan bi xet xu hoac giai doan xet xu, bi can, bi cao tro ve, dau thu hoac bat duoc bi can, bi cao thi toa an giai quyet vu an theo thu tuc chung. 2. truong hop vien kiem sat quyet dinh viec truy to theo thu tuc chung, nhung trong giai doan chuan bi xet xu khong biet ro bi can, bi cao dang o dau thi tham phan chu toa phien toa yeu cau co quan dieu tra ra quyet dinh truy na bi can, bi cao. sau khi het thoi han chuan bi xet xu ma viec truy na khong co ket qua thi co quan dieu tra da ra quyet dinh truy na phai thong bao cho toa an biet de xem xet, quyet dinh dua vu an ra xet xu vang mat bi can, bi cao neu co du can cu, dieu kien theo quy dinh tai diem a khoan 2 dieu 290 cua bo luat to tung hinh su va dieu 4 cua thong tu lien tich nay. 3. truong hop vien kiem sat quyet dinh viec truy to theo thu tuc chung, sau khi da co quyet dinh dua vu an ra xet xu ma bi cao tron thi hoi dong xet xu tam dinh chi vu an va yeu cau co quan dieu tra truy na bi cao theo quy dinh tai khoan 1 dieu 290 cua bo luat to tung hinh su. het thoi han 15 ngay ke tu ngay co quyet dinh truy na ma viec truy na khong co ket qua thi co quan dieu tra ra quyet dinh truy na phai thong bao cho toa an biet de xem xet, quyet dinh phuc hoi vu an va quyet dinh dua vu an ra xet xu vang mat bi cao neu du can cu, dieu kien quy dinh tai diem a khoan 2 dieu 290 cua bo luat to tung hinh su va dieu 4 cua thong tu lien tich nay. truong hop khong du can cu, dieu kien de xet xu vang mat thi toa an giai quyet vu an theo thu tuc chung. 4. truong hop da co cao trang truy to vang mat bi can, nhung toa an xet thay khong co du can cu, dieu kien quy dinh tai khoan 2 dieu 4 cua thong tu lien tich nay va co can cu quy dinh tai khoan 1 dieu 280 cua bo luat to tung hinh su thi toa an quyet dinh tra ho so vu an cho vien kiem sat de dieu tra bo sung hoac toa an quyet dinh tam dinh chi vu an. sau khi dieu tra bo sung theo yeu cau cua toa an va co du can cu, dieu kien theo quy dinh tai khoan 2 dieu 4 cua thong tu lien tich nay thi toa an xem xet, quyet dinh dua vu an ra xet xu vang mat bi cao. 5. trinh tu, thu tuc tai phien toa khi xet xu vang mat bi cao duoc thuc hien theo quy dinh tai chuong xxi va chuong xxii cua bo luat to tung hinh su va cac thu tuc sau day: a) hoi dong xet xu cong bo ly do xet xu vang mat bi cao, ly lich; pho bien quyen va nghia vu cua bi cao vang mat; keu goi bi cao dau thu, co mat tai phien toa de thuc hien quyen tu bao chua va duoc huong cac tinh tiet giam nhe, khoan hong theo quy dinh cua phap luat; b) nguoi bao chua, nguoi dai dien hoac nguoi than thich cua bi cao vang mat phat bieu y kien, dua ra tai lieu, chung cu de bao ve quyen va loi ich hop phap cua bi cao; doc ban tu bao chua cua bi cao, neu co. dieu 8. viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh, van ban to tung doi voi bi can, bi cao vang mat 1. viec giao, gui, thong bao ket luan dieu tra de nghi truy to, cao trang, ban an, quyet dinh cua toa an duoc thuc hien theo quy dinh tai cac dieu 137, 138, 141, 142, khoan 4 dieu 232, khoan 2 dieu 240 va dieu 262 cua bo luat to tung hinh su. 2. truong hop khong the giao ket luan dieu tra de nghi truy to, ban cao trang, ban an, quyet dinh cua toa an cho bi can, bi cao, thi co quan dieu tra, vien kiem sat, toa an thuc hien viec niem yet cong khai cac van ban to tung nay theo quy dinh tai dieu 140, khoan 3 dieu 233, khoan 3 dieu 243 va khoan 1 dieu 262 cua bo luat to tung hinh su. truong hop vu an co nhieu bi can, bi cao hoac khi xet thay can thiet, co quan dieu tra, vien kiem sat, toa an co the xem xet, quyet dinh viec niem yet phan noi dung trong ban ket luan dieu tra, ban cao trang, ban an, quyet dinh cua toa an lien quan den bi can, bi cao vang mat. 3. viec cap, giao, chuyen, gui, niem yet, thong bao cac van ban to tung khac duoc thuc hien theo quy dinh cua bo luat to tung hinh su va quy dinh khac cua phap luat co lien quan. chuong iii dieu khoan thi hanh dieu 9. hieu luc thi hanh thong tu lien tich nay co hieu luc thi hanh ke tu ngay 01 thang 7 nam 2025. dieu 10. to chuc thuc hien bo cong an, bo quoc phong, vien kiem sat nhan dan toi cao, toa an nhan dan toi cao chiu trach nhiem to chuc thuc hien thong tu lien tich nay. trong qua trinh thuc hien thong tu lien tich nay, neu co vuong mac, cac co quan, don vi phan anh ve bo cong an, bo quoc phong, vien kiem sat nhan dan toi cao, toa an nhan dan toi cao de giai quyet./. kt. bo truong bo quoc phong thu truong thuong tuong vo minh luong kt. bo truong bo cong an thu truong thuong tuong nguyen van long kt. chanh an toa an nhan dan toi cao pho chanh an thuong truc nguyen tri tue kt. vien truong vien kiem sat nhan dan toi cao pho vien truong ho duc anh noi nhan: - uy ban thuong vu quoc hoi; - ban chi dao cai cach tu phap trung uong; - van phong trung uong dang; - van phong chu tich nuoc; - van phong chinh phu; - van phong quoc hoi; - uy ban phap luat va tu phap cua quoc hoi; - vien kiem sat nhan dan toi cao; - toa an nhan dan toi cao; - cac bo: cong an, quoc phong, tu phap; - luu: vt (bca, bqp, vksndtc, tandtc), c03(p4), 100 ban. dieu 1 (pham vi dieu chinh) huong dan / quy dinh chi tiet khoan 2 va khoan 3 dieu 233, khoan 2 va khoan 3 dieu 243, diem a va diem b khoan 2 dieu 290 bo luat to tung hinh su. dieu 1 (pham vi dieu chinh) huong dan / quy dinh chi tiet khoan 2 va khoan 3 dieu 233, khoan 2 va khoan 3 dieu 243, diem a va diem b khoan 2 dieu 290 bo luat to tung hinh su. dieu 1 (pham vi dieu chinh) huong dan / quy dinh chi tiet khoan 2 va khoan 3 dieu 233, khoan 2 va khoan 3 dieu 243, diem a va diem b khoan 2 dieu 290 bo luat to tung hinh su. dieu 4 (truong hop, dieu kien ban hanh ban ket luan dieu tra de nghi truy to, ) huong dan / quy dinh chi tiet diem a va diem b khoan 2 dieu 290 bo luat to tung hinh su. dieu 4 (truong hop, dieu kien ban hanh ban ket luan dieu tra de nghi truy to, ) huong dan / quy dinh chi tiet dieu 85 bo luat to tung hinh su. dieu 4 (truong hop, dieu kien ban hanh ban ket luan dieu tra de nghi truy to, ) huong dan / quy dinh chi tiet cac dieu 16, 291, 351 va chuong v bo luat to tung hinh su. dieu 4 (truong hop, dieu kien ban hanh ban ket luan dieu tra de nghi truy to, ) huong dan / quy dinh chi tiet cac dieu 16, 291, 351 va chuong v bo luat to tung hinh su. dieu 4 (truong hop, dieu kien ban hanh ban ket luan dieu tra de nghi truy to, ) huong dan / quy dinh chi tiet cac dieu 16, 291, 351 va chuong v bo luat to tung hinh su. dieu 4 (truong hop, dieu kien ban hanh ban ket luan dieu tra de nghi truy to, ) huong dan / quy dinh chi tiet dieu 76 bo luat to tung hinh su. dieu 5 (ket luan dieu tra de nghi truy to vang mat bi can) huong dan / quy dinh chi tiet khoan 2 dieu 233 bo luat to tung hinh su. dieu 5 (ket luan dieu tra de nghi truy to vang mat bi can) huong dan / quy dinh chi tiet dieu 229 bo luat to tung hinh su. dieu 6 (truy to vang mat bi can) huong dan / quy dinh chi tiet khoan 2 dieu 243 bo luat to tung hinh su. dieu 7 (xet xu vang mat bi cao) huong dan / quy dinh chi tiet diem b khoan 2 dieu 290 bo luat to tung hinh su. dieu 7 (xet xu vang mat bi cao) huong dan / quy dinh chi tiet khoan 1 dieu 280 bo luat to tung hinh su. dieu 8 (viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh,) huong dan / quy dinh chi tiet cac dieu 137, 138, 141, 142, khoan 4 dieu 232, khoan 2 dieu 240 va dieu 262 bo luat to tung hinh su. dieu 8 (viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh,) huong dan / quy dinh chi tiet cac dieu 137, 138, 141, 142, khoan 4 dieu 232, khoan 2 dieu 240 va dieu 262 bo luat to tung hinh su. dieu 8 (viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh,) huong dan / quy dinh chi tiet cac dieu 137, 138, 141, 142, khoan 4 dieu 232, khoan 2 dieu 240 va dieu 262 bo luat to tung hinh su. dieu 8 (viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh,) huong dan / quy dinh chi tiet cac dieu 137, 138, 141, 142, khoan 4 dieu 232, khoan 2 dieu 240 va dieu 262 bo luat to tung hinh su. dieu 8 (viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh,) huong dan / quy dinh chi tiet cac dieu 137, 138, 141, 142, khoan 4 dieu 232, khoan 2 dieu 240 va dieu 262 bo luat to tung hinh su. dieu 8 (viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh,) huong dan / quy dinh chi tiet cac dieu 137, 138, 141, 142, khoan 4 dieu 232, khoan 2 dieu 240 va dieu 262 bo luat to tung hinh su. dieu 8 (viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh,) huong dan / quy dinh chi tiet cac dieu 137, 138, 141, 142, khoan 4 dieu 232, khoan 2 dieu 240 va dieu 262 bo luat to tung hinh su. dieu 8 (viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh,) huong dan / quy dinh chi tiet dieu 140, khoan 3 dieu 233, khoan 3 dieu 243 va khoan 1 dieu 262 bo luat to tung hinh su. dieu 8 (viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh,) huong dan / quy dinh chi tiet dieu 140, khoan 3 dieu 233, khoan 3 dieu 243 va khoan 1 dieu 262 bo luat to tung hinh su. dieu 8 (viec cap, giao, chuyen, gui, niem yet, thong bao cac lenh, quyet dinh,) huong dan / quy dinh chi tiet dieu 140, khoan 3 dieu 233, khoan 3 dieu 243 va khoan 1 dieu 262 bo luat to tung hinh su.",
+  "contentSha256": "af7d7eecbc43514618c72aed678e1973b5a93bc3b6f28d5dcc3d9e42583cc52f"
+}
