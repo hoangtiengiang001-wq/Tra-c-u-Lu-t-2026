@@ -1,14 +1,14 @@
 {
   "schemaVersion": "2.0",
   "appName": "Tra cứu Luật 2026",
-  "version": "2026.12.1",
-  "publishedAt": "2026-12-07T03:49:39.415602+00:00",
+  "version": "2026.12.2",
+  "publishedAt": "2026-12-07T07:55:55.719855+00:00",
   "packs": [
     {
-      "version": "2026.12.1",
-      "url": "./updates/delta-2026.12.1.json",
-      "sha256": "997db10140d2fac0e2fe11f88104415abfdcc38d978675ae882515ad55f2d639",
-      "sizeBytes": 986309,
+      "version": "2026.12.2",
+      "url": "./updates/delta-2026.12.2.json",
+      "sha256": "e7761b7d5b95aa5f90501cd6ea839acbded0d9c99b01888d28b0ffca8c6262da",
+      "sizeBytes": 996448,
       "docCount": 6,
       "docCodes": [
         "TTLT 05/2025/TTLT-BCA-BQP-VKSNDTC-TANDTC",

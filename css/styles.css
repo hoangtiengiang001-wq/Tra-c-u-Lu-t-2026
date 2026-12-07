@@ -2135,6 +2135,49 @@ html[data-theme="dark"] .scope-chip:hover {
   color: var(--emerald);
 }
 
+.doc-meta-val-legacy {
+  color: #9A6700;
+}
+
+.badge-legacy {
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #F59E0B66;
+}
+
+.doc-era-notice {
+  padding: 10px 13px;
+  border-radius: 10px;
+  background: #FFFBEB;
+  border: 1px solid #F59E0B66;
+  border-left: 3.5px solid #D97706;
+  color: var(--ink);
+  font-size: 13.2px;
+  line-height: 1.56;
+  margin-bottom: 10px;
+}
+
+.note-card-legacy {
+  border-left: 3px solid #D97706;
+}
+
+html[data-theme="dark"] .doc-meta-val-legacy {
+  color: #F5CE78;
+}
+
+html[data-theme="dark"] .badge-legacy {
+  background: #3A2C12;
+  color: #F5CE78;
+  border-color: #6E521C;
+}
+
+html[data-theme="dark"] .doc-era-notice {
+  background: #282010;
+  border-color: #6E521C;
+  border-left-color: #F59E0B;
+  color: var(--ink);
+}
+
 .doc-editorial-banner {
   padding: 9px 12px;
   border-radius: 10px;

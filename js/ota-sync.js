@@ -6,11 +6,41 @@
   const ENDPOINT_KEY = 'tcl2026_ota_endpoint';
   const FALLBACK_DOCS_KEY = 'tcl2026_ota_docs_fallback';
   const FALLBACK_META_KEY = 'tcl2026_ota_meta_fallback';
-  const BASE_VERSION = '2026.12.0';
+  const BASE_VERSION = '2026.12.2';
+  const BUNDLED_VERSION = BASE_VERSION;
+  const APP_VERSION = '2.1.0';
   const OFFICIAL_OTA_URL = 'https://hoangtiengiang001-wq.github.io/Tra-c-u-Lu-t-2026/updates/manifest.json';
 
+  const BUNDLED_DOC_MAP = new Map(
+    (Array.isArray(window.LUAT_DATA_DOCS) ? window.LUAT_DATA_DOCS : []).map((d) => [d.id, d])
+  );
+
   let dbPromise = null;
-  let currentVersion = BASE_VERSION;
+  let currentVersion = BUNDLED_VERSION;
+
+  function compareVersions(a, b) {
+    const pa = String(a || '0').replace(/[^0-9.]/g, '').split('.').map((n) => parseInt(n, 10) || 0);
+    const pb = String(b || '0').replace(/[^0-9.]/g, '').split('.').map((n) => parseInt(n, 10) || 0);
+    const len = Math.max(pa.length, pb.length);
+    for (let i = 0; i < len; i++) {
+      const da = pa[i] || 0;
+      const db = pb[i] || 0;
+      if (da !== db) return da - db;
+    }
+    return 0;
+  }
+
+  function isStaleAgainstBundled(doc, fallbackVersion) {
+    if (!doc || !doc.id) return true;
+    if (doc._otaManual === true) return false;
+    const bundled = BUNDLED_DOC_MAP.get(doc.id);
+    if (!bundled) return false;
+    const docVer = doc._otaVersion || fallbackVersion || '0.0.0';
+    if (compareVersions(docVer, BUNDLED_VERSION) <= 0) return true;
+    // Also reject stale pre-lawEra records when bundled doc already has lawEra metadata
+    if (bundled.lawEra && !doc.lawEra) return true;
+    return false;
+  }
 
   function openDb() {
     if (dbPromise) return dbPromise;
@@ -69,6 +99,26 @@
         const map = new Map(prev.map((x) => [x.id, x]));
         docs.forEach((d) => map.set(d.id, d));
         localStorage.setItem(FALLBACK_DOCS_KEY, JSON.stringify(Array.from(map.values())));
+      } catch (_) {}
+    }
+  }
+
+  async function deleteDocsFromStore(ids) {
+    if (!ids || !ids.length) return;
+    try {
+      const db = await openDb();
+      await new Promise((resolve) => {
+        const tx = db.transaction('docs', 'readwrite');
+        const store = tx.objectStore('docs');
+        ids.forEach((id) => store.delete(id));
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => resolve();
+      });
+    } catch (e) {
+      try {
+        const delSet = new Set(ids);
+        const prev = JSON.parse(localStorage.getItem(FALLBACK_DOCS_KEY) || '[]');
+        localStorage.setItem(FALLBACK_DOCS_KEY, JSON.stringify(prev.filter((x) => !delSet.has(x.id))));
       } catch (_) {}
     }
   }
@@ -188,11 +238,12 @@
     return doc;
   }
 
-  function mergeDocsIntoRuntime(otaDocs) {
+  function mergeDocsIntoRuntime(otaDocs, fallbackVersion) {
     if (!window.LUAT_DATA_DOCS) window.LUAT_DATA_DOCS = [];
     const existingIdx = new Map(window.LUAT_DATA_DOCS.map((d, i) => [d.id, i]));
     let added = 0;
     otaDocs.forEach((doc) => {
+      if (isStaleAgainstBundled(doc, fallbackVersion)) return;
       if (existingIdx.has(doc.id)) {
         window.LUAT_DATA_DOCS[existingIdx.get(doc.id)] = doc;
       } else {
@@ -227,20 +278,42 @@
   }
 
   async function hydrateFromIndexedDB() {
-    const savedVer = await readMeta('currentVersion', BASE_VERSION);
-    currentVersion = savedVer || BASE_VERSION;
+    const savedVer = await readMeta('currentVersion', '0.0.0');
     const storedDocs = await readAllStoredDocs();
-    if (storedDocs.length) {
-      mergeDocsIntoRuntime(storedDocs);
+    const staleIds = [];
+    const freshDocs = [];
+
+    storedDocs.forEach((doc) => {
+      if (isStaleAgainstBundled(doc, savedVer)) {
+        staleIds.push(doc.id);
+      } else {
+        freshDocs.push(doc);
+      }
+    });
+
+    if (staleIds.length) {
+      await deleteDocsFromStore(staleIds);
     }
+
+    currentVersion = compareVersions(savedVer, BUNDLED_VERSION) >= 0 ? savedVer : BUNDLED_VERSION;
+    if (compareVersions(savedVer, BUNDLED_VERSION) < 0 || staleIds.length) {
+      await writeMeta('currentVersion', currentVersion);
+    }
+
+    if (freshDocs.length) {
+      mergeDocsIntoRuntime(freshDocs, currentVersion);
+    }
+    const bundledCount = (window.LUAT_DATA_DOCS || []).length;
     if (typeof window.__onLuatOtaUpdated === 'function') {
       window.__onLuatOtaUpdated({
         version: currentVersion,
+        appVersion: APP_VERSION,
         addedCount: 0,
+        dataChanged: freshDocs.length > 0,
         showBanner: false,
-        summaryText: storedDocs.length
-          ? `Đang lưu ${storedDocs.length} VBQPPL cập nhật bổ sung trong IndexedDB (dùng được 100% ngoại tuyến).`
-          : 'Đang sử dụng bộ dữ liệu gốc chuẩn hóa (10 nguồn văn bản) — sẵn sàng đồng bộ VBQPPL hướng dẫn mới.'
+        summaryText: freshDocs.length
+          ? `Đang dùng bộ dữ liệu tích hợp v${BUNDLED_VERSION} (${bundledCount} văn bản) + ${freshDocs.length} VBQPPL đồng bộ bổ sung ngoại tuyến.`
+          : `Đang sử dụng bộ dữ liệu chuẩn hóa v${BUNDLED_VERSION} (${bundledCount} văn bản hướng dẫn, đối chiếu đúng đời luật 2015/2026) — hoạt động 100% ngoại tuyến.`
       });
     }
   }
@@ -267,7 +340,12 @@
       const newlyFetchedDocs = [];
 
       for (const pack of packs) {
-        if (!pack || !pack.version || applied.has(pack.version)) continue;
+        if (!pack || !pack.version) continue;
+        // Never allow an older/already-bundled remote OTA pack to downgrade bundled app data
+        if (compareVersions(pack.version, BUNDLED_VERSION) <= 0) continue;
+        const packKey = pack.sha256 ? `${pack.version}:${String(pack.sha256).slice(0, 12)}` : pack.version;
+        if (applied.has(packKey) || (!pack.sha256 && applied.has(pack.version))) continue;
+
         const packUrl = new URL(pack.url.replace(/^\.\/updates\//, './'), baseUrl).href;
         const pResp = await fetch(packUrl, { cache: 'no-store' });
         if (!pResp.ok) continue;
@@ -279,16 +357,21 @@
           }
         }
         const packJson = JSON.parse(new TextDecoder('utf-8').decode(buf));
-        const validDocs = (packJson.documents || []).map(validateSafeDoc);
+        const validDocs = (packJson.documents || []).map((rawDoc) => {
+          const d = validateSafeDoc(rawDoc);
+          d._otaVersion = pack.version;
+          return d;
+        });
         newlyFetchedDocs.push(...validDocs);
         applied.add(pack.version);
+        applied.add(packKey);
       }
 
       if (newlyFetchedDocs.length) {
         await saveDocsToStore(newlyFetchedDocs);
-        totalAdded = mergeDocsIntoRuntime(newlyFetchedDocs);
+        totalAdded = mergeDocsIntoRuntime(newlyFetchedDocs, manifest.version || currentVersion);
       }
-      if (manifest.version) {
+      if (manifest.version && compareVersions(manifest.version, currentVersion) > 0) {
         currentVersion = manifest.version;
         await writeMeta('currentVersion', currentVersion);
       }
@@ -299,10 +382,12 @@
       if (typeof window.__onLuatOtaUpdated === 'function') {
         window.__onLuatOtaUpdated({
           version: currentVersion,
+          appVersion: APP_VERSION,
           addedCount: totalAdded,
+          dataChanged: newlyFetchedDocs.length > 0,
           showBanner: totalAdded > 0 && !opts.manual,
           summaryText: allStored.length
-            ? `Đã đồng bộ ${allStored.length} VBQPPL hướng dẫn bổ sung trong IndexedDB (Cập nhật gần nhất: vừa xong).`
+            ? `Đã đồng bộ ${allStored.length} VBQPPL hướng dẫn bổ sung trong IndexedDB (Phiên bản dữ liệu: ${currentVersion}).`
             : `Dữ liệu ở phiên bản mới nhất (${currentVersion}) — chưa phát sinh thêm gói VBQPPL mới.`
         });
       }
@@ -320,10 +405,16 @@
       : Array.isArray(parsed.documents)
         ? parsed.documents
         : [parsed];
-    const validDocs = rawDocs.map(validateSafeDoc);
+    const manualVer = parsed.packVersion ? String(parsed.packVersion) : '9999.0.0';
+    const validDocs = rawDocs.map((rawDoc) => {
+      const d = validateSafeDoc(rawDoc);
+      d._otaManual = true;
+      d._otaVersion = manualVer;
+      return d;
+    });
     await saveDocsToStore(validDocs);
-    mergeDocsIntoRuntime(validDocs);
-    if (parsed.packVersion) {
+    mergeDocsIntoRuntime(validDocs, manualVer);
+    if (parsed.packVersion && compareVersions(String(parsed.packVersion), currentVersion) > 0) {
       currentVersion = String(parsed.packVersion);
       await writeMeta('currentVersion', currentVersion);
     }
@@ -331,7 +422,9 @@
     if (typeof window.__onLuatOtaUpdated === 'function') {
       window.__onLuatOtaUpdated({
         version: currentVersion,
+        appVersion: APP_VERSION,
         addedCount: validDocs.length,
+        dataChanged: validDocs.length > 0,
         showBanner: true,
         summaryText: `Đang lưu ${allStored.length} VBQPPL cập nhật bổ sung trong IndexedDB (dùng được 100% ngoại tuyến).`
       });
@@ -340,6 +433,8 @@
   }
 
   window.LuatOtaSync = {
+    APP_VERSION,
+    BUNDLED_VERSION,
     hydrateFromIndexedDB,
     checkAndSync,
     importPackJson,
