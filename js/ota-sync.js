@@ -8,7 +8,7 @@
   const FALLBACK_META_KEY = 'tcl2026_ota_meta_fallback';
   const BASE_VERSION = '2026.12.2';
   const BUNDLED_VERSION = BASE_VERSION;
-  const APP_VERSION = '2.1.0';
+  const APP_VERSION = '2.2.0';
   const OFFICIAL_OTA_URL = 'https://hoangtiengiang001-wq.github.io/Tra-c-u-Lu-t-2026/updates/manifest.json';
 
   const BUNDLED_DOC_MAP = new Map(

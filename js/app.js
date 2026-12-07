@@ -48,13 +48,15 @@
     theme: 'tcl2026_theme',
     fontScale: 'tcl2026_font_scale',
     bookmarks: 'tcl2026_bookmarks',
-    notes: 'tcl2026_personal_notes'
+    notes: 'tcl2026_personal_notes',
+    searchHistory: 'tcl2026_search_history'
   };
 
   const state = {
     page: 'lookup',
     code: 'blhs',
     filter: 'all',
+    selectedChapter: '',
     immediateOnly: false,
     lawGuidingOnly: false,
     globalSearch: false,
@@ -64,12 +66,15 @@
     selectedCodeOverride: null, // used when opening an item from globalSearch or lawGuidingOnly
     detailTab: 'content',
     diffMode: 'inline',
+    diffOnlyChanged: false,
+    diffCursor: -1,
     savedScrollY: 0,
     deferredPrompt: null,
     theme: 'light',
     fontScale: 100,
     bookmarks: new Set(),
     personalNotes: {},
+    searchHistory: [],
     xrefTarget: null
   };
 
@@ -111,8 +116,37 @@
       const pn = JSON.parse(safeReadStorage(STORAGE_KEYS.notes, '{}'));
       if (pn && typeof pn === 'object') state.personalNotes = pn;
     } catch (e) {}
+    try {
+      const sh = JSON.parse(safeReadStorage(STORAGE_KEYS.searchHistory, '[]'));
+      if (Array.isArray(sh)) state.searchHistory = sh.slice(0, 8);
+    } catch (e) {}
     applyReadingPrefs();
     updateBookmarkCounter();
+    renderSearchHistory();
+  }
+
+  function recordSearchHistory(raw) {
+    const clean = (raw || '').trim();
+    if (clean.length < 2) return;
+    const key = stripAccents(clean);
+    state.searchHistory = [clean, ...state.searchHistory.filter((x) => stripAccents(x) !== key)].slice(0, 8);
+    safeWriteStorage(STORAGE_KEYS.searchHistory, JSON.stringify(state.searchHistory));
+    renderSearchHistory();
+  }
+
+  function renderSearchHistory() {
+    const row = document.getElementById('searchHistoryRow');
+    const chips = document.getElementById('searchHistoryChips');
+    if (!row || !chips) return;
+    if (!state.searchHistory.length) {
+      row.hidden = true;
+      chips.innerHTML = '';
+      return;
+    }
+    row.hidden = false;
+    chips.innerHTML = state.searchHistory
+      .map((q) => `<button type="button" class="suggestion-chip history-chip" data-history-query="${escapeHtml(q)}">${escapeHtml(q)}</button>`)
+      .join('');
   }
 
   function applyReadingPrefs() {
@@ -221,16 +255,72 @@
       .replace(/\*\*([\s\S]*?)\*\*/g, '<strong>$1</strong>');
   }
 
+  function parseSearchQuery(raw) {
+    const trimmed = String(raw || '').trim();
+    if (!trimmed) {
+      return { raw: '', qNorm: '', phrases: [], restNorm: '', tokens: [], numMatch: null };
+    }
+    const phrases = [];
+    const withoutQuotes = trimmed.replace(/"([^"]+)"/g, (_, ph) => {
+      const n = stripAccents(ph.trim());
+      if (n) phrases.push(n);
+      return ' ';
+    });
+    const restNorm = stripAccents(withoutQuotes.replace(/\s+/g, ' ').trim());
+    const qNorm = stripAccents(trimmed.replace(/"/g, '').replace(/\s+/g, ' ').trim());
+    const tokens = restNorm ? restNorm.split(/\s+/).filter(Boolean) : [];
+    const numMatch = !phrases.length ? qNorm.match(/^(?:dieu\s*)?(\d+[a-z]?)$/i) : null;
+    return { raw: trimmed, qNorm, phrases, restNorm, tokens, numMatch };
+  }
+
   function highlightQueryHtml(text) {
     const safe = escapeHtml(text);
-    const q = state.query.trim();
+    const q = state.query.trim().replace(/"/g, '').trim();
     if (!q || q.length < 2 || /^\d+[a-z]?$/i.test(q)) return safe;
     try {
       const re = new RegExp(`(${escapeRegExp(escapeHtml(q))})`, 'gi');
-      return safe.replace(re, '<mark class="search-hl">$1</mark>');
+      if (re.test(safe)) {
+        return safe.replace(re, '<mark class="search-hl">$1</mark>');
+      }
+      const toks = q.split(/\s+/).filter((t) => t.length >= 2).slice(0, 5);
+      if (toks.length >= 2) {
+        const tre = new RegExp(`(${toks.map((t) => escapeRegExp(escapeHtml(t))).join('|')})`, 'gi');
+        return safe.replace(tre, '<mark class="search-hl">$1</mark>');
+      }
+      return safe;
     } catch (e) {
       return safe;
     }
+  }
+
+  function buildSearchSnippetHtml(item, parsed) {
+    if (!parsed || !parsed.qNorm || parsed.numMatch) return '';
+    const paras = item.status === 'abolished' ? (item.oldBody || []) : (item.body || []);
+    if (!paras.length) return '';
+    const needles = parsed.phrases.length ? parsed.phrases : (parsed.restNorm ? [parsed.restNorm, ...parsed.tokens.filter((t) => t.length >= 2)] : []);
+    if (!needles.length) return '';
+    const titleNorm = stripAccents(item.title || '');
+    // Skip snippet if primary phrase already appears directly in title
+    if (titleNorm.includes(needles[0])) return '';
+    for (let i = 0; i < paras.length; i++) {
+      const p = String(paras[i] || '');
+      const pNorm = stripAccents(p);
+      let hitPos = -1;
+      for (let j = 0; j < needles.length; j++) {
+        const idx = pNorm.indexOf(needles[j]);
+        if (idx >= 0) {
+          hitPos = idx;
+          break;
+        }
+      }
+      if (hitPos >= 0) {
+        const start = Math.max(0, hitPos - 42);
+        const end = Math.min(p.length, hitPos + 108);
+        const rawSlice = (start > 0 ? '…' : '') + p.slice(start, end).trim() + (end < p.length ? '…' : '');
+        return `<div class="article-row-snippet">${highlightQueryHtml(rawSlice)}</div>`;
+      }
+    }
+    return '';
   }
 
   function showToast(msg) {
@@ -336,8 +426,9 @@
     return item._extraSearch;
   }
 
-  function matchesQueryItem(item, code, qNorm, numMatch, proxRe) {
-    if (!qNorm) return true;
+  function matchesQueryItem(item, code, parsed, proxRe) {
+    if (!parsed || !parsed.qNorm) return true;
+    const { qNorm, phrases, restNorm, tokens, numMatch } = parsed;
     if (numMatch) {
       const target = numMatch[1].toLowerCase();
       if (item.num != null && String(item.num).toLowerCase() === target) return true;
@@ -345,19 +436,69 @@
       if (Array.isArray(item.relatedOld) && item.relatedOld.some((r) => String(r).toLowerCase() === target)) return true;
       if (item.code && stripAccents(item.code).includes(target)) return true;
     }
-    const direct =
-      (item.searchKey && item.searchKey.includes(qNorm)) ||
-      (item.bodySearch && item.bodySearch.includes(qNorm)) ||
-      getExtraSearch(item, code).includes(qNorm);
-    if (direct) return true;
-    if (proxRe) {
-      const blob = (item.searchKey || '') + ' ' + (item.bodySearch || '') + ' ' + getExtraSearch(item, code);
-      return proxRe.test(blob);
+    const sk = item.searchKey || '';
+    const bs = item.bodySearch || '';
+    const ex = getExtraSearch(item, code);
+    const blob = `${sk} ${bs} ${ex}`;
+
+    // All exact quoted phrases must appear verbatim
+    if (phrases.length) {
+      for (let i = 0; i < phrases.length; i++) {
+        if (!blob.includes(phrases[i])) return false;
+      }
+      if (!restNorm) return true;
+    }
+
+    const term = restNorm || qNorm;
+    if (sk.includes(term) || bs.includes(term) || ex.includes(term)) return true;
+    if (proxRe && proxRe.test(blob)) return true;
+    // Multi-word AND match when all meaningful tokens appear inside the article
+    const sigTokens = tokens.filter((t) => t.length >= 2);
+    if (sigTokens.length >= 2 && sigTokens.length <= 7 && sigTokens.every((t) => blob.includes(t))) {
+      return true;
     }
     return false;
   }
 
-  function passesCodeFilter(item, code) {
+  function scoreSearchItem(item, code, parsed) {
+    if (!parsed || !parsed.qNorm) return 0;
+    let score = 0;
+    const { qNorm, phrases, restNorm, tokens, numMatch } = parsed;
+    if (numMatch) {
+      const target = numMatch[1].toLowerCase();
+      if (String(item.num || '').toLowerCase() === target) score += 1200;
+      else if (String(item.oldNum || '').toLowerCase() === target) score += 900;
+      else if (Array.isArray(item.relatedOld) && item.relatedOld.some((r) => String(r).toLowerCase() === target)) score += 600;
+    }
+    const titleNorm = stripAccents(item.title || '');
+    const sk = item.searchKey || '';
+    const bs = item.bodySearch || '';
+    const primary = phrases[0] || restNorm || qNorm;
+    if (primary) {
+      if (titleNorm.includes(primary)) score += 500;
+      else if (sk.includes(primary)) score += 380;
+      if (bs.includes(primary)) {
+        score += 200;
+        let idx = 0;
+        let hits = 0;
+        while (hits < 8 && (idx = bs.indexOf(primary, idx)) !== -1) {
+          hits++;
+          idx += primary.length;
+        }
+        score += hits * 10;
+      }
+    }
+    if (tokens.length >= 2 && tokens.every((t) => titleNorm.includes(t))) {
+      score += 300;
+    }
+    if (score === 0 && getExtraSearch(item, code).includes(primary)) {
+      score += 90;
+    }
+    if (item.status === 'abolished') score -= 40;
+    return score;
+  }
+
+  function passesCodeFilter(item, code, ignoreChapter) {
     if (state.bookmarksOnly) {
       return state.bookmarks.has(`${code}:${item.id}`);
     }
@@ -375,6 +516,13 @@
       if (state.filter === 'abolished' && item.status !== 'abolished') return false;
       if (state.immediateOnly && !item.immediate) return false;
     }
+    if (!ignoreChapter && code !== 'docs' && state.selectedChapter) {
+      if (state.selectedChapter === '__ABOLISHED__') {
+        if (item.status !== 'abolished') return false;
+      } else if (item.chapter !== state.selectedChapter) {
+        return false;
+      }
+    }
     return true;
   }
 
@@ -391,48 +539,39 @@
     return null;
   }
 
-  function filterDatasetForCode(code, qNorm, numMatch) {
+  function filterDatasetForCode(code, parsed, ignoreChapter) {
     const data = getDataset(code);
-    const basePool = data.filter((item) => passesCodeFilter(item, code));
-    if (!qNorm) return basePool;
+    const basePool = data.filter((item) => passesCodeFilter(item, code, ignoreChapter));
+    if (!parsed || !parsed.qNorm) return basePool;
 
-    let items = basePool.filter((item) => matchesQueryItem(item, code, qNorm, numMatch, null));
-    if (!items.length && !numMatch) {
-      const proxRe = buildProxRegex(qNorm, numMatch);
-      if (proxRe) {
-        items = basePool.filter((item) => matchesQueryItem(item, code, qNorm, numMatch, proxRe));
-      }
-    }
+    const proxRe = buildProxRegex(parsed.restNorm || parsed.qNorm, parsed.numMatch);
+    let items = basePool.filter((item) => matchesQueryItem(item, code, parsed, proxRe));
 
-    if (numMatch && items.length > 1) {
-      const target = numMatch[1].toLowerCase();
-      items = items.slice().sort((a, b) => {
-        const aExact = String(a.num || '').toLowerCase() === target ? 0 : (String(a.oldNum || '').toLowerCase() === target ? 1 : 2);
-        const bExact = String(b.num || '').toLowerCase() === target ? 0 : (String(b.oldNum || '').toLowerCase() === target ? 1 : 2);
-        return aExact - bExact;
-      });
+    if (items.length > 1) {
+      items = items
+        .map((it, idx) => ({ it, idx, sc: scoreSearchItem(it, code, parsed) }))
+        .sort((a, b) => (b.sc !== a.sc ? b.sc - a.sc : a.idx - b.idx))
+        .map((x) => x.it);
     }
     return items;
   }
 
-  function getFilteredItems() {
-    const qRaw = state.query.trim();
-    const qNorm = stripAccents(qRaw);
-    const numMatch = qNorm.match(/^(?:dieu\s*)?(\d+[a-z]?)$/i);
+  function getFilteredItems(ignoreChapter) {
+    const parsed = parseSearchQuery(state.query);
 
     if (state.lawGuidingOnly && state.code !== 'docs') {
       const gDocs = guidingIndex.byCode[state.code] || [];
-      if (!qNorm) return gDocs;
-      return gDocs.filter((d) => matchesQueryItem(d, 'docs', qNorm, numMatch, buildProxRegex(qNorm, numMatch)));
+      if (!parsed.qNorm) return gDocs;
+      const proxRe = buildProxRegex(parsed.restNorm || parsed.qNorm, parsed.numMatch);
+      return gDocs.filter((d) => matchesQueryItem(d, 'docs', parsed, proxRe));
     }
 
-    return filterDatasetForCode(state.code, qNorm, numMatch);
+    return filterDatasetForCode(state.code, parsed, ignoreChapter);
   }
 
   function getGlobalFilteredGroups() {
-    const qRaw = state.query.trim();
-    const qNorm = stripAccents(qRaw);
-    const numMatch = qNorm.match(/^(?:dieu\s*)?(\d+[a-z]?)$/i);
+    const parsed = parseSearchQuery(state.query);
+    const proxRe = buildProxRegex(parsed.restNorm || parsed.qNorm, parsed.numMatch);
     const codes = ['blhs', 'bltths', 'cqdt', 'xlvphc', 'docs'];
     const groups = [];
     codes.forEach((c) => {
@@ -440,24 +579,18 @@
       let pool = state.bookmarksOnly
         ? data.filter((it) => state.bookmarks.has(`${c}:${it.id}`))
         : data;
-      if (qNorm) {
-        let matched = pool.filter((it) => matchesQueryItem(it, c, qNorm, numMatch, null));
-        if (!matched.length && !numMatch) {
-          const proxRe = buildProxRegex(qNorm, numMatch);
-          if (proxRe) matched = pool.filter((it) => matchesQueryItem(it, c, qNorm, numMatch, proxRe));
-        }
-        if (numMatch && matched.length > 1) {
-          const target = numMatch[1].toLowerCase();
-          matched = matched.slice().sort((a, b) => {
-            const aExact = String(a.num || '').toLowerCase() === target ? 0 : 1;
-            const bExact = String(b.num || '').toLowerCase() === target ? 0 : 1;
-            return aExact - bExact;
-          });
+      if (parsed.qNorm) {
+        let matched = pool.filter((it) => matchesQueryItem(it, c, parsed, proxRe));
+        if (matched.length > 1) {
+          matched = matched
+            .map((it, idx) => ({ it, idx, sc: scoreSearchItem(it, c, parsed) }))
+            .sort((a, b) => (b.sc !== a.sc ? b.sc - a.sc : a.idx - b.idx))
+            .map((x) => x.it);
         }
         pool = matched;
       }
       if (pool.length) {
-        groups.push({ code: c, items: qNorm ? pool.slice(0, 60) : pool, total: pool.length });
+        groups.push({ code: c, items: parsed.qNorm ? pool.slice(0, 60) : pool, total: pool.length });
       }
     });
     return groups;
@@ -657,6 +790,7 @@
               item.status !== 'abolished' && item.oldNum && item.oldNum !== item.num
                 ? `<span class="article-old-num">Cũ: Đ.${escapeHtml(item.oldNum)}</span>`
                 : '';
+            const snippetHtml = buildSearchSnippetHtml(item, parseSearchQuery(state.query));
             html += `
               <button type="button" class="article-row${isSel}" data-id="${escapeHtml(item.id)}" data-item-code="${g.code}">
                 <div class="article-num-col">
@@ -665,6 +799,7 @@
                 </div>
                 <div class="article-main-col">
                   <div class="article-row-title">${highlightQueryHtml(item.title)}</div>
+                  ${snippetHtml}
                   <div class="article-row-badges">${statusBadgeHtml(item, g.code)}</div>
                 </div>
                 <span class="article-chevron" aria-hidden="true">›</span>
@@ -734,13 +869,42 @@
     document.getElementById('listSubtitle').textContent = meta.subtitle;
     chapRow.hidden = state.code === 'docs';
 
+    const parsedQ = parseSearchQuery(state.query);
+    const isRelevanceRanked = Boolean(parsedQ.qNorm && !parsedQ.numMatch);
+
+    // Populate chapter filter options from all items passing non-chapter filters
+    if (state.code !== 'docs') {
+      const chapPool = getFilteredItems(true);
+      const chapMap = new Map();
+      let abCount = 0;
+      chapPool.forEach((it) => {
+        if (it.status === 'abolished') {
+          abCount++;
+        } else if (it.chapter) {
+          chapMap.set(it.chapter, (chapMap.get(it.chapter) || 0) + 1);
+        }
+      });
+      const chapSel = document.getElementById('chapterJumpSelect');
+      const opts = ['<option value="">Tất cả các Chương (' + chapPool.length + ')</option>'];
+      chapMap.forEach((cnt, ch) => {
+        const [cLabel, ...cRest] = ch.split(' · ');
+        const lbl = cRest.length ? `${cLabel} — ${cRest.join(' · ')} (${cnt})` : `${cLabel} (${cnt})`;
+        opts.push(`<option value="${escapeHtml(ch)}"${state.selectedChapter === ch ? ' selected' : ''}>${escapeHtml(lbl)}</option>`);
+      });
+      if (abCount > 0) {
+        opts.push(`<option value="__ABOLISHED__"${state.selectedChapter === '__ABOLISHED__' ? ' selected' : ''}>CÁC ĐIỀU ĐÃ BỊ BÃI BỎ (${abCount})</option>`);
+      }
+      chapSel.innerHTML = opts.join('');
+      const clrChapBtn = document.getElementById('chapterFilterClearBtn');
+      if (clrChapBtn) clrChapBtn.hidden = !state.selectedChapter;
+    }
+
     if (!items.length) {
       const suggestGlobal =
         state.query.trim() && !state.globalSearch
           ? `<div style="margin-top:10px;"><button type="button" class="tool-chip" id="emptyTryGlobalBtn">🌐 Tìm "${escapeHtml(state.query.trim())}" trên toàn bộ 4 Bộ luật &amp; Văn bản</button></div>`
           : '';
       listEl.innerHTML = `<div class="empty-list-msg">Không tìm thấy mục nào phù hợp với từ khóa hoặc bộ lọc hiện tại.${suggestGlobal}</div>`;
-      document.getElementById('chapterJumpSelect').innerHTML = '<option value="">Chuyển nhanh tới Chương...</option>';
       return;
     }
 
@@ -750,49 +914,48 @@
     }
 
     let html = '';
+    if (isRelevanceRanked) {
+      html += `<div class="search-rank-bar">Đã sắp xếp ${items.length} kết quả theo mức độ liên quan${parsedQ.phrases.length ? ' (khớp cụm từ chính xác)' : ''}</div>`;
+    }
     let lastPart = null;
     let lastChap = null;
     let lastSec = null;
     let enteredAbolished = false;
-    const chapOptions = [];
-    let chapCounter = 0;
 
     items.forEach((item) => {
-      if (item.status === 'abolished') {
-        if (!enteredAbolished) {
-          enteredAbolished = true;
-          const cid = `chap_${++chapCounter}`;
-          chapOptions.push({ id: cid, label: `CÁC ĐIỀU ĐÃ BỊ BÃI BỎ (${meta.oldLabel.toUpperCase()})` });
-          html += `<div class="group-part" id="${cid}" style="background:#FCE9E8;color:#9B1C1C;border-color:#F5C6C4;">
-            <div class="group-part-label">Đối chiếu ${escapeHtml(meta.oldLabel)}</div>
-            <div class="group-part-title">${state.code === 'xlvphc' ? 'CÁC ĐIỀU ĐÃ BÃI BỎ / CHUYỂN QUY ĐỊNH' : 'CÁC ĐIỀU LUẬT ĐÃ BỊ BÃI BỎ'}</div>
-          </div>`;
-        }
-      } else {
-        if (item.part && item.part !== lastPart) {
-          lastPart = item.part;
-          const [pLabel, ...pRest] = item.part.split(' · ');
-          html += `<div class="group-part">
-            <div class="group-part-label">${escapeHtml(pLabel)}</div>
-            <div class="group-part-title">${escapeHtml(pRest.join(' · '))}</div>
-          </div>`;
-          lastChap = null;
-          lastSec = null;
-        }
-        if (item.chapter && item.chapter !== lastChap) {
-          lastChap = item.chapter;
-          const [cLabel, ...cRest] = item.chapter.split(' · ');
-          const cid = `chap_${++chapCounter}`;
-          chapOptions.push({ id: cid, label: `${cLabel} — ${cRest.join(' · ')}` });
-          html += `<div class="group-chapter" id="${cid}">
-            <div class="group-chapter-label">${escapeHtml(cLabel)}</div>
-            <div class="group-chapter-title">${escapeHtml(cRest.join(' · '))}</div>
-          </div>`;
-          lastSec = null;
-        }
-        if (item.section && item.section !== lastSec) {
-          lastSec = item.section;
-          html += `<div class="group-section">${escapeHtml(item.section)}</div>`;
+      if (!isRelevanceRanked) {
+        if (item.status === 'abolished') {
+          if (!enteredAbolished) {
+            enteredAbolished = true;
+            html += `<div class="group-part" style="background:#FCE9E8;color:#9B1C1C;border-color:#F5C6C4;">
+              <div class="group-part-label">Đối chiếu ${escapeHtml(meta.oldLabel)}</div>
+              <div class="group-part-title">${state.code === 'xlvphc' ? 'CÁC ĐIỀU ĐÃ BÃI BỎ / CHUYỂN QUY ĐỊNH' : 'CÁC ĐIỀU LUẬT ĐÃ BỊ BÃI BỎ'}</div>
+            </div>`;
+          }
+        } else {
+          if (item.part && item.part !== lastPart) {
+            lastPart = item.part;
+            const [pLabel, ...pRest] = item.part.split(' · ');
+            html += `<div class="group-part">
+              <div class="group-part-label">${escapeHtml(pLabel)}</div>
+              <div class="group-part-title">${escapeHtml(pRest.join(' · '))}</div>
+            </div>`;
+            lastChap = null;
+            lastSec = null;
+          }
+          if (item.chapter && item.chapter !== lastChap) {
+            lastChap = item.chapter;
+            const [cLabel, ...cRest] = item.chapter.split(' · ');
+            html += `<div class="group-chapter">
+              <div class="group-chapter-label">${escapeHtml(cLabel)}</div>
+              <div class="group-chapter-title">${escapeHtml(cRest.join(' · '))}</div>
+            </div>`;
+            lastSec = null;
+          }
+          if (item.section && item.section !== lastSec) {
+            lastSec = item.section;
+            html += `<div class="group-section">${escapeHtml(item.section)}</div>`;
+          }
         }
       }
 
@@ -803,6 +966,7 @@
           ? `<span class="article-old-num">Cũ: Đ.${escapeHtml(item.oldNum)}</span>`
           : '';
       const shortNum = item.status === 'abolished' ? `Điều ${item.num}` : item.label;
+      const snippetHtml = buildSearchSnippetHtml(item, parsedQ);
 
       html += `
         <button type="button" class="article-row${sel}" data-id="${escapeHtml(item.id)}">
@@ -812,6 +976,7 @@
           </div>
           <div class="article-main-col">
             <div class="article-row-title">${highlightQueryHtml(item.title)}</div>
+            ${snippetHtml}
             <div class="article-row-badges">${statusBadgeHtml(item, state.code)}</div>
           </div>
           <span class="article-chevron" aria-hidden="true">›</span>
@@ -820,11 +985,6 @@
     });
 
     listEl.innerHTML = html;
-
-    const chapSel = document.getElementById('chapterJumpSelect');
-    chapSel.innerHTML =
-      '<option value="">Chuyển nhanh tới Chương...</option>' +
-      chapOptions.map((c) => `<option value="${c.id}">${escapeHtml(c.label)}</option>`).join('');
   }
 
   function linkifyLegalCrossRefs(escapedHtml, currentCode) {
@@ -887,9 +1047,96 @@
     return parasHtml;
   }
 
-  function renderDiffOps(ops) {
-    return ops
+  function computeWordDiffOps(oldStr, newStr) {
+    const tokRe = /(\s+|[^\s]+)/g;
+    const a = String(oldStr || '').match(tokRe) || [];
+    const b = String(newStr || '').match(tokRe) || [];
+    if (a.length * b.length > 90000) {
+      return [['-', oldStr], ['+', newStr]];
+    }
+    const n = a.length;
+    const m = b.length;
+    const dp = new Array(n + 1);
+    for (let i = 0; i <= n; i++) dp[i] = new Int32Array(m + 1);
+    for (let i = n - 1; i >= 0; i--) {
+      for (let j = m - 1; j >= 0; j--) {
+        if (a[i] === b[j]) dp[i][j] = dp[i + 1][j + 1] + 1;
+        else dp[i][j] = dp[i + 1][j] >= dp[i][j + 1] ? dp[i + 1][j] : dp[i][j + 1];
+      }
+    }
+    const ops = [];
+    const pushOp = (op, txt) => {
+      if (!txt) return;
+      if (ops.length && ops[ops.length - 1][0] === op) ops[ops.length - 1][1] += txt;
+      else ops.push([op, txt]);
+    };
+    let i = 0;
+    let j = 0;
+    while (i < n && j < m) {
+      if (a[i] === b[j]) {
+        pushOp('=', a[i]);
+        i++;
+        j++;
+      } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+        pushOp('-', a[i]);
+        i++;
+      } else {
+        pushOp('+', b[j]);
+        j++;
+      }
+    }
+    while (i < n) pushOp('-', a[i++]);
+    while (j < m) pushOp('+', b[j++]);
+    return ops;
+  }
+
+  function normalizeDiffBlocks(rawDiff) {
+    const list = Array.isArray(rawDiff) ? rawDiff : [];
+    const cleaned = list.filter((blk) => {
+      if ((blk.t === 'del' || blk.t === 'add') && /^Điều\s+\d+[a-z]?\./i.test(String(blk.o || blk.n || '').trim())) {
+        return false;
+      }
+      return true;
+    });
+    const out = [];
+    let i = 0;
+    while (i < cleaned.length) {
+      if (cleaned[i].t === 'del') {
+        const dels = [];
+        while (i < cleaned.length && cleaned[i].t === 'del') dels.push(cleaned[i++]);
+        const adds = [];
+        while (i < cleaned.length && cleaned[i].t === 'add') adds.push(cleaned[i++]);
+        if (!adds.length) {
+          dels.forEach((d) => out.push(d));
+          continue;
+        }
+        // Pair matching numbered clauses or sequential paragraphs into crisp word-level 'mod' blocks
+        const pairCount = Math.min(dels.length, adds.length);
+        for (let k = 0; k < pairCount; k++) {
+          const ops = computeWordDiffOps(dels[k].o, adds[k].n);
+          const sameChars = ops.reduce((s, [op, txt]) => s + (op === '=' ? txt.length : 0), 0);
+          const minLen = Math.max(1, Math.min(String(dels[k].o || '').length, String(adds[k].n || '').length));
+          if (sameChars / minLen >= 0.22) {
+            out.push({ t: 'mod', o: dels[k].o, n: adds[k].n, ops });
+          } else {
+            out.push(dels[k]);
+            out.push(adds[k]);
+          }
+        }
+        for (let k = pairCount; k < dels.length; k++) out.push(dels[k]);
+        for (let k = pairCount; k < adds.length; k++) out.push(adds[k]);
+      } else {
+        out.push(cleaned[i++]);
+      }
+    }
+    return out;
+  }
+
+  function renderDiffOps(ops, sideFilter) {
+    return (ops || [])
       .map(([op, txt]) => {
+        if (sideFilter === 'old' && op === '+') return '';
+        if (sideFilter === 'new' && op === '-') return '';
         const safe = escapeHtml(txt);
         if (op === '=') return safe;
         if (op === '-') return `<del class="diff-del">${safe}</del>`;
@@ -933,13 +1180,34 @@
       `;
     }
 
+    const diffList = normalizeDiffBlocks(item.diff);
+    const stats = { mod: 0, add: 0, del: 0, eq: 0 };
+    diffList.forEach((b) => {
+      if (stats[b.t] !== undefined) stats[b.t]++;
+    });
+    const totalChanged = stats.mod + stats.add + stats.del;
+
     const oldShort = activeCode === 'xlvphc' ? '63/VBHN' : '2015';
+    const statPills = [
+      stats.mod ? `<span class="diff-stat-pill diff-stat-mod">~ ${stats.mod} đoạn sửa</span>` : '',
+      stats.add ? `<span class="diff-stat-pill diff-stat-add">+ ${stats.add} đoạn thêm</span>` : '',
+      stats.del ? `<span class="diff-stat-pill diff-stat-del">− ${stats.del} đoạn bỏ</span>` : '',
+      stats.eq ? `<span class="diff-stat-pill diff-stat-eq">${stats.eq} đoạn giữ nguyên</span>` : ''
+    ].filter(Boolean).join('');
+
     const toolbar = `
       <div class="diff-toolbar">
         <div class="diff-mode-pills">
           <button type="button" class="diff-mode-btn${state.diffMode === 'inline' ? ' is-active' : ''}" data-diff-mode="inline">Xem gộp (Tô màu)</button>
           <button type="button" class="diff-mode-btn${state.diffMode === 'side' ? ' is-active' : ''}" data-diff-mode="side">Song song ${oldShort} | 2026</button>
         </div>
+        <div class="diff-extra-actions">
+          ${stats.eq && totalChanged ? `<button type="button" class="doc-toolbar-btn${state.diffOnlyChanged ? ' is-active' : ''}" data-diff-only="1">${state.diffOnlyChanged ? '👁 Hiện cả đoạn giữ nguyên' : `🔍 Chỉ xem điểm sửa (${totalChanged})`}</button>` : ''}
+          ${totalChanged > 1 ? `<button type="button" class="doc-toolbar-btn" data-diff-next="1">Điểm sửa tiếp ›</button>` : ''}
+        </div>
+      </div>
+      <div class="diff-summary-bar">
+        <div class="diff-stats-row">${statPills}</div>
         <div class="diff-legend">
           <span><del class="diff-del">Bỏ (${oldShort})</del></span>
           <span><ins class="diff-add">Thêm/Sửa (2026)</ins></span>
@@ -948,6 +1216,50 @@
     `;
 
     if (state.diffMode === 'side') {
+      if (diffList.length) {
+        const rowsHtml = diffList
+          .filter((blk) => !state.diffOnlyChanged || blk.t !== 'eq')
+          .map((blk) => {
+            if (blk.t === 'eq') {
+              return `<div class="sbs-diff-row sbs-row-eq">
+                <div class="sbs-cell sbs-cell-old">${escapeHtml(blk.o)}</div>
+                <div class="sbs-cell sbs-cell-new">${escapeHtml(blk.o)}</div>
+              </div>`;
+            }
+            if (blk.t === 'del') {
+              return `<div class="sbs-diff-row sbs-row-del diff-changed-anchor">
+                <div class="sbs-cell sbs-cell-old sbs-cell-del">− <del class="diff-del">${escapeHtml(blk.o)}</del></div>
+                <div class="sbs-cell sbs-cell-new sbs-cell-empty"><em>(Đã bỏ trong ${meta.pill})</em></div>
+              </div>`;
+            }
+            if (blk.t === 'add') {
+              return `<div class="sbs-diff-row sbs-row-add diff-changed-anchor">
+                <div class="sbs-cell sbs-cell-old sbs-cell-empty"><em>(Chưa có trong ${meta.oldLabel})</em></div>
+                <div class="sbs-cell sbs-cell-new sbs-cell-add">+ <ins class="diff-add">${escapeHtml(blk.n)}</ins></div>
+              </div>`;
+            }
+            if (blk.t === 'mod') {
+              return `<div class="sbs-diff-row sbs-row-mod diff-changed-anchor">
+                <div class="sbs-cell sbs-cell-old">${renderDiffOps(blk.ops, 'old')}</div>
+                <div class="sbs-cell sbs-cell-new">${renderDiffOps(blk.ops, 'new')}</div>
+              </div>`;
+            }
+            return '';
+          })
+          .join('');
+
+        return (
+          toolbar +
+          `<div class="sbs-aligned-wrap">
+            <div class="sbs-aligned-header">
+              <div class="sbs-head-old">${meta.oldLabel} — Điều ${escapeHtml(item.oldNum)}. ${escapeHtml(item.oldTitle)}</div>
+              <div class="sbs-head-new">${meta.pill} — ${escapeHtml(item.label)}. ${escapeHtml(item.title)}</div>
+            </div>
+            ${rowsHtml}
+          </div>`
+        );
+      }
+
       const oldBody = item.oldBody || item.body;
       return (
         toolbar +
@@ -964,17 +1276,27 @@
       );
     }
 
-    const blocksHtml = (item.diff || [])
-      .map((blk) => {
-        if (blk.t === 'eq') return `<div class="diff-block diff-block-eq">${escapeHtml(blk.o)}</div>`;
-        if (blk.t === 'del') return `<div class="diff-block diff-block-del">− ${escapeHtml(blk.o)}</div>`;
-        if (blk.t === 'add') return `<div class="diff-block diff-block-add">+ ${escapeHtml(blk.n)}</div>`;
-        if (blk.t === 'mod') return `<div class="diff-block diff-block-mod">${renderDiffOps(blk.ops)}</div>`;
-        return '';
-      })
-      .join('');
+    let skippedEq = 0;
+    const outBlocks = [];
+    diffList.forEach((blk) => {
+      if (state.diffOnlyChanged && blk.t === 'eq') {
+        skippedEq++;
+        return;
+      }
+      if (skippedEq > 0) {
+        outBlocks.push(`<div class="diff-collapsed-gap">… Ẩn ${skippedEq} đoạn giữ nguyên nội dung …</div>`);
+        skippedEq = 0;
+      }
+      if (blk.t === 'eq') outBlocks.push(`<div class="diff-block diff-block-eq">${escapeHtml(blk.o)}</div>`);
+      else if (blk.t === 'del') outBlocks.push(`<div class="diff-block diff-block-del diff-changed-anchor">− ${escapeHtml(blk.o)}</div>`);
+      else if (blk.t === 'add') outBlocks.push(`<div class="diff-block diff-block-add diff-changed-anchor">+ ${escapeHtml(blk.n)}</div>`);
+      else if (blk.t === 'mod') outBlocks.push(`<div class="diff-block diff-block-mod diff-changed-anchor">${renderDiffOps(blk.ops)}</div>`);
+    });
+    if (skippedEq > 0) {
+      outBlocks.push(`<div class="diff-collapsed-gap">… Ẩn ${skippedEq} đoạn giữ nguyên nội dung …</div>`);
+    }
 
-    return toolbar + blocksHtml;
+    return toolbar + outBlocks.join('');
   }
 
   function renderGuidingPanel(item, meta, activeCode) {
@@ -1983,12 +2305,22 @@
     emptyEl.hidden = true;
     contentEl.hidden = false;
 
-    // Update bookmark star button state
+    // Update bookmark & case-folder button states
     const bmBtn = document.getElementById('bookmarkArticleBtn');
     const bmIcon = document.getElementById('bookmarkStarIcon');
     const isBm = state.bookmarks.has(`${activeCode}:${item.id}`);
     bmBtn.classList.toggle('is-bookmarked', isBm);
     bmIcon.textContent = isBm ? '★' : '☆';
+
+    const caseBtn = document.getElementById('addCaseArticleBtn');
+    if (caseBtn && window.LuatInvestigatorTools) {
+      const inCases = window.LuatInvestigatorTools.getCasesContaining(activeCode, item.id);
+      caseBtn.classList.toggle('is-bookmarked', inCases.length > 0);
+      caseBtn.title = inCases.length
+        ? `Đang nằm trong ${inCases.length} hồ sơ vụ việc (${inCases.map((c) => c.name).join(', ')})`
+        : 'Lưu điều này vào Hồ sơ vụ việc cá nhân';
+    }
+    state.diffCursor = -1;
 
     if (activeCode === 'docs') {
       renderDocDetail(item);
@@ -2140,6 +2472,7 @@
     state.code = code;
     state.selectedCodeOverride = null;
     state.filter = 'all';
+    state.selectedChapter = '';
     state.immediateOnly = false;
     state.lawGuidingOnly = false;
     if (!opts.keepGlobal) state.globalSearch = false;
@@ -2240,10 +2573,56 @@
     showToast('Đã xuất phiếu đối chiếu (.doc)');
   }
 
-  // Phase 3: Statutory Effective-Date & Transition Rule Evaluator
+  function renderTransitionSuggestions() {
+    const sugBox = document.getElementById('transSuggestBox');
+    if (!sugBox) return;
+    const code = document.getElementById('transCodeSelect').value;
+    const raw = document.getElementById('transArtInput').value.trim();
+    const qNorm = stripAccents(raw.replace(/^điều\s*/i, ''));
+    if (!qNorm || qNorm.length < 1) {
+      sugBox.hidden = true;
+      sugBox.innerHTML = '';
+      return;
+    }
+    const ds = getDataset(code);
+    const isNum = /^\d+[a-z]?$/i.test(qNorm);
+    const hits = [];
+    for (let i = 0; i < ds.length; i++) {
+      const it = ds[i];
+      if (isNum) {
+        if (String(it.num || '').toLowerCase() === qNorm || String(it.oldNum || '').toLowerCase() === qNorm) {
+          hits.push({ it, prio: String(it.num || '').toLowerCase() === qNorm ? 0 : 1 });
+        }
+      } else {
+        const hay = stripAccents(`${it.num || ''} ${it.oldNum || ''} ${it.title || ''} ${it.oldTitle || ''}`);
+        const toks = qNorm.split(/\s+/).filter(Boolean);
+        if (toks.every((t) => hay.includes(t))) {
+          const prio = stripAccents(it.title || '').includes(qNorm) ? 0 : 1;
+          hits.push({ it, prio });
+        }
+      }
+    }
+    hits.sort((a, b) => a.prio - b.prio);
+    const top = hits.slice(0, 7);
+    if (!top.length || (isNum && top.length === 1 && String(top[0].it.num || '').toLowerCase() === qNorm)) {
+      sugBox.hidden = true;
+      sugBox.innerHTML = '';
+      return;
+    }
+    sugBox.innerHTML = top
+      .map(({ it }) => {
+        const numLabel = it.status === 'abolished' ? `Đ.${it.num} (bãi bỏ)` : `Đ.${it.num}${it.oldNum && it.oldNum !== it.num ? ` (cũ ${it.oldNum})` : ''}`;
+        return `<button type="button" class="trans-sug-item" data-trans-pick="${escapeHtml(String(it.num || it.id))}"><strong>${escapeHtml(numLabel)}</strong> — ${escapeHtml(it.title || '')}</button>`;
+      })
+      .join('');
+    sugBox.hidden = false;
+  }
+
+  // Phase 3 + Group A: Statutory Effective-Date, Crime-Name & Favorability Evaluator
   function evaluateTransitionRule() {
     const code = document.getElementById('transCodeSelect').value;
-    const rawArt = document.getElementById('transArtInput').value.trim().replace(/^điều\s*/i, '');
+    const rawInput = document.getElementById('transArtInput').value.trim();
+    const rawArt = rawInput.replace(/^điều\s*/i, '');
     const actDate = document.getElementById('transActDate').value || '2026-12-10';
     const stage = document.getElementById('transStageSelect').value;
     const box = document.getElementById('transitionResultBox');
@@ -2258,10 +2637,23 @@
     const abOld = new Set(['183', '361', '362']);
 
     const ds = getDataset(code);
-    const matchedItem = rawArt
-      ? ds.find((x) => String(x.num || '').toLowerCase() === rawArt.toLowerCase() || String(x.oldNum || '').toLowerCase() === rawArt.toLowerCase())
-      : null;
+    const qNorm = stripAccents(rawArt);
+    let matchedItem = null;
+    if (qNorm) {
+      matchedItem =
+        ds.find((x) => String(x.num || '').toLowerCase() === qNorm && x.status !== 'abolished') ||
+        ds.find((x) => String(x.oldNum || '').toLowerCase() === qNorm && x.status !== 'abolished') ||
+        ds.find((x) => String(x.num || '').toLowerCase() === qNorm) ||
+        ds.find((x) => String(x.oldNum || '').toLowerCase() === qNorm) ||
+        ds.find((x) => stripAccents(x.title || '').includes(qNorm)) ||
+        ds.find((x) => {
+          const toks = qNorm.split(/\s+/).filter(Boolean);
+          const hay = stripAccents(`${x.title || ''} ${x.oldTitle || ''}`);
+          return toks.length >= 2 && toks.every((t) => hay.includes(t));
+        });
+    }
 
+    const effectiveArtNum = matchedItem ? String(matchedItem.num || '') : rawArt;
     const bullets = [];
     let headline = '';
 
@@ -2270,7 +2662,7 @@
       if (isAfterEff) {
         headline = 'Áp dụng Bộ luật Hình sự năm 2026 (Luật số 36/2026/QH16)';
         bullets.push('Căn cứ khoản 1 Điều 1 Nghị quyết 54/2026/QH16: Hành vi thực hiện từ 00h00 ngày 01/3/2027 áp dụng thống nhất theo BLHS năm 2026.');
-        if (rawArt === '304' || (matchedItem && matchedItem.id === '304')) {
+        if (effectiveArtNum === '304' || (matchedItem && matchedItem.id === '304')) {
           bullets.push('Lưu ý riêng điểm a khoản 4 Điều 304 (PCCC): Nếu công trình đã đưa vào sử dụng trước 01/7/2025 thuộc khoản 6 Điều 55 Luật PCCC&CNCH số 55/2024/QH15 thì thời điểm bắt đầu áp dụng là từ 00h00 ngày 01/7/2028 (điểm b khoản 9 Điều 1 NQ 54).');
         }
       } else {
@@ -2281,7 +2673,7 @@
         if (abOld.has(rawArt) || (matchedItem && matchedItem.status === 'abolished' && abOld.has(matchedItem.num))) {
           bullets.push('⚡ ÁP DỤNG NGAY TỪ 03/12/2026 (Điểm c, d khoản 11 Điều 1 NQ 54): Tội danh đã được bãi bỏ — không khởi tố; nếu đang điều tra, truy tố, xét xử thì phải đình chỉ; miễn chấp hành hình phạt và coi là không có án tích.');
         }
-        if (rawArt === '113') {
+        if (rawArt === '113' || (matchedItem && matchedItem.id === 'old_113')) {
           bullets.push('⚠️ NGOẠI LỆ KHOẢN 7 ĐIỀU 1 NQ 54 (Điều 113 BLHS 2015): Nếu đang điều tra, truy tố, xét xử hoặc đang chấp hành án thì tiếp tục áp dụng BLHS 2015; nếu phát hiện sau 01/3/2027 thì xử lý theo tội danh tương ứng của BLHS 2026.');
         }
         const checkOldNum = matchedItem ? String(matchedItem.oldNum || '') : rawArt;
@@ -2299,10 +2691,10 @@
         }
       }
     } else if (code === 'bltths') {
-      if (['111', '112', '113', '114', '115', '116', '117'].includes(rawArt)) {
+      if (['111', '112', '113', '114', '115', '116', '117'].includes(effectiveArtNum)) {
         headline = '⚡ Áp dụng NGAY từ ngày công bố 03/12/2026 (Khoản 2 Điều 1 NQ 60/2026/QH16)';
         bullets.push('Thực hiện ngay từ 03/12/2026 đối với điểm đ khoản 3 Điều 111 và các điều 112–117 BLTTHS 2026 về xử lý sớm vật chứng, tài sản (kể cả tài sản số, tiền, tài sản phong tỏa) theo hướng dẫn tại Mục II Công văn 732/TANDTC-PC.');
-      } else if (rawArt === '134') {
+      } else if (effectiveArtNum === '134') {
         headline = '📅 Hiệu lực riêng từ ngày 01/01/2028 (Khoản 2 Điều 526 BLTTHS 2026)';
         bullets.push('Biện pháp ngăn chặn giám sát điện tử (Điều 134 BLTTHS 2026) có hiệu lực thi hành từ ngày 01/01/2028.');
       } else {
@@ -2318,7 +2710,7 @@
         : 'Trước 01/3/2027: Áp dụng Luật Tổ chức CQĐT hình sự số 99/2015/QH13';
       bullets.push('Căn cứ Điều 53 & Điều 54 Luật số 35/2026/QH16: Luật có hiệu lực từ ngày 01/3/2027 (mô hình CQĐT CAND 02 cấp Bộ và tỉnh, phân công Trưởng/Phó Trưởng Công an cấp xã thực hiện thẩm quyền điều tra theo quy định).');
     } else if (code === 'xlvphc') {
-      if (rawArt === '9' || rawArt === '11') {
+      if (effectiveArtNum === '9' || effectiveArtNum === '11') {
         headline = '⚡ Áp dụng NGAY từ ngày công bố (Khoản 1 Điều 131 Luật XLVPHC 40/2026/QH16)';
         bullets.push('Các tình tiết giảm nhẹ mới tại Điều 9 và các trường hợp không xử phạt vi phạm hành chính mới tại Điều 11 của Luật số 40/2026/QH16 được áp dụng ngay kể từ ngày Luật được công bố.');
       } else if (stage === 'enforcing_admin' && actDate < '2028-01-01') {
@@ -2332,12 +2724,20 @@
       }
     }
 
+    const penaltyInsightHtml = (code === 'blhs' && matchedItem && window.LuatInvestigatorTools)
+      ? window.LuatInvestigatorTools.getTransitionPenaltyInsight(matchedItem, actDate, stage)
+      : '';
+
     const jumpBtnHtml = matchedItem
-      ? `<div style="margin-top:10px;"><button type="button" class="jump-art-btn" id="transJumpArtBtn" data-jump-code="${code}" data-jump-id="${escapeHtml(matchedItem.id)}">Mở ${escapeHtml(matchedItem.label || `Điều ${matchedItem.num}`)} (${escapeHtml(matchedItem.title)}) →</button></div>`
+      ? `<div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;">
+          <button type="button" class="jump-art-btn" id="transJumpArtBtn" data-jump-code="${code}" data-jump-id="${escapeHtml(matchedItem.id)}" data-jump-tab="notes">Mở ${escapeHtml(matchedItem.label || `Điều ${matchedItem.num}`)} (${escapeHtml(matchedItem.title)}) →</button>
+          ${code !== 'cqdt' ? `<button type="button" class="tool-chip" data-jump-code="${code}" data-jump-id="${escapeHtml(matchedItem.id)}" data-jump-tab="changes">⚖️ Đối chiếu từ 2015 ↔ 2026</button>` : ''}
+        </div>`
       : '';
 
     box.innerHTML = `
       <h4>${escapeHtml(headline)}</h4>
+      ${penaltyInsightHtml}
       <ul class="note-list">
         ${bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}
       </ul>
@@ -2405,7 +2805,7 @@
 
   function closeAllModals() {
     let closed = false;
-    ['readingModal', 'transitionModal', 'otaModal', 'xrefModal', 'installModal'].forEach((mid) => {
+    ['readingModal', 'transitionModal', 'penaltyLimitModal', 'caseFoldersModal', 'addToCaseModal', 'otaModal', 'xrefModal', 'installModal'].forEach((mid) => {
       const m = document.getElementById(mid);
       if (m && !m.hidden) {
         m.hidden = true;
@@ -2453,6 +2853,7 @@
     document.getElementById('searchForm').addEventListener('submit', (e) => {
       e.preventDefault();
       state.query = searchInput.value;
+      recordSearchHistory(state.query);
       renderList();
       if (state.globalSearch) {
         searchInput.blur();
@@ -2466,12 +2867,11 @@
         const m = qNorm.match(/^(?:dieu\s*)?(\d+[a-z]?)$/i);
         if (m) {
           const target = m[1].toLowerCase();
-          const hit = items.find(
-            (x) =>
-              String(x.num || '').toLowerCase() === target ||
-              String(x.oldNum || '').toLowerCase() === target ||
-              (x.code && stripAccents(x.code).includes(target))
-          );
+          // Ưu tiên khớp đúng số điều hiện hành (2026) trước, sau đó mới tới số điều cũ (2015) / số hiệu văn bản
+          const hit =
+            items.find((x) => String(x.num || '').toLowerCase() === target) ||
+            items.find((x) => String(x.oldNum || '').toLowerCase() === target) ||
+            items.find((x) => x.code && stripAccents(x.code).includes(target));
           if (hit) openItem(hit.id, true, state.lawGuidingOnly ? 'docs' : null);
         }
       }
@@ -2505,7 +2905,7 @@
       renderList();
     });
 
-    // Suggestions
+    // Suggestions & Recent Search History
     document.getElementById('suggestionChips').addEventListener('click', (e) => {
       const btn = e.target.closest('.suggestion-chip');
       if (!btn) return;
@@ -2513,8 +2913,29 @@
       searchInput.value = val;
       clearBtn.hidden = false;
       state.query = val;
+      recordSearchHistory(val);
       renderList();
     });
+    const histChips = document.getElementById('searchHistoryChips');
+    if (histChips) {
+      histChips.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-history-query]');
+        if (!btn) return;
+        const val = btn.dataset.historyQuery;
+        searchInput.value = val;
+        clearBtn.hidden = false;
+        state.query = val;
+        renderList();
+      });
+    }
+    const clrHistBtn = document.getElementById('clearSearchHistoryBtn');
+    if (clrHistBtn) {
+      clrHistBtn.addEventListener('click', () => {
+        state.searchHistory = [];
+        safeWriteStorage(STORAGE_KEYS.searchHistory, '[]');
+        renderSearchHistory();
+      });
+    }
 
     // Filter cards
     document.getElementById('filterGrid').addEventListener('click', (e) => {
@@ -2531,19 +2952,20 @@
       renderList();
     });
 
-    // Chapter jump
+    // Chapter filter
     document.getElementById('chapterJumpSelect').addEventListener('change', (e) => {
-      const cid = e.target.value;
-      if (!cid) return;
-      const target = document.getElementById(cid);
-      if (!target) return;
+      state.selectedChapter = e.target.value || '';
+      renderList();
       const listEl = document.getElementById('articleList');
-      if (window.innerWidth >= 960 && getComputedStyle(listEl).overflowY === 'auto') {
-        listEl.scrollTo({ top: Math.max(0, target.offsetTop - listEl.offsetTop), behavior: 'smooth' });
-      } else {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
+      if (listEl) listEl.scrollTo({ top: 0, behavior: 'smooth' });
     });
+    const clrChapBtn = document.getElementById('chapterFilterClearBtn');
+    if (clrChapBtn) {
+      clrChapBtn.addEventListener('click', () => {
+        state.selectedChapter = '';
+        renderList();
+      });
+    }
 
     // Article list clicks + empty-state helper buttons
     document.getElementById('articleList').addEventListener('click', async (e) => {
@@ -2599,12 +3021,31 @@
       switchDetailTab(btn.dataset.tab);
     });
 
-    // Detail card interactive delegates (diff mode, jump links, clause anchors, xrefs, OTA shortcut)
+    // Detail card interactive delegates (diff mode, diff-only filter, next change, jump links, clause anchors, xrefs, OTA shortcut)
     document.getElementById('detailCard').addEventListener('click', async (e) => {
       const diffBtn = e.target.closest('.diff-mode-btn');
       if (diffBtn) {
         state.diffMode = diffBtn.dataset.diffMode;
+        state.diffCursor = -1;
         renderDetail();
+        return;
+      }
+      if (e.target.closest('[data-diff-only]')) {
+        state.diffOnlyChanged = !state.diffOnlyChanged;
+        state.diffCursor = -1;
+        renderDetail();
+        return;
+      }
+      if (e.target.closest('[data-diff-next]')) {
+        const anchors = Array.from(document.querySelectorAll('#panel-changes .diff-changed-anchor'));
+        if (anchors.length) {
+          state.diffCursor = (state.diffCursor + 1) % anchors.length;
+          anchors.forEach((a) => a.classList.remove('is-diff-focus'));
+          const target = anchors[state.diffCursor];
+          target.classList.add('is-diff-focus');
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          showToast(`Điểm sửa đổi ${state.diffCursor + 1}/${anchors.length}`);
+        }
         return;
       }
       const clauseBtn = e.target.closest('[data-clause-target]');
@@ -2672,7 +3113,19 @@
       }
     });
 
-    // Detail action buttons: Bookmark, Export Word, Copy, Share
+    // Detail action buttons: Case Folder, Bookmark, Export Word, Copy, Share
+    const addCaseBtn = document.getElementById('addCaseArticleBtn');
+    if (addCaseBtn) {
+      addCaseBtn.addEventListener('click', () => {
+        if (!window.LuatInvestigatorTools || !state.selectedId) return;
+        const activeCode = state.selectedCodeOverride || state.code;
+        const item = getDataset(activeCode).find((x) => x.id === state.selectedId);
+        if (!item) return;
+        const lbl = activeCode === 'docs' ? item.code : (item.label || `Điều ${item.num}`);
+        window.LuatInvestigatorTools.openAddToCaseModal(activeCode, item.id, lbl, item.title);
+      });
+    }
+
     document.getElementById('bookmarkArticleBtn').addEventListener('click', () => {
       const activeCode = state.selectedCodeOverride || state.code;
       if (state.selectedId) toggleBookmark(activeCode, state.selectedId);
@@ -2751,18 +3204,37 @@
       evaluateTransitionRule();
       document.getElementById('transitionModal').hidden = false;
     });
-    ['transCodeSelect', 'transArtInput', 'transActDate', 'transStageSelect'].forEach((id) => {
+    ['transCodeSelect', 'transActDate', 'transStageSelect'].forEach((id) => {
       const el = document.getElementById(id);
       el.addEventListener('input', evaluateTransitionRule);
-      el.addEventListener('change', evaluateTransitionRule);
+      el.addEventListener('change', () => {
+        renderTransitionSuggestions();
+        evaluateTransitionRule();
+      });
     });
+    const transArtEl = document.getElementById('transArtInput');
+    transArtEl.addEventListener('input', () => {
+      renderTransitionSuggestions();
+      evaluateTransitionRule();
+    });
+    transArtEl.addEventListener('change', evaluateTransitionRule);
+    const transSugEl = document.getElementById('transSuggestBox');
+    if (transSugEl) {
+      transSugEl.addEventListener('click', (e) => {
+        const pick = e.target.closest('[data-trans-pick]');
+        if (!pick) return;
+        transArtEl.value = pick.dataset.transPick;
+        transSugEl.hidden = true;
+        evaluateTransitionRule();
+      });
+    }
     document.getElementById('transitionResultBox').addEventListener('click', async (e) => {
-      const jb = e.target.closest('#transJumpArtBtn');
+      const jb = e.target.closest('[data-jump-code][data-jump-id]');
       if (!jb) return;
       document.getElementById('transitionModal').hidden = true;
       const tc = jb.dataset.jumpCode;
       const tid = jb.dataset.jumpId;
-      state.detailTab = 'notes';
+      state.detailTab = jb.dataset.jumpTab || 'notes';
       await selectCode(tc, { selectedId: tid });
       openItem(tid);
     });
@@ -2908,7 +3380,7 @@
       if (info && info.version) {
         const pill = document.getElementById('otaCurrentVerPill');
         if (pill) {
-          const appVer = info.appVersion || (window.LuatOtaSync && window.LuatOtaSync.APP_VERSION) || '2.1.0';
+          const appVer = info.appVersion || (window.LuatOtaSync && window.LuatOtaSync.APP_VERSION) || '2.2.0';
           pill.textContent = `Phiên bản ${appVer} · Dữ liệu ${info.version}`;
         }
       }
@@ -2933,6 +3405,40 @@
     loadUserPrefs();
     rebuildGuidingIndex();
     initEvents();
+
+    if (window.LuatInvestigatorTools) {
+      window.LuatInvestigatorTools.init({
+        CODE_META,
+        getDataset,
+        ensureCodeLoaded,
+        ensureAllCodesLoaded,
+        getArticleGuidingEntries,
+        showToast,
+        escapeHtml,
+        stripAccents,
+        getPersonalNote(code, id) {
+          return state.personalNotes[`${code}:${id}`] || '';
+        },
+        onCaseChanged() {
+          if (state.selectedId) renderDetail();
+        },
+        async openArticle(code, id, tab) {
+          state.detailTab = tab || 'content';
+          await selectCode(code, { selectedId: id });
+          openItem(id);
+        },
+        async openTransitionFor(code, artNum, actDate) {
+          await ensureAllCodesLoaded();
+          document.getElementById('transCodeSelect').value = code || 'blhs';
+          document.getElementById('transArtInput').value = artNum || '';
+          if (actDate) document.getElementById('transActDate').value = actDate;
+          const sb = document.getElementById('transSuggestBox');
+          if (sb) sb.hidden = true;
+          evaluateTransitionRule();
+          document.getElementById('transitionModal').hidden = false;
+        }
+      });
+    }
 
     // Hydrate previously synced OTA documents from IndexedDB right away (100% offline-capable)
     if (window.LuatOtaSync) {

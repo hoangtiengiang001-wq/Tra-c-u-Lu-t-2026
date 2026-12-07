@@ -85,8 +85,14 @@
         <div class="section-heading-row">
           <h2 class="section-heading">Chọn bộ luật</h2>
           <div class="pro-quick-tools">
-            <button type="button" class="tool-chip" id="openTransitionToolBtn" title="Kiểm tra hiệu lực chuyển tiếp theo ngày thực hiện hành vi">
+            <button type="button" class="tool-chip" id="openTransitionToolBtn" title="Kiểm tra điều luật áp dụng theo ngày thực hiện hành vi">
               ⚖️ Kiểm tra hiệu lực
+            </button>
+            <button type="button" class="tool-chip" id="openPenaltyLimitBtn" title="Bảng tra khung hình phạt BLHS &amp; Thời hạn tố tụng BLTTHS">
+              📊 Khung phạt &amp; Thời hạn
+            </button>
+            <button type="button" class="tool-chip" id="openCaseFoldersBtn" title="Quản lý hồ sơ vụ việc cá nhân &amp; xuất Word (.doc)">
+              📁 Hồ sơ vụ việc (<span id="caseFolderCount">0</span>)
             </button>
             <button type="button" class="tool-chip" id="openOtaModalBtn" title="Kiểm tra &amp; đồng bộ văn bản quy phạm pháp luật hướng dẫn mới">
               🔄 Cập nhật VB <span class="ota-dot" id="otaStatusDot" hidden></span>
@@ -164,7 +170,7 @@
             <circle cx="11" cy="11" r="7"></circle>
             <path d="M20 20l-3.5-3.5"></path>
           </svg>
-          <input type="search" id="searchInput" placeholder="Nhập số điều, tên tội danh, từ khóa..." autocomplete="off" enterkeyhint="search">
+          <input type="search" id="searchInput" placeholder='Nhập số điều, tên tội danh, từ khóa hoặc "cụm từ chính xác"...' autocomplete="off" enterkeyhint="search">
           <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="Xóa từ khóa" hidden>✕</button>
           <button type="submit" class="search-submit-btn">Tìm kiếm</button>
         </form>
@@ -183,6 +189,13 @@
             <span class="suggestions-label">Thử tìm:</span>
             <div class="suggestions-chips" id="suggestionChips"></div>
           </div>
+        </div>
+
+        <!-- Recent Search History (Advanced Search) -->
+        <div class="search-history-row" id="searchHistoryRow" hidden>
+          <span class="suggestions-label">🕒 Gần đây:</span>
+          <div class="suggestions-chips" id="searchHistoryChips"></div>
+          <button type="button" class="history-clear-btn" id="clearSearchHistoryBtn" title="Xóa lịch sử tìm kiếm">Xóa</button>
         </div>
 
         <!-- 2x2 Filter Grid -->
@@ -223,9 +236,12 @@
               </div>
             </div>
             <div class="chapter-jump-row" id="chapterJumpRow">
-              <select id="chapterJumpSelect" class="chapter-select" aria-label="Chuyển nhanh tới Chương">
-                <option value="">Chuyển nhanh tới Chương...</option>
-              </select>
+              <div class="chapter-filter-wrap">
+                <select id="chapterJumpSelect" class="chapter-select" aria-label="Lọc theo Chương">
+                  <option value="">Tất cả các Chương...</option>
+                </select>
+                <button type="button" class="chapter-clear-btn" id="chapterFilterClearBtn" title="Bỏ lọc theo chương" hidden>✕ Bỏ lọc</button>
+              </div>
             </div>
           </div>
 
@@ -246,6 +262,9 @@
                 <span aria-hidden="true">‹</span> Về danh sách
               </button>
               <div class="detail-tool-btns">
+                <button type="button" class="icon-action-btn" id="addCaseArticleBtn" title="Lưu điều này vào Hồ sơ vụ việc cá nhân" aria-label="Lưu vào hồ sơ vụ việc">
+                  <span id="addCaseIcon" style="font-size:15px;line-height:1;">📁</span>
+                </button>
                 <button type="button" class="icon-action-btn" id="bookmarkArticleBtn" title="Đánh dấu lưu điều luật này" aria-label="Đánh dấu sao">
                   <span id="bookmarkStarIcon" style="font-size:17px;line-height:1;">☆</span>
                 </button>
@@ -300,7 +319,7 @@
   <section id="aboutPage" class="about-shell" hidden>
     <div class="about-card">
       <div class="about-header">
-        <span class="code-pill-green">Phiên bản 2.1.0 · Dữ liệu 2026.12.2 · Đối chiếu 2015/2026</span>
+        <span class="code-pill-green">Phiên bản 2.2.0 · Dữ liệu 2026.12.2 · Bộ công cụ Điều tra viên</span>
         <h2>Giới thiệu ứng dụng Tra cứu Luật 2026</h2>
         <p>Ứng dụng tổng hợp, số hóa, đối chiếu từng điều khoản sửa đổi và tự động gắn kết các văn bản quy phạm pháp luật hướng dẫn thi hành đối với Bộ luật Hình sự, Bộ luật Tố tụng hình sự, Luật Tổ chức cơ quan điều tra hình sự và Luật Xử lý vi phạm hành chính năm 2026.</p>
       </div>
@@ -433,9 +452,10 @@
               <option value="xlvphc">Luật Xử lý vi phạm hành chính số 40/2026/QH16</option>
             </select>
           </div>
-          <div class="trans-field">
-            <label for="transArtInput">2. Số điều năm 2026 hoặc cũ (tùy chọn)</label>
-            <input type="text" id="transArtInput" class="doc-table-filter" style="margin-bottom:0;" placeholder="Ví dụ: 95, 156, 304, 317, 134, 9, 24...">
+          <div class="trans-field" style="position:relative;">
+            <label for="transArtInput">2. Tội danh hoặc số điều 2026 / 2015</label>
+            <input type="text" id="transArtInput" class="doc-table-filter" style="margin-bottom:0;" autocomplete="off" placeholder="VD: trộm cắp, cho vay, 173, 184, 317...">
+            <div class="trans-suggest-box" id="transSuggestBox" hidden></div>
           </div>
           <div class="trans-field">
             <label for="transActDate">3. Thời điểm thực hiện hành vi / tố tụng</label>
@@ -467,7 +487,7 @@
         <div class="install-option">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
             <h4 style="margin:0;">Trạng thái dữ liệu trên thiết bị</h4>
-            <span class="code-pill-green" id="otaCurrentVerPill">Phiên bản 2.1.0 · Dữ liệu 2026.12.2</span>
+            <span class="code-pill-green" id="otaCurrentVerPill">Phiên bản 2.2.0 · Dữ liệu 2026.12.2</span>
           </div>
           <p id="otaStatusSummary" style="margin-bottom:10px;">
             Ứng dụng hoạt động 100% ngoại tuyến và tự động lưu trữ các văn bản hướng dẫn mới vào bộ nhớ bền vững (IndexedDB), tự động gắn vào từng bộ luật &amp; điều luật tương ứng.
@@ -495,6 +515,39 @@
           <div id="otaPerLawStats" class="source-list" style="margin-bottom:0;margin-top:8px;"></div>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- Penalty & Procedural Time-Limits Reference Modal (Group A) -->
+  <div class="modal-backdrop" id="penaltyLimitModal" hidden>
+    <div class="modal-dialog modal-dialog-xl" role="dialog" aria-modal="true" aria-labelledby="penaltyLimitModalTitle">
+      <div class="modal-header">
+        <h3 id="penaltyLimitModalTitle">📊 Khung hình phạt BLHS &amp; Thời hạn tố tụng BLTTHS</h3>
+        <button type="button" class="modal-close" data-close-modal="penaltyLimitModal" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body" id="penaltyLimitModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Personal Case Folders Modal (Group A) -->
+  <div class="modal-backdrop" id="caseFoldersModal" hidden>
+    <div class="modal-dialog modal-dialog-xl" role="dialog" aria-modal="true" aria-labelledby="caseFoldersModalTitle">
+      <div class="modal-header">
+        <h3 id="caseFoldersModalTitle">📁 Hồ sơ vụ việc cá nhân (Lưu ngoại tuyến trên máy)</h3>
+        <button type="button" class="modal-close" data-close-modal="caseFoldersModal" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body" id="caseFoldersModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Quick Pin Article to Case Folder Modal -->
+  <div class="modal-backdrop" id="addToCaseModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="addToCaseModalTitle">
+      <div class="modal-header">
+        <h3 id="addToCaseModalTitle">📁 Lưu điều luật vào Hồ sơ vụ việc</h3>
+        <button type="button" class="modal-close" data-close-modal="addToCaseModal" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body" id="addToCaseModalBody"></div>
     </div>
   </div>
 
@@ -539,10 +592,11 @@
   <!-- Toast feedback -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <!-- Data, OTA Sync & Application Scripts -->
+  <!-- Data, OTA Sync, Investigator Tools & Application Scripts -->
   <script src="./data/blhs.js"></script>
   <script src="./data/docs.js"></script>
   <script src="./js/ota-sync.js"></script>
+  <script src="./js/investigator-tools.js"></script>
   <script src="./js/app.js"></script>
 </body>
 </html>

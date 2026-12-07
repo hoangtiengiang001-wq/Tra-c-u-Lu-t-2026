@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tra-cuu-luat-2026-v2.1.0';
+const CACHE_NAME = 'tra-cuu-luat-2026-v2.2.0';
 const ASSETS = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const ASSETS = [
   './manifest.webmanifest',
   './css/styles.css',
   './js/ota-sync.js',
+  './js/investigator-tools.js',
   './js/app.js',
   './data/blhs.js',
   './data/bltths.js',
