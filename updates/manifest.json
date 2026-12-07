@@ -1,8 +1,29 @@
 {
   "schemaVersion": "2.0",
   "appName": "Tra cứu Luật 2026",
-  "version": "2026.12.0",
-  "publishedAt": "2026-12-05T15:30:00Z",
-  "packs": []
+  "version": "2026.12.1",
+  "publishedAt": "2026-12-07T03:49:39.415602+00:00",
+  "packs": [
+    {
+      "version": "2026.12.1",
+      "url": "./updates/delta-2026.12.1.json",
+      "sha256": "997db10140d2fac0e2fe11f88104415abfdcc38d978675ae882515ad55f2d639",
+      "sizeBytes": 986309,
+      "docCount": 6,
+      "docCodes": [
+        "TTLT 05/2025/TTLT-BCA-BQP-VKSNDTC-TANDTC",
+        "TTLT 01/2026/TTLT-VKSNDTC-BCA-BQP",
+        "TTLT 04/2025/TTLT-BCA-VKSNDTC-TANDTC",
+        "TTLT 05/2026/TTLT-BCA-BQP-VKSNDTC-TANDTC",
+        "TTLT 01/2017/TTLT-BCA-BQP-BTC-BNN&PTNT-VKSNDTC",
+        "NĐ 282/2025/NĐ-CP"
+      ],
+      "targetCodes": [
+        "blhs",
+        "bltths",
+        "cqdt",
+        "xlvphc"
+      ]
+    }
+  ]
 }
-

@@ -31,7 +31,12 @@
       </div>
 
       <div class="install-option">
-        <h4>2. Bóc tách nhanh văn bản mới ngay trên trình duyệt</h4>
+        <h4>2. Bóc tách nhanh văn bản mới từ tệp Word (.docx) hoặc dán toàn văn</h4>
+        <div class="trans-field" style="margin-bottom:10px;padding:10px 12px;border:1px dashed var(--border);border-radius:10px;background:var(--surface);">
+          <label for="admFileInput" style="display:block;font-weight:600;margin-bottom:6px;">📂 Chọn tệp văn bản có sẵn (<code>.docx</code>, <code>.txt</code>, <code>.html</code>)</label>
+          <input id="admFileInput" type="file" accept=".docx,.txt,.html,.htm,.pdf" style="max-width:100%;">
+          <div id="fileImportStatus" style="margin-top:6px;font-size:12.8px;color:var(--muted);">Hỗ trợ đọc trực tiếp tệp Word (<code>.docx</code>) ngoại tuyến ngay trên trình duyệt. Với tệp <code>.pdf</code> hoặc cập nhật hàng loạt, dùng công cụ <code>Cap_Nhat_Van_Ban.bat</code>.</div>
+        </div>
         <div class="trans-form-grid" style="margin-bottom:10px;">
           <div class="trans-field">
             <label for="admCode">Số hiệu văn bản</label>
@@ -201,6 +206,152 @@
         a.download = `delta-${currentDoc.id}.json`;
         a.click();
       });
+
+      async function readZipEntryText(arrayBuffer, targetName) {
+        const bytes = new Uint8Array(arrayBuffer);
+        const dv = new DataView(arrayBuffer);
+        let eocd = -1;
+        for (let i = Math.max(0, bytes.length - 65558); i <= bytes.length - 22; i++) {
+          if (dv.getUint32(i, true) === 0x06054b50) {
+            eocd = i;
+          }
+        }
+        if (eocd < 0) throw new Error('Tệp .docx không đúng định dạng ZIP.');
+        const totalEntries = dv.getUint16(eocd + 10, true);
+        let pos = dv.getUint32(eocd + 16, true);
+        const td = new TextDecoder('utf-8');
+        for (let idx = 0; idx < totalEntries && pos + 46 <= bytes.length; idx++) {
+          if (dv.getUint32(pos, true) !== 0x02014b50) break;
+          const method = dv.getUint16(pos + 10, true);
+          const compSize = dv.getUint32(pos + 20, true);
+          const nameLen = dv.getUint16(pos + 28, true);
+          const extraLen = dv.getUint16(pos + 30, true);
+          const commentLen = dv.getUint16(pos + 32, true);
+          const localOffset = dv.getUint32(pos + 42, true);
+          const entryName = td.decode(bytes.subarray(pos + 46, pos + 46 + nameLen));
+          pos += 46 + nameLen + extraLen + commentLen;
+          if (entryName !== targetName) continue;
+          if (dv.getUint32(localOffset, true) !== 0x04034b50) throw new Error('Lỗi header ZIP cục bộ.');
+          const lNameLen = dv.getUint16(localOffset + 26, true);
+          const lExtraLen = dv.getUint16(localOffset + 28, true);
+          const dataStart = localOffset + 30 + lNameLen + lExtraLen;
+          const slice = bytes.subarray(dataStart, dataStart + compSize);
+          if (method === 0) return td.decode(slice);
+          if (method === 8) {
+            if (typeof DecompressionStream === 'undefined') {
+              throw new Error('Trình duyệt không hỗ trợ DecompressionStream; hãy dùng Cap_Nhat_Van_Ban.bat.');
+            }
+            const ds = new DecompressionStream('deflate-raw');
+            return await new Response(new Blob([slice]).stream().pipeThrough(ds)).text();
+          }
+          throw new Error('Phương thức nén ZIP không được hỗ trợ (' + method + ').');
+        }
+        throw new Error('Không tìm thấy ' + targetName + ' trong tệp .docx.');
+      }
+
+      function extractDocxParagraphText(pEl) {
+        const parts = [];
+        const runs = pEl.getElementsByTagNameNS('*', 'r');
+        for (const r of runs) {
+          const va = r.getElementsByTagNameNS('*', 'vertAlign')[0];
+          const isSup = va && (va.getAttribute('w:val') || va.getAttribute('val')) === 'superscript';
+          let txt = '';
+          for (const ch of r.childNodes) {
+            if (ch.localName === 't') txt += ch.textContent || '';
+            else if (ch.localName === 'tab' || ch.localName === 'br') txt += ' ';
+          }
+          if (!txt) continue;
+          if (isSup && /^[\[\]\d,\s]+$/.test(txt.trim())) continue;
+          parts.push(txt);
+        }
+        return parts.join('').replace(/\s+/g, ' ').trim();
+      }
+
+      function extractParagraphsFromDocxXml(xmlText) {
+        const doc = new DOMParser().parseFromString(xmlText, 'application/xml');
+        const body = doc.getElementsByTagNameNS('*', 'body')[0] || doc.documentElement;
+        const paras = [];
+        function walk(container) {
+          for (const child of container.children) {
+            if (child.localName === 'p') {
+              const t = extractDocxParagraphText(child);
+              if (t) paras.push(t);
+            } else if (child.localName === 'tbl') {
+              for (const tr of child.getElementsByTagNameNS('*', 'tr')) {
+                const cells = [];
+                for (const tc of tr.getElementsByTagNameNS('*', 'tc')) {
+                  const cp = [];
+                  for (const p of tc.getElementsByTagNameNS('*', 'p')) {
+                    const t = extractDocxParagraphText(p);
+                    if (t) cp.push(t);
+                  }
+                  if (cp.length) cells.push(cp.join(' '));
+                }
+                if (cells.length) paras.push(cells.join(' · '));
+              }
+            } else {
+              walk(child);
+            }
+          }
+        }
+        walk(body);
+        return paras;
+      }
+
+      function autoFillMetadataFromParagraphs(paras) {
+        const top = paras.slice(0, 40).join('\n');
+        const full = paras.join('\n');
+        const mNum = top.match(/(?:Số|Nghị quyết số|Nghị định số|Thông tư(?:\s+liên\s+tịch)?\s+số|Quyết định số|Công văn số)\s*:?\s*([0-9]+(?:\/[0-9]{4})?\/[A-ZĐ0-9\-]+)/i);
+        if (mNum && !document.getElementById('admCode').value.trim()) {
+          document.getElementById('admCode').value = mNum[1].trim();
+        }
+        const heading = paras.slice(0, 25).find((p) => /^(NGHỊ ĐỊNH|NGHỊ QUYẾT|THÔNG TƯ LIÊN TỊCH|THÔNG TƯ|QUYẾT ĐỊNH|V\/v|Về việc)\b/i.test(p));
+        if (heading && !document.getElementById('admTitle').value.trim()) {
+          document.getElementById('admTitle').value = heading.slice(0, 220);
+        }
+        const mEffLong = full.match(/có hiệu lực(?:\s+thi hành)?\s+(?:kể\s+)?từ\s+ngày\s+(\d{1,2})\s+tháng\s+(\d{1,2})\s+năm\s+(20\d{2})/i);
+        const mEffShort = !mEffLong && full.match(/có hiệu lực(?:\s+thi hành)?\s+(?:kể\s+)?từ\s+(?:ngày\s+)?(\d{1,2})[/-](\d{1,2})[/-](20\d{2})/i);
+        const mEff = mEffLong || mEffShort;
+        if (mEff) {
+          document.getElementById('admEff').value = `${mEff[3]}-${mEff[2].padStart(2, '0')}-${mEff[1].padStart(2, '0')}`;
+        }
+      }
+
+      const fileInput = document.getElementById('admFileInput');
+      if (fileInput) {
+        fileInput.addEventListener('change', async (ev) => {
+          const file = ev.target.files && ev.target.files[0];
+          const statusEl = document.getElementById('fileImportStatus');
+          if (!file) return;
+          const lower = file.name.toLowerCase();
+          if (lower.endsWith('.pdf')) {
+            statusEl.innerHTML = '<span style="color:#b91c1c;font-weight:600;">Tệp PDF:</span> Trình duyệt không đọc PDF nhiều cột chuẩn xác bằng Python <code>pdfplumber</code>. Hãy kéo thả tệp <code>' + file.name + '</code> vào <code>Cap_Nhat_Van_Ban.bat</code> hoặc chép vào <code>crawler/inbox/</code> để cập nhật ngay.';
+            return;
+          }
+          try {
+            document.getElementById('admCode').value = '';
+            document.getElementById('admTitle').value = '';
+            let paras = [];
+            if (lower.endsWith('.docx')) {
+              const buf = await file.arrayBuffer();
+              const xmlText = await readZipEntryText(buf, 'word/document.xml');
+              paras = extractParagraphsFromDocxXml(xmlText);
+            } else {
+              const rawTxt = await file.text();
+              const stripped = lower.endsWith('.htm') || lower.endsWith('.html')
+                ? rawTxt.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<\/(p|div|li|tr|h[1-6]|br)\s*>/gi, '\n').replace(/<[^>]+>/g, ' ')
+                : rawTxt;
+              paras = stripped.split(/\r?\n/).map((s) => s.replace(/\s+/g, ' ').trim()).filter(Boolean);
+            }
+            document.getElementById('admRawText').value = paras.join('\n');
+            autoFillMetadataFromParagraphs(paras);
+            statusEl.innerHTML = `<span style="color:#047857;font-weight:600;">Đã đọc ${paras.length} đoạn</span> từ <code>${file.name}</code> và tự động phân tích.`;
+            document.getElementById('analyzeBtn').click();
+          } catch (err) {
+            statusEl.innerHTML = `<span style="color:#b91c1c;">Lỗi đọc tệp: ${err.message}</span>`;
+          }
+        });
+      }
     })();
   </script>
 </body>

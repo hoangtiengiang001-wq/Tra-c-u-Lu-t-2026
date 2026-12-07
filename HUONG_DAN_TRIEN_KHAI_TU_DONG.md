@@ -35,3 +35,22 @@ python crawler/crawl_and_stage.py --inbox-only
 python crawler/publish_ota.py --approve-all
 ```
 
+
+---
+
+## 4. Nạp ngay văn bản `.pdf` hoặc `.docx` có sẵn vào ứng dụng
+
+Ứng dụng hỗ trợ 2 cách nạp trực tiếp văn bản pháp luật bạn đang có sẵn trên máy:
+
+### Cách A: Công cụ 1 chạm trên máy tính (hỗ trợ cả `.pdf` có lớp chữ & `.docx`)
+1. **Kéo thả trực tiếp** một hoặc nhiều tệp `.pdf`, `.docx` lên biểu tượng `Cap_Nhat_Van_Ban.bat`, **HOẶC** chép tệp vào thư mục `crawler\inbox\` rồi nhấn đúp `Cap_Nhat_Van_Ban.bat`.
+2. Công cụ tự động kiểm tra an toàn (loại trừ văn bản mật/lưu hành nội bộ), bóc tách nội dung cả bảng biểu Word, nối dòng PDF bị ngắt, gắn kết tự động với `BLHS`, `BLTTHS`, `Luật CQĐT`, `Luật XLVPHC`, rồi đóng gói đồng bộ cả:
+   - `data\docs.js` (xem ngay khi mở `index.html` trên máy), và
+   - `updates\manifest.json` + `updates\delta-*.json` (để nạp qua mục **Cập nhật dữ liệu (OTA)** hoặc đẩy lên GitHub cho mọi thiết bị).
+
+> **Lưu ý với PDF dạng ảnh scan:** Nếu tệp `.pdf` được quét từ giấy (không bôi đen copy chữ được), máy hiện chưa cài phần mềm OCR (`tesseract.exe`) nên công cụ sẽ thông báo rõ thay vì tạo dữ liệu rỗng; hãy chuyển tệp đó sang `.docx` hoặc PDF có lớp chữ trước khi nạp.
+
+### Cách B: Nạp trực tiếp tệp `.docx` ngay trên trình duyệt
+1. Mở trang [`admin-review.html`](./admin-review.html).
+2. Tại mục **Chọn tệp văn bản có sẵn**, chọn tệp `.docx` (hoặc `.txt`, `.html`) — trình duyệt tự đọc nội dung Word ngoại tuyến, điền sẵn Số hiệu, Trích yếu, Ngày hiệu lực và trích xuất liên kết điều luật.
+3. Nhấn **Tích hợp thử ngay vào trình duyệt này** để xem tức thì hoặc **Tải gói OTA (.json)** để chia sẻ/nạp cho máy khác.
