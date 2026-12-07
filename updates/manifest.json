@@ -29,12 +29,12 @@
   "appRelease": {
     "versionName": "2.3.0",
     "versionCode": 13,
-    "releasedAt": "2026-12-07T10:30:03.189935+00:00",
-    "apkUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/latest/download/TraCuuLuat2026.apk",
+    "releasedAt": "2026-12-07T10:46:08Z",
+    "apkUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/download/v2.3.0/TraCuuLuat2026.apk",
     "apkName": "TraCuuLuat2026.apk",
     "apkSizeBytes": 1357084,
-    "apkSha256": "fcb1d1ca527786c6f50f4cb5da1dc6c2fa5e85e81d08b75ea795c966b5c66e43",
-    "releasePageUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/latest",
-    "notes": "v2.3.0: Bộ công cụ Điều tra viên (Nhóm A: Tra hiệu lực theo tội danh, Bảng 319 khung hình phạt & Máy tính thời hạn tố tụng, Hồ sơ vụ việc cá nhân, Tìm kiếm nâng cao, Đối chiếu từng từ song song) + Tự động thông báo & tải bản APK mới trực tiếp từ GitHub Releases."
+    "apkSha256": "ccd5afae40e7500a666e177c948ec851d3547295103a80040ed3dd10e4c1d1c2",
+    "releasePageUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/tag/v2.3.0",
+    "notes": "Ứng dụng Tra cứu Luật 2026 bản cập nhật V2.3.0"
   }
 }
