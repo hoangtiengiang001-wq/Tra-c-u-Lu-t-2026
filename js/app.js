@@ -1078,7 +1078,477 @@
     return html;
   }
 
+  function linkifyDocCrossRefs(escapedHtml) {
+    return escapedHtml
+      .replace(
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?Bộ\s+luật\s+Hình\s+sự(?!\s+năm\s+1999))(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
+        (full, sep, phrase, num) => `${sep}<button type="button" class="xref-link" data-xref-code="blhs" data-xref-id="${num}">${phrase}</button>`
+      )
+      .replace(
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?Bộ\s+luật\s+Tố\s+tụng\s+hình\s+sự(?!\s+năm\s+2003))(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
+        (full, sep, phrase, num) => `${sep}<button type="button" class="xref-link" data-xref-code="bltths" data-xref-id="${num}">${phrase}</button>`
+      )
+      .replace(
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?Luật\s+Xử\s+lý\s+vi\s+phạm\s+hành\s+chính)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
+        (full, sep, phrase, num) => `${sep}<button type="button" class="xref-link" data-xref-code="xlvphc" data-xref-id="${num}">${phrase}</button>`
+      )
+      .replace(
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?Luật\s+Tổ\s+chức\s+cơ\s+quan\s+điều\s+tra\s+hình\s+sự)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
+        (full, sep, phrase, num) => `${sep}<button type="button" class="xref-link" data-xref-code="cqdt" data-xref-id="${num}">${phrase}</button>`
+      )
+      .replace(
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])(Nghị\s+quyết\s+(?:số\s+)?54\/2026\/QH16)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/g,
+        (full, sep, phrase) => `${sep}<button type="button" class="xref-link" data-xref-code="docs" data-xref-id="nq54">${phrase}</button>`
+      )
+      .replace(
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])(Nghị\s+quyết\s+(?:số\s+)?60\/2026\/QH16)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/g,
+        (full, sep, phrase) => `${sep}<button type="button" class="xref-link" data-xref-code="docs" data-xref-id="nq60">${phrase}</button>`
+      )
+      .replace(
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])(Công\s+văn\s+(?:số\s+)?732\/TANDTC-PC)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/g,
+        (full, sep, phrase) => `${sep}<button type="button" class="xref-link" data-xref-code="docs" data-xref-id="cv732">${phrase}</button>`
+      )
+      .replace(
+        /(\((?:được\s+)?(?:sửa\s+đổi|bổ\s+sung|bãi\s+bỏ|thay\s+thế)[^()]{3,160}\))/gi,
+        '<span class="doc-amend-tag">$1</span>'
+      );
+  }
+
+  function highlightDocTextHtml(rawText, query) {
+    const q = (query || '').trim();
+    const safe = escapeHtml(rawText || '');
+    const linked = linkifyDocCrossRefs(safe);
+    if (!q) return linked;
+    const escQ = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const rx = new RegExp(`(${escQ})`, 'gi');
+    return linked.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, text) => (tag ? tag : text.replace(rx, '<mark class="search-hl">$1</mark>')));
+  }
+
+  function formatStructuredDocPara(text, query) {
+    const exMatch = text.match(/^(Ví\s+dụ(?:\s+\d+)?)\s*:\s*(.*)$/i);
+    if (exMatch) {
+      return `
+        <div class="doc-example-box">
+          <div class="doc-example-label">${escapeHtml(exMatch[1])} minh họa</div>
+          <div>${highlightDocTextHtml(exMatch[2], query)}</div>
+        </div>
+      `;
+    }
+    const clauseMatch = text.match(/^(\d+[a-z]?\.)\s+(.*)$/);
+    if (clauseMatch) {
+      return `
+        <div class="doc-clause">
+          <span class="doc-clause-num">${escapeHtml(clauseMatch[1])}</span>
+          <div class="doc-clause-text">${highlightDocTextHtml(clauseMatch[2], query)}</div>
+        </div>
+      `;
+    }
+    const pointMatch = text.match(/^([a-zđ]\))\s+(.*)$/i);
+    if (pointMatch) {
+      return `
+        <div class="doc-point">
+          <span class="doc-point-num">${escapeHtml(pointMatch[1])}</span>
+          <div class="doc-point-text">${highlightDocTextHtml(pointMatch[2], query)}</div>
+        </div>
+      `;
+    }
+    if (/^[-–•+]\s+/.test(text)) {
+      return `<p class="doc-bullet">${highlightDocTextHtml(text, query)}</p>`;
+    }
+    return `<p class="doc-lead-para">${highlightDocTextHtml(text, query)}</p>`;
+  }
+
+  function parseStructuredLegalDoc(doc) {
+    const lines = (doc.body || []).map((x) => String(x || '').trim()).filter(Boolean);
+    const out = {
+      issuedPlaceDate: '',
+      editorialNotes: [],
+      recipientLine: '',
+      basisLines: [],
+      enactingLine: '',
+      introLines: [],
+      nodes: [], // { type: 'chapter' | 'section' | 'article', ... }
+      adoptionLines: [],
+      signLines: [],
+      recipients: [],
+      articles: []
+    };
+
+    if (!lines.length) return out;
+
+    // 1. Identify where actual content begins (skip raw duplicated letterhead lines)
+    let startIdx = 0;
+    const isContentStart = (ln) =>
+      /^(?:Căn\s+cứ\s|Theo\s+đề\s+nghị\s|QUYẾT\s+NGHỊ\s*:?|Chương\s+[IVXLCDM\d]+\b|Phần\s+[IVXLCDM\d]+\b|Mục\s+\d+\b|Điều\s+\d+[a-z]?\s*[.:]|[IVX]+\.\s|Kính\s+gửi\s*:|Ngày\s+\d+\s+và\s+ngày|Danh\s+mục\s)/i.test(ln);
+
+    for (let i = 0; i < Math.min(lines.length, 20); i++) {
+      if (isContentStart(lines[i])) {
+        startIdx = i;
+        break;
+      }
+    }
+
+    for (let i = 0; i < startIdx; i++) {
+      const ln = lines[i];
+      const mPlace = ln.match(/((?:Hà\s+Nội|TP\.?\s*Hồ\s+Chí\s+Minh)[^·\n]*ngày\s+\d{1,2}\s+tháng\s+\d{1,2}\s+năm\s+20\d{2})/i);
+      if (mPlace && !out.issuedPlaceDate) out.issuedPlaceDate = mPlace[1].trim();
+      if (/^\(Lưu\s+ý\s*:/i.test(ln) || /\(ĐƯỢC\s+SỬA\s+ĐỔI[^)]+\)/i.test(ln)) {
+        out.editorialNotes.push(ln);
+      }
+    }
+
+    // 2. Detect trailing footer (Nơi nhận, Signature block, Adoption sentence)
+    let endIdx = lines.length;
+    const noiNhanIdx = lines.findIndex((ln, idx) => idx >= Math.max(startIdx, lines.length - 28) && /^Nơi\s+nhận\s*:/i.test(ln));
+    if (noiNhanIdx >= 0) {
+      const firstRec = lines[noiNhanIdx].replace(/^Nơi\s+nhận\s*:\s*/i, '').trim();
+      if (firstRec) {
+        firstRec.split(/\s*;\s*(?=-)|(?<=;)\s+-\s+/).forEach((part) => {
+          const clean = part.replace(/^[-–]\s*/, '').replace(/;\s*$/, '').trim();
+          if (clean) out.recipients.push(clean);
+        });
+      }
+      for (let i = noiNhanIdx + 1; i < lines.length; i++) {
+        const clean = lines[i].replace(/^[-–]\s*/, '').replace(/[;.]\s*$/, '').trim();
+        if (clean) out.recipients.push(clean);
+      }
+      endIdx = noiNhanIdx;
+    }
+
+    // Detect signature lines immediately before endIdx
+    let sigStart = endIdx;
+    for (let i = endIdx - 1; i >= Math.max(startIdx, endIdx - 22); i--) {
+      const ln = lines[i];
+      if (/^(?:Điều\s+\d+|Chương\s+|1\.|2\.|3\.|a\)|b\))/.test(ln)) break;
+      const isSigLine =
+        /^(?:KT\.|TM\.|Q\.|TL\.|THỨ\s+TRƯỞNG|PHÓ\s+CHÁNH\s+ÁN|PHÓ\s+VIỆN\s+TRƯỞNG|CHỦ\s+TỊCH|BỘ\s+TRƯỞNG|CHÁNH\s+ÁN|VIỆN\s+TRƯỞNG|TOÀ\s+ÁN|TÒA\s+ÁN|BỘ\s+CÔNG\s+AN|BỘ\s+QUỐC\s+PHÒNG|BỘ\s+TÀI\s+CHÍNH|BỘ\s+NÔNG\s+NGHIỆP|Thượng\s+tướng|Trung\s+tướng|Thiếu\s+tướng|Đại\s+tướng)/i.test(ln) ||
+        (sigStart < endIdx && ln.length <= 65 && !/[.;]$/.test(ln) && !/^(?:Trong\s+quá\s+trình|Nghị\s+quyết\s+này)/i.test(ln));
+      if (isSigLine) {
+        sigStart = i;
+      } else {
+        break;
+      }
+    }
+    if (sigStart < endIdx) {
+      out.signLines = lines.slice(sigStart, endIdx);
+      endIdx = sigStart;
+    }
+
+    // Check adoption sentence right before signatures (e.g. "Nghị quyết này được Quốc hội ... thông qua ...")
+    if (endIdx > startIdx && /^Nghị\s+quyết\s+này\s+được\s+Quốc\s+hội/i.test(lines[endIdx - 1])) {
+      out.adoptionLines.push(lines[endIdx - 1]);
+      endIdx -= 1;
+    }
+
+    // 3. Collect Legal Basis & Enacting preamble before first Chương / Điều / I.
+    let i = startIdx;
+    let inSecondaryHeader = false;
+    while (i < endIdx) {
+      const ln = lines[i];
+      if (/^(?:Chương\s+[IVXLCDM\d]+\b|Phần\s+[IVXLCDM\d]+\b|Mục\s+\d+\b|Điều\s+\d+[a-z]?\s*[.:]|[IVX]+\.\s)/i.test(ln)) {
+        break;
+      }
+      if (/^Kính\s+gửi\s*:/i.test(ln)) {
+        out.recipientLine = ln;
+      } else if (/CỘNG\s+HÒA\s+XÃ\s+HỘI|Độc\s+lập\s*-\s*Tự\s+do|-{4,}/i.test(ln)) {
+        // Skip secondary consolidated letterhead divider lines
+        inSecondaryHeader = true;
+      } else if (out.basisLines.length > 0 && /^(?:Số\s*:?\s*\d+\/|NGHỊ\s+ĐỊNH|THÔNG\s+TƯ|QUYẾT\s+ĐỊNH|NGHỊ\s+QUYẾT)/i.test(ln)) {
+        inSecondaryHeader = true;
+        out.basisLines.push(ln);
+      } else if (/^(?:Căn\s+cứ\s|Theo\s+đề\s+nghị\s)/i.test(ln)) {
+        inSecondaryHeader = false;
+        out.basisLines.push(ln);
+      } else if (/^QUYẾT\s+NGHỊ\s*:?$/i.test(ln) || (/^(?:Viện\s+trưởng|Bộ\s+trưởng|Chánh\s+án|Thủ\s+tướng|Chính\s+phủ)\b/i.test(ln) && /(?:ban\s+hành|quy\s+định)\b/i.test(ln))) {
+        inSecondaryHeader = false;
+        out.enactingLine = out.enactingLine ? `${out.enactingLine} · ${ln}` : ln;
+      } else if (inSecondaryHeader) {
+        out.basisLines.push(ln);
+      } else {
+        out.introLines.push(ln);
+      }
+      i++;
+    }
+
+    // 4. Parse structured Chapters, Sections & Articles / Roman Parts
+    let curChapter = '';
+    let curArticle = null;
+    let chapSeq = 0;
+    let artSeq = 0;
+    const isAllCapsHeading = (s) => s && s.length >= 4 && s.length <= 150 && s === s.toUpperCase() && /[A-ZÀ-ỸĐ]/.test(s) && !/^ĐIỀU\s+\d+/.test(s);
+
+    for (; i < endIdx; i++) {
+      const ln = lines[i];
+      const mChap = ln.match(/^(Chương\s+[IVXLCDM\d]+|Phần\s+[IVXLCDM\d]+)(?:[.:]?\s*(.*))?$/i);
+      if (mChap && !/^Chương\s+[IVXLCDM\d]+\s+(?:của|này|và)\b/i.test(ln) && ln.length <= 160) {
+        let title = (mChap[2] || '').trim();
+        if (!title && i + 1 < endIdx && isAllCapsHeading(lines[i + 1])) {
+          title = lines[++i];
+        }
+        curChapter = title ? `${mChap[1]} — ${title}` : mChap[1];
+        curArticle = null;
+        out.nodes.push({ type: 'chapter', id: `doc_chap_${++chapSeq}`, code: mChap[1], title });
+        continue;
+      }
+
+      const mSec = ln.match(/^(Mục\s+\d+)(?:[.:]?\s*(.*))?$/i);
+      if (mSec && ln.length <= 160 && !/^Mục\s+\d+\s+(?:Chương|của|này)\b/i.test(ln)) {
+        let title = (mSec[2] || '').trim();
+        if (!title && i + 1 < endIdx && isAllCapsHeading(lines[i + 1])) {
+          title = lines[++i];
+        }
+        curArticle = null;
+        out.nodes.push({ type: 'section', code: mSec[1], title });
+        continue;
+      }
+
+      const mArt = ln.match(/^(Điều\s+\d+[a-z]?)\s*[.:]\s*(.*)$/);
+      if (mArt) {
+        let rest = mArt[2].trim();
+        let artTitle = rest;
+        let leadText = '';
+        // If inline article starts with title + sentence separated by ". " and is long (>125 chars)
+        if (rest.length > 125) {
+          const splitM = rest.match(/^([^.]{5,115})\.\s+(.+)$/);
+          if (splitM) {
+            artTitle = splitM[1].trim();
+            leadText = splitM[2].trim();
+          }
+        }
+        curArticle = {
+          type: 'article',
+          id: `doc_art_${++artSeq}`,
+          idx: artSeq - 1,
+          numLabel: mArt[1],
+          title: artTitle,
+          chapter: curChapter,
+          paragraphs: leadText ? [leadText] : []
+        };
+        out.nodes.push(curArticle);
+        out.articles.push(curArticle);
+        continue;
+      }
+
+      // Roman numeral top sections (e.g. CV 732: "I. BỘ LUẬT HÌNH SỰ NĂM 2026")
+      const mRoman = ln.match(/^([IVX]{1,4})\.\s+([A-ZÀ-ỸĐ0-9\s,./-]{4,140})$/);
+      if (mRoman && ln === ln.toUpperCase()) {
+        curArticle = {
+          type: 'article',
+          id: `doc_art_${++artSeq}`,
+          idx: artSeq - 1,
+          numLabel: `Mục ${mRoman[1]}`,
+          title: mRoman[2].trim(),
+          chapter: '',
+          paragraphs: []
+        };
+        out.nodes.push(curArticle);
+        out.articles.push(curArticle);
+        continue;
+      }
+
+      if (curArticle) {
+        curArticle.paragraphs.push(ln);
+      } else {
+        out.introLines.push(ln);
+      }
+    }
+
+    return out;
+  }
+
+  function renderStructuredDocHeader(doc, parsed) {
+    let html = '';
+    const targetNames = (doc.targetCodes || [])
+      .map((c) => (CODE_META[c] ? CODE_META[c].title : c.toUpperCase()))
+      .join(', ');
+    const issuedTxt = doc.issuedDate
+      ? doc.issuedDate.split('-').reverse().join('/')
+      : parsed.issuedPlaceDate || 'Năm 2026';
+    const effTxt = doc.effectiveDate
+      ? doc.effectiveDate.split('-').reverse().join('/')
+      : (doc.badge || '').replace(/^Hiệu lực từ\s*/i, '') || 'Đang có hiệu lực';
+    html += `
+      <div class="doc-meta-grid" aria-label="Thông tin pháp lý văn bản">
+        <div class="doc-meta-cell">
+          <div class="doc-meta-label">Số hiệu</div>
+          <div class="doc-meta-val">${escapeHtml(doc.code || '—')}</div>
+        </div>
+        <div class="doc-meta-cell">
+          <div class="doc-meta-label">Cơ quan ban hành</div>
+          <div class="doc-meta-val">${escapeHtml(doc.issuingBody || 'Cơ quan có thẩm quyền')}</div>
+        </div>
+        <div class="doc-meta-cell">
+          <div class="doc-meta-label">Ban hành / Hiệu lực</div>
+          <div class="doc-meta-val doc-meta-val-accent">${escapeHtml(issuedTxt)} · HL ${escapeHtml(effTxt)}</div>
+        </div>
+        <div class="doc-meta-cell">
+          <div class="doc-meta-label">Gắn với Bộ luật</div>
+          <div class="doc-meta-val">${escapeHtml(targetNames || 'Văn bản hướng dẫn chung')}</div>
+        </div>
+      </div>
+    `;
+    if (parsed.editorialNotes.length) {
+      html += `<div class="doc-editorial-banner"><strong>Ghi chú hợp nhất:</strong> ${parsed.editorialNotes.map((n) => escapeHtml(n)).join(' · ')}</div>`;
+    }
+    if (parsed.recipientLine) {
+      html += `<div class="doc-recipient-box">${highlightDocTextHtml(parsed.recipientLine, '')}</div>`;
+    }
+    if (parsed.basisLines.length || parsed.enactingLine) {
+      html += `
+        <details class="doc-basis-accordion">
+          <summary>Căn cứ ban hành &amp; Thẩm quyền (${parsed.basisLines.length || 1} mục)</summary>
+          <div class="doc-basis-body">
+            ${parsed.basisLines.map((b) => `<p class="doc-basis-item">${highlightDocTextHtml(b, '')}</p>`).join('')}
+            ${parsed.enactingLine ? `<p class="doc-basis-enacting">${highlightDocTextHtml(parsed.enactingLine, '')}</p>` : ''}
+          </div>
+        </details>
+      `;
+    }
+    if (parsed.introLines.length) {
+      html += `<div class="note-card" style="margin-bottom:10px;">${parsed.introLines.map((p) => formatStructuredDocPara(p, '')).join('')}</div>`;
+    }
+    if (doc.tableRows && doc.tableRows.length) {
+      html += `
+        <div class="note-card note-card-emerald" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;">
+          <div>
+            <h4 style="margin-bottom:4px;">Phụ lục dạng bảng tra cứu nhanh (${doc.tableRows.length} mục)</h4>
+            <p style="margin:0;font-size:13.5px;">Chuyển sang thẻ <strong>Danh mục (${doc.tableRows.length})</strong> để lọc theo tội danh, số điều và nhảy trực tiếp sang BLHS 2026.</p>
+          </div>
+          <button type="button" class="search-submit-btn" data-doc-switch-tab="changes">Mở bảng danh mục →</button>
+        </div>
+      `;
+    }
+    return html;
+  }
+
+  function renderStructuredDocBody(doc, parsed, query) {
+    const qNorm = stripAccents((query || '').trim());
+    let html = '';
+    let matchedArticles = 0;
+
+    // Render Chapters, Sections and Article Cards
+    let pendingChapterHtml = '';
+    let pendingSectionHtml = '';
+
+    parsed.nodes.forEach((node) => {
+      if (node.type === 'chapter') {
+        pendingChapterHtml = `
+          <div class="doc-chapter-banner" id="${node.id}">
+            <div class="doc-chapter-kicker">${escapeHtml(node.code)}</div>
+            ${node.title ? `<div class="doc-chapter-title">${escapeHtml(node.title)}</div>` : ''}
+          </div>
+        `;
+        pendingSectionHtml = '';
+        if (!qNorm) {
+          html += pendingChapterHtml;
+          pendingChapterHtml = '';
+        }
+        return;
+      }
+      if (node.type === 'section') {
+        pendingSectionHtml = `<div class="doc-section-subbanner">${escapeHtml(node.code)}${node.title ? ' · ' + escapeHtml(node.title) : ''}</div>`;
+        if (!qNorm) {
+          html += pendingSectionHtml;
+          pendingSectionHtml = '';
+        }
+        return;
+      }
+      if (node.type === 'article') {
+        const searchBlob = stripAccents(`${node.numLabel} ${node.title} ${node.paragraphs.join(' ')}`);
+        if (qNorm && !searchBlob.includes(qNorm)) return;
+        matchedArticles++;
+        if (qNorm) {
+          if (pendingChapterHtml) {
+            html += pendingChapterHtml;
+            pendingChapterHtml = '';
+          }
+          if (pendingSectionHtml) {
+            html += pendingSectionHtml;
+            pendingSectionHtml = '';
+          }
+        }
+        html += `
+          <article class="doc-article-card" id="${node.id}" data-doc-art-idx="${node.idx}">
+            <div class="doc-art-head" data-doc-toggle-art="${node.id}">
+              <div class="doc-art-head-main">
+                <span class="doc-art-badge">${escapeHtml(node.numLabel)}</span>
+                <h3 class="doc-art-title">${highlightDocTextHtml(node.title || 'Quy định chung', query)}</h3>
+              </div>
+              <div class="doc-art-actions">
+                <button type="button" class="doc-art-copy-btn" data-doc-copy-idx="${node.idx}" title="Sao chép điều này">Sao chép</button>
+                <span class="doc-art-chevron" aria-hidden="true">▾</span>
+              </div>
+            </div>
+            <div class="doc-art-body">
+              ${node.paragraphs.length ? node.paragraphs.map((p) => formatStructuredDocPara(p, query)).join('') : '<p class="doc-lead-para" style="color:var(--muted);"><em>(Nội dung nêu tại tiêu đề điều)</em></p>'}
+            </div>
+          </article>
+        `;
+      }
+    });
+
+    if (qNorm && matchedArticles === 0) {
+      html += `<div class="note-card" style="text-align:center;color:var(--muted);">Không tìm thấy điều, khoản nào khớp từ khóa "<strong>${escapeHtml(query)}</strong>" trong văn bản này.</div>`;
+    }
+
+    // 3. Render Signature & Recipients footer when not filtering
+    if (!qNorm && (parsed.adoptionLines.length || parsed.signLines.length || parsed.recipients.length)) {
+      const signBlocks = [];
+      let curSig = [];
+      parsed.signLines.forEach((ln) => {
+        if (ln.includes(' · ')) {
+          if (curSig.length) {
+            signBlocks.push(curSig);
+            curSig = [];
+          }
+          ln.split(' · ').forEach((p, idx) => {
+            if (!signBlocks[idx]) signBlocks[idx] = [];
+            signBlocks[idx].push(p.trim());
+          });
+        } else if (/^(?:KT\.|TM\.)\b/i.test(ln) && curSig.length) {
+          signBlocks.push(curSig);
+          curSig = [ln];
+        } else {
+          curSig.push(ln);
+        }
+      });
+      if (curSig.length) signBlocks.push(curSig);
+
+      const signGridHtml = signBlocks.length
+        ? `<div class="doc-sign-grid">${signBlocks
+            .map((blk) => {
+              const last = blk[blk.length - 1] || '';
+              const roles = blk.slice(0, -1);
+              return `<div class="doc-sign-block">${roles.map((r) => `<div>${escapeHtml(r)}</div>`).join('')}<strong>${escapeHtml(last)}</strong></div>`;
+            })
+            .join('')}</div>`
+        : '';
+
+      const recHtml = parsed.recipients.length
+        ? `
+          <details class="doc-recipients-details">
+            <summary>Nơi nhận (${parsed.recipients.length} cơ quan, đơn vị)</summary>
+            <ul class="doc-recipients-list">${parsed.recipients.map((r) => `<li>${escapeHtml(r)}</li>`).join('')}</ul>
+          </details>
+        `
+        : '';
+
+      html += `
+        <footer class="doc-sign-card">
+          ${parsed.adoptionLines.map((a) => `<p class="doc-sign-adoption">${escapeHtml(a)}</p>`).join('')}
+          ${signGridHtml}
+          ${recHtml}
+        </footer>
+      `;
+    }
+
+    return { html, matchedArticles };
+  }
+
   function renderDocDetail(doc) {
+    const parsed = parseStructuredLegalDoc(doc);
+    state._currentParsedDoc = { doc, parsed };
+
     const targetBadges = (doc.targetCodes || [])
       .map((tc) => `<span class="badge badge-guiding">Hướng dẫn ${escapeHtml(CODE_META[tc] ? CODE_META[tc].title : tc)}</span>`)
       .join('');
@@ -1091,17 +1561,167 @@
     document.getElementById('detailTitle').textContent = doc.title;
     document.getElementById('detailCompareBox').innerHTML = `<div class="compare-label">Tóm tắt văn bản</div><div>${escapeHtml(doc.subtitle || '')}</div>`;
 
+    const uniqLinksMap = new Map();
+    const rawLinks = Array.isArray(doc.guidingLinks) && doc.guidingLinks.length
+      ? doc.guidingLinks.map((gl) => ({
+          code: gl.targetCode,
+          num: gl.articleId,
+          sourceRef: gl.sourceRef || '',
+          summary: gl.summary || ''
+        }))
+      : (doc.linkedArticles || []).map((la) => ({
+          code: la.code,
+          num: la.num,
+          sourceRef: la.label || '',
+          summary: ''
+        }));
+
+    rawLinks.forEach((lnk) => {
+      const k = `${lnk.code}:${lnk.num}`;
+      if (!uniqLinksMap.has(k)) {
+        uniqLinksMap.set(k, { code: lnk.code, num: lnk.num, refs: lnk.sourceRef ? [lnk.sourceRef] : [], summary: lnk.summary });
+      } else if (lnk.sourceRef && !uniqLinksMap.get(k).refs.includes(lnk.sourceRef)) {
+        uniqLinksMap.get(k).refs.push(lnk.sourceRef);
+      }
+    });
+    const uniqLinks = Array.from(uniqLinksMap.values());
+
     const tabsEl = document.getElementById('detailTabs');
     tabsEl.querySelector('[data-tab="changes"]').hidden = false;
     tabsEl.querySelector('[data-tab="guiding"]').hidden = true;
     if (state.detailTab === 'guiding') state.detailTab = 'content';
     tabsEl.querySelector('[data-tab="content"]').textContent = 'Toàn văn';
     tabsEl.querySelector('[data-tab="changes"]').textContent =
-      doc.tableRows && doc.tableRows.length ? `Danh mục (${doc.tableRows.length})` : 'Điều liên quan';
-    tabsEl.querySelector('[data-tab="notes"]').textContent = 'Lưu ý';
+      doc.tableRows && doc.tableRows.length
+        ? `Danh mục (${doc.tableRows.length})`
+        : `Điều liên quan (${uniqLinks.length})`;
+    tabsEl.querySelector('[data-tab="notes"]').textContent = 'Thông tin & Lưu ý';
 
-    document.getElementById('panel-content').innerHTML = `<div class="legal-body">${formatBodyParagraphs(doc.body)}</div>`;
+    // Build In-Document Toolbar + TOC Drawer when document has >= 2 articles/sections
+    let toolbarHtml = '';
+    let tocDrawerHtml = '';
+    if (parsed.articles.length >= 2) {
+      const selectGroups = [];
+      let curGrp = null;
+      parsed.articles.forEach((a) => {
+        const gName = a.chapter || 'Nội dung văn bản';
+        if (!curGrp || curGrp.name !== gName) {
+          curGrp = { name: gName, items: [] };
+          selectGroups.push(curGrp);
+        }
+        curGrp.items.push(a);
+      });
 
+      const optionsHtml = selectGroups
+        .map((g) => {
+          const opts = g.items
+            .map((a) => `<option value="${a.id}">${escapeHtml(a.numLabel)}${a.title ? '. ' + escapeHtml(a.title.slice(0, 65)) : ''}</option>`)
+            .join('');
+          return selectGroups.length > 1 ? `<optgroup label="${escapeHtml(g.name)}">${opts}</optgroup>` : opts;
+        })
+        .join('');
+
+      toolbarHtml = `
+        <div class="doc-reader-toolbar" aria-label="Công cụ tra cứu trong văn bản">
+          <div class="doc-toolbar-row">
+            <input type="search" id="docInSearchInput" class="doc-in-search" placeholder="Tìm nhanh trong văn bản này...">
+            <select id="docTocSelect" class="doc-toc-select" aria-label="Chuyển nhanh tới điều trong văn bản">
+              <option value="">Nhảy tới điều (${parsed.articles.length})...</option>
+              ${optionsHtml}
+            </select>
+            <button type="button" class="doc-toolbar-btn" id="docToggleTocBtn">📑 Mục lục</button>
+            <button type="button" class="doc-toolbar-btn" id="docCollapseAllBtn" data-collapsed="0">Thu gọn</button>
+            <span class="doc-search-stat" id="docSearchStat">${parsed.articles.length} mục</span>
+          </div>
+        </div>
+      `;
+
+      tocDrawerHtml = `
+        <div class="doc-toc-drawer" id="docTocDrawer" hidden>
+          ${selectGroups
+            .map(
+              (g) => `
+                ${selectGroups.length > 1 ? `<div class="doc-toc-chap">${escapeHtml(g.name)}</div>` : ''}
+                <div class="doc-toc-list">
+                  ${g.items
+                    .map(
+                      (a) => `<button type="button" class="doc-toc-item" data-doc-jump="${a.id}"><span class="doc-toc-item-num">${escapeHtml(a.numLabel)}</span><span>${escapeHtml(a.title || '')}</span></button>`
+                    )
+                    .join('')}
+                </div>
+              `
+            )
+            .join('')}
+        </div>
+      `;
+    }
+
+    const headerHtml = renderStructuredDocHeader(doc, parsed);
+    const initialRender = renderStructuredDocBody(doc, parsed, '');
+    document.getElementById('panel-content').innerHTML = `
+      ${headerHtml}
+      ${toolbarHtml}
+      ${tocDrawerHtml}
+      <div id="docStructuredBody" class="legal-body">${initialRender.html}</div>
+    `;
+
+    // Wire live in-document search, TOC jump, TOC drawer & collapse-all
+    const inSearch = document.getElementById('docInSearchInput');
+    const tocSelect = document.getElementById('docTocSelect');
+    const tocBtn = document.getElementById('docToggleTocBtn');
+    const tocDrawer = document.getElementById('docTocDrawer');
+    const collapseBtn = document.getElementById('docCollapseAllBtn');
+    const statEl = document.getElementById('docSearchStat');
+    const bodyEl = document.getElementById('docStructuredBody');
+
+    if (inSearch && bodyEl) {
+      const applyFilter = () => {
+        const qVal = inSearch.value;
+        const res = renderStructuredDocBody(doc, parsed, qVal);
+        bodyEl.innerHTML = res.html;
+        if (statEl) {
+          statEl.textContent = qVal.trim()
+            ? `Khớp ${res.matchedArticles} / ${parsed.articles.length} mục`
+            : `${parsed.articles.length} mục`;
+        }
+      };
+      let t = null;
+      inSearch.addEventListener('input', () => {
+        clearTimeout(t);
+        t = setTimeout(applyFilter, 60);
+      });
+      inSearch.addEventListener('search', applyFilter);
+      inSearch.addEventListener('change', applyFilter);
+    }
+    if (tocSelect) {
+      tocSelect.addEventListener('change', () => {
+        const targetId = tocSelect.value;
+        if (!targetId) return;
+        const card = document.getElementById(targetId);
+        if (card) {
+          card.classList.remove('is-collapsed');
+          card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    }
+    if (tocBtn && tocDrawer) {
+      tocBtn.addEventListener('click', () => {
+        tocDrawer.hidden = !tocDrawer.hidden;
+        tocBtn.classList.toggle('is-active', !tocDrawer.hidden);
+      });
+    }
+    if (collapseBtn && bodyEl) {
+      collapseBtn.addEventListener('click', () => {
+        const nextCollapsed = collapseBtn.dataset.collapsed !== '1';
+        collapseBtn.dataset.collapsed = nextCollapsed ? '1' : '0';
+        collapseBtn.textContent = nextCollapsed ? 'Mở rộng tất cả' : 'Thu gọn các điều';
+        bodyEl.querySelectorAll('.doc-article-card').forEach((card) => {
+          card.classList.toggle('is-collapsed', nextCollapsed);
+        });
+      });
+    }
+
+    // Tab 2: Danh mục bảng (Phụ lục) OR Điều liên quan được nhóm theo từng Bộ luật
     if (doc.tableRows && doc.tableRows.length) {
       const qInit = state.query.trim();
       const qInitNorm = stripAccents(qInit);
@@ -1117,40 +1737,92 @@
       filterInput.value = seedFilter;
       renderPhuLucRows(doc.tableRows, seedFilter);
       filterInput.addEventListener('input', () => renderPhuLucRows(doc.tableRows, filterInput.value));
-    } else {
-      const gLinks = Array.isArray(doc.guidingLinks) && doc.guidingLinks.length
-        ? doc.guidingLinks.map((gl) => ({
-            code: gl.targetCode,
-            num: gl.articleId,
-            label: `${CODE_META[gl.targetCode] ? CODE_META[gl.targetCode].title : gl.targetCode} — Đ.${gl.articleId.replace(/^old_/, '')}`
-          }))
-        : doc.linkedArticles || [];
-      const uniq = [];
-      const seen = new Set();
-      gLinks.forEach((lnk) => {
-        const k = `${lnk.code}:${lnk.num}`;
-        if (!seen.has(k)) {
-          seen.add(k);
-          uniq.push(lnk);
-        }
+    } else if (uniqLinks.length) {
+      const byLaw = new Map();
+      uniqLinks.forEach((lnk) => {
+        if (!byLaw.has(lnk.code)) byLaw.set(lnk.code, []);
+        byLaw.get(lnk.code).push(lnk);
       });
-      const links = uniq
-        .map((lnk) => `<button type="button" class="jump-art-btn" data-jump-code="${escapeHtml(lnk.code)}" data-jump-id="${escapeHtml(lnk.num)}">${escapeHtml(lnk.label)} →</button>`)
-        .join(' ');
+      const LAW_FULL_NAMES = {
+        blhs: 'Bộ luật Hình sự 2026',
+        bltths: 'Bộ luật Tố tụng hình sự 2026',
+        cqdt: 'Luật Tổ chức CQĐT hình sự 2026',
+        xlvphc: 'Luật Xử lý vi phạm hành chính 2026'
+      };
+      const groupsHtml = Array.from(byLaw.entries())
+        .map(([code, items]) => {
+          const lawTitle = LAW_FULL_NAMES[code] || (CODE_META[code] ? CODE_META[code].title : code.toUpperCase());
+          const ds = getDataset(code);
+          const dsMap = new Map(ds.map((x) => [String(x.id), x]));
+          const rowsHtml = items
+            .map((lnk) => {
+              const artObj = dsMap.get(String(lnk.num));
+              const cleanNum = String(lnk.num).replace(/^old_/, '');
+              const titleText = artObj ? `${artObj.label}. ${artObj.title}` : `Điều ${cleanNum}`;
+              const refsText = lnk.refs.length ? `Quy định tại: ${lnk.refs.slice(0, 3).join(' · ')}${lnk.refs.length > 3 ? ` (+${lnk.refs.length - 3})` : ''}` : '';
+              return `
+                <div class="doc-linked-item">
+                  <div class="doc-linked-item-main">
+                    <div class="doc-linked-item-title">${escapeHtml(titleText)}</div>
+                    ${refsText ? `<div class="doc-linked-item-ref">${escapeHtml(refsText)}</div>` : ''}
+                  </div>
+                  <button type="button" class="jump-art-btn" data-jump-code="${escapeHtml(lnk.code)}" data-jump-id="${escapeHtml(lnk.num)}">Xem điều luật →</button>
+                </div>
+              `;
+            })
+            .join('');
+          return `
+            <div class="doc-linked-group">
+              <div class="doc-linked-group-title">${escapeHtml(lawTitle)} (${items.length} điều)</div>
+              ${rowsHtml}
+            </div>
+          `;
+        })
+        .join('');
+      document.getElementById('panel-changes').innerHTML = groupsHtml;
+    } else {
       document.getElementById('panel-changes').innerHTML = `
         <div class="note-card">
-          <h4>Các điều luật được hướng dẫn / viện dẫn trực tiếp (${uniq.length})</h4>
-          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
-            ${links || '<span style="color:var(--muted);font-size:14px;">Xem đầy đủ các quy định chi tiết ở thẻ Toàn văn.</span>'}
-          </div>
+          <h4>Phạm vi gắn kết cấp văn bản</h4>
+          <p style="margin:0;font-size:14px;color:var(--muted);">Văn bản này hướng dẫn thi hành chung đối với <strong>${escapeHtml((doc.targetCodes || []).map((c) => (CODE_META[c] ? CODE_META[c].title : c)).join(', ') || 'hệ thống pháp luật 2026')}</strong> mà không tách riêng từng điều khoản viện dẫn. Xem toàn văn theo cấu trúc chương/điều ở thẻ <strong>Toàn văn</strong>.</p>
         </div>
       `;
     }
 
+    // Tab 3: Structured Legal Properties Table + Practical Application Note
+    const effDisplay = doc.effectiveDate
+      ? doc.effectiveDate.split('-').reverse().join('/')
+      : (doc.badge || 'Đang có hiệu lực');
+    const issuedDisplay = doc.issuedDate
+      ? doc.issuedDate.split('-').reverse().join('/')
+      : parsed.issuedPlaceDate || '—';
+    const statusLabel = doc.effectiveStatus === 'upcoming' ? 'Sắp có hiệu lực' : 'Đang có hiệu lực thi hành';
+    const targetsDisplay = (doc.targetCodes || [])
+      .map((c) => ({
+        blhs: 'Bộ luật Hình sự 2026',
+        bltths: 'Bộ luật Tố tụng hình sự 2026',
+        cqdt: 'Luật Tổ chức CQĐT hình sự 2026',
+        xlvphc: 'Luật Xử lý vi phạm hành chính 2026'
+      }[c] || (CODE_META[c] ? CODE_META[c].title : c.toUpperCase())))
+      .join('; ') || '—';
+    const citeStr = `${doc.code} — ${doc.title} (${doc.issuingBody || 'Cơ quan có thẩm quyền'}, ${doc.badge || 'hiệu lực ' + effDisplay})`;
+
     document.getElementById('panel-notes').innerHTML = `
+      <table class="doc-props-table" aria-label="Thuộc tính văn bản quy phạm pháp luật">
+        <tbody>
+          <tr><th>Số hiệu văn bản</th><td><strong>${escapeHtml(doc.code || '—')}</strong></td></tr>
+          <tr><th>Loại văn bản</th><td>${escapeHtml(doc.docTypeLabel || 'Văn bản triển khai thi hành')}</td></tr>
+          <tr><th>Cơ quan ban hành</th><td>${escapeHtml(doc.issuingBody || '—')}</td></tr>
+          <tr><th>Ngày ban hành</th><td>${escapeHtml(issuedDisplay)}</td></tr>
+          <tr><th>Ngày có hiệu lực</th><td><strong>${escapeHtml(effDisplay)}</strong> (${escapeHtml(statusLabel)})</td></tr>
+          <tr><th>Bộ luật áp dụng</th><td>${escapeHtml(targetsDisplay)}</td></tr>
+          <tr><th>Quy mô cấu trúc</th><td>${parsed.articles.length ? `${parsed.articles.length} điều / mục` : `${(doc.body || []).length} đoạn`}${uniqLinks.length ? ` · ${uniqLinks.length} điều luật liên kết` : ''}</td></tr>
+        </tbody>
+      </table>
       <div class="note-card note-card-urgent">
         <h4>Lưu ý áp dụng thực tiễn</h4>
-        <p style="margin:0;font-size:14px;">${escapeHtml(doc.subtitle || '')}</p>
+        <p style="margin:0 0 10px;font-size:14px;">${escapeHtml(doc.subtitle || '')}</p>
+        <button type="button" class="tool-chip" data-copy-doc-cite="${escapeHtml(citeStr)}">📋 Sao chép trích dẫn chuẩn</button>
       </div>
     `;
   }
@@ -1799,6 +2471,46 @@
       if (clauseBtn) {
         const el = document.getElementById(clauseBtn.dataset.clauseTarget);
         if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+      const docCopyBtn = e.target.closest('[data-doc-copy-idx]');
+      if (docCopyBtn) {
+        e.stopPropagation();
+        const cur = state._currentParsedDoc;
+        const art = cur && cur.parsed.articles[Number(docCopyBtn.dataset.docCopyIdx)];
+        if (art) {
+          const clip = `${art.numLabel}. ${art.title} (${cur.doc.code})\n\n${art.paragraphs.join('\n')}`;
+          copyText(clip, `Đã sao chép ${art.numLabel} (${cur.doc.code})`);
+        }
+        return;
+      }
+      const docToggleHead = e.target.closest('[data-doc-toggle-art]');
+      if (docToggleHead) {
+        const card = document.getElementById(docToggleHead.dataset.docToggleArt);
+        if (card) card.classList.toggle('is-collapsed');
+        return;
+      }
+      const docJumpBtn = e.target.closest('[data-doc-jump]');
+      if (docJumpBtn) {
+        const card = document.getElementById(docJumpBtn.dataset.docJump);
+        const drawer = document.getElementById('docTocDrawer');
+        const tocBtn = document.getElementById('docToggleTocBtn');
+        if (drawer) drawer.hidden = true;
+        if (tocBtn) tocBtn.classList.remove('is-active');
+        if (card) {
+          card.classList.remove('is-collapsed');
+          card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        return;
+      }
+      const switchTabBtn = e.target.closest('[data-doc-switch-tab]');
+      if (switchTabBtn) {
+        switchDetailTab(switchTabBtn.dataset.docSwitchTab);
+        return;
+      }
+      const copyCiteBtn = e.target.closest('[data-copy-doc-cite]');
+      if (copyCiteBtn) {
+        copyText(copyCiteBtn.dataset.copyDocCite, 'Đã sao chép trích dẫn văn bản');
         return;
       }
       const xrefBtn = e.target.closest('.xref-link');
