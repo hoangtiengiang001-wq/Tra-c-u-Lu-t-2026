@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tra-cuu-luat-2026-v2.0.2';
+const CACHE_NAME = 'tra-cuu-luat-2026-v2.0.3';
 const ASSETS = [
   './',
   './index.html',
