@@ -16,10 +16,10 @@
 
 ## 2. Các bước kích hoạt miễn phí trên GitHub Pages / Cloudflare Pages
 
-1. Tạo một kho lưu trữ (Repository) mới trên GitHub (ví dụ: `tra-cuu-luat-2026`) và đẩy toàn bộ nội dung thư mục `App_LuatMoi2026` lên nhánh `main`.
-2. Vào **Settings → Pages** trên GitHub, chọn **Source: Deploy from a branch (`main` / `/root`)** (hoặc kết nối kho này vào **Cloudflare Pages** hoàn toàn miễn phí).
-3. Vào **Settings → Actions → General → Workflow permissions**, bật **Read and write permissions** và đánh dấu **Allow GitHub Actions to create and approve pull requests**.
-4. Mở ứng dụng trên điện thoại/máy tính → vào **🔄 Cập nhật VB** → nhập địa chỉ `https://<tài-khoản>.github.io/tra-cuu-luat-2026/updates/manifest.json` (nếu mở trực tiếp từ tên miền GitHub Pages/Cloudflare Pages, ứng dụng đã tự nhận diện mặc định `./updates/manifest.json`).
+1. Kho lưu trữ công khai hiện tại: `https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026` (nhánh `main`).
+2. Địa chỉ ứng dụng Web/PWA trực tuyến (GitHub Pages): `https://hoangtiengiang001-wq.github.io/Tra-c-u-Lu-t-2026/`
+3. Vào **Settings → Actions → General → Workflow permissions**, bật **Read and write permissions** và đánh dấu **Allow GitHub Actions to create and approve pull requests** (để 2 tệp trong `.github/workflows/` tự động quét 6 giờ/lần và tạo PR chờ duyệt).
+4. Trên cả Web/PWA và bản Android `TraCuuLuat2026.apk` (`v2.0.1`), ứng dụng đã được cấu hình sẵn địa chỉ đồng bộ OTA: `https://hoangtiengiang001-wq.github.io/Tra-c-u-Lu-t-2026/updates/manifest.json`.
 
 ---
 

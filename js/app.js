@@ -1960,6 +1960,8 @@
         } else {
           showToast(`Dữ liệu đã ở phiên bản mới nhất (${res.version})`);
         }
+      } catch (err) {
+        showToast((err && err.message && /SHA-256/i.test(err.message)) ? err.message : 'Không thể kết nối máy chủ cập nhật — đang dùng dữ liệu ngoại tuyến');
       } finally {
         btn.disabled = false;
         btn.textContent = '🔄 Kiểm tra cập nhật trực tuyến';

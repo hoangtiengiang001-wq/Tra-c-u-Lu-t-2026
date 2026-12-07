@@ -7,6 +7,7 @@
   const FALLBACK_DOCS_KEY = 'tcl2026_ota_docs_fallback';
   const FALLBACK_META_KEY = 'tcl2026_ota_meta_fallback';
   const BASE_VERSION = '2026.12.0';
+  const OFFICIAL_OTA_URL = 'https://hoangtiengiang001-wq.github.io/Tra-c-u-Lu-t-2026/updates/manifest.json';
 
   let dbPromise = null;
   let currentVersion = BASE_VERSION;
@@ -203,11 +204,18 @@
     return added;
   }
 
+  function getDefaultEndpoint() {
+    if (window.location.protocol === 'file:' || window.LUAT_SINGLE_FILE || window.AndroidBridge) {
+      return OFFICIAL_OTA_URL;
+    }
+    return './updates/manifest.json';
+  }
+
   function getEndpoint() {
     try {
-      return localStorage.getItem(ENDPOINT_KEY) || './updates/manifest.json';
+      return localStorage.getItem(ENDPOINT_KEY) || getDefaultEndpoint();
     } catch (e) {
-      return './updates/manifest.json';
+      return getDefaultEndpoint();
     }
   }
 
@@ -242,7 +250,6 @@
     if (typeof navigator !== 'undefined' && navigator.onLine === false && /^https?:/i.test(endpoint)) {
       return { offline: true, addedCount: 0, version: currentVersion };
     }
-    // Skip relative ./updates/manifest.json when opened via file:// or single-file APK unless custom https endpoint is set
     if ((window.location.protocol === 'file:' || window.LUAT_SINGLE_FILE) && endpoint.startsWith('./')) {
       return { offline: !navigator.onLine, addedCount: 0, version: currentVersion };
     }
