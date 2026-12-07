@@ -3644,3 +3644,46 @@ html[data-theme="sepia"] .sbs-head-old,
 html[data-theme="sepia"] .case-item-card {
   background: #EFE7D4;
 }
+
+/* GitHub Releases App Update Banner & Release Notes */
+.app-release-banner {
+  background: linear-gradient(90deg, #0F2634 0%, #1B4965 100%);
+  border-bottom: 2px solid #D99F2B;
+  color: #FFFDF7;
+}
+
+.app-release-banner .ota-banner-btn {
+  background: #E0A834;
+  color: #0F2634;
+  font-weight: 800;
+}
+
+.app-release-banner .ota-banner-btn-ghost {
+  background: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.app-release-banner .ota-banner-close {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.app-release-notes {
+  margin: 0 0 10px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: #F4F7FA;
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  white-space: pre-line;
+  max-height: 140px;
+  overflow-y: auto;
+}
+
+html[data-theme="dark"] .app-release-notes {
+  background: #162938;
+  border-color: var(--border);
+  color: var(--ink);
+}

@@ -8,8 +8,16 @@
   const FALLBACK_META_KEY = 'tcl2026_ota_meta_fallback';
   const BASE_VERSION = '2026.12.2';
   const BUNDLED_VERSION = BASE_VERSION;
-  const APP_VERSION = '2.2.0';
+  const APP_VERSION = '2.3.0';
+  const APP_VERSION_CODE = 13;
   const OFFICIAL_OTA_URL = 'https://hoangtiengiang001-wq.github.io/Tra-c-u-Lu-t-2026/updates/manifest.json';
+  const GITHUB_REPO = 'hoangtiengiang001-wq/Tra-c-u-Lu-t-2026';
+  const GITHUB_RELEASE_API = `https://api.github.com/repos/${GITHUB_REPO}/releases/latest`;
+  const GITHUB_RELEASE_PAGE = `https://github.com/${GITHUB_REPO}/releases/latest`;
+  const GITHUB_LATEST_APK_URL = `https://github.com/${GITHUB_REPO}/releases/latest/download/TraCuuLuat2026.apk`;
+  const RELEASE_CACHE_KEY = 'tcl2026_gh_release_cache';
+  const DISMISSED_RELEASE_KEY = 'tcl2026_dismissed_app_release';
+  const RELEASE_CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6 hours for quiet background checks
 
   const BUNDLED_DOC_MAP = new Map(
     (Array.isArray(window.LUAT_DATA_DOCS) ? window.LUAT_DATA_DOCS : []).map((d) => [d.id, d])
@@ -17,6 +25,59 @@
 
   let dbPromise = null;
   let currentVersion = BUNDLED_VERSION;
+  let lastManifestAppRelease = null;
+
+  function getInstalledAppVersion() {
+    try {
+      if (window.AndroidBridge && typeof window.AndroidBridge.getAppVersionName === 'function') {
+        const v = String(window.AndroidBridge.getAppVersionName() || '').trim();
+        if (v) return v.replace(/^v/i, '');
+      }
+    } catch (_) {}
+    return APP_VERSION;
+  }
+
+  function getInstalledAppVersionCode() {
+    try {
+      if (window.AndroidBridge && typeof window.AndroidBridge.getAppVersionCode === 'function') {
+        const c = Number(window.AndroidBridge.getAppVersionCode());
+        if (Number.isFinite(c) && c > 0) return c;
+      }
+    } catch (_) {}
+    return APP_VERSION_CODE;
+  }
+
+  function openApkDownload(url) {
+    const target = String(url || GITHUB_LATEST_APK_URL).trim();
+    if (!/^https:\/\//i.test(target)) return false;
+    try {
+      if (window.AndroidBridge && typeof window.AndroidBridge.openExternalUrl === 'function') {
+        window.AndroidBridge.openExternalUrl(target);
+        return true;
+      }
+    } catch (_) {}
+    try {
+      window.open(target, '_blank', 'noopener,noreferrer');
+      return true;
+    } catch (_) {
+      window.location.href = target;
+      return true;
+    }
+  }
+
+  function getDismissedReleaseVersion() {
+    try {
+      return localStorage.getItem(DISMISSED_RELEASE_KEY) || '';
+    } catch (_) {
+      return '';
+    }
+  }
+
+  function dismissReleaseVersion(ver) {
+    try {
+      if (ver) localStorage.setItem(DISMISSED_RELEASE_KEY, String(ver));
+    } catch (_) {}
+  }
 
   function compareVersions(a, b) {
     const pa = String(a || '0').replace(/[^0-9.]/g, '').split('.').map((n) => parseInt(n, 10) || 0);
@@ -333,6 +394,20 @@
         return { offline: false, addedCount: 0, version: currentVersion };
       }
       const manifest = await resp.json();
+      if (manifest && manifest.appRelease && manifest.appRelease.versionName) {
+        lastManifestAppRelease = {
+          versionName: String(manifest.appRelease.versionName).replace(/^v/i, '').trim(),
+          versionCode: Number(manifest.appRelease.versionCode || 0),
+          releasedAt: manifest.appRelease.releasedAt || manifest.publishedAt || '',
+          apkUrl: manifest.appRelease.apkUrl || GITHUB_LATEST_APK_URL,
+          apkName: manifest.appRelease.apkName || 'TraCuuLuat2026.apk',
+          apkSizeBytes: Number(manifest.appRelease.apkSizeBytes || 0),
+          apkSha256: manifest.appRelease.apkSha256 || '',
+          releasePageUrl: manifest.appRelease.releasePageUrl || GITHUB_RELEASE_PAGE,
+          notes: manifest.appRelease.notes || '',
+          source: 'manifest'
+        };
+      }
       const applied = new Set(await readMeta('appliedPacks', []));
       const packs = Array.isArray(manifest.packs) ? manifest.packs : [];
       const baseUrl = new URL(endpoint, window.location.href);
@@ -432,9 +507,155 @@
     return validDocs.length;
   }
 
+  function parseGitHubReleasePayload(gh) {
+    if (!gh || typeof gh !== 'object' || !gh.tag_name) return null;
+    const ver = String(gh.tag_name).replace(/^v/i, '').trim();
+    const assets = Array.isArray(gh.assets) ? gh.assets : [];
+    const apkAsset = assets.find((a) => a && /\.apk$/i.test(String(a.name || ''))) || null;
+    return {
+      versionName: ver,
+      versionCode: 0,
+      releasedAt: gh.published_at || gh.created_at || '',
+      apkUrl: (apkAsset && apkAsset.browser_download_url) || GITHUB_LATEST_APK_URL,
+      apkName: (apkAsset && apkAsset.name) || 'TraCuuLuat2026.apk',
+      apkSizeBytes: (apkAsset && Number(apkAsset.size || 0)) || 0,
+      apkSha256: '',
+      releasePageUrl: gh.html_url || GITHUB_RELEASE_PAGE,
+      notes: String(gh.body || gh.name || '').trim(),
+      source: 'github_releases'
+    };
+  }
+
+  function pickNewerRelease(relA, relB) {
+    if (!relA) return relB || null;
+    if (!relB) return relA;
+    const cmp = compareVersions(relA.versionName, relB.versionName);
+    if (cmp > 0) return relA;
+    if (cmp < 0) return relB;
+    // Same versionName: prefer GitHub release with direct asset info, merging versionCode/sha256 from manifest
+    return {
+      ...relB,
+      ...relA,
+      versionCode: Math.max(Number(relA.versionCode || 0), Number(relB.versionCode || 0)),
+      apkSha256: relA.apkSha256 || relB.apkSha256 || '',
+      apkSizeBytes: relA.apkSizeBytes || relB.apkSizeBytes || 0,
+      notes: relA.notes || relB.notes || ''
+    };
+  }
+
+  async function checkAppReleaseUpdate(opts = {}) {
+    const installedVer = getInstalledAppVersion();
+    const installedCode = getInstalledAppVersionCode();
+    const releaseApiUrl = opts.apiUrl || GITHUB_RELEASE_API;
+    let ghRel = null;
+
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+      const out = {
+        offline: true,
+        installedVersion: installedVer,
+        installedVersionCode: installedCode,
+        latest: lastManifestAppRelease,
+        hasUpdate: false,
+        dismissed: false
+      };
+      if (typeof window.__onAppReleaseChecked === 'function') window.__onAppReleaseChecked(out);
+      return out;
+    }
+
+    // Read short-lived local cache for background checks to avoid GitHub API 60 req/hr IP limit
+    if (!opts.manual && !opts.apiUrl) {
+      try {
+        const cached = JSON.parse(localStorage.getItem(RELEASE_CACHE_KEY) || 'null');
+        if (cached && cached.ts && Date.now() - cached.ts < RELEASE_CACHE_TTL_MS && cached.release) {
+          ghRel = cached.release;
+        }
+      } catch (_) {}
+    }
+
+    const isLocalHost = window.location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname || '');
+    if (!ghRel && (opts.manual || opts.apiUrl || !isLocalHost)) {
+      try {
+        const resp = await fetch(releaseApiUrl, {
+          cache: 'no-store',
+          headers: { Accept: 'application/vnd.github+json' }
+        });
+        if (resp.ok) {
+          const payload = await resp.json();
+          ghRel = parseGitHubReleasePayload(payload);
+          if (ghRel && !opts.apiUrl) {
+            try {
+              localStorage.setItem(RELEASE_CACHE_KEY, JSON.stringify({ ts: Date.now(), release: ghRel }));
+            } catch (_) {}
+          }
+        }
+      } catch (_) {}
+    }
+
+    // Also pull manifest.appRelease if we haven't fetched manifest yet (zero rate-limit fallback!)
+    if (!lastManifestAppRelease && !opts.skipManifest) {
+      try {
+        const ep = getEndpoint();
+        if (!((window.location.protocol === 'file:' || window.LUAT_SINGLE_FILE) && ep.startsWith('./'))) {
+          const mr = await fetch(ep, { cache: 'no-store' });
+          if (mr.ok) {
+            const m = await mr.json();
+            if (m && m.appRelease && m.appRelease.versionName) {
+              lastManifestAppRelease = {
+                versionName: String(m.appRelease.versionName).replace(/^v/i, '').trim(),
+                versionCode: Number(m.appRelease.versionCode || 0),
+                releasedAt: m.appRelease.releasedAt || m.publishedAt || '',
+                apkUrl: m.appRelease.apkUrl || GITHUB_LATEST_APK_URL,
+                apkName: m.appRelease.apkName || 'TraCuuLuat2026.apk',
+                apkSizeBytes: Number(m.appRelease.apkSizeBytes || 0),
+                apkSha256: m.appRelease.apkSha256 || '',
+                releasePageUrl: m.appRelease.releasePageUrl || GITHUB_RELEASE_PAGE,
+                notes: m.appRelease.notes || '',
+                source: 'manifest'
+              };
+            }
+          }
+        }
+      } catch (_) {}
+    }
+
+    const latest = pickNewerRelease(ghRel, lastManifestAppRelease);
+    let hasUpdate = false;
+    if (latest && latest.versionName) {
+      const cmp = compareVersions(latest.versionName, installedVer);
+      if (cmp > 0) hasUpdate = true;
+      else if (cmp === 0 && latest.versionCode > installedCode) hasUpdate = true;
+    }
+
+    const dismissed = Boolean(latest && latest.versionName && getDismissedReleaseVersion() === latest.versionName);
+    const result = {
+      offline: false,
+      installedVersion: installedVer,
+      installedVersionCode: installedCode,
+      latest,
+      hasUpdate,
+      dismissed,
+      manual: Boolean(opts.manual)
+    };
+    if (typeof window.__onAppReleaseChecked === 'function') {
+      window.__onAppReleaseChecked(result);
+    }
+    return result;
+  }
+
   window.LuatOtaSync = {
     APP_VERSION,
+    APP_VERSION_CODE,
     BUNDLED_VERSION,
+    GITHUB_REPO,
+    GITHUB_RELEASE_API,
+    GITHUB_RELEASE_PAGE,
+    GITHUB_LATEST_APK_URL,
+    compareVersions,
+    getInstalledAppVersion,
+    getInstalledAppVersionCode,
+    openApkDownload,
+    dismissReleaseVersion,
+    checkAppReleaseUpdate,
     hydrateFromIndexedDB,
     checkAndSync,
     importPackJson,

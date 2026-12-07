@@ -54,3 +54,15 @@ python crawler/publish_ota.py --approve-all
 1. Mở trang [`admin-review.html`](./admin-review.html).
 2. Tại mục **Chọn tệp văn bản có sẵn**, chọn tệp `.docx` (hoặc `.txt`, `.html`) — trình duyệt tự đọc nội dung Word ngoại tuyến, điền sẵn Số hiệu, Trích yếu, Ngày hiệu lực và trích xuất liên kết điều luật.
 3. Nhấn **Tích hợp thử ngay vào trình duyệt này** để xem tức thì hoặc **Tải gói OTA (.json)** để chia sẻ/nạp cho máy khác.
+
+
+## Bước 5: Phát hành APK qua GitHub Releases & tự động thông báo cập nhật trong ứng dụng
+
+Từ phiên bản **2.3.0**, ứng dụng Android tích hợp sẵn cơ chế tự kiểm tra **GitHub Releases** (kèm dự phòng qua `updates/manifest.json` để tránh giới hạn rate-limit khi nhiều máy dùng chung Wi-Fi đơn vị) và hiển thị thanh thông báo **"Đã có bản nâng cấp"** ngay đầu màn hình để người dùng bấm tải & cài đè trực tiếp trên điện thoại mà không cần chép tệp qua máy tính.
+
+### Cách phát hành bản APK mới (chỉ 3 bước trên web GitHub)
+1. Mở trang tạo bản phát hành: `https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/new`
+2. Tại **Choose a tag**, gõ phiên bản mới theo định dạng `vX.Y.Z` (VD: `v2.3.0`) → chọn **Create new tag** → nhập tiêu đề & ghi chú thay đổi.
+3. Kéo–thả tệp `TraCuuLuat2026.apk` vào ô **Attach binaries by dropping them here** → bấm nút xanh **Publish release**.
+
+Ngay khi bấm **Publish release**, workflow `.github/workflows/publish-apk-release.yml` tự động cập nhật mục `appRelease` trong `updates/manifest.json`, và tất cả điện thoại đang dùng phiên bản cũ hơn sẽ nhận thông báo nâng cấp ở lần mở ứng dụng tiếp theo.

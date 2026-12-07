@@ -37,6 +37,18 @@
     </div>
   </header>
 
+  <!-- App APK Update Notification Banner (GitHub Releases) -->
+  <div class="ota-banner app-release-banner" id="appReleaseBanner" hidden>
+    <div class="ota-banner-inner">
+      <span id="appReleaseBannerText">🚀 Đã có phiên bản Tra cứu Luật 2026 mới trên GitHub Releases.</span>
+      <div class="ota-banner-actions">
+        <button type="button" class="ota-banner-btn" id="appReleaseDownloadBtn">⬇️ Tải APK</button>
+        <button type="button" class="ota-banner-btn ota-banner-btn-ghost" id="appReleaseDetailBtn">Chi tiết</button>
+        <button type="button" class="ota-banner-close" id="appReleaseDismissBtn" aria-label="Đóng">✕</button>
+      </div>
+    </div>
+  </div>
+
   <!-- OTA New Legal Update Notification Banner -->
   <div class="ota-banner" id="otaBanner" hidden>
     <div class="ota-banner-inner">
@@ -319,7 +331,7 @@
   <section id="aboutPage" class="about-shell" hidden>
     <div class="about-card">
       <div class="about-header">
-        <span class="code-pill-green">Phiên bản 2.2.0 · Dữ liệu 2026.12.2 · Bộ công cụ Điều tra viên</span>
+        <span class="code-pill-green">Phiên bản 2.3.0 · Dữ liệu 2026.12.2 · Bộ công cụ Điều tra viên</span>
         <h2>Giới thiệu ứng dụng Tra cứu Luật 2026</h2>
         <p>Ứng dụng tổng hợp, số hóa, đối chiếu từng điều khoản sửa đổi và tự động gắn kết các văn bản quy phạm pháp luật hướng dẫn thi hành đối với Bộ luật Hình sự, Bộ luật Tố tụng hình sự, Luật Tổ chức cơ quan điều tra hình sự và Luật Xử lý vi phạm hành chính năm 2026.</p>
       </div>
@@ -484,10 +496,26 @@
         <button type="button" class="modal-close" data-close-modal="otaModal" aria-label="Đóng">✕</button>
       </div>
       <div class="modal-body">
+        <div class="install-option" id="appReleaseCard">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <h4 style="margin:0;">📱 Phiên bản ứng dụng Android (GitHub Releases)</h4>
+            <span class="code-pill-green" id="appReleaseVerPill">Hiện tại: v2.3.0 (Build 13)</span>
+          </div>
+          <p id="appReleaseSummary" style="margin-bottom:10px;">
+            Tự động kiểm tra bản phát hành APK mới từ GitHub Releases để tải và cập nhật trực tiếp trên điện thoại mà không cần chép tệp thủ công qua máy tính.
+          </p>
+          <div class="app-release-notes" id="appReleaseNotesBox" hidden></div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" class="search-submit-btn" id="downloadLatestApkBtn" hidden>⬇️ Tải APK phiên bản mới</button>
+            <button type="button" class="tool-chip" id="checkAppReleaseBtn" style="padding:8px 12px;">🔍 Kiểm tra bản APK mới</button>
+            <button type="button" class="tool-chip" id="openGithubReleasesBtn" style="padding:8px 12px;">🌐 Trang GitHub Releases</button>
+          </div>
+        </div>
+
         <div class="install-option">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
-            <h4 style="margin:0;">Trạng thái dữ liệu trên thiết bị</h4>
-            <span class="code-pill-green" id="otaCurrentVerPill">Phiên bản 2.2.0 · Dữ liệu 2026.12.2</span>
+            <h4 style="margin:0;">Trạng thái dữ liệu VBQPPL trên thiết bị</h4>
+            <span class="code-pill-green" id="otaCurrentVerPill">Phiên bản 2.3.0 · Dữ liệu 2026.12.2</span>
           </div>
           <p id="otaStatusSummary" style="margin-bottom:10px;">
             Ứng dụng hoạt động 100% ngoại tuyến và tự động lưu trữ các văn bản hướng dẫn mới vào bộ nhớ bền vững (IndexedDB), tự động gắn vào từng bộ luật &amp; điều luật tương ứng.
@@ -582,8 +610,12 @@
           <button type="button" class="search-submit-btn" id="triggerPwaInstallBtn" style="margin-top:8px;">Cài đặt ngay</button>
         </div>
         <div class="install-option" style="margin-bottom:0;">
-          <h4>Trên điện thoại Android (Tệp APK ngoại tuyến + Hỗ trợ cập nhật OTA)</h4>
-          <p>Trong thư mục ứng dụng đã kèm sẵn tệp <strong>TraCuuLuat2026.apk</strong>. Chép tệp này vào điện thoại Android để cài đặt trực tiếp — hoạt động 100% không cần mạng và tự động nhận gói cập nhật VBQPPL mới từ GitHub Pages khi có kết nối.</p>
+          <h4>Trên điện thoại Android (Tải trực tiếp qua GitHub Releases)</h4>
+          <p>Tải trực tiếp tệp <strong>TraCuuLuat2026.apk</strong> mới nhất từ GitHub Releases — hoạt động 100% ngoại tuyến, tự động thông báo khi có bản nâng cấp ứng dụng mới và tự động đồng bộ gói VBQPPL khi có mạng.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
+            <button type="button" class="search-submit-btn" id="installModalDownloadApkBtn">⬇️ Tải APK mới nhất (GitHub Releases)</button>
+            <button type="button" class="tool-chip" id="installModalReleasesBtn" style="padding:8px 12px;">🌐 Xem các bản phát hành</button>
+          </div>
         </div>
       </div>
     </div>

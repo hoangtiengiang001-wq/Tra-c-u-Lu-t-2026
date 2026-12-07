@@ -75,7 +75,8 @@
     bookmarks: new Set(),
     personalNotes: {},
     searchHistory: [],
-    xrefTarget: null
+    xrefTarget: null,
+    latestAppRelease: null
   };
 
   const loadedScripts = new Set();
@@ -3249,11 +3250,141 @@
       openItem(id);
     });
 
-    // OTA Update Center Modal
+    // OTA Update Center Modal & GitHub Releases App Update
+    const renderAppReleaseStatus = (info) => {
+      if (!info) return;
+      state.latestAppRelease = info.latest || null;
+      const pill = document.getElementById('appReleaseVerPill');
+      const sumEl = document.getElementById('appReleaseSummary');
+      const notesEl = document.getElementById('appReleaseNotesBox');
+      const dlBtn = document.getElementById('downloadLatestApkBtn');
+      const banner = document.getElementById('appReleaseBanner');
+      const bannerTxt = document.getElementById('appReleaseBannerText');
+      const statusDot = document.getElementById('otaStatusDot');
+
+      const curVer = info.installedVersion || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersion()) || '2.3.0';
+      const curCode = info.installedVersionCode || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersionCode()) || 13;
+
+      if (info.hasUpdate && info.latest) {
+        const sizeMb = info.latest.apkSizeBytes ? ` (${(info.latest.apkSizeBytes / (1024 * 1024)).toFixed(2)} MB)` : '';
+        if (pill) {
+          pill.textContent = `Có bản mới: v${info.latest.versionName} (hiện tại v${curVer})`;
+          pill.style.background = '#FEF3C7';
+          pill.style.color = '#92400E';
+        }
+        if (sumEl) {
+          sumEl.textContent = `Đã phát hành phiên bản mới v${info.latest.versionName}${sizeMb} trên GitHub Releases. Bấm "Tải APK phiên bản mới" để tải và cài đè trực tiếp trên điện thoại (giữ nguyên toàn bộ dấu trang, ghi chú và hồ sơ vụ việc).`;
+        }
+        if (notesEl) {
+          if (info.latest.notes) {
+            notesEl.textContent = info.latest.notes.slice(0, 600);
+            notesEl.hidden = false;
+          } else {
+            notesEl.hidden = true;
+          }
+        }
+        if (dlBtn) {
+          dlBtn.hidden = false;
+          dlBtn.textContent = `⬇️ Tải APK v${info.latest.versionName}${sizeMb}`;
+        }
+        if (statusDot) statusDot.hidden = false;
+        if (banner && bannerTxt && !info.dismissed) {
+          bannerTxt.textContent = `🚀 Đã có bản nâng cấp Tra cứu Luật 2026 v${info.latest.versionName} (đang dùng v${curVer})${sizeMb}.`;
+          banner.hidden = false;
+        }
+      } else {
+        if (pill) {
+          pill.textContent = `Hiện tại: v${curVer} (Build ${curCode})`;
+          pill.style.background = '';
+          pill.style.color = '';
+        }
+        if (sumEl) {
+          sumEl.textContent = info.offline
+            ? `Đang ngoại tuyến — phiên bản hiện tại là v${curVer} (Build ${curCode}).`
+            : info.latest
+              ? `Bạn đang dùng phiên bản ứng dụng mới nhất (v${curVer} · Bản trên GitHub Releases: v${info.latest.versionName}).`
+              : `Bạn đang dùng phiên bản v${curVer} (Build ${curCode}) — sẵn sàng kiểm tra bản APK mới trên GitHub Releases.`;
+        }
+        if (notesEl) notesEl.hidden = true;
+        if (dlBtn) dlBtn.hidden = true;
+        if (banner) banner.hidden = true;
+      }
+    };
+    window.__onAppReleaseChecked = renderAppReleaseStatus;
+
+    const triggerApkDownload = () => {
+      if (!window.LuatOtaSync) return;
+      const url = (state.latestAppRelease && state.latestAppRelease.apkUrl) || window.LuatOtaSync.GITHUB_LATEST_APK_URL;
+      window.LuatOtaSync.openApkDownload(url);
+      showToast('Đang mở tải tệp TraCuuLuat2026.apk từ GitHub Releases...');
+    };
+    const openReleasesPage = () => {
+      if (!window.LuatOtaSync) return;
+      const url = (state.latestAppRelease && state.latestAppRelease.releasePageUrl) || window.LuatOtaSync.GITHUB_RELEASE_PAGE;
+      window.LuatOtaSync.openApkDownload(url);
+    };
+
+    const appRelDlBtn = document.getElementById('appReleaseDownloadBtn');
+    if (appRelDlBtn) appRelDlBtn.addEventListener('click', triggerApkDownload);
+    const dlLatestBtn = document.getElementById('downloadLatestApkBtn');
+    if (dlLatestBtn) dlLatestBtn.addEventListener('click', triggerApkDownload);
+    const instDlBtn = document.getElementById('installModalDownloadApkBtn');
+    if (instDlBtn) instDlBtn.addEventListener('click', triggerApkDownload);
+    const openGhRelBtn = document.getElementById('openGithubReleasesBtn');
+    if (openGhRelBtn) openGhRelBtn.addEventListener('click', openReleasesPage);
+    const instGhRelBtn = document.getElementById('installModalReleasesBtn');
+    if (instGhRelBtn) instGhRelBtn.addEventListener('click', openReleasesPage);
+
+    const appRelDetailBtn = document.getElementById('appReleaseDetailBtn');
+    if (appRelDetailBtn) {
+      appRelDetailBtn.addEventListener('click', () => {
+        renderOtaPerLawStats();
+        document.getElementById('otaModal').hidden = false;
+      });
+    }
+    const appRelDismissBtn = document.getElementById('appReleaseDismissBtn');
+    if (appRelDismissBtn) {
+      appRelDismissBtn.addEventListener('click', () => {
+        if (window.LuatOtaSync && state.latestAppRelease && state.latestAppRelease.versionName) {
+          window.LuatOtaSync.dismissReleaseVersion(state.latestAppRelease.versionName);
+        }
+        document.getElementById('appReleaseBanner').hidden = true;
+      });
+    }
+    const checkAppRelBtn = document.getElementById('checkAppReleaseBtn');
+    if (checkAppRelBtn) {
+      checkAppRelBtn.addEventListener('click', async () => {
+        if (!window.LuatOtaSync) return;
+        checkAppRelBtn.disabled = true;
+        checkAppRelBtn.textContent = '⏳ Đang kiểm tra...';
+        try {
+          const res = await window.LuatOtaSync.checkAppReleaseUpdate({ manual: true });
+          if (res.offline) {
+            showToast('Thiết bị đang ngoại tuyến — chưa kiểm tra được GitHub Releases');
+          } else if (res.hasUpdate && res.latest) {
+            showToast(`Phát hiện phiên bản mới v${res.latest.versionName}! Bấm "Tải APK" để cập nhật.`);
+          } else {
+            showToast(`Bạn đang dùng phiên bản ứng dụng mới nhất (v${res.installedVersion})`);
+          }
+        } catch (_) {
+          showToast('Không thể kiểm tra GitHub Releases lúc này');
+        } finally {
+          checkAppRelBtn.disabled = false;
+          checkAppRelBtn.textContent = '🔍 Kiểm tra bản APK mới';
+        }
+      });
+    }
+
     const openOtaModal = () => {
       renderOtaPerLawStats();
       if (window.LuatOtaSync) {
         document.getElementById('otaEndpointInput').value = window.LuatOtaSync.getEndpoint();
+        if (!state.latestAppRelease) {
+          const pill = document.getElementById('appReleaseVerPill');
+          if (pill) {
+            pill.textContent = `Hiện tại: v${window.LuatOtaSync.getInstalledAppVersion()} (Build ${window.LuatOtaSync.getInstalledAppVersionCode()})`;
+          }
+        }
       }
       document.getElementById('otaModal').hidden = false;
     };
@@ -3380,7 +3511,7 @@
       if (info && info.version) {
         const pill = document.getElementById('otaCurrentVerPill');
         if (pill) {
-          const appVer = info.appVersion || (window.LuatOtaSync && window.LuatOtaSync.APP_VERSION) || '2.2.0';
+          const appVer = info.appVersion || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersion && window.LuatOtaSync.getInstalledAppVersion()) || '2.3.0';
           pill.textContent = `Phiên bản ${appVer} · Dữ liệu ${info.version}`;
         }
       }
@@ -3473,10 +3604,16 @@
       }, 700);
     }
 
-    // Quiet background OTA check when online
+    // Quiet background OTA & GitHub Releases APK update check when online
     if (window.LuatOtaSync && navigator.onLine) {
       setTimeout(() => {
-        window.LuatOtaSync.checkAndSync({ manual: false }).catch(() => {});
+        window.LuatOtaSync.checkAndSync({ manual: false })
+          .catch(() => {})
+          .finally(() => {
+            if (typeof window.LuatOtaSync.checkAppReleaseUpdate === 'function') {
+              window.LuatOtaSync.checkAppReleaseUpdate({ manual: false }).catch(() => {});
+            }
+          });
       }, 1800);
     }
   }
