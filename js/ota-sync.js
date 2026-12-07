@@ -1,0 +1,343 @@
+(function () {
+  'use strict';
+
+  const DB_NAME = 'TraCuuLuat2026_OTA';
+  const DB_VER = 1;
+  const ENDPOINT_KEY = 'tcl2026_ota_endpoint';
+  const FALLBACK_DOCS_KEY = 'tcl2026_ota_docs_fallback';
+  const FALLBACK_META_KEY = 'tcl2026_ota_meta_fallback';
+  const BASE_VERSION = '2026.12.0';
+
+  let dbPromise = null;
+  let currentVersion = BASE_VERSION;
+
+  function openDb() {
+    if (dbPromise) return dbPromise;
+    dbPromise = new Promise((resolve, reject) => {
+      if (typeof indexedDB === 'undefined') {
+        reject(new Error('IndexedDB unavailable'));
+        return;
+      }
+      const req = indexedDB.open(DB_NAME, DB_VER);
+      req.onupgradeneeded = (e) => {
+        const db = e.target.result;
+        if (!db.objectStoreNames.contains('docs')) {
+          db.createObjectStore('docs', { keyPath: 'id' });
+        }
+        if (!db.objectStoreNames.contains('meta')) {
+          db.createObjectStore('meta', { keyPath: 'key' });
+        }
+      };
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => reject(req.error);
+    });
+    return dbPromise;
+  }
+
+  async function readAllStoredDocs() {
+    try {
+      const db = await openDb();
+      return await new Promise((resolve, reject) => {
+        const tx = db.transaction('docs', 'readonly');
+        const req = tx.objectStore('docs').getAll();
+        req.onsuccess = () => resolve(req.result || []);
+        req.onerror = () => reject(req.error);
+      });
+    } catch (e) {
+      try {
+        return JSON.parse(localStorage.getItem(FALLBACK_DOCS_KEY) || '[]');
+      } catch (_) {
+        return [];
+      }
+    }
+  }
+
+  async function saveDocsToStore(docs) {
+    try {
+      const db = await openDb();
+      await new Promise((resolve, reject) => {
+        const tx = db.transaction('docs', 'readwrite');
+        const store = tx.objectStore('docs');
+        docs.forEach((d) => store.put(d));
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+      });
+    } catch (e) {
+      try {
+        const prev = JSON.parse(localStorage.getItem(FALLBACK_DOCS_KEY) || '[]');
+        const map = new Map(prev.map((x) => [x.id, x]));
+        docs.forEach((d) => map.set(d.id, d));
+        localStorage.setItem(FALLBACK_DOCS_KEY, JSON.stringify(Array.from(map.values())));
+      } catch (_) {}
+    }
+  }
+
+  async function readMeta(key, fallback) {
+    try {
+      const db = await openDb();
+      return await new Promise((resolve) => {
+        const tx = db.transaction('meta', 'readonly');
+        const req = tx.objectStore('meta').get(key);
+        req.onsuccess = () => resolve(req.result ? req.result.value : fallback);
+        req.onerror = () => resolve(fallback);
+      });
+    } catch (e) {
+      try {
+        const all = JSON.parse(localStorage.getItem(FALLBACK_META_KEY) || '{}');
+        return all[key] !== undefined ? all[key] : fallback;
+      } catch (_) {
+        return fallback;
+      }
+    }
+  }
+
+  async function writeMeta(key, value) {
+    try {
+      const db = await openDb();
+      await new Promise((resolve) => {
+        const tx = db.transaction('meta', 'readwrite');
+        tx.objectStore('meta').put({ key, value });
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => resolve();
+      });
+    } catch (e) {
+      try {
+        const all = JSON.parse(localStorage.getItem(FALLBACK_META_KEY) || '{}');
+        all[key] = value;
+        localStorage.setItem(FALLBACK_META_KEY, JSON.stringify(all));
+      } catch (_) {}
+    }
+  }
+
+  // Compact pure-JS SHA-256 fallback when crypto.subtle is unavailable
+  function sha256Fallback(bytes) {
+    const K = [
+      0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+      0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+      0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+      0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+      0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+      0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+      0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+      0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+    ];
+    const rotr = (n, x) => (x >>> n) | (x << (32 - n));
+    const l = bytes.length;
+    const bitLenHi = Math.floor((l * 8) / 0x100000000);
+    const bitLenLo = (l * 8) >>> 0;
+    const padLen = ((l + 9 + 63) & ~63);
+    const buf = new Uint8Array(padLen);
+    buf.set(bytes);
+    buf[l] = 0x80;
+    const dv = new DataView(buf.buffer);
+    dv.setUint32(padLen - 8, bitLenHi, false);
+    dv.setUint32(padLen - 4, bitLenLo, false);
+
+    let h0 = 0x6a09e667, h1 = 0xbb67ae85, h2 = 0x3c6ef372, h3 = 0xa54ff53a;
+    let h4 = 0x510e527f, h5 = 0x9b05688c, h6 = 0x1f83d9ab, h7 = 0x5be0cd19;
+    const W = new Uint32Array(64);
+
+    for (let i = 0; i < padLen; i += 64) {
+      for (let t = 0; t < 16; t++) W[t] = dv.getUint32(i + t * 4, false);
+      for (let t = 16; t < 64; t++) {
+        const s0 = rotr(7, W[t - 15]) ^ rotr(18, W[t - 15]) ^ (W[t - 15] >>> 3);
+        const s1 = rotr(17, W[t - 2]) ^ rotr(19, W[t - 2]) ^ (W[t - 2] >>> 10);
+        W[t] = (W[t - 16] + s0 + W[t - 7] + s1) >>> 0;
+      }
+      let a = h0, b = h1, c = h2, d = h3, e = h4, f = h5, g = h6, h = h7;
+      for (let t = 0; t < 64; t++) {
+        const S1 = rotr(6, e) ^ rotr(11, e) ^ rotr(25, e);
+        const ch = (e & f) ^ (~e & g);
+        const temp1 = (h + S1 + ch + K[t] + W[t]) >>> 0;
+        const S0 = rotr(2, a) ^ rotr(13, a) ^ rotr(22, a);
+        const maj = (a & b) ^ (a & c) ^ (b & c);
+        const temp2 = (S0 + maj) >>> 0;
+        h = g; g = f; f = e; e = (d + temp1) >>> 0;
+        d = c; c = b; b = a; a = (temp1 + temp2) >>> 0;
+      }
+      h0 = (h0 + a) >>> 0; h1 = (h1 + b) >>> 0; h2 = (h2 + c) >>> 0; h3 = (h3 + d) >>> 0;
+      h4 = (h4 + e) >>> 0; h5 = (h5 + f) >>> 0; h6 = (h6 + g) >>> 0; h7 = (h7 + h) >>> 0;
+    }
+    return [h0, h1, h2, h3, h4, h5, h6, h7].map((v) => v.toString(16).padStart(8, '0')).join('');
+  }
+
+  async function computeSha256Hex(uint8) {
+    if (window.crypto && window.crypto.subtle && typeof window.crypto.subtle.digest === 'function') {
+      try {
+        const hashBuf = await window.crypto.subtle.digest('SHA-256', uint8);
+        return Array.from(new Uint8Array(hashBuf))
+          .map((b) => b.toString(16).padStart(2, '0'))
+          .join('');
+      } catch (e) {}
+    }
+    return sha256Fallback(uint8);
+  }
+
+  function validateSafeDoc(doc) {
+    if (!doc || typeof doc !== 'object' || !doc.id || !doc.code || !doc.title) {
+      throw new Error('Thiếu trường định danh văn bản (id, code, title)');
+    }
+    const checkStr = `${doc.title}\n${(doc.body || []).slice(0, 25).join('\n')}`;
+    if (/(?:^|[^0-9A-Za-zÀ-ỹĐđ])(TUYỆT MẬT|TỐI MẬT|LƯU HÀNH NỘI BỘ)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/i.test(checkStr)) {
+      throw new Error('Từ chối tích hợp: phát hiện dấu hiệu văn bản mật / nội bộ');
+    }
+    if (!Array.isArray(doc.targetCodes)) doc.targetCodes = [];
+    if (!Array.isArray(doc.guidingLinks)) doc.guidingLinks = [];
+    if (!Array.isArray(doc.body)) doc.body = [];
+    return doc;
+  }
+
+  function mergeDocsIntoRuntime(otaDocs) {
+    if (!window.LUAT_DATA_DOCS) window.LUAT_DATA_DOCS = [];
+    const existingIdx = new Map(window.LUAT_DATA_DOCS.map((d, i) => [d.id, i]));
+    let added = 0;
+    otaDocs.forEach((doc) => {
+      if (existingIdx.has(doc.id)) {
+        window.LUAT_DATA_DOCS[existingIdx.get(doc.id)] = doc;
+      } else {
+        window.LUAT_DATA_DOCS.push(doc);
+        existingIdx.set(doc.id, window.LUAT_DATA_DOCS.length - 1);
+        added++;
+      }
+    });
+    return added;
+  }
+
+  function getEndpoint() {
+    try {
+      return localStorage.getItem(ENDPOINT_KEY) || './updates/manifest.json';
+    } catch (e) {
+      return './updates/manifest.json';
+    }
+  }
+
+  function setEndpoint(url) {
+    try {
+      if (url) localStorage.setItem(ENDPOINT_KEY, url);
+      else localStorage.removeItem(ENDPOINT_KEY);
+    } catch (e) {}
+  }
+
+  async function hydrateFromIndexedDB() {
+    const savedVer = await readMeta('currentVersion', BASE_VERSION);
+    currentVersion = savedVer || BASE_VERSION;
+    const storedDocs = await readAllStoredDocs();
+    if (storedDocs.length) {
+      mergeDocsIntoRuntime(storedDocs);
+    }
+    if (typeof window.__onLuatOtaUpdated === 'function') {
+      window.__onLuatOtaUpdated({
+        version: currentVersion,
+        addedCount: 0,
+        showBanner: false,
+        summaryText: storedDocs.length
+          ? `Đang lưu ${storedDocs.length} VBQPPL cập nhật bổ sung trong IndexedDB (dùng được 100% ngoại tuyến).`
+          : 'Đang sử dụng bộ dữ liệu gốc chuẩn hóa (10 nguồn văn bản) — sẵn sàng đồng bộ VBQPPL hướng dẫn mới.'
+      });
+    }
+  }
+
+  async function checkAndSync(opts = {}) {
+    const endpoint = getEndpoint();
+    if (typeof navigator !== 'undefined' && navigator.onLine === false && /^https?:/i.test(endpoint)) {
+      return { offline: true, addedCount: 0, version: currentVersion };
+    }
+    // Skip relative ./updates/manifest.json when opened via file:// or single-file APK unless custom https endpoint is set
+    if ((window.location.protocol === 'file:' || window.LUAT_SINGLE_FILE) && endpoint.startsWith('./')) {
+      return { offline: !navigator.onLine, addedCount: 0, version: currentVersion };
+    }
+
+    try {
+      const resp = await fetch(endpoint, { cache: 'no-store' });
+      if (!resp.ok) {
+        return { offline: false, addedCount: 0, version: currentVersion };
+      }
+      const manifest = await resp.json();
+      const applied = new Set(await readMeta('appliedPacks', []));
+      const packs = Array.isArray(manifest.packs) ? manifest.packs : [];
+      const baseUrl = new URL(endpoint, window.location.href);
+      let totalAdded = 0;
+      const newlyFetchedDocs = [];
+
+      for (const pack of packs) {
+        if (!pack || !pack.version || applied.has(pack.version)) continue;
+        const packUrl = new URL(pack.url.replace(/^\.\/updates\//, './'), baseUrl).href;
+        const pResp = await fetch(packUrl, { cache: 'no-store' });
+        if (!pResp.ok) continue;
+        const buf = new Uint8Array(await pResp.arrayBuffer());
+        if (pack.sha256) {
+          const actualHash = await computeSha256Hex(buf);
+          if (actualHash.toLowerCase() !== String(pack.sha256).toLowerCase()) {
+            throw new Error(`Sai lệch mã kiểm tra SHA-256 của gói ${pack.version}`);
+          }
+        }
+        const packJson = JSON.parse(new TextDecoder('utf-8').decode(buf));
+        const validDocs = (packJson.documents || []).map(validateSafeDoc);
+        newlyFetchedDocs.push(...validDocs);
+        applied.add(pack.version);
+      }
+
+      if (newlyFetchedDocs.length) {
+        await saveDocsToStore(newlyFetchedDocs);
+        totalAdded = mergeDocsIntoRuntime(newlyFetchedDocs);
+      }
+      if (manifest.version) {
+        currentVersion = manifest.version;
+        await writeMeta('currentVersion', currentVersion);
+      }
+      await writeMeta('appliedPacks', Array.from(applied));
+      await writeMeta('lastCheckedAt', new Date().toISOString());
+
+      const allStored = await readAllStoredDocs();
+      if (typeof window.__onLuatOtaUpdated === 'function') {
+        window.__onLuatOtaUpdated({
+          version: currentVersion,
+          addedCount: totalAdded,
+          showBanner: totalAdded > 0 && !opts.manual,
+          summaryText: allStored.length
+            ? `Đã đồng bộ ${allStored.length} VBQPPL hướng dẫn bổ sung trong IndexedDB (Cập nhật gần nhất: vừa xong).`
+            : `Dữ liệu ở phiên bản mới nhất (${currentVersion}) — chưa phát sinh thêm gói VBQPPL mới.`
+        });
+      }
+      return { offline: false, addedCount: totalAdded, version: currentVersion };
+    } catch (err) {
+      if (opts.manual) throw err;
+      return { offline: true, addedCount: 0, version: currentVersion };
+    }
+  }
+
+  async function importPackJson(rawJsonText) {
+    const parsed = JSON.parse(rawJsonText);
+    const rawDocs = Array.isArray(parsed)
+      ? parsed
+      : Array.isArray(parsed.documents)
+        ? parsed.documents
+        : [parsed];
+    const validDocs = rawDocs.map(validateSafeDoc);
+    await saveDocsToStore(validDocs);
+    mergeDocsIntoRuntime(validDocs);
+    if (parsed.packVersion) {
+      currentVersion = String(parsed.packVersion);
+      await writeMeta('currentVersion', currentVersion);
+    }
+    const allStored = await readAllStoredDocs();
+    if (typeof window.__onLuatOtaUpdated === 'function') {
+      window.__onLuatOtaUpdated({
+        version: currentVersion,
+        addedCount: validDocs.length,
+        showBanner: true,
+        summaryText: `Đang lưu ${allStored.length} VBQPPL cập nhật bổ sung trong IndexedDB (dùng được 100% ngoại tuyến).`
+      });
+    }
+    return validDocs.length;
+  }
+
+  window.LuatOtaSync = {
+    hydrateFromIndexedDB,
+    checkAndSync,
+    importPackJson,
+    getEndpoint,
+    setEndpoint
+  };
+})();
+

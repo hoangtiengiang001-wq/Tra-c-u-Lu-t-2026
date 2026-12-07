@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0",
+  "appName": "Tra cứu Luật 2026",
+  "scheduleCron": "0 */6 * * *",
+  "sources": [
+    {
+      "id": "vbpl_moj",
+      "name": "CSDL Quốc gia về văn bản pháp luật (Bộ Tư pháp)",
+      "baseUrl": "https://vbpl.vn",
+      "searchUrls": [
+        "https://vbpl.vn/VBQPPL_UserControls/Publishing_22/TimKiem/p_KetQuaTimKiemVanBan.aspx?Keyword=36/2026/QH16",
+        "https://vbpl.vn/VBQPPL_UserControls/Publishing_22/TimKiem/p_KetQuaTimKiemVanBan.aspx?Keyword=50/2026/QH16",
+        "https://vbpl.vn/VBQPPL_UserControls/Publishing_22/TimKiem/p_KetQuaTimKiemVanBan.aspx?Keyword=35/2026/QH16",
+        "https://vbpl.vn/VBQPPL_UserControls/Publishing_22/TimKiem/p_KetQuaTimKiemVanBan.aspx?Keyword=40/2026/QH16"
+      ]
+    },
+    {
+      "id": "congbao_gov",
+      "name": "Công báo nước CHXHCN Việt Nam & Cổng TTĐT Chính phủ",
+      "baseUrl": "https://congbao.chinhphu.vn",
+      "searchUrls": [
+        "https://vanban.chinhphu.vn/?pageid=27160"
+      ]
+    },
+    {
+      "id": "tandtc",
+      "name": "Cổng TTĐT Tòa án nhân dân tối cao (Nghị quyết HĐTP, Án lệ, Giải đáp)",
+      "baseUrl": "https://www.toaan.gov.vn",
+      "searchUrls": [
+        "https://www.toaan.gov.vn/webcenter/portal/tatc/van-ban-phap-luat"
+      ]
+    },
+    {
+      "id": "vksndtc_bca",
+      "name": "Cổng TTĐT VKSND tối cao & Cổng TTĐT Bộ Công an (VBQPPL công khai)",
+      "baseUrl": "https://vksndtc.gov.vn",
+      "searchUrls": [
+        "https://vksndtc.gov.vn/van-ban-phap-luat.html",
+        "https://bocongan.gov.vn/van-ban-quy-pham-phap-luat.html"
+      ]
+    }
+  ],
+  "targetLawRules": {
+    "blhs": {
+      "label": "Bộ luật Hình sự số 36/2026/QH16",
+      "basisIdentifiers": ["36/2026/QH16", "54/2026/QH16"],
+      "namePatterns": ["Bộ luật Hình sự năm 2026", "Bộ luật Hình sự số 36/2026", "Bộ luật Hình sự"]
+    },
+    "bltths": {
+      "label": "Bộ luật Tố tụng hình sự số 50/2026/QH16",
+      "basisIdentifiers": ["50/2026/QH16", "60/2026/QH16"],
+      "namePatterns": ["Bộ luật Tố tụng hình sự năm 2026", "Bộ luật Tố tụng hình sự số 50/2026", "Bộ luật Tố tụng hình sự"]
+    },
+    "cqdt": {
+      "label": "Luật Tổ chức cơ quan điều tra hình sự số 35/2026/QH16",
+      "basisIdentifiers": ["35/2026/QH16"],
+      "namePatterns": ["Luật Tổ chức cơ quan điều tra hình sự"]
+    },
+    "xlvphc": {
+      "label": "Luật Xử lý vi phạm hành chính số 40/2026/QH16",
+      "basisIdentifiers": ["40/2026/QH16"],
+      "namePatterns": ["Luật Xử lý vi phạm hành chính năm 2026", "Luật Xử lý vi phạm hành chính số 40/2026", "Luật Xử lý vi phạm hành chính"]
+    }
+  },
+  "securityExclusionPatterns": [
+    "\\bTUYỆT MẬT\\b",
+    "\\bTỐI MẬT\\b",
+    "\\bĐỘ MẬT\\b",
+    "\\bLƯU HÀNH NỘI BỘ\\b",
+    "\\bKHÔNG PHỔ BIẾN\\b",
+    "85ĐKHT",
+    "chỉ đạo nghiệp vụ nội bộ"
+  ]
+}
+

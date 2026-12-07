@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0F2634">
+  <title>Tra cứu Luật 2026 — Hệ thống Tra cứu &amp; Đối chiếu VBQPPL</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <!-- Top App Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" id="brandBtn" aria-label="Trang chủ Tra cứu Luật 2026">
+        <img src="./assets/icon-192.png" alt="Logo Tra cứu Luật 2026" class="brand-logo">
+        <span class="brand-text">Tra cứu Luật <span class="gold">2026</span></span>
+      </button>
+
+      <div class="topbar-actions">
+        <button type="button" class="topbar-icon-btn" id="readingPrefsBtn" title="Chế độ đọc &amp; Cỡ chữ (Sáng / Dịu mắt / Tối)" aria-label="Tùy chỉnh chế độ đọc và cỡ chữ">
+          <span>Aa</span>
+        </button>
+        <button type="button" class="shortcut-btn" id="shortcutBtn" title="Cài đặt ứng dụng &amp; Hướng dẫn">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <rect x="4" y="4" width="16" height="16" rx="4"></rect>
+            <path d="M12 8v8M8 12h8"></path>
+          </svg>
+          <span class="shortcut-label">Cài đặt</span>
+        </button>
+        <nav class="topnav" aria-label="Điều hướng chính">
+          <button type="button" class="nav-link is-active" data-page="lookup">Tra cứu</button>
+          <button type="button" class="nav-link" data-page="about">Giới thiệu</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- OTA New Legal Update Notification Banner -->
+  <div class="ota-banner" id="otaBanner" hidden>
+    <div class="ota-banner-inner">
+      <span id="otaBannerText">🔔 Đã cập nhật văn bản quy phạm pháp luật hướng dẫn mới.</span>
+      <div class="ota-banner-actions">
+        <button type="button" class="ota-banner-btn" id="otaBannerViewBtn">Xem ngay</button>
+        <button type="button" class="ota-banner-close" id="otaBannerDismissBtn" aria-label="Đóng">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Lookup Page -->
+  <div id="lookupPage">
+    <!-- Hero Banner -->
+    <section class="hero" aria-label="Giới thiệu ứng dụng">
+      <svg class="hero-bg-art" viewBox="0 0 800 320" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="colGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#90B4C7" stop-opacity="0.28"/>
+            <stop offset="100%" stop-color="#90B4C7" stop-opacity="0.03"/>
+          </linearGradient>
+        </defs>
+        <polygon points="330,72 580,10 830,72" fill="url(#colGrad)"/>
+        <rect x="350" y="74" width="460" height="14" fill="url(#colGrad)"/>
+        <rect x="370" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
+        <rect x="440" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
+        <rect x="510" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
+        <rect x="580" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
+        <rect x="650" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
+        <rect x="720" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
+      </svg>
+      <div class="hero-inner">
+        <div class="hero-eyebrow">
+          <span class="hero-rule"></span>
+          <span>HỆ THỐNG TRA CỨU &amp; ĐỐI CHIẾU VBQPPL</span>
+        </div>
+        <h1 class="hero-title">Tra cứu Luật <span class="gold">2026</span></h1>
+        <p class="hero-subtitle">Tra cứu toàn văn, đối chiếu từng điều khoản sửa đổi và cập nhật văn bản hướng dẫn thi hành gắn với từng bộ luật.</p>
+        <p class="hero-credit">BLHS 36/2026 · BLTTHS 50/2026 · Luật Tổ chức CQĐT 35/2026 · Luật XLVPHC 40/2026 · 63/VBHN · NQ 54, NQ 60 &amp; CV 732</p>
+      </div>
+    </section>
+
+    <main class="app-shell" id="appShell">
+      <!-- Controls Panel (hidden on mobile when detail view is open) -->
+      <section class="controls-section" id="controlsSection">
+        <div class="section-heading-row">
+          <h2 class="section-heading">Chọn bộ luật</h2>
+          <div class="pro-quick-tools">
+            <button type="button" class="tool-chip" id="openTransitionToolBtn" title="Kiểm tra hiệu lực chuyển tiếp theo ngày thực hiện hành vi">
+              ⚖️ Kiểm tra hiệu lực
+            </button>
+            <button type="button" class="tool-chip" id="openOtaModalBtn" title="Kiểm tra &amp; đồng bộ văn bản quy phạm pháp luật hướng dẫn mới">
+              🔄 Cập nhật VB <span class="ota-dot" id="otaStatusDot" hidden></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="code-cards" role="tablist" aria-label="Chọn bộ luật tra cứu">
+          <button type="button" class="code-card is-active" data-code="blhs" role="tab" aria-selected="true">
+            <span class="code-check" aria-hidden="true">✓</span>
+            <span class="code-icon code-icon-teal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v18M5 21h14M6 7h12"/>
+                <path d="M6 7l-3 7a3 3 0 0 0 6 0L6 7z"/>
+                <path d="M18 7l-3 7a3 3 0 0 0 6 0l-3-7z"/>
+              </svg>
+            </span>
+            <span class="code-name">BLHS 2026</span>
+            <span class="code-count" id="count-blhs">427 mục</span>
+          </button>
+
+          <button type="button" class="code-card" data-code="bltths" role="tab" aria-selected="false">
+            <span class="code-check" aria-hidden="true">✓</span>
+            <span class="code-icon code-icon-slate">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 13l-7.5 7.5a2.1 2.1 0 0 1-3-3L11 10"/>
+                <path d="M16 16l6-6M8 8l6-6M9 7l8 8M21 11l-8-8"/>
+              </svg>
+            </span>
+            <span class="code-name">BLTTHS 2026</span>
+            <span class="code-count" id="count-bltths">528 mục</span>
+          </button>
+
+          <button type="button" class="code-card" data-code="cqdt" role="tab" aria-selected="false">
+            <span class="code-check" aria-hidden="true">✓</span>
+            <span class="code-icon code-icon-indigo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l7 4v5c0 5-3.5 9.5-7 11-3.5-1.5-7-6-7-11V6l7-4z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </span>
+            <span class="code-name">Luật CQĐT 2026</span>
+            <span class="code-count" id="count-cqdt">54 điều</span>
+          </button>
+
+          <button type="button" class="code-card" data-code="xlvphc" role="tab" aria-selected="false">
+            <span class="code-check" aria-hidden="true">✓</span>
+            <span class="code-icon code-icon-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/>
+                <rect x="9" y="3" width="6" height="4" rx="1"/>
+                <path d="M9 12h6M9 16h4"/>
+              </svg>
+            </span>
+            <span class="code-name">Luật XLVPHC 2026</span>
+            <span class="code-count" id="count-xlvphc">136 mục</span>
+          </button>
+
+          <button type="button" class="code-card code-card-wide" data-code="docs" role="tab" aria-selected="false">
+            <span class="code-check" aria-hidden="true">✓</span>
+            <span class="code-icon code-icon-gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="3" width="16" height="18" rx="3"/>
+                <path d="M8 9l2 2 4-4M8 15h8"/>
+              </svg>
+            </span>
+            <span class="code-name">Văn bản thi hành</span>
+            <span class="code-count" id="count-docs">5 văn bản</span>
+          </button>
+        </div>
+
+        <!-- Search Bar -->
+        <form class="search-box" id="searchForm">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input type="search" id="searchInput" placeholder="Nhập số điều, tên tội danh, từ khóa..." autocomplete="off" enterkeyhint="search">
+          <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="Xóa từ khóa" hidden>✕</button>
+          <button type="submit" class="search-submit-btn">Tìm kiếm</button>
+        </form>
+
+        <!-- Search Scope & Bookmarks Bar -->
+        <div class="search-scope-row">
+          <div class="scope-pills">
+            <button type="button" class="scope-chip" id="globalSearchToggle" title="Tìm từ khóa đồng thời trên cả 4 Bộ luật &amp; Văn bản hướng dẫn">
+              🌐 Tìm toàn hệ thống
+            </button>
+            <button type="button" class="scope-chip" id="bookmarksToggleBtn" title="Xem các điều luật đã đánh dấu sao">
+              ★ Đã lưu (<span id="bookmarkCount">0</span>)
+            </button>
+          </div>
+          <div class="suggestions-inline">
+            <span class="suggestions-label">Thử tìm:</span>
+            <div class="suggestions-chips" id="suggestionChips"></div>
+          </div>
+        </div>
+
+        <!-- 2x2 Filter Grid -->
+        <div class="filter-grid" id="filterGrid">
+          <button type="button" class="filter-card is-active" data-filter="all">
+            <span>Tất cả</span>
+          </button>
+          <button type="button" class="filter-card" data-filter="added">
+            <span>Điều luật mới được bổ sung</span>
+          </button>
+          <button type="button" class="filter-card" data-filter="major">
+            <span>Điều có sửa đổi trọng tâm</span>
+          </button>
+          <button type="button" class="filter-card" data-filter="abolished">
+            <span>Điều đã bị bãi bỏ</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Workspace Grid: List + Detail -->
+      <section class="workspace-grid" id="workspaceGrid">
+        <!-- Left Column: Article List Card -->
+        <div class="list-card" id="listCard">
+          <div class="list-card-header">
+            <div class="list-title-row">
+              <h2 class="list-title" id="listHeading">Danh sách điều luật</h2>
+              <span class="list-count-pill" id="listCountPill">427 mục</span>
+            </div>
+            <div class="list-subtitle-row">
+              <span class="list-subtitle" id="listSubtitle">BLHS 2026 · BLHS 2015</span>
+              <div class="list-filter-pills">
+                <button type="button" class="guiding-chip" id="lawGuidingToggleBtn" title="Xem các văn bản quy phạm pháp luật hướng dẫn riêng cho bộ luật này">
+                  📜 Hướng dẫn (0)
+                </button>
+                <button type="button" class="immediate-chip" id="immediateToggleBtn" title="Lọc các điều áp dụng ngay từ 03/12/2026">
+                  ⚡ Từ 03/12/2026
+                </button>
+              </div>
+            </div>
+            <div class="chapter-jump-row" id="chapterJumpRow">
+              <select id="chapterJumpSelect" class="chapter-select" aria-label="Chuyển nhanh tới Chương">
+                <option value="">Chuyển nhanh tới Chương...</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="article-list" id="articleList" role="list"></div>
+        </div>
+
+        <!-- Right Column / Mobile Drilldown: Article Detail Card -->
+        <article class="detail-card" id="detailCard" aria-live="polite">
+          <div class="detail-empty" id="detailEmpty">
+            <div class="detail-empty-icon">⚖️</div>
+            <h3>Chọn một điều luật để tra cứu</h3>
+            <p>Bấm vào bất kỳ điều luật nào trong danh sách bên trái để xem toàn văn năm 2026, đối chiếu thay đổi so với văn bản hợp nhất hiện hành, văn bản hướng dẫn thi hành và ghi chú nghiệp vụ.</p>
+          </div>
+
+          <div class="detail-content" id="detailContent" hidden>
+            <div class="detail-top-actions">
+              <button type="button" class="back-list-btn" id="backToListBtn">
+                <span aria-hidden="true">‹</span> Về danh sách
+              </button>
+              <div class="detail-tool-btns">
+                <button type="button" class="icon-action-btn" id="bookmarkArticleBtn" title="Đánh dấu lưu điều luật này" aria-label="Đánh dấu sao">
+                  <span id="bookmarkStarIcon" style="font-size:17px;line-height:1;">☆</span>
+                </button>
+                <button type="button" class="icon-action-btn" id="exportDocBtn" title="Xuất phiếu đối chiếu ra tệp Word (.doc)" aria-label="Xuất phiếu đối chiếu Word">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17" height="17">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <path d="M12 18v-6M9 15l3 3 3-3"></path>
+                  </svg>
+                </button>
+                <button type="button" class="icon-action-btn" id="copyArticleBtn" title="Sao chép nội dung điều luật" aria-label="Sao chép nội dung">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17" height="17">
+                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                </button>
+                <button type="button" class="icon-action-btn" id="copyLinkBtn" title="Sao chép liên kết / Chia sẻ" aria-label="Chia sẻ">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17" height="17">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="detail-badges" id="detailBadges"></div>
+            <div class="detail-breadcrumb" id="detailBreadcrumb"></div>
+            <h2 class="detail-title" id="detailTitle"></h2>
+            <div class="detail-compare-box" id="detailCompareBox"></div>
+
+            <!-- Detail Tabs -->
+            <div class="detail-tabs" id="detailTabs" role="tablist">
+              <button type="button" class="detail-tab is-active" data-tab="content" role="tab">Nội dung 2026</button>
+              <button type="button" class="detail-tab" data-tab="changes" role="tab">Thay đổi</button>
+              <button type="button" class="detail-tab" data-tab="guiding" role="tab" id="tabGuidingBtn">Hướng dẫn</button>
+              <button type="button" class="detail-tab" data-tab="notes" role="tab">Đánh giá &amp; lưu ý</button>
+            </div>
+
+            <div class="detail-tab-panels">
+              <div class="tab-panel is-active" id="panel-content"></div>
+              <div class="tab-panel" id="panel-changes" hidden></div>
+              <div class="tab-panel" id="panel-guiding" hidden></div>
+              <div class="tab-panel" id="panel-notes" hidden></div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <!-- About / Overview Page -->
+  <section id="aboutPage" class="about-shell" hidden>
+    <div class="about-card">
+      <div class="about-header">
+        <span class="code-pill-green">Hệ thống tra cứu pháp luật chuyên sâu</span>
+        <h2>Giới thiệu ứng dụng Tra cứu Luật 2026</h2>
+        <p>Ứng dụng tổng hợp, số hóa, đối chiếu từng điều khoản sửa đổi và tự động gắn kết các văn bản quy phạm pháp luật hướng dẫn thi hành đối với Bộ luật Hình sự, Bộ luật Tố tụng hình sự, Luật Tổ chức cơ quan điều tra hình sự và Luật Xử lý vi phạm hành chính năm 2026.</p>
+      </div>
+
+      <!-- Author / Designer Credit Box -->
+      <div class="author-card" id="authorCreditCard">
+        <div class="author-badge-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="26" height="26">
+            <path d="M12 2l7 4v5c0 5-3.5 9.5-7 11-3.5-1.5-7-6-7-11V6l7-4z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div class="author-meta">
+          <div class="author-role">Người thiết kế ứng dụng</div>
+          <div class="author-name">Hoàng Tiến Giang</div>
+          <div class="author-org">Văn phòng Cơ quan Cảnh sát điều tra Công an tỉnh Tuyên Quang</div>
+        </div>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="timeline-item timeline-urgent">
+          <div class="timeline-date">03/12/2026 · Ngày công bố</div>
+          <div class="timeline-body">
+            <h3>Áp dụng ngay khi công bố</h3>
+            <ul>
+              <li>Hiệu lực của <strong>Nghị quyết 54/2026/QH16</strong>, <strong>Nghị quyết 60/2026/QH16</strong> và hướng dẫn tại <strong>Công văn 732/TANDTC-PC</strong>.</li>
+              <li>Không áp dụng và không thi hành hình phạt tử hình đối với 05 tội danh đã bỏ hình phạt tử hình (Đ.95, 124, 237, 410, 411 BLHS 2026) theo điểm a, b khoản 11 Điều 1 NQ 54/2026/QH16.</li>
+              <li>Không xử lý hình sự, đình chỉ giải quyết đối với 03 tội danh bị bãi bỏ (Đ.183, 361, 362 BLHS 2015), 03 trường hợp loại trừ TNHS (<strong>Phụ lục I</strong>) &amp; <strong>85 mục</strong> thay đổi CTTP có lợi (<strong>Phụ lục II</strong>, lưu ý ngoại lệ khoản 8 Điều 1 NQ 54).</li>
+              <li>Thực hiện các biện pháp <strong>xử lý sớm vật chứng, tài sản</strong> (điểm đ khoản 3 Điều 111 và Điều 112–117 BLTTHS 2026).</li>
+              <li>Áp dụng ngay <strong>tình tiết giảm nhẹ mới</strong> (Điều 9) và <strong>các trường hợp không xử phạt vi phạm hành chính mới</strong> (Điều 11) của <strong>Luật XLVPHC số 40/2026/QH16</strong> kể từ ngày công bố theo khoản 1 Điều 131.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">01/03/2027</div>
+          <div class="timeline-body">
+            <h3>Hiệu lực chung BLHS, BLTTHS &amp; Luật Tổ chức CQĐT 2026</h3>
+            <ul>
+              <li><strong>BLHS số 36/2026/QH16</strong> (417 điều), <strong>BLTTHS số 50/2026/QH16</strong> (527 điều) và <strong>Luật Tổ chức CQĐT hình sự số 35/2026/QH16</strong> (54 điều) chính thức có hiệu lực.</li>
+              <li>Áp dụng đầy đủ các quy định có lợi khác, tố tụng điện tử, phiên tòa trực tuyến, thủ tục rút gọn bắt buộc / tự nguyện nhận tội và mô hình Cơ quan điều tra mới (CAND 02 cấp, QĐND 03 cấp; không tổ chức CQĐT cấp huyện và CQĐT của VKSND).</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">01/01/2028, 01/07/2028 &amp; 31/12/2028</div>
+          <div class="timeline-body">
+            <h3>Các mốc hiệu lực &amp; chuyển tiếp năm 2028</h3>
+            <ul>
+              <li><strong>01/01/2028:</strong> <strong>Luật Xử lý vi phạm hành chính số 40/2026/QH16</strong> (131 điều) chính thức có hiệu lực thi hành, thay thế Luật số 15/2012/QH13 (Điều 130); đồng thời có hiệu lực đối với biện pháp ngăn chặn <strong>giám sát điện tử</strong> (Điều 134 BLTTHS 2026 theo khoản 2 Điều 526).</li>
+              <li><strong>01/07/2028:</strong> Áp dụng điểm a khoản 4 Điều 304 BLHS 2026 (PCCC) đối với công trình đưa vào sử dụng trước 01/7/2025 thuộc khoản 6 Điều 55 Luật PCCC&amp;CNCH số 55/2024/QH15.</li>
+              <li><strong>Trước 31/12/2028:</strong> Bảo đảm thực hiện thống nhất tố tụng điện tử và hồ sơ vụ án điện tử trên phạm vi toàn quốc (Điều 2 NQ 60/2026/QH16).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-sources">
+        <h3>Nguồn văn bản gốc đã tích hợp &amp; Cơ chế tự động cập nhật</h3>
+        <div class="source-list" id="aboutSourceList">
+          <div class="source-item"><strong>1. BLHS 2026:</strong> Luật số 36/2026/QH16 (417 điều, thông qua 20/11/2026)</div>
+          <div class="source-item"><strong>2. BLHS 2015 hợp nhất:</strong> Văn bản hợp nhất số 135/VBHN-VPQH (410 điều)</div>
+          <div class="source-item"><strong>3. BLTTHS 2026:</strong> Luật số 50/2026/QH16 (527 điều, thông qua 21/11/2026)</div>
+          <div class="source-item"><strong>4. BLTTHS 2015 hợp nhất:</strong> Văn bản hợp nhất số 17/VBHN-VPQH ngày 12/02/2026 (493 điều)</div>
+          <div class="source-item"><strong>5. Luật Tổ chức CQĐT hình sự 2026:</strong> Luật số 35/2026/QH16 (54 điều, thông qua 20/11/2026)</div>
+          <div class="source-item"><strong>6. Luật Xử lý vi phạm hành chính 2026:</strong> Luật số 40/2026/QH16 (131 điều, thông qua 20/11/2026, hiệu lực 01/01/2028)</div>
+          <div class="source-item"><strong>7. Luật Xử lý vi phạm hành chính hiện hành hợp nhất:</strong> Văn bản hợp nhất số 63/VBHN-VPQH ngày 15/8/2025 (148 điều / 129 điều còn hiệu lực)</div>
+          <div class="source-item"><strong>8. Nghị quyết 54/2026/QH16:</strong> Thi hành Bộ luật Hình sự số 36/2026/QH16</div>
+          <div class="source-item"><strong>9. Nghị quyết 60/2026/QH16:</strong> Thi hành Bộ luật Tố tụng hình sự số 50/2026/QH16</div>
+          <div class="source-item"><strong>10. Công văn 732/TANDTC-PC ngày 03/12/2026:</strong> Hướng dẫn áp dụng ngay &amp; Phụ lục I (3 mục), Phụ lục II (85 mục)</div>
+        </div>
+        <p style="font-size:13.5px;color:var(--muted);margin:0 0 18px;">
+          Hệ thống hỗ trợ tự động đồng bộ gói cập nhật VBQPPL hướng dẫn mới (Nghị định, Nghị quyết HĐTP, Thông tư liên tịch, Án lệ) qua kho lưu trữ ngoại tuyến <code>IndexedDB</code> mà không cần cài đặt lại ứng dụng.
+        </p>
+      </div>
+
+      <div class="about-actions" style="display:flex;flex-wrap:wrap;gap:10px;">
+        <button type="button" class="search-submit-btn" id="backToLookupFromAbout">Quay lại tra cứu điều luật</button>
+        <button type="button" class="tool-chip" id="openOtaFromAboutBtn" style="padding:9px 15px;">🔄 Trung tâm cập nhật VBQPPL</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reading Preferences Modal (Dark / Sepia / Light + Font Size) -->
+  <div class="modal-backdrop" id="readingModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="readingModalTitle">
+      <div class="modal-header">
+        <h3 id="readingModalTitle">Tùy chỉnh giao diện &amp; cỡ chữ</h3>
+        <button type="button" class="modal-close" data-close-modal="readingModal" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="install-option">
+          <h4>Chế độ màu nền</h4>
+          <div class="theme-pills" id="themeSelector">
+            <button type="button" class="theme-pill is-active" data-set-theme="light">☀️ Sáng</button>
+            <button type="button" class="theme-pill" data-set-theme="sepia">📜 Dịu mắt</button>
+            <button type="button" class="theme-pill" data-set-theme="dark">🌙 Ban đêm</button>
+          </div>
+        </div>
+        <div class="install-option" style="margin-bottom:0;">
+          <h4>Cỡ chữ nội dung điều luật</h4>
+          <div class="font-size-controls">
+            <button type="button" class="font-btn" id="fontDecBtn">A−</button>
+            <span class="font-scale-label" id="fontScaleLabel">100% (Mặc định)</span>
+            <button type="button" class="font-btn" id="fontIncBtn">A+</button>
+            <button type="button" class="font-reset-btn" id="fontResetBtn">Đặt lại</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Effective-Date & Transition Assistant Modal (Phase 3) -->
+  <div class="modal-backdrop" id="transitionModal" hidden>
+    <div class="modal-dialog modal-dialog-lg" role="dialog" aria-modal="true" aria-labelledby="transitionModalTitle">
+      <div class="modal-header">
+        <h3 id="transitionModalTitle">⚖️ Kiểm tra hiệu lực &amp; Quy tắc chuyển tiếp</h3>
+        <button type="button" class="modal-close" data-close-modal="transitionModal" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size:13.5px;color:var(--muted);margin:0 0 12px;">
+          Tra cứu nhanh quy tắc áp dụng pháp luật theo mốc thời gian thực hiện hành vi và giai đoạn tố tụng/xử lý (căn cứ NQ 54/2026/QH16, NQ 60/2026/QH16, CV 732/TANDTC-PC, Điều 53 Luật CQĐT &amp; Điều 130–131 Luật XLVPHC).
+        </p>
+        <div class="trans-form-grid">
+          <div class="trans-field">
+            <label for="transCodeSelect">1. Chọn đạo luật</label>
+            <select id="transCodeSelect" class="chapter-select">
+              <option value="blhs">Bộ luật Hình sự số 36/2026/QH16</option>
+              <option value="bltths">Bộ luật Tố tụng hình sự số 50/2026/QH16</option>
+              <option value="cqdt">Luật Tổ chức CQĐT hình sự số 35/2026/QH16</option>
+              <option value="xlvphc">Luật Xử lý vi phạm hành chính số 40/2026/QH16</option>
+            </select>
+          </div>
+          <div class="trans-field">
+            <label for="transArtInput">2. Số điều năm 2026 hoặc cũ (tùy chọn)</label>
+            <input type="text" id="transArtInput" class="doc-table-filter" style="margin-bottom:0;" placeholder="Ví dụ: 95, 156, 304, 317, 134, 9, 24...">
+          </div>
+          <div class="trans-field">
+            <label for="transActDate">3. Thời điểm thực hiện hành vi / tố tụng</label>
+            <input type="date" id="transActDate" class="chapter-select" value="2026-12-10">
+          </div>
+          <div class="trans-field">
+            <label for="transStageSelect">4. Tình trạng giải quyết vụ việc</label>
+            <select id="transStageSelect" class="chapter-select">
+              <option value="pending_before_eff">Đang khởi tố, điều tra, truy tố, xét xử / đang giải quyết</option>
+              <option value="discovered_after_eff">Sau ngày Luật 2026 có hiệu lực mới bị phát hiện / thụ lý</option>
+              <option value="final_judgment">Đã có bản án / quyết định có hiệu lực pháp luật</option>
+              <option value="enforcing_admin">Quyết định XPVPHC đang trong quá trình cưỡng chế thi hành</option>
+            </select>
+          </div>
+        </div>
+        <div id="transitionResultBox" class="note-card note-card-emerald" style="margin-top:14px;margin-bottom:0;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OTA Legal Document Update Center Modal (Phase 2 & Phase 3) -->
+  <div class="modal-backdrop" id="otaModal" hidden>
+    <div class="modal-dialog modal-dialog-lg" role="dialog" aria-modal="true" aria-labelledby="otaModalTitle">
+      <div class="modal-header">
+        <h3 id="otaModalTitle">🔄 Trung tâm cập nhật VBQPPL hướng dẫn</h3>
+        <button type="button" class="modal-close" data-close-modal="otaModal" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="install-option">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <h4 style="margin:0;">Trạng thái dữ liệu trên thiết bị</h4>
+            <span class="code-pill-green" id="otaCurrentVerPill">Phiên bản gốc 2026.12</span>
+          </div>
+          <p id="otaStatusSummary" style="margin-bottom:10px;">
+            Ứng dụng hoạt động 100% ngoại tuyến và tự động lưu trữ các văn bản hướng dẫn mới vào bộ nhớ bền vững (IndexedDB), tự động gắn vào từng bộ luật &amp; điều luật tương ứng.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" class="search-submit-btn" id="triggerOtaCheckBtn">🔄 Kiểm tra cập nhật trực tuyến</button>
+            <label class="tool-chip" style="padding:8px 12px;cursor:pointer;">
+              📂 Nhập gói cập nhật (.json)
+              <input type="file" id="importOtaFileInput" accept=".json,application/json" hidden>
+            </label>
+          </div>
+        </div>
+
+        <div class="install-option">
+          <h4>Cấu hình máy chủ cập nhật (GitHub Pages / Cloudflare Pages)</h4>
+          <p style="margin-bottom:8px;">Địa chỉ <code>manifest.json</code> công khai đã ký xác thực SHA-256 (mặc định kiểm tra cùng tên miền triển khai ứng dụng):</p>
+          <div style="display:flex;gap:6px;">
+            <input type="url" id="otaEndpointInput" class="doc-table-filter" style="margin-bottom:0;flex:1;" placeholder="./updates/manifest.json hoặc https://<ten-mien>.github.io/updates/manifest.json">
+            <button type="button" class="tool-chip" id="saveOtaEndpointBtn" style="padding:8px 12px;">Lưu</button>
+          </div>
+        </div>
+
+        <div class="install-option" style="margin-bottom:0;">
+          <h4>Thống kê văn bản hướng dẫn theo từng Bộ luật</h4>
+          <div id="otaPerLawStats" class="source-list" style="margin-bottom:0;margin-top:8px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cross-Reference Quick Preview Modal -->
+  <div class="modal-backdrop" id="xrefModal" hidden>
+    <div class="modal-dialog modal-dialog-lg" role="dialog" aria-modal="true" aria-labelledby="xrefModalTitle">
+      <div class="modal-header">
+        <h3 id="xrefModalTitle">Xem nhanh điều luật viện dẫn</h3>
+        <button type="button" class="modal-close" data-close-modal="xrefModal" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="xrefModalBody" class="legal-body"></div>
+        <div style="margin-top:14px;display:flex;justify-content:flex-end;gap:8px;">
+          <button type="button" class="tool-chip" data-close-modal="xrefModal" style="padding:8px 14px;">Đóng</button>
+          <button type="button" class="search-submit-btn" id="xrefJumpFullBtn">Mở toàn bộ điều này →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Install / Shortcut Modal -->
+  <div class="modal-backdrop" id="installModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+      <div class="modal-header">
+        <h3 id="installModalTitle">Cài đặt Tra cứu Luật 2026</h3>
+        <button type="button" class="modal-close" id="closeInstallModal" data-close-modal="installModal" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body" id="installModalBody">
+        <div class="install-option" id="pwaInstallBox" hidden>
+          <h4>Cài đặt trực tiếp (PWA)</h4>
+          <p>Trình duyệt hỗ trợ cài đặt trực tiếp ứng dụng lên màn hình chính để dùng ngoại tuyến.</p>
+          <button type="button" class="search-submit-btn" id="triggerPwaInstallBtn" style="margin-top:8px;">Cài đặt ngay</button>
+        </div>
+        <div class="install-option" style="margin-bottom:0;">
+          <h4>Trên điện thoại Android (Tệp APK ngoại tuyến + Hỗ trợ cập nhật OTA)</h4>
+          <p>Trong thư mục ứng dụng đã kèm sẵn tệp <strong>TraCuuLuat2026.apk</strong> (và bản đồng bộ <strong>LuatMoi2026.apk</strong>). Chép tệp vào điện thoại Android để cài đặt trực tiếp — hoạt động 100% không cần mạng và tự động nhận gói cập nhật VBQPPL mới khi có kết nối.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Data, OTA Sync & Application Scripts -->
+  <script src="./data/blhs.js"></script>
+  <script src="./data/docs.js"></script>
+  <script src="./js/ota-sync.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

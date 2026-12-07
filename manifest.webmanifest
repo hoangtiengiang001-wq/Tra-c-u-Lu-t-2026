@@ -1,0 +1,27 @@
+{
+  "name": "Tra cứu Luật 2026 — Hệ thống Tra cứu & Đối chiếu VBQPPL",
+  "short_name": "Tra cứu Luật 2026",
+  "description": "Tra cứu toàn văn, đối chiếu điều khoản sửa đổi và tự động cập nhật văn bản hướng dẫn thi hành BLHS 36/2026/QH16, BLTTHS 50/2026/QH16, Luật Tổ chức CQĐT 35/2026/QH16, Luật XLVPHC 40/2026/QH16 (đối chiếu 63/VBHN-VPQH), NQ 54, NQ 60 và Công văn 732/TANDTC-PC.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F5F7F8",
+  "theme_color": "#102A3A",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
+

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiểm duyệt 1 chạm &amp; Đóng gói VBQPPL — Tra cứu Luật 2026</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand" style="text-decoration:none;">
+        <img src="./assets/icon-192.png" alt="Logo" class="brand-logo">
+        <span class="brand-text">Tra cứu Luật <span class="gold">2026</span> · Quản trị VBQPPL</span>
+      </a>
+      <a href="./index.html" class="shortcut-btn" style="text-decoration:none;">← Mở ứng dụng chính</a>
+    </div>
+  </header>
+
+  <main class="about-shell">
+    <div class="about-card">
+      <span class="code-pill-green">Kiểm duyệt bán tự động 1 chạm (Human-in-the-loop)</span>
+      <h2 style="font-family:var(--font-serif);margin:10px 0 6px;">Bóc tách &amp; Gắn kết VBQPPL hướng dẫn mới</h2>
+      <p style="font-size:14px;color:var(--muted);margin:0 0 16px;">
+        Dán toàn văn Nghị định, Nghị quyết HĐTP, Thông tư liên tịch hoặc xem danh sách văn bản chờ duyệt từ <code>crawler/staging/index.json</code>. Công cụ sẽ tự động nhận diện Bộ luật đích (<code>BLHS</code>, <code>BLTTHS</code>, <code>Luật CQĐT</code>, <code>Luật XLVPHC</code>), trích xuất các Điều/Khoản được hướng dẫn và xuất gói cập nhật OTA chuẩn <code>.json</code>.
+      </p>
+
+      <div class="install-option">
+        <h4>1. Danh sách văn bản tự động quét đang chờ duyệt (<code>crawler/staging/</code>)</h4>
+        <div id="stagedListBox" style="font-size:13.5px;color:var(--muted);">Đang kiểm tra <code>./crawler/staging/index.json</code>...</div>
+      </div>
+
+      <div class="install-option">
+        <h4>2. Bóc tách nhanh văn bản mới ngay trên trình duyệt</h4>
+        <div class="trans-form-grid" style="margin-bottom:10px;">
+          <div class="trans-field">
+            <label for="admCode">Số hiệu văn bản</label>
+            <input id="admCode" class="doc-table-filter" style="margin-bottom:0;" placeholder="Ví dụ: NĐ 45/2027/NĐ-CP">
+          </div>
+          <div class="trans-field">
+            <label for="admEff">Ngày có hiệu lực</label>
+            <input id="admEff" type="date" class="chapter-select" value="2028-01-01">
+          </div>
+        </div>
+        <div class="trans-field" style="margin-bottom:10px;">
+          <label for="admTitle">Trích yếu / Tên văn bản</label>
+          <input id="admTitle" class="doc-table-filter" style="margin-bottom:0;" placeholder="Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính...">
+        </div>
+        <div class="trans-field">
+          <label for="admRawText">Toàn văn nội dung (dán từ Word / Cổng VBQPPL)</label>
+          <textarea id="admRawText" class="personal-note-ta" style="min-height:150px;" placeholder="Điều 1. Phạm vi điều chỉnh&#10;Nghị định này quy định chi tiết khoản 3 Điều 48 và Điều 118 của Luật Xử lý vi phạm hành chính số 40/2026/QH16..."></textarea>
+        </div>
+        <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;">
+          <button type="button" class="search-submit-btn" id="analyzeBtn">🔍 Phân tích &amp; Trích xuất liên kết điều luật</button>
+          <button type="button" class="tool-chip" id="applyLocalTestBtn" hidden>⚡ Tích hợp thử ngay vào trình duyệt này</button>
+          <button type="button" class="tool-chip" id="downloadDeltaBtn" hidden>💾 Tải gói OTA (.json) đã duyệt</button>
+        </div>
+        <div id="analysisPreview" style="margin-top:12px;"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/ota-sync.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      let currentDoc = null;
+
+      fetch('./crawler/staging/index.json')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          const box = document.getElementById('stagedListBox');
+          if (!data || !data.staged || !data.staged.length) {
+            box.textContent = 'Hiện không có văn bản nào đang chờ duyệt trong crawler/staging/.';
+            return;
+          }
+          box.innerHTML = data.staged
+            .map((s) => `<div class="source-item" style="margin-bottom:6px;"><strong>${s.code}:</strong> ${s.title} — Gắn với: <code>${(s.targetCodes || []).join(', ')}</code> (${s.guidingCount} liên kết điều khoản)</div>`)
+            .join('');
+        })
+        .catch(() => {
+          document.getElementById('stagedListBox').textContent = 'Chế độ mở tệp trực tiếp (chạy crawler/crawl_and_stage.py để tạo danh sách chờ duyệt).';
+        });
+
+      function stripAccents(str) {
+        return (str || '').replace(/đ/g, 'd').replace(/Đ/g, 'D').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      }
+
+      document.getElementById('analyzeBtn').addEventListener('click', () => {
+        const raw = document.getElementById('admRawText').value.trim();
+        const code = document.getElementById('admCode').value.trim() || 'VB Mới';
+        const title = document.getElementById('admTitle').value.trim() || 'Văn bản hướng dẫn thi hành mới';
+        const eff = document.getElementById('admEff').value || '2027-03-01';
+        if (!raw) {
+          alert('Vui lòng dán nội dung văn bản để phân tích.');
+          return;
+        }
+        if (/(?:^|[^0-9A-Za-zÀ-ỹĐđ])(TUYỆT MẬT|TỐI MẬT|LƯU HÀNH NỘI BỘ)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/i.test(raw)) {
+          alert('CẢNH BÁO AN TOÀN: Phát hiện dấu hiệu văn bản mật / lưu hành nội bộ. Hệ thống từ chối đóng gói!');
+          return;
+        }
+
+        const paras = raw.split(/\r?\n/).map((s) => s.trim()).filter(Boolean);
+        const targetCodes = [];
+        const lawDefs = [
+          { code: 'blhs', re: /Bộ luật Hình sự|36\/2026\/QH16/i, name: 'Bộ luật Hình sự' },
+          { code: 'bltths', re: /Bộ luật Tố tụng hình sự|50\/2026\/QH16/i, name: 'Bộ luật Tố tụng hình sự' },
+          { code: 'cqdt', re: /Luật Tổ chức cơ quan điều tra hình sự|35\/2026\/QH16/i, name: 'Luật Tổ chức CQĐT hình sự' },
+          { code: 'xlvphc', re: /Luật Xử lý vi phạm hành chính|40\/2026\/QH16/i, name: 'Luật Xử lý vi phạm hành chính' }
+        ];
+        lawDefs.forEach((ld) => {
+          if (ld.re.test(raw)) targetCodes.push(ld.code);
+        });
+
+        const guidingLinks = [];
+        let curRef = 'Quy định hướng dẫn';
+        const citeRe = /((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+\s+)?(?:các\s+điều|Điều)\s+(\d+[a-z]?(?:\s*[–\-]\s*\d+)?(?:\s*(?:,|và)\s*(?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+\s+)?(?:Điều\s+)?\d+[a-z]?(?:\s*[–\-]\s*\d+)?)*))\s+(?:của\s+)?(Luật Tổ chức cơ quan điều tra hình sự|Bộ luật Tố tụng hình sự|Bộ luật Hình sự|Luật Xử lý vi phạm hành chính)/gi;
+
+        paras.forEach((p) => {
+          const hm = p.match(/^(Điều\s+\d+[a-z]?)\.\s*(.*)$/);
+          const scanText = hm ? hm[2] : p;
+          if (hm) {
+            curRef = `${hm[1]} (${hm[2].slice(0, 60)})`;
+          }
+          if (!scanText || /^Căn\s+cứ\s+/i.test(scanText)) return;
+          citeRe.lastIndex = 0;
+          let m;
+          while ((m = citeRe.exec(scanText)) !== null) {
+            const phrase = m[1];
+            const numsRaw = m[2];
+            const lawName = m[3];
+            const hitLaw = lawDefs.find((ld) => ld.re.test(lawName));
+            if (!hitLaw) continue;
+            const cleanNums = numsRaw.replace(/khoản\s+\d+|điểm\s+[a-zđ]/gi, ' ');
+            const nums = cleanNums.match(/\b\d+[a-z]?\b/g) || [];
+            nums.forEach((n) => {
+              guidingLinks.push({
+                targetCode: hitLaw.code,
+                articleId: n,
+                sourceRef: curRef,
+                relation: 'huong_dan_thi_hanh',
+                summary: `Hướng dẫn / quy định chi tiết ${phrase.trim()} ${hitLaw.name}.`,
+                excerpt: scanText.slice(0, 340)
+              });
+            });
+          }
+        });
+
+        const [y, mo, da] = eff.split('-');
+        const idSlug = stripAccents(code).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || ('vb-' + Date.now());
+        currentDoc = {
+          id: idSlug,
+          code: code,
+          category: 'nghi_quyet',
+          docType: 'van_ban_hd',
+          docTypeLabel: 'Văn bản hướng dẫn thi hành',
+          issuingBody: 'Cơ quan ban hành',
+          issuedDate: eff,
+          effectiveDate: eff,
+          effectiveStatus: 'active',
+          badge: `Hiệu lực từ ${da}/${mo}/${y}`,
+          title: title,
+          subtitle: `Hiệu lực từ ${da}/${mo}/${y} · Tự động gắn kết ${guidingLinks.length} mục điều khoản`,
+          targetCodes: targetCodes,
+          guidingLinks: guidingLinks,
+          linkedArticles: guidingLinks.slice(0, 10).map((g) => ({ code: g.targetCode, num: g.articleId, label: `Đ.${g.articleId} (${g.targetCode.toUpperCase()})` })),
+          tableRows: [],
+          body: paras,
+          searchKey: stripAccents(`${code} ${title}`),
+          bodySearch: stripAccents(`${code} ${title} ${paras.join(' ')}`)
+        };
+
+        document.getElementById('analysisPreview').innerHTML = `
+          <div class="note-card note-card-emerald">
+            <h4>Kết quả nhận diện tự động: ${code}</h4>
+            <p style="margin:0 0 6px;font-size:13.8px;"><strong>Bộ luật đích:</strong> ${targetCodes.length ? targetCodes.join(', ').toUpperCase() : 'Chưa phát hiện căn cứ Bộ luật 2026'}</p>
+            <p style="margin:0;font-size:13.8px;"><strong>Số liên kết Điều/Khoản trích xuất:</strong> ${guidingLinks.length} liên kết (${guidingLinks.map((g) => `${g.targetCode.toUpperCase()} Đ.${g.articleId}`).join(', ') || 'không có'})</p>
+          </div>
+        `;
+        document.getElementById('applyLocalTestBtn').hidden = !targetCodes.length;
+        document.getElementById('downloadDeltaBtn').hidden = !targetCodes.length;
+      });
+
+      document.getElementById('applyLocalTestBtn').addEventListener('click', async () => {
+        if (!currentDoc || !window.LuatOtaSync) return;
+        const pack = JSON.stringify({ packVersion: 'local-' + Date.now(), documents: [currentDoc] });
+        await window.LuatOtaSync.importPackJson(pack);
+        alert('Đã tích hợp văn bản mới vào IndexedDB! Mở trang chính để xem ngay tại bộ luật và điều luật tương ứng.');
+      });
+
+      document.getElementById('downloadDeltaBtn').addEventListener('click', () => {
+        if (!currentDoc) return;
+        const pack = {
+          packVersion: '2027.01.1',
+          createdAt: new Date().toISOString(),
+          documents: [currentDoc]
+        };
+        const blob = new Blob([JSON.stringify(pack, null, 2)], { type: 'application/json;charset=utf-8' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `delta-${currentDoc.id}.json`;
+        a.click();
+      });
+    })();
+  </script>
+</body>
+</html>
