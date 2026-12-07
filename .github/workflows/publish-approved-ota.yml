@@ -1,0 +1,41 @@
+name: Xuất bản gói cập nhật OTA đã duyệt (1 chạm)
+
+on:
+  workflow_dispatch:
+    inputs:
+      approve_mode:
+        description: 'Nhập "all" để duyệt toàn bộ văn bản đang chờ hoặc nhập mã docId cụ thể'
+        required: true
+        default: 'all'
+
+permissions:
+  contents: write
+
+jobs:
+  publish-ota:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout mã nguồn
+        uses: actions/checkout@v4
+
+      - name: Cài đặt Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Đóng gói & ký xác thực SHA-256 gói cập nhật OTA
+        env:
+          APPROVE_TARGET: ${{ inputs.approve_mode }}
+        run: |
+          if [ "$APPROVE_TARGET" = "all" ]; then
+            python crawler/publish_ota.py --approve-all
+          else
+            python crawler/publish_ota.py --approve "$APPROVE_TARGET"
+          fi
+
+      - name: Đẩy gói cập nhật lên GitHub Pages / Cloudflare Pages
+        run: |
+          git config user.name "TraCuuLuat2026-Bot"
+          git config user.email "bot@tracuuluat2026.local"
+          git add updates/ crawler/
+          git diff --cached --quiet || (git commit -m "release(ota): phát hành gói cập nhật VBQPPL mới" && git push)
