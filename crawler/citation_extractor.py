@@ -32,24 +32,46 @@ def strip_accents(s: str) -> str:
     return "".join(ch for ch in s if unicodedata.category(ch) != "Mn").lower()
 
 
-def load_valid_article_ids() -> dict:
+LAW_EDITION_LABELS = {
+    "blhs": {"2026": "BLHS 2026", "2015": "BLHS 2015"},
+    "bltths": {"2026": "BLTTHS 2026", "2015": "BLTTHS 2015"},
+    "cqdt": {"2026": "Luật CQĐT 2026", "2015": "Luật CQĐT 2015"},
+    "xlvphc": {"2026": "Luật XLVPHC 2026", "2012_2025": "Luật XLVPHC 2012/2025"},
+}
+
+
+def load_article_registry() -> dict:
+    """Load full article lookup tables (by 2026 id/num and by legacy oldNum/relatedOld)."""
     mapping = {
         "blhs": ("blhs.js", "LUAT_DATA_BLHS"),
         "bltths": ("bltths.js", "LUAT_DATA_BLTTHS"),
         "cqdt": ("cqdt.js", "LUAT_DATA_CQDT"),
         "xlvphc": ("xlvphc.js", "LUAT_DATA_XLVPHC"),
     }
-    valid = {}
+    registry = {}
     for code, (fname, var) in mapping.items():
         p = DATA_DIR / fname
-        if not p.exists():
-            valid[code] = set()
-            continue
-        raw = p.read_text(encoding="utf-8").strip()
-        prefix = f"window.{var} = "
-        arr = json.loads(raw[len(prefix):-1])
-        valid[code] = {str(x["id"]) for x in arr} | {str(x.get("num")) for x in arr if x.get("num")}
-    return valid
+        by_id, by_num, by_old = {}, {}, {}
+        if p.exists():
+            raw = p.read_text(encoding="utf-8").strip()
+            prefix = f"window.{var} = "
+            arr = json.loads(raw[len(prefix):-1])
+            for x in arr:
+                xid = str(x["id"])
+                by_id[xid] = x
+                if x.get("num") is not None:
+                    by_num[str(x["num"])] = x
+                if x.get("oldNum"):
+                    by_old.setdefault(str(x["oldNum"]), []).append(x)
+                for ro in (x.get("relatedOld") or []):
+                    by_old.setdefault(str(ro), []).append(x)
+        registry[code] = {"by_id": by_id, "by_num": by_num, "by_old": by_old}
+    return registry
+
+
+def load_valid_article_ids() -> dict:
+    reg = load_article_registry()
+    return {code: set(info["by_id"].keys()) | set(info["by_num"].keys()) for code, info in reg.items()}
 
 
 def _extract_docx_paragraph(p, ns: dict) -> str:
@@ -369,18 +391,57 @@ LAW_NAME_TO_CODE = [
 ]
 
 
+def detect_law_edition_for_code(code: str, scope_lower: str, issued_date: str = "") -> str:
+    """Distinguish whether a document implements the 2026 Code or the current pre-2027 (2015/2012) Code."""
+    new_markers = {
+        "blhs": ("36/2026/qh16", "54/2026/qh16", "bộ luật hình sự năm 2026", "bộ luật hình sự số 36/2026"),
+        "bltths": ("50/2026/qh16", "60/2026/qh16", "bộ luật tố tụng hình sự năm 2026", "bộ luật tố tụng hình sự số 50/2026"),
+        "cqdt": ("35/2026/qh16", "luật tổ chức cơ quan điều tra hình sự năm 2026", "số 35/2026/qh16"),
+        "xlvphc": ("40/2026/qh16", "luật xử lý vi phạm hành chính năm 2026", "số 40/2026/qh16"),
+    }
+    old_markers = {
+        "blhs": ("100/2015/qh13", "bộ luật hình sự năm 2015", "12/2017/qh14", "86/2025/qh15"),
+        "bltths": ("101/2015/qh13", "bộ luật tố tụng hình sự năm 2015", "99/2025/qh15"),
+        "cqdt": ("99/2015/qh13", "luật tổ chức cơ quan điều tra hình sự năm 2015"),
+        "xlvphc": ("15/2012/qh13", "67/2020/qh14", "88/2025/qh15", "63/vbhn", "luật xử lý vi phạm hành chính năm 2012"),
+    }
+    legacy_tag = "2012_2025" if code == "xlvphc" else "2015"
+    if any(m in scope_lower for m in new_markers.get(code, ())):
+        return "2026"
+    if any(m in scope_lower for m in old_markers.get(code, ())):
+        return legacy_tag
+    if issued_date and issued_date < "2026-11-20":
+        return legacy_tag
+    return "2026"
+
+
+def _pick_best_old_match(candidates: list, old_num: str) -> dict:
+    if not candidates:
+        return None
+    for c in candidates:
+        if str(c.get("oldNum") or "") == old_num and c.get("status") != "abolished":
+            return c
+    for c in candidates:
+        if str(c.get("oldNum") or "") == old_num:
+            return c
+    return candidates[0]
+
+
 def extract_targets_and_links(
     paragraphs: list,
     valid_ids: dict = None,
     cfg: dict = None,
     forced_targets: list = None,
+    issued_date: str = "",
+    return_editions: bool = False,
 ) -> tuple:
     cfg = cfg or json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
-    valid_ids = valid_ids or load_valid_article_ids()
+    registry = load_article_registry()
     full_text = "\n".join(paragraphs)
-    preamble = "\n".join(paragraphs[:65])
+    preamble = "\n".join(paragraphs[:70])
     basis_lines = "\n".join(p for p in paragraphs if re.match(r"^(?:căn cứ|thi hành|hướng dẫn)\b", p, re.I))
     match_scope = f"{preamble}\n{basis_lines}"
+    match_scope_lower = match_scope.lower()
 
     target_codes = [c for c in (forced_targets or []) if c in cfg["targetLawRules"]]
     for code, rule in cfg["targetLawRules"].items():
@@ -389,8 +450,13 @@ def extract_targets_and_links(
         if any(bid.lower() in full_text.lower() for bid in rule["basisIdentifiers"]):
             target_codes.append(code)
             continue
-        if any(pat.lower() in match_scope.lower() for pat in rule["namePatterns"]):
+        if any(pat.lower() in match_scope_lower for pat in rule["namePatterns"]):
             target_codes.append(code)
+
+    target_editions = {
+        c: detect_law_edition_for_code(c, match_scope_lower, issued_date=issued_date)
+        for c in target_codes
+    }
 
     # Extract article-level citations across paragraphs, tracking current source "Điều X"
     cur_src_ref = "Quy định chung"
@@ -439,6 +505,20 @@ def extract_targets_and_links(
                 continue
             if t_code not in target_codes:
                 target_codes.append(t_code)
+                target_editions[t_code] = detect_law_edition_for_code(
+                    t_code, match_scope_lower, issued_date=issued_date
+                )
+
+            # Determine which edition this specific citation refers to
+            law_str_low = law_str.lower()
+            if "năm 2026" in law_str_low:
+                cited_edition = "2026"
+            elif "năm 2015" in law_str_low:
+                cited_edition = "2015"
+            elif "năm 2012" in law_str_low:
+                cited_edition = "2012_2025"
+            else:
+                cited_edition = target_editions.get(t_code, "2026")
 
             # Strip clause/point/chapter markers before extracting article IDs and ranges
             clean_nums = re.sub(
@@ -458,22 +538,52 @@ def extract_targets_and_links(
                 if single not in art_nums:
                     art_nums.append(single)
 
+            code_reg = registry.get(t_code) or {"by_id": {}, "by_num": {}, "by_old": {}}
             for anum in art_nums:
-                if valid_ids.get(t_code) and anum not in valid_ids[t_code]:
-                    continue
-                key = (t_code, anum, cur_src_ref)
+                if cited_edition == "2026":
+                    art_obj = code_reg["by_id"].get(anum) or code_reg["by_num"].get(anum)
+                    if not art_obj:
+                        continue
+                    resolved_id = str(art_obj["id"])
+                    mapped_from_old = False
+                    relation = "huong_dan_thi_hanh"
+                    summary = f"Hướng dẫn / quy định chi tiết {cite_phrase} {law_str}."
+                else:
+                    # Legacy 2015 / 2012-2025 citation -> strictly map via oldNum / relatedOld (never blindly bind 2026 id!)
+                    art_obj = _pick_best_old_match(code_reg["by_old"].get(anum) or [], anum)
+                    if not art_obj:
+                        continue
+                    resolved_id = str(art_obj["id"])
+                    new_num = str(art_obj.get("num") or resolved_id.replace("old_", ""))
+                    mapped_from_old = (new_num != str(anum)) or (art_obj.get("status") == "abolished")
+                    relation = "huong_dan_luat_hien_hanh"
+                    old_lbl = LAW_EDITION_LABELS.get(t_code, {}).get(cited_edition, law_str)
+                    new_lbl = LAW_EDITION_LABELS.get(t_code, {}).get("2026", t_code.upper())
+                    if art_obj.get("status") == "abolished":
+                        summary = f"Áp dụng cho Điều {anum} {old_lbl} (điều đã bãi bỏ/chuyển hóa tại {new_lbl})."
+                    elif mapped_from_old:
+                        summary = f"Áp dụng cho Điều {anum} {old_lbl} (quy đổi tương ứng Điều {new_num} {new_lbl})."
+                    else:
+                        summary = f"Áp dụng cho Điều {anum} {old_lbl} (giữ nguyên số Điều {new_num} {new_lbl})."
+
+                key = (t_code, resolved_id, cur_src_ref, cited_edition, anum)
                 if key in seen:
                     continue
                 seen.add(key)
                 links.append({
                     "targetCode": t_code,
-                    "articleId": anum,
+                    "articleId": resolved_id,
+                    "citedEdition": cited_edition,
+                    "citedArticleNum": str(anum),
+                    "mappedFromOld": mapped_from_old,
                     "sourceRef": cur_src_ref,
-                    "relation": "huong_dan_thi_hanh",
-                    "summary": f"Hướng dẫn / quy định chi tiết {cite_phrase} {law_str}.",
+                    "relation": relation,
+                    "summary": summary,
                     "excerpt": p[:380]
                 })
 
+    if return_editions:
+        return target_codes, links, target_editions
     return target_codes, links
 
 
@@ -489,11 +599,26 @@ def parse_legal_document(
         raise ValueError(f"Document rejected by safety filter: {reason}")
 
     meta = detect_doc_metadata(paragraphs)
-    target_codes, guiding_links = extract_targets_and_links(
-        paragraphs, cfg=cfg, forced_targets=forced_targets
+    target_codes, guiding_links, target_editions = extract_targets_and_links(
+        paragraphs,
+        cfg=cfg,
+        forced_targets=forced_targets,
+        issued_date=meta.get("issuedDate", ""),
+        return_editions=True,
     )
     if not target_codes:
         raise ValueError("Document does not reference any of the 4 target codes (BLHS, BLTTHS, CQĐT, XLVPHC).")
+
+    has_2026 = any(ed == "2026" for ed in target_editions.values())
+    law_era = "2026" if has_2026 else "current_2015"
+    if law_era == "2026":
+        law_era_label = "Thi hành Luật mới 2026"
+    else:
+        ed_names = [
+            LAW_EDITION_LABELS.get(c, {}).get(target_editions.get(c, "2015"), c.upper())
+            for c in target_codes
+        ]
+        law_era_label = f"Áp dụng cho {', '.join(ed_names)} (luật hiện hành trước 01/3/2027)"
 
     linked_preview = []
     seen_lp = set()
@@ -501,21 +626,38 @@ def parse_legal_document(
         k = (gl["targetCode"], gl["articleId"])
         if k not in seen_lp:
             seen_lp.add(k)
+            if gl.get("citedEdition") != "2026" and gl.get("citedArticleNum"):
+                lbl = f"Đ.{gl['citedArticleNum']} ({gl['citedEdition']}) → Đ.{gl['articleId']} ({gl['targetCode'].upper()} 2026)"
+            else:
+                lbl = f"Đ.{gl['articleId']} ({gl['targetCode'].upper()})"
             linked_preview.append({
                 "code": gl["targetCode"],
                 "num": gl["articleId"],
-                "label": f"Đ.{gl['articleId']} ({gl['targetCode'].upper()})"
+                "citedNum": gl.get("citedArticleNum"),
+                "citedEdition": gl.get("citedEdition"),
+                "label": lbl
             })
 
-    subtitle = f"{meta['issuingBody']} · {meta['badge']} · Liên kết {len(guiding_links)} mục điều khoản"
+    if law_era == "2026":
+        subtitle = f"{meta['issuingBody']} · {meta['badge']} · Liên kết {len(guiding_links)} mục điều khoản"
+    else:
+        subtitle = f"{meta['issuingBody']} · {meta['badge']} · {law_era_label}" + (
+            f" · Quy đổi đối chiếu {len(guiding_links)} mục điều khoản sang Luật 2026"
+            if guiding_links
+            else " · Gắn tham khảo chuyển tiếp"
+        )
+
     search_blob = " ".join([
-        meta["code"], meta["title"], subtitle, meta["docTypeLabel"],
+        meta["code"], meta["title"], subtitle, meta["docTypeLabel"], law_era_label,
         " ".join(paragraphs),
         " ".join(f"{g['sourceRef']} {g['summary']}" for g in guiding_links)
     ])
 
     return {
         **meta,
+        "lawEra": law_era,
+        "lawEraLabel": law_era_label,
+        "targetLawEditions": target_editions,
         "subtitle": subtitle,
         "sourceUrl": source_url,
         "targetCodes": target_codes,
