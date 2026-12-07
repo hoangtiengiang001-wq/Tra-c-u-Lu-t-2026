@@ -1,0 +1,49 @@
+name: Quét tự động VBQPPL hướng dẫn mới (6 giờ/lần)
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  crawl-and-stage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout mã nguồn
+        uses: actions/checkout@v4
+
+      - name: Cài đặt Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cài đặt thư viện bóc tách PDF (tùy chọn)
+        run: pip install pdfplumber
+
+      - name: Quét cổng VBQPPL chính thống & bóc tách liên kết điều luật
+        id: crawl
+        run: |
+          python crawler/crawl_and_stage.py
+          STAGED_FILES=$(find crawler/staging -maxdepth 1 -name '*.json' ! -name 'index.json')
+          if [ -n "$STAGED_FILES" ]; then
+            echo "has_staged=true" >> "$GITHUB_OUTPUT"
+          else
+            git checkout -- crawler/state_seen.json 2>/dev/null || true
+            echo "has_staged=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Tạo Pull Request kiểm duyệt 1 chạm nếu có văn bản mới
+        if: steps.crawl.outputs.has_staged == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "chore(vbqppl): phát hiện văn bản hướng dẫn mới chờ duyệt"
+          branch: auto/staged-vbqppl
+          title: "📜 [Kiểm duyệt 1 chạm] Phát hiện VBQPPL hướng dẫn mới liên quan các Bộ luật 2026"
+          body: |
+            Hệ thống quét tự động vừa phát hiện văn bản quy phạm pháp luật công khai mới có viện dẫn đến các Bộ luật trên ứng dụng **Tra cứu Luật 2026**.
+            - Xem chi tiết các tệp JSON đã bóc tách điều khoản tại `crawler/staging/`.
+            - Sau khi kiểm tra, bấm **Merge pull request** và chạy workflow **Xuất bản gói OTA đã duyệt** để đồng bộ tới toàn bộ ứng dụng Web/PWA & Android APK.
