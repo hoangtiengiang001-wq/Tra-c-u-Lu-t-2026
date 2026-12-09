@@ -6,7 +6,7 @@
   const ENDPOINT_KEY = 'tcl2026_ota_endpoint';
   const FALLBACK_DOCS_KEY = 'tcl2026_ota_docs_fallback';
   const FALLBACK_META_KEY = 'tcl2026_ota_meta_fallback';
-  const BASE_VERSION = '2026.12.2';
+  const BASE_VERSION = '2026.12.3';
   const BUNDLED_VERSION = BASE_VERSION;
   const APP_VERSION = '2.3.0';
   const APP_VERSION_CODE = 13;

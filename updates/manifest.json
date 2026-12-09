@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
   "appName": "Tra cứu Luật 2026",
-  "version": "2026.12.2",
-  "publishedAt": "2026-12-07T07:55:55.719855+00:00",
+  "version": "2026.12.3",
+  "publishedAt": "2026-12-09T08:38:07.345372+00:00",
   "packs": [
     {
       "version": "2026.12.2",
@@ -24,17 +24,37 @@
         "cqdt",
         "xlvphc"
       ]
+    },
+    {
+      "version": "2026.12.3",
+      "url": "./updates/delta-2026.12.3.json",
+      "sha256": "f3a0a3670767e649f269fc57dddb5fee7c672e1b1ccd83ae4533775d034aa261",
+      "sizeBytes": 686914,
+      "docCount": 7,
+      "docCodes": [
+        "TTLT 14/2026/TTLT-BCA-BQP-VKSNDTC",
+        "TTLT 13/2026/TTLT-BCA-BQP-BTP-TANDTC-VKSNDTC",
+        "TTLT 13/2026/TTLT-VKSNDTC-TANDTC-BCA-BQP-BTP",
+        "TTLT 11/2026/TTLT-BCA-TANDTC-VKSNDTC-BQP-BTP",
+        "TTLT 12/2026/TTLT-VKSNDTC-TANDTC-BCA-BQP-BTP-BNG",
+        "TTLT 08/2026/TTLT-BCA-BQP-TANDTC-VKSNDTC",
+        "TTLT 09/2026/TTLT-BCA-BQP-BNG-BYT-TANDTC-VKSNDTC"
+      ],
+      "targetCodes": [
+        "blhs",
+        "bltths"
+      ]
     }
   ],
   "appRelease": {
     "versionName": "2.3.0",
     "versionCode": 13,
-    "releasedAt": "2026-12-07T10:46:08Z",
-    "apkUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/download/v2.3.0/TraCuuLuat2026.apk",
+    "releasedAt": "2026-12-07T10:30:03.189935+00:00",
+    "apkUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/latest/download/TraCuuLuat2026.apk",
     "apkName": "TraCuuLuat2026.apk",
-    "apkSizeBytes": 1357084,
-    "apkSha256": "ccd5afae40e7500a666e177c948ec851d3547295103a80040ed3dd10e4c1d1c2",
-    "releasePageUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/tag/v2.3.0",
-    "notes": "Ứng dụng Tra cứu Luật 2026 bản cập nhật V2.3.0"
+    "apkSizeBytes": 1463580,
+    "apkSha256": "bf80e0448c9f5eb570016ec359da56b759218d81aed727c43a0f353c2b150e3c",
+    "releasePageUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/latest",
+    "notes": "v2.3.0: Bộ công cụ Điều tra viên (Nhóm A: Tra hiệu lực theo tội danh, Bảng 319 khung hình phạt & Máy tính thời hạn tố tụng, Hồ sơ vụ việc cá nhân, Tìm kiếm nâng cao, Đối chiếu từng từ song song) + Tự động thông báo & tải bản APK mới trực tiếp từ GitHub Releases."
   }
 }
