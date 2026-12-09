@@ -181,6 +181,35 @@ def _clean_pdf_lines_to_paragraphs(raw_pages: list, filename: str = "PDF") -> li
     return paras
 
 
+def _ocr_pdf_if_available(path: Path) -> list:
+    """Optional OCR fallback for scanned PDFs when tesseract (vie) + pdftoppm are installed (e.g. GitHub Actions Ubuntu)."""
+    import shutil
+    import subprocess
+    import tempfile
+
+    if not shutil.which("tesseract") or not shutil.which("pdftoppm"):
+        return []
+    # Check Vietnamese traineddata is installed
+    try:
+        langs = subprocess.check_output(["tesseract", "--list-langs"], text=True, stderr=subprocess.STDOUT)
+        if "vie" not in langs.splitlines():
+            return []
+    except Exception:
+        return []
+    out_pages = []
+    with tempfile.TemporaryDirectory(prefix="tcl_ocr_") as td:
+        prefix = str(Path(td) / "page")
+        subprocess.run(["pdftoppm", "-png", "-r", "220", str(path), prefix], check=True, capture_output=True)
+        for img in sorted(Path(td).glob("page-*.png")):
+            txt = subprocess.check_output(
+                ["tesseract", str(img), "stdout", "-l", "vie", "--psm", "6"],
+                text=True,
+                stderr=subprocess.DEVNULL,
+            )
+            out_pages.append(txt)
+    return out_pages
+
+
 def extract_text_from_file(path: Path) -> list:
     ext = path.suffix.lower()
     if ext == ".docx":
@@ -197,6 +226,10 @@ def extract_text_from_file(path: Path) -> list:
         with pdfplumber.open(path) as pdf:
             for page in pdf.pages:
                 raw_pages.append(page.extract_text() or "")
+        if len(" ".join(raw_pages).strip()) < 80:
+            ocr_pages = _ocr_pdf_if_available(path)
+            if ocr_pages:
+                raw_pages = ocr_pages
         return _clean_pdf_lines_to_paragraphs(raw_pages, path.name)
     raw = path.read_text(encoding="utf-8", errors="ignore")
     if ext in (".html", ".htm"):
@@ -238,13 +271,13 @@ def _parse_vn_date(text: str, prefix_regex: str = "") -> tuple:
 
 def detect_doc_metadata(paragraphs: list) -> dict:
     top = "\n".join(paragraphs[:45])
-    # Extract official number (Số: 12/2027/NĐ-CP, Nghị quyết số: 02/2027/NQ-HĐTP, etc.)
+    # Extract official number (Số: 12/2027/NĐ-CP, Số: 14/2026/TTLT-BCA- BQP -VKSNDTC, etc.)
     m_num = re.search(
-        r"(?:Số|Nghị quyết số|Nghị định số|Thông tư(?:\s+liên\s+tịch)?\s+số|Quyết định số|Công văn số|Chỉ thị số)\s*:?\s*([0-9]+(?:/[0-9]{4})?/[A-ZĐ0-9][A-ZĐ0-9\-/&]*)",
+        r"(?:Số|Nghị quyết số|Nghị định số|Thông tư(?:\s+liên\s+tịch)?\s+số|Quyết định số|Công văn số|Chỉ thị số)\s*:?\s*([0-9]+(?:/[0-9]{4})?/[A-ZĐ0-9](?:[A-ZĐ0-9/&]|\s*-\s*[A-ZĐ0-9/&])*)",
         top,
         flags=re.I,
     )
-    doc_code = m_num.group(1).strip().rstrip("/") if m_num else ""
+    doc_code = re.sub(r"\s*-\s*", "-", m_num.group(1)).strip().rstrip("/-") if m_num else ""
 
     doc_type = "van_ban_hd"
     doc_type_label = "Văn bản hướng dẫn thi hành"
@@ -274,6 +307,8 @@ def detect_doc_metadata(paragraphs: list) -> dict:
     preamble_pre_art1 = []
     for p in paragraphs[:25]:
         if re.match(r"^(?:Chương\s+[IVXLCDM]+|Điều\s+1\b)", p, flags=re.I):
+            break
+        if doc_type == "thong_tu_lt" and re.match(r"^THÔNG TƯ LIÊN TỊCH\b", p, flags=re.I) and preamble_pre_art1:
             break
         if not re.match(r"^(?:căn cứ|theo đề nghị)\b", p, flags=re.I):
             preamble_pre_art1.append(p)
@@ -336,8 +371,21 @@ def detect_doc_metadata(paragraphs: list) -> dict:
         if re.match(r"^(NGHỊ ĐỊNH|THÔNG TƯ|QUYẾT ĐỊNH|NGHỊ QUYẾT)\s+[0-9]+/", p, flags=re.I):
             continue
         if re.match(r"^(NGHỊ ĐỊNH|NGHỊ QUYẾT|THÔNG TƯ LIÊN TỊCH|THÔNG TƯ|QUYẾT ĐỊNH|CHỈ THỊ|HƯỚNG DẪN)\b", p, flags=re.I):
-            nxt = paragraphs[i + 1] if i + 1 < len(paragraphs) and not paragraphs[i + 1].lower().startswith(("căn cứ", "theo đề nghị", "kính gửi")) else ""
-            title = f"{p} {nxt}".strip() if len(p) < 120 and nxt else p
+            parts = [p]
+            for j in range(i + 1, min(i + 7, len(paragraphs))):
+                nxt = paragraphs[j].strip()
+                if not nxt:
+                    break
+                if re.match(r"^(?:căn cứ|theo đề nghị|kính gửi|chương\s+[ivxlcdm]+|điều\s+1\b|chính phủ\b|quốc hội\b|bộ trưởng\b|viện trưởng\b|chánh án\b|hội đồng thẩm phán\b|ủy ban thường vụ\b)", nxt, flags=re.I):
+                    break
+                if re.fullmatch(r"[\-—–_=*·•\s]{3,}", nxt):
+                    break
+                if len(nxt) >= 4 and nxt == nxt.upper() and any(c.isalpha() for c in nxt):
+                    break
+                parts.append(nxt)
+                if len(" ".join(parts)) >= 320:
+                    break
+            title = " ".join(parts).strip()
             if amend_note and amend_note.strip().lower() not in title.lower():
                 title = f"{title}{amend_note}"
             break
