@@ -21,8 +21,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Cài đặt thư viện bóc tách PDF (tùy chọn)
-        run: pip install pdfplumber
+      - name: Cài đặt công cụ bóc tách PDF & OCR tiếng Việt (Tesseract)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-vie poppler-utils
+          pip install -q pdfplumber
 
       - name: Quét cổng VBQPPL chính thống & bóc tách liên kết điều luật
         id: crawl
@@ -32,9 +35,39 @@ jobs:
           if [ -n "$STAGED_FILES" ]; then
             echo "has_staged=true" >> "$GITHUB_OUTPUT"
           else
-            git checkout -- crawler/state_seen.json 2>/dev/null || true
+            git checkout -- crawler/state_seen.json crawler/last_crawl_report.json 2>/dev/null || true
             echo "has_staged=false" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Xuất báo cáo quét từng cổng lên GitHub Actions Summary
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          rep_p = Path("crawler/last_crawl_report.json")
+          summary = Path(os.environ["GITHUB_STEP_SUMMARY"])
+          if not rep_p.exists():
+              summary.write_text("### Không có tệp báo cáo quét.\n", encoding="utf-8")
+              raise SystemExit(0)
+          rep = json.loads(rep_p.read_text(encoding="utf-8"))
+          lines = [
+              f"## Báo cáo quét tự động VBQPPL ({rep.get('ranAt', '')})",
+              "",
+              "| Nguồn | Phát hiện | Đã kiểm tra | Chờ duyệt mới | Trùng | Không liên quan | Chặn anti-bot |",
+              "|---|---:|---:|---:|---:|---:|---|",
+          ]
+          for s in rep.get("sources", []):
+              ab = "Có (Cloudflare)" if s.get("blockedAntiBot") else "Không"
+              lines.append(
+                  f"| {s['id']} | {s['discovered']} | {s['checked']} | **{s['staged']}** | {s['skippedDuplicate']} | {s['skippedIrrelevant']} | {ab} |"
+              )
+          if rep.get("newlyStaged"):
+              lines += ["", "### Văn bản mới phát hiện chờ kiểm duyệt 1 chạm:"]
+              for d in rep["newlyStaged"]:
+                  lines.append(f"- **{d['code']}** (`{d.get('lawEra')}`, liên kết `{d['guidingCount']}` điều): {d['title'][:120]}")
+          summary.write_text("\n".join(lines) + "\n", encoding="utf-8")
+          PY
 
       - name: Tạo Pull Request kiểm duyệt 1 chạm nếu có văn bản mới
         if: steps.crawl.outputs.has_staged == 'true'
@@ -45,5 +78,5 @@ jobs:
           title: "📜 [Kiểm duyệt 1 chạm] Phát hiện VBQPPL hướng dẫn mới liên quan các Bộ luật 2026"
           body: |
             Hệ thống quét tự động vừa phát hiện văn bản quy phạm pháp luật công khai mới có viện dẫn đến các Bộ luật trên ứng dụng **Tra cứu Luật 2026**.
-            - Xem chi tiết các tệp JSON đã bóc tách điều khoản tại `crawler/staging/`.
+            - Xem chi tiết các tệp JSON đã bóc tách điều khoản tại `crawler/staging/` và báo cáo chi tiết tại `crawler/last_crawl_report.json`.
             - Sau khi kiểm tra, bấm **Merge pull request** và chạy workflow **Xuất bản gói OTA đã duyệt** để đồng bộ tới toàn bộ ứng dụng Web/PWA & Android APK.
