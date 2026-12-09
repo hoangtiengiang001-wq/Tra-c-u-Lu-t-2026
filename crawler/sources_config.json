@@ -1,42 +1,90 @@
 {
-  "schemaVersion": "2.0",
+  "schemaVersion": "2.1",
   "appName": "Tra cứu Luật 2026",
   "scheduleCron": "0 */6 * * *",
+  "minIssuedYear": 2024,
+  "maxDocsPerSource": 35,
+  "titleHintKeywords": [
+    "hình sự",
+    "tố tụng",
+    "điều tra",
+    "tạm giữ",
+    "tạm giam",
+    "giám sát điện tử",
+    "vật chứng",
+    "xử phạt vi phạm hành chính",
+    "xử lý vi phạm hành chính",
+    "giám định",
+    "thi hành án hình sự",
+    "phối hợp",
+    "nguồn tin về tội phạm",
+    "tội phạm",
+    "khởi tố",
+    "truy tố",
+    "bị can",
+    "bị cáo",
+    "thông tư liên tịch",
+    "nghị quyết",
+    "công an",
+    "kiểm sát",
+    "tòa án"
+  ],
   "sources": [
     {
-      "id": "vbpl_moj",
-      "name": "CSDL Quốc gia về văn bản pháp luật (Bộ Tư pháp)",
-      "baseUrl": "https://vbpl.vn",
-      "searchUrls": [
-        "https://vbpl.vn/VBQPPL_UserControls/Publishing_22/TimKiem/p_KetQuaTimKiemVanBan.aspx?Keyword=36/2026/QH16",
-        "https://vbpl.vn/VBQPPL_UserControls/Publishing_22/TimKiem/p_KetQuaTimKiemVanBan.aspx?Keyword=50/2026/QH16",
-        "https://vbpl.vn/VBQPPL_UserControls/Publishing_22/TimKiem/p_KetQuaTimKiemVanBan.aspx?Keyword=35/2026/QH16",
-        "https://vbpl.vn/VBQPPL_UserControls/Publishing_22/TimKiem/p_KetQuaTimKiemVanBan.aspx?Keyword=40/2026/QH16"
-      ]
-    },
-    {
-      "id": "congbao_gov",
-      "name": "Công báo nước CHXHCN Việt Nam & Cổng TTĐT Chính phủ",
+      "id": "congbao_chinhphu",
+      "adapter": "congbao",
+      "enabled": true,
+      "name": "Công báo điện tử nước CHXHCN Việt Nam (bản .docx chính thức)",
       "baseUrl": "https://congbao.chinhphu.vn",
       "searchUrls": [
-        "https://vanban.chinhphu.vn/?pageid=27160"
+        "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/bo-cong-an-c26.htm",
+        "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/vien-truong-vien-kiem-sat-nhan-dan-toi-cao-c27.htm",
+        "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/chanh-an-toa-an-nhan-dan-toi-cao-c24.htm",
+        "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/hoi-dong-tham-phan-toa-an-nhan-dan-toi-cao-c44.htm",
+        "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/thong-tu-lien-tich-l5.htm",
+        "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/nghi-quyet-lien-tich-l28.htm",
+        "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/chinh-phu-c1.htm",
+        "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/quoc-hoi-c31.htm"
       ]
     },
     {
-      "id": "tandtc",
-      "name": "Cổng TTĐT Tòa án nhân dân tối cao (Nghị quyết HĐTP, Án lệ, Giải đáp)",
-      "baseUrl": "https://www.toaan.gov.vn",
+      "id": "vanban_chinhphu",
+      "adapter": "vanban_chinhphu",
+      "enabled": true,
+      "name": "Hệ thống Văn bản quy phạm pháp luật — Cổng TTĐT Chính phủ (.pdf ký số)",
+      "baseUrl": "https://vanban.chinhphu.vn",
       "searchUrls": [
-        "https://www.toaan.gov.vn/webcenter/portal/tatc/van-ban-phap-luat"
+        "https://vanban.chinhphu.vn/he-thong-van-ban"
       ]
     },
     {
-      "id": "vksndtc_bca",
-      "name": "Cổng TTĐT VKSND tối cao & Cổng TTĐT Bộ Công an (VBQPPL công khai)",
+      "id": "vanban_bocongan",
+      "adapter": "bocongan",
+      "enabled": true,
+      "name": "Cổng TTĐT & Cơ sở dữ liệu văn bản Bộ Công an (.docx/.pdf công khai)",
+      "baseUrl": "https://bocongan.gov.vn",
+      "searchUrls": [
+        "https://bocongan.gov.vn/"
+      ]
+    },
+    {
+      "id": "vksndtc_qppl",
+      "adapter": "vksndtc",
+      "enabled": true,
+      "name": "Cổng TTĐT Viện kiểm sát nhân dân tối cao (VBQPPL công khai)",
       "baseUrl": "https://vksndtc.gov.vn",
       "searchUrls": [
-        "https://vksndtc.gov.vn/van-ban-phap-luat.html",
-        "https://bocongan.gov.vn/van-ban-quy-pham-phap-luat.html"
+        "https://vksndtc.gov.vn/vanban/Pages/qppl.aspx"
+      ]
+    },
+    {
+      "id": "thuvienphapluat",
+      "adapter": "thuvienphapluat",
+      "enabled": true,
+      "name": "Thư Viện Pháp Luật (công khai — dừng tự động nếu gặp Cloudflare chống bot)",
+      "baseUrl": "https://thuvienphapluat.vn",
+      "searchUrls": [
+        "https://thuvienphapluat.vn/"
       ]
     }
   ],
@@ -72,4 +120,3 @@
     "chỉ đạo nghiệp vụ nội bộ"
   ]
 }
-

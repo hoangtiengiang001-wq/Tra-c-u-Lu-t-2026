@@ -3,33 +3,121 @@
     "8b61aea38b46a9ed8d01dafb7907ad05e1f6212d6b252a70b6e079d5fa7ac15f": {
       "docId": "ttlt-05-2025-ttlt-bca-bqp-vksndtc-tandtc",
       "file": "TT_05-2025-BCA-BQP-VKSNDTC-TANDTC_1752050964639.pdf",
-      "stagedAt": "2026-12-07T03:49:38.812536+00:00"
+      "stagedAt": "2026-12-07T07:55:55.088186+00:00"
     },
     "b372956d4d94d0f5f349e4a6f9d8960d6f0d64b3f74d02ee1df41ae2955fbf52": {
       "docId": "ttlt-01-2026-ttlt-vksndtc-bca-bqp",
       "file": "TTLT 01.2026 phối hợp CQĐT VKS mới.pdf",
-      "stagedAt": "2026-12-07T03:49:38.939703+00:00"
+      "stagedAt": "2026-12-07T07:55:55.220128+00:00"
     },
     "7a4618394a2dfe16411362b43e88aad6c1bcca1f4749ad28f73d980051e03d96": {
       "docId": "ttlt-04-2025-ttlt-bca-vksndtc-tandtc",
       "file": "TTLT 04.2025.pdf",
-      "stagedAt": "2026-12-07T03:49:39.018737+00:00"
+      "stagedAt": "2026-12-07T07:55:55.301767+00:00"
     },
     "71fecd313248f77faaeaf3ee93468d73fcf6c730701875717de68b9299a58160": {
       "docId": "ttlt-05-2026-ttlt-bca-bqp-vksndtc-tandtc",
       "file": "TTLT số 05.2026.pdf",
-      "stagedAt": "2026-12-07T03:49:39.097645+00:00"
+      "stagedAt": "2026-12-07T07:55:55.381099+00:00"
     },
     "8b3329c3f6c68dfe560d2cfdc6cb60533bb29536b1038ef9521a6886ba14f8f3": {
       "docId": "ttlt-01-2017-ttlt-bca-bqp-btc-bnn-ptnt-vksndtc",
       "file": "TTLT-BCA-BQP-BTC-BNN&PTNT-VKSNDTC.pdf",
-      "stagedAt": "2026-12-07T03:49:39.177927+00:00"
+      "stagedAt": "2026-12-07T07:55:55.468099+00:00"
     },
     "975eb676e7e7e819307631739484a5c70fbfa0007ac712d751ccd731fcae27e4": {
       "docId": "nd-282-2025-nd-cp",
       "file": "NGHI DINH 282 NAM 2025 (DUOC SUA DOI BO SUNG BOI ND 347 NAM 2026).docx",
-      "stagedAt": "2026-12-07T03:49:39.367743+00:00"
+      "stagedAt": "2026-12-07T07:55:55.655715+00:00"
+    },
+    "c52171061ffd2f4d167830b08b97b25b50dff612afd540fe4312e97db6e2bd60": {
+      "docId": "ttlt-14-2026-ttlt-bca-bqp-vksndtc",
+      "code": "TTLT 14/2026/TTLT-BCA-BQP-VKSNDTC",
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-14-2026-ttlt-bca-bqp-vksndtc-470824.htm",
+      "stagedAt": "2026-12-09T08:33:41.782196+00:00"
+    },
+    "939639ef1b991caacd8de49ac8d7233965ae84fd2fcd7a7e8b5554000e01f97e": {
+      "docId": "ttlt-13-2026-ttlt-bca-bqp-btp-tandtc-vksndtc",
+      "code": "TTLT 13/2026/TTLT-BCA-BQP-BTP-TANDTC-VKSNDTC",
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-13-2026-ttlt-bca-bqp-btp-tandtc-vksndtc-470679.htm",
+      "stagedAt": "2026-12-09T08:33:42.024362+00:00"
+    },
+    "c1dcbf54a490065e13cbea15f1becbb5072816b248b43626903bc94adbe83b60": {
+      "docId": "ttlt-13-2026-ttlt-vksndtc-tandtc-bca-bqp-btp",
+      "code": "TTLT 13/2026/TTLT-VKSNDTC-TANDTC-BCA-BQP-BTP",
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-13-2026-ttlt-vksndtc-tandtc-bca-bqp-btp-470416.htm",
+      "stagedAt": "2026-12-09T08:33:42.510630+00:00"
+    },
+    "6cff99e8418917f135d408a050eb8844601eda30be69343ae5a49b14b816bda8": {
+      "docId": "ttlt-11-2026-ttlt-bca-tandtc-vksndtc-bqp-btp",
+      "code": "TTLT 11/2026/TTLT-BCA-TANDTC-VKSNDTC-BQP-BTP",
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-11-2026-ttlt-bca-tandtc-vksndtc-bqp-btp-470075.htm",
+      "stagedAt": "2026-12-09T08:33:43.555058+00:00"
+    },
+    "42741b5beaf34a4bfb0a6d252cd4ee360801a4a33125e255104d8bb5d964df66": {
+      "docId": "ttlt-12-2026-ttlt-vksndtc-tandtc-bca-bqp-btp-bng",
+      "code": "TTLT 12/2026/TTLT-VKSNDTC-TANDTC-BCA-BQP-BTP-BNG",
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-12-2026-ttlt-vksndtc-tandtc-bca-bqp-btp-bng-470113.htm",
+      "stagedAt": "2026-12-09T08:33:43.789826+00:00"
+    },
+    "6525174300569d59633244116adb9bbe484b67544aab92e7e7473a1715f9cd3f": {
+      "docId": "ttlt-09-2026-ttlt-bca-bqp-bng-byt-tandtc-vksndtc",
+      "code": "TTLT 09/2026/TTLT-BCA-BQP-BNG-BYT-TANDTC-VKSNDTC",
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-09-2026-ttlt-bca-bqp-bng-byt-tandtc-vksndtc-470074.htm",
+      "stagedAt": "2026-12-09T08:33:44.290838+00:00"
+    },
+    "e8217503dbdc1a80bb17ae3112e1e3019330babd13848410037607749903b700": {
+      "docId": "ttlt-08-2026-ttlt-bca-bqp-tandtc-vksndtc",
+      "code": "TTLT 08/2026/TTLT-BCA-BQP-TANDTC-VKSNDTC",
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-08-2026-ttlt-bca-bqp-tandtc-vksndtc-470073.htm",
+      "stagedAt": "2026-12-09T08:33:44.969779+00:00"
+    },
+    "a70bbf03652dbadccf9713bc13cbf7c3f12f3d8286c8e6de1bb7d538725c5518": {
+      "docId": "nq-01-2024-nq-hdtp",
+      "code": "NQ 01/2024/NQ-HĐTP",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2024-nq-hdtp-41972.htm",
+      "stagedAt": "2026-12-09T08:33:46.637818+00:00"
     }
   },
-  "urls": []
+  "urls": [
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-so-183-2026-tt-bca-470953.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-so-172-2026-tt-bca-470823.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-so-171-2026-tt-bca-470822.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-so-168-2026-tt-bca-470845.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-so-147-2026-tt-bca-470820.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-so-139-2026-tt-bca-470360.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-so-136-2026-tt-bca-470186.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2026-tt-vkstc-470876.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2026-tt-vkstc-470504.htm",
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220504",
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220513",
+    "https://vanban.bocongan.gov.vn/co-so-du-lieu-van-ban/thong-tu-ban-hanh-64-quy-trinh-giam-dinh-ky-thuat-hinh-su-1795765161",
+    "https://vanban.bocongan.gov.vn/co-so-du-lieu-van-ban/thong-tu-quy-dinh-bieu-mau-so-theo-doi-trong-thi-hanh-quyet-dinh-ap-dung-bien-phap-xu-ly-chuyen-huong-tai-cong-dong-bien-phap-giam-sat-dien-tu-va-ho-tro-tai-hoa-nhap-cong-dong-doi-voi-nguoi-chua-thanh-nien-1795765332",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-14-2026-ttlt-bca-bqp-vksndtc-470824.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-13-2026-ttlt-bca-bqp-btp-tandtc-vksndtc-470679.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-13-2026-ttlt-vksndtc-tandtc-bca-bqp-btp-470416.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-11-2026-ttlt-btp-tandtc-vksndtc-470500.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-12-2026-ttlt-bca-bqp-tandtc-vksndtc-470112.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-11-2026-ttlt-bca-tandtc-vksndtc-bqp-btp-470075.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-12-2026-ttlt-vksndtc-tandtc-bca-bqp-btp-bng-470113.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-10-2026-ttlt-bca-bqp-vksndtc-470028.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-09-2026-ttlt-bca-bqp-bng-byt-tandtc-vksndtc-470074.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-08-2026-ttlt-bca-bqp-tandtc-vksndtc-470073.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-06-2026-ttlt-bca-bqp-bng-btp-tandtc-vksndtc-470072.htm",
+    "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2026-nq-hdtp-469676.htm",
+    "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2024-nq-hdtp-41972.htm",
+    "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2022-nq-hdtp-37115.htm",
+    "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2021-nq-hdtp-36361.htm",
+    "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-2020-nq-hdtp-33305.htm",
+    "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2020-nq-hdtp-30924.htm",
+    "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-05-2019-nq-hdtp-29459.htm",
+    "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2026-tt-tandtc-470675.htm",
+    "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-39-qd-ca-39084.htm",
+    "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-594-qd-ca-36549.htm",
+    "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-276-qd-ca-32241.htm",
+    "https://congbao.chinhphu.vn/van-ban/nghi-quyet-lien-tich-so-72-2025-nqlt-ubtvqh15-cp-dctubtwmttqvn-44329.htm",
+    "https://congbao.chinhphu.vn/van-ban/nghi-quyet-lien-tich-so-01-2023-nqlt-cp-dctubtumttqvn-40411.htm",
+    "https://congbao.chinhphu.vn/van-ban/nghi-quyet-lien-tich-so-403-2017-nqlt-ubtvqh14-cp-dctubtwmttqvn-24072.htm",
+    "https://congbao.chinhphu.vn/van-ban/luat-so-49-2014-qh13-3728.htm"
+  ]
 }
