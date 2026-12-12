@@ -1714,17 +1714,47 @@
       return getDocEditionForCode(doc, code);
     };
     const cvMap = [
-      [/Công\s+văn\s+(?:số\s+)?732\/TANDTC-PC/g, 'cv732'],
-      [/Công\s+văn\s+(?:số\s+)?45\/TANDTC-PC/g, 'cv-45-tandtc-pc'],
-      [/Công\s+văn\s+(?:số\s+)?64\/TANDTC-PC/g, 'cv-64-tandtc-pc'],
-      [/Công\s+văn\s+(?:số\s+)?89\/TANDTC-PC/g, 'cv-89-tandtc-pc'],
-      [/Công\s+văn\s+(?:số\s+)?136\/TANDTC-PC/g, 'cv-136-tandtc-pc'],
-      [/Công\s+văn\s+(?:số\s+)?196\/TANDTC-PC/g, 'cv-196-tandtc-pc'],
-      [/Công\s+văn\s+(?:số\s+)?212\/TANDTC-PC/g, 'cv-212-tandtc-pc'],
-      [/Công\s+văn\s+(?:số\s+)?233\/TANDTC-PC/g, 'cv-233-tandtc-pc'],
-      [/Công\s+văn\s+(?:số\s+)?300\/TANDTC-V1/g, 'cv-300-tandtc-v1'],
-      [/Công\s+văn\s+(?:số\s+)?1557\/VKSTC-V1/g, 'cv-1557-vkstc-v1']
+      [/Công\s+văn\s+(?:số\s+)?732\/TANDTC-PC/gi, 'cv732'],
+      [/Công\s+văn\s+(?:số\s+)?0?1\/TANDTC-PC/gi, 'cv-01-tandtc-pc'],
+      [/(?:Công\s+văn|Giải\s+đáp)\s+(?:số\s+)?01\/GĐ-TANDTC/gi, 'cv-01-gd-tandtc'],
+      [/(?:Công\s+văn|Giải\s+đáp)\s+(?:số\s+)?01\/2017\/GĐ-TANDTC/gi, 'cv-01-2017-gd-tandtc'],
+      [/Giải\s+đáp\s+(?:HĐTP\s+|trực\s+tuyến\s+ngày\s+)?01\/0?4\/2026/gi, 'gd-hdtp-01-04-2026'],
+      [/Công\s+văn\s+(?:số\s+)?45\/TANDTC-PC/gi, 'cv-45-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?64\/TANDTC-PC/gi, 'cv-64-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?89\/TANDTC-PC/gi, 'cv-89-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?136\/TANDTC-PC/gi, 'cv-136-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?163\/TANDTC-PC/gi, 'cv-163-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?196\/TANDTC-PC/gi, 'cv-196-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?212\/TANDTC-PC/gi, 'cv-212-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?233\/TANDTC-PC/gi, 'cv-233-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?300\/TANDTC-V1/gi, 'cv-300-tandtc-v1'],
+      [/Công\s+văn\s+(?:số\s+)?1557\/VKSTC-V1\b/gi, 'cv-1557-vkstc-v1'],
+      [/Công\s+văn\s+(?:số\s+)?2160\/VKSTC-V14/gi, 'cv-2160-vkstc-v14'],
+      [/Công\s+văn\s+(?:số\s+)?3671\/VKSTC-V7/gi, 'cv-3671-vkstc-v7'],
+      [/Công\s+văn\s+(?:số\s+)?4962\/VKSTC-V14/gi, 'cv-4962-vkstc-v14'],
+      [/Công\s+văn\s+(?:số\s+)?5024\/VKSTC-V14/gi, 'cv-5024-vkstc-v14'],
+      [/Công\s+văn\s+(?:số\s+)?5442\/VKSTC-V14/gi, 'cv-5442-vkstc-v14'],
+      [/Công\s+văn\s+(?:số\s+)?5887\/VKSTC-V14/gi, 'cv-5887-vkstc-v14'],
+      [/Công\s+văn\s+(?:số\s+)?851\/VKSTC-V2/gi, 'cv-851-vkstc-v2'],
+      [/Hướng\s+dẫn\s+(?:liên\s+ngành\s+)?(?:số\s+)?218\/HDLN-VKSTC-BCA/gi, 'hdln-218-hdln-vkstc-bca'],
+      [/Hướng\s+dẫn\s+(?:liên\s+ngành\s+)?(?:số\s+)?14\/HDLN-BCA-VKSNDTC/gi, 'hdln-14-hdln-bca-vksndtc'],
+      [/Hướng\s+dẫn\s+(?:liên\s+ngành\s+)?(?:số\s+)?2010\/HDLN\b/gi, 'hdln-2010-hdln'],
+      [/Nghị\s+quyết\s+(?:số\s+)?01\/2016\/NQ-HĐTP/gi, 'nq-01-2016-nq-hdtp'],
+      [/Nghị\s+quyết\s+(?:số\s+)?01\/2018\/NQ-HĐTP/gi, 'nq-01-2018-nq-hdtp'],
+      [/Nghị\s+quyết\s+(?:số\s+)?02\/2018\/NQ-HĐTP/gi, 'nq-02-2018-nq-hdtp'],
+      [/Nghị\s+quyết\s+(?:số\s+)?05\/2018\/NQ-HĐTP/gi, 'nq-05-2018-nq-hdtp'],
+      [/Nghị\s+quyết\s+(?:số\s+)?02\/2019\/NQ-HĐTP/gi, 'nq-02-2019-nq-hdtp'],
+      [/Nghị\s+quyết\s+(?:số\s+)?03\/2019\/NQ-HĐTP/gi, 'nq-03-2019-nq-hdtp'],
+      [/Nghị\s+quyết\s+(?:số\s+)?05\/2019\/NQ-HĐTP/gi, 'nq-05-2019-nq-hdtp'],
+      [/Nghị\s+quyết\s+(?:số\s+)?06\/2019\/NQ-HĐTP/gi, 'nq-06-2019-nq-hdtp'],
+      [/Nghị\s+quyết\s+(?:số\s+)?07\/2019\/NQ-HĐTP/gi, 'nq-07-2019-nq-hdtp'],
+      [/Nghị\s+quyết\s+(?:số\s+)?03\/2020\/NQ-HĐTP/gi, 'nq-03-2020-nq-hdtp'],
+      [/Nghị\s+quyết\s+(?:số\s+)?03\/2022\/NQ-HĐTP/gi, 'nq-03-2022-nq-hdtp'],
+      [/Thông\s+tư\s+liên\s+tịch\s+(?:số\s+)?01\/2017\/TTLT-BCA-BQP-BTC-BNN&amp;PTNT-VKSNDTC/gi, 'ttlt-01-2017-ttlt-bca-bqp-btc-bnn-ptnt-vksndtc'],
+      [/Thông\s+tư\s+liên\s+tịch\s+(?:số\s+)?01\/2025\/TTLT-BCA-BQP-BTP-BNN&amp;PTNT-BTC-VKSNDTC-TANDTC/gi, 'ttlt-01-2025-ttlt-bca-bqp-btp-bnn-ptnt-btc-vksndtc-tandtc'],
+      [/Thông\s+tư\s+(?:số\s+)?22\/2019\/TT-BYT/gi, 'tt-22-2019-tt-byt']
     ];
+    const availableDocsSet = new Set((getDataset('docs') || []).map((d) => d && d.id).filter(Boolean));
     let out = escapedHtml
       .replace(
         /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?(?:Bộ\s+luật\s+Hình\s+sự|BLHS)(?:\s+năm\s+(?:2015|2026))?(?!\s+năm\s+1999))(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
@@ -1760,8 +1790,8 @@
       );
 
     cvMap.forEach(([rx, targetDocId]) => {
-      if (doc && doc.id === targetDocId) return;
-      const safeRx = new RegExp(`(^|[^0-9A-Za-zÀ-ỹĐđ])(${rx.source})(?=[^0-9A-Za-zÀ-ỹĐđ]|$)`, 'g');
+      if ((doc && doc.id === targetDocId) || !availableDocsSet.has(targetDocId)) return;
+      const safeRx = new RegExp(`(^|[^0-9A-Za-zÀ-ỹĐđ])(${rx.source})(?=[^0-9A-Za-zÀ-ỹĐđ]|$)`, 'gi');
       out = out.replace(safeRx, (full, sep, phrase) => `${sep}<button type="button" class="xref-link" data-xref-code="docs" data-xref-id="${targetDocId}">${phrase}</button>`);
     });
 
@@ -1873,7 +1903,7 @@
     // 1. Identify where actual content begins (skip raw duplicated letterhead lines)
     let startIdx = 0;
     const isContentStart = (ln) =>
-      /^(?:Căn\s+cứ\s|Theo\s+đề\s+nghị\s|QUYẾT\s+NGHỊ\s*:?|Chương\s+[IVXLCDM\d]+\b|Phần\s+[IVXLCDM\d]+\b|Mục\s+\d+\b|Điều\s+\d+[a-z]?\s*[.:]|[IVX]+\.\s|Kính\s+gửi\s*:|Ngày\s+\d+\s+và\s+ngày|Danh\s+mục\s)/i.test(ln);
+      /^(?:Căn\s+cứ\s|Theo\s+đề\s+nghị\s|QUYẾT\s+NGHỊ\s*:?|Chương\s+[IVXLCDM\d]+\b|Phần\s+[IVXLCDM\d]+\b|Mục\s+\d+\b|Điều\s+\d+[a-z]?\s*[.:]|[IVX]+\.\s|[AB]\.\s+[A-ZÀ-ỸĐ]|Câu(?:\s+hỏi)?\s+\d+\s*[.:]|Kính\s+gửi\s*:|Ngày\s+\d+\s+và\s+ngày|Danh\s+mục\s)/i.test(ln);
 
     for (let i = 0; i < Math.min(lines.length, 20); i++) {
       if (isContentStart(lines[i])) {
@@ -1919,7 +1949,7 @@
     let sigStart = endIdx;
     for (let i = endIdx - 1; i >= Math.max(startIdx, endIdx - 22); i--) {
       const ln = lines[i];
-      if (/^(?:Điều\s+\d+|Chương\s+|1\.|2\.|3\.|a\)|b\))/.test(ln)) break;
+      if (/^(?:Điều\s+\d+|Chương\s+|Câu(?:\s+hỏi)?\s+\d+|Trả\s+lời\b|Giải\s+đáp\b|1\.|2\.|3\.|a\)|b\))/.test(ln)) break;
       const isSigLine =
         /^(?:KT\.|TM\.|Q\.|TL\.|THỨ\s+TRƯỞNG|PHÓ\s+CHÁNH\s+ÁN|PHÓ\s+VIỆN\s+TRƯỞNG|CHỦ\s+TỊCH|BỘ\s+TRƯỞNG|CHÁNH\s+ÁN|VIỆN\s+TRƯỞNG|TOÀ\s+ÁN|TÒA\s+ÁN|BỘ\s+CÔNG\s+AN|BỘ\s+QUỐC\s+PHÒNG|BỘ\s+TÀI\s+CHÍNH|BỘ\s+NÔNG\s+NGHIỆP|Thượng\s+tướng|Trung\s+tướng|Thiếu\s+tướng|Đại\s+tướng)/i.test(ln) ||
         (sigStart < endIdx && ln.length <= 65 && !/[.;]$/.test(ln) && !/^(?:Trong\s+quá\s+trình|Nghị\s+quyết\s+này|Chánh\s+án\s+Tòa\s+án|Trên\s+đây)/i.test(ln));
@@ -1943,7 +1973,8 @@
     }
 
     const isGuidingNotice = doc.docType === 'cong_van_hd';
-    const hasStatuteArticles = lines.slice(startIdx, endIdx).some((ln) => /^Điều\s+\d+[a-z]?\s*[.:]/i.test(ln));
+    // Treat as statute-structured only when Điều 1. exists (not inline quotes like "Điều 74: ..." inside a Công văn Q&A)
+    const hasStatuteArticles = lines.slice(startIdx, endIdx).some((ln) => /^Điều\s+0?1\s*\./i.test(ln));
 
     // 3. Collect Legal Basis & Enacting preamble before first Chương / Điều / I. / 1.
     let i = startIdx;
@@ -1951,7 +1982,7 @@
     let inRecipientBullets = false;
     while (i < endIdx) {
       const ln = lines[i];
-      if (/^(?:Chương\s+[IVXLCDM\d]+\b|Phần\s+[IVXLCDM\d]+\b|Mục\s+\d+\b|Điều\s+\d+[a-z]?\s*[.:]|[IVX]{1,4}\.\s)/i.test(ln)) {
+      if (/^(?:Chương\s+[IVXLCDM\d]+\b|Phần\s+[IVXLCDM\d]+\b|Mục\s+\d+\b|Điều\s+\d+[a-z]?\s*[.:]|[IVX]{1,4}\.\s|[AB]\.\s+[A-ZÀ-ỸĐ]|Câu(?:\s+hỏi)?\s+\d+\s*[.:])/i.test(ln)) {
         break;
       }
       if (isGuidingNotice && !hasStatuteArticles && /^1\.\s+/.test(ln)) {
@@ -1994,11 +2025,13 @@
     let expectedNum = 1;
     const isAllCapsHeading = (s) => s && s.length >= 4 && s.length <= 150 && s === s.toUpperCase() && /[A-ZÀ-ỸĐ]/.test(s) && !/^ĐIỀU\s+\d+/.test(s);
 
-    const romanSectionHasItems = (fromIdx) => {
+    const romanSectionHasItems = (fromIdx, expNum) => {
+      const expRx = expNum > 1 ? new RegExp(`^${expNum}\\.\\s+`) : null;
       for (let k = fromIdx + 1; k < endIdx; k++) {
         const probe = lines[k];
-        if (/^([IVX]{1,4})\.\s+/.test(probe) && probe.length <= 130 && !probe.endsWith('.')) return false;
-        if (/^1\.\s+/.test(probe)) return true;
+        if (/^([IVX]{1,4})\.\s+/.test(probe) && probe.length <= 130) return false;
+        if (/^(?:1\.\s+|Câu(?:\s+hỏi)?\s+\d+\s*[.:])/i.test(probe)) return 'one';
+        if (expRx && expRx.test(probe)) return 'cont';
       }
       return false;
     };
@@ -2040,7 +2073,7 @@
       }
 
       const mArt = ln.match(/^(Điều\s+\d+[a-z]?)\s*[.:]\s*(.*)$/);
-      if (mArt) {
+      if (mArt && (!isGuidingNotice || hasStatuteArticles)) {
         let rest = mArt[2].trim();
         let artTitle = rest;
         let leadText = '';
@@ -2068,14 +2101,27 @@
       }
 
       // Roman numeral sections: ALL-CAPS (e.g. CV 732) OR Công văn parts (e.g. "I. Về hình sự", "II. TỐ TỤNG HÌNH SỰ")
+      const mLetterPart = isGuidingNotice && !hasStatuteArticles && ln.match(/^([AB])\.\s+([A-ZÀ-ỸĐ][^.]{2,140})$/);
+      if (mLetterPart && ln === ln.toUpperCase()) {
+        curRoman = '';
+        expectedNum = 1;
+        quoteDepth = 0;
+        curChapter = `${mLetterPart[1]}. ${mLetterPart[2].trim()}`;
+        curArticle = null;
+        out.nodes.push({ type: 'chapter', id: `doc_chap_${++chapSeq}`, code: `Phần ${mLetterPart[1]}`, title: mLetterPart[2].trim() });
+        continue;
+      }
       const mRoman = ln.match(/^([IVX]{1,4})\.\s+(.{3,140})$/);
-      if (mRoman && !ln.endsWith('.') && !/^\d/.test(mRoman[2]) && (ln === ln.toUpperCase() || (isGuidingNotice && !hasStatuteArticles))) {
+      const romMatchType = (mRoman && !/^\d/.test(mRoman[2]) && (ln === ln.toUpperCase() || (isGuidingNotice && !hasStatuteArticles)))
+        ? romanSectionHasItems(i, expectedNum)
+        : false;
+      if (mRoman && !/^\d/.test(mRoman[2]) && (ln === ln.toUpperCase() || (isGuidingNotice && !hasStatuteArticles)) && (!ln.endsWith('.') || romMatchType)) {
         const romCode = mRoman[1].toUpperCase();
         const romTitle = mRoman[2].trim();
         curRoman = romCode;
-        expectedNum = 1;
+        if (romMatchType === 'one' || romCode === 'I' || !romMatchType) expectedNum = 1;
         quoteDepth = 0;
-        if (isGuidingNotice && !hasStatuteArticles && romanSectionHasItems(i)) {
+        if (isGuidingNotice && !hasStatuteArticles && romMatchType) {
           curChapter = `${romCode}. ${romTitle}`;
           curArticle = null;
           out.nodes.push({ type: 'chapter', id: `doc_chap_${++chapSeq}`, code: `Phần ${romCode}`, title: romTitle });
@@ -2097,6 +2143,39 @@
       }
 
       if (isGuidingNotice && !hasStatuteArticles) {
+        // Explicit Q&A items ("Câu 1.", "Câu 01:", "Câu hỏi 1:") inside Giải đáp / Hướng dẫn liên ngành
+        const mCau = ln.match(/^Câu(?:\s+hỏi)?\s+0*(\d+)\s*[.:]\s*(.*)$/i);
+        if (mCau && quoteDepth <= 0) {
+          const qNum = parseInt(mCau[1], 10);
+          const rest = (mCau[2] || '').trim();
+          const anchor = `Câu ${qNum}`;
+          let cardTitle = rest;
+          let firstPara = null;
+          const mSplitAns = rest.match(/^(.*?\?)\s+(Trả\s+lời\s*:.*)$/i);
+          if (mSplitAns) {
+            cardTitle = mSplitAns[1].trim();
+            firstPara = mSplitAns[2].trim();
+          } else if (rest.length > 220 && !rest.endsWith('?')) {
+            cardTitle = rest.slice(0, 125).replace(/\s+\S*$/, '') + '…';
+            firstPara = ln;
+          }
+          curArticle = {
+            type: 'article',
+            id: `doc_art_${++artSeq}`,
+            idx: artSeq - 1,
+            numLabel: anchor,
+            anchorKey: anchor,
+            title: cardTitle || anchor,
+            chapter: curChapter,
+            paragraphs: firstPara ? [firstPara] : []
+          };
+          out.nodes.push(curArticle);
+          out.articles.push(curArticle);
+          quoteDepth = Math.max(0, (ln.match(/“/g) || []).length - (ln.match(/”/g) || []).length);
+          if (rest.endsWith('?')) quoteDepth = 0;
+          continue;
+        }
+
         // Decimal sub-items: e.g. "1.1. ...", "2.1. ..."
         const mSub = ln.match(/^(\d+\.\d+)\.\s+(.*)$/);
         if (mSub && quoteDepth <= 0) {
@@ -2125,12 +2204,29 @@
         if (mNum) {
           const numVal = parseInt(mNum[1], 10);
           const rest = mNum[2].trim();
+          if (numVal < 1 || numVal > 120) {
+            if (curArticle) curArticle.paragraphs.push(ln);
+            continue;
+          }
           const prevLine = curArticle && curArticle.paragraphs.length
             ? curArticle.paragraphs[curArticle.paragraphs.length - 1]
             : '';
           const isExplicitItem = /^(?:Nội dung\s+thứ|Về\s+việc|Đối\s+với\s+một\s+số)\b/i.test(rest);
+          // Prevent inline "1. ... 2. ..." answer sub-points from resetting outer question numbering when expectedNum exists ahead
+          let hasUpcomingExpected = false;
+          if (numVal === 1 && expectedNum > 2) {
+            const expRx = new RegExp(`^${expectedNum}\\.\\s+`);
+            for (let k = i + 1; k < Math.min(endIdx, i + 20); k++) {
+              if (expRx.test(lines[k])) {
+                hasUpcomingExpected = true;
+                break;
+              }
+            }
+          }
           const looksQuoted = !isExplicitItem && (
             quoteDepth > 0 ||
+            hasUpcomingExpected ||
+            (numVal === 1 && expectedNum > 2 && /^(?:trả\s+lời|giải\s+đáp)\s*:\s*$/i.test(prevLine)) ||
             ln.startsWith('“') ||
             /(?:quy\s+định(?:\s+như\s+sau)?|hướng\s+dẫn|như\s+sau)\s*:\s*$/i.test(prevLine)
           );
@@ -3894,8 +3990,8 @@
       const bannerTxt = document.getElementById('appReleaseBannerText');
       const statusDot = document.getElementById('otaStatusDot');
 
-      const curVer = info.installedVersion || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersion()) || '2.3.1';
-      const curCode = info.installedVersionCode || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersionCode()) || 14;
+      const curVer = info.installedVersion || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersion()) || '2.3.2';
+      const curCode = info.installedVersionCode || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersionCode()) || 15;
 
       if (info.hasUpdate && info.latest) {
         const sizeMb = info.latest.apkSizeBytes ? ` (${(info.latest.apkSizeBytes / (1024 * 1024)).toFixed(2)} MB)` : '';
@@ -4139,7 +4235,7 @@
       if (info && info.version) {
         const pill = document.getElementById('otaCurrentVerPill');
         if (pill) {
-          const appVer = info.appVersion || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersion && window.LuatOtaSync.getInstalledAppVersion()) || '2.3.1';
+          const appVer = info.appVersion || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersion && window.LuatOtaSync.getInstalledAppVersion()) || '2.3.2';
           pill.textContent = `Phiên bản ${appVer} · Dữ liệu ${info.version}`;
         }
       }

@@ -6,10 +6,10 @@
   const ENDPOINT_KEY = 'tcl2026_ota_endpoint';
   const FALLBACK_DOCS_KEY = 'tcl2026_ota_docs_fallback';
   const FALLBACK_META_KEY = 'tcl2026_ota_meta_fallback';
-  const BASE_VERSION = '2026.12.5';
+  const BASE_VERSION = '2026.12.6';
   const BUNDLED_VERSION = BASE_VERSION;
-  const APP_VERSION = '2.3.1';
-  const APP_VERSION_CODE = 14;
+  const APP_VERSION = '2.3.2';
+  const APP_VERSION_CODE = 15;
   const OFFICIAL_OTA_URL = 'https://hoangtiengiang001-wq.github.io/Tra-c-u-Lu-t-2026/updates/manifest.json';
   const GITHUB_REPO = 'hoangtiengiang001-wq/Tra-c-u-Lu-t-2026';
   const GITHUB_RELEASE_API = `https://api.github.com/repos/${GITHUB_REPO}/releases/latest`;
