@@ -396,9 +396,21 @@ def extract_text_from_file(path: Path) -> list:
 def is_excluded_document(paragraphs: list, filename: str = "", cfg: dict = None) -> tuple:
     cfg = cfg or json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     head_text = filename + "\n" + "\n".join(paragraphs[:40])
+    # Neutralize legitimate statutory phrases like "ngôn ngữ không phổ biến" (NĐ 23/2015) before checking header markings
+    scan_text = re.sub(r"\b(?:ngôn\s+ngữ|ngòn\s+ngữ|thứ\s+tiếng|hiện\s+tượng|trường\s+hợp)\s+không\s+phổ\s+biến\b", "", head_text, flags=re.I)
     for pat in cfg.get("securityExclusionPatterns", []):
-        if re.search(pat, head_text, flags=re.I):
+        if re.search(pat, scan_text, flags=re.I):
             return True, f"Matched security/internal exclusion pattern: {pat}"
+    return False, ""
+
+
+def is_compendium_document(paragraphs: list, filename: str = "") -> tuple:
+    """Detect multi-document compendium compilations (e.g. FDVN books) that should be split instead of ingested as one doc."""
+    head = (filename + "\n" + "\n".join(paragraphs[:30])).lower()
+    if re.search(r"tổng hợp\s+(?:các\s+)?(?:hướng dẫn nghiệp vụ|nghị quyết\s+của\s+hội đồng thẩm phán)", head) and (
+        re.search(r"từ\s+năm\s+\d{4}\s*[–\-]\s*\d{4}", head) or "mục lục" in head or len(paragraphs) > 400
+    ):
+        return True, "Multi-document compendium compilation (must be split by individual document rather than ingested whole)"
     return False, ""
 
 
@@ -424,37 +436,51 @@ def _parse_vn_date(text: str, prefix_regex: str = "") -> tuple:
 
 
 def detect_doc_metadata(paragraphs: list) -> dict:
+    # Restrict doc-number extraction to actual header lines BEFORE body starts (prevents cited NQ inside Câu 1 from hijacking ID)
+    header_paras = []
+    for p in paragraphs[:35]:
+        if re.match(r"^(?:Điều\s+1\b|Câu(?:\s+hỏi)?\s+0?1\b|[IVX]+\.\s+(?:Về|Một|Vướng|Những|Hình)|1\.\s+)", p, flags=re.I):
+            break
+        header_paras.append(p)
+    header_scan = "\n".join(header_paras or paragraphs[:12])
     top = "\n".join(paragraphs[:45])
-    # Extract official number (Số: 12/2027/NĐ-CP, Số: 14/2026/TTLT-BCA- BQP -VKSNDTC, Số: 300/TANDTC-V1, etc.)
+    # Join wrapped doc-code continuation (hyphen at end of line or start of next line)
+    header_joined = re.sub(r"(Số:\s*[0-9]+(?:/[0-9]{4})?/[A-ZĐ0-9&-]+)-\s*\n\s*([A-ZĐ0-9&-]+)", r"\1-\2", header_scan)
+    header_joined = re.sub(r"(Số:\s*[0-9]+(?:/[0-9]{4})?/[A-ZĐ0-9&-]+)\s*\n\s*-([A-ZĐ0-9&-]+)", r"\1-\2", header_joined)
     m_num = re.search(
-        r"(?:Số|Nghị quyết số|Nghị định số|Thông tư(?:\s+liên\s+tịch)?\s+số|Quyết định số|Công văn số|Chỉ thị số)\s*:?\s*([0-9]+(?:/[0-9]{4})?/[A-ZĐ0-9](?:[A-ZĐ0-9&]|\s*-\s*[A-ZĐ0-9&])*)",
-        top,
+        r"(?:Số|Nghị quyết số|Nghị định số|Thông tư(?:\s+liên\s+tịch)?\s+số|Quyết định số|Công văn số|Chỉ thị số|Hướng dẫn số)\s*:?\s*([0-9]+(?:\s*/\s*[0-9]{4})?\s*/\s*[A-ZĐ0-9]+(?:-[A-ZĐ0-9&]+)*)",
+        header_joined,
         flags=re.I,
     )
-    doc_code = re.sub(r"\s*-\s*", "-", m_num.group(1)).strip().rstrip("/-") if m_num else ""
-    doc_code = re.sub(r"\s+(?:V/v|Về)\b.*$", "", doc_code, flags=re.I).strip()
+    doc_code = re.sub(r"\s*([/-])\s*", r"\1", m_num.group(1)).strip().rstrip("/-") if m_num else ""
+    doc_code = re.sub(r"\s*(?:V/v|Về)\b.*$", "", doc_code, flags=re.I).strip()
 
     doc_type = "van_ban_hd"
     doc_type_label = "Văn bản hướng dẫn thi hành"
     category = "nghi_quyet"
     heading_lines = "\n".join(
-        p for p in paragraphs[:25]
+        p for p in (header_paras or paragraphs[:20])
         if not re.match(r"^(?:căn cứ|theo đề nghị)\b", p, flags=re.I)
     ).upper()
     code_up = doc_code.upper()
+    is_giai_dap_hdtp = bool(re.search(r"NỘI DUNG GIẢI ĐÁP|GIẢI ĐÁP TRỰC TUYẾN|TỔNG HỢP.*GIẢI ĐÁP", heading_lines))
     if "TTLT" in code_up or re.search(r"(?:^|\n)\s*THÔNG TƯ LIÊN TỊCH\b", heading_lines):
         doc_type, doc_type_label = "thong_tu_lt", "Thông tư liên tịch"
     elif "/NĐ-CP" in code_up or re.search(r"(?:^|\n)\s*NGHỊ ĐỊNH\b", heading_lines):
         doc_type, doc_type_label = "nghi_dinh", "Nghị định Chính phủ"
     elif "/TT-" in code_up or re.search(r"(?:^|\n)\s*THÔNG TƯ\b", heading_lines):
         doc_type, doc_type_label = "thong_tu", "Thông tư"
-    elif "NQ-HĐTP" in code_up or (re.search(r"(?:^|\n)\s*NGHỊ QUYẾT\b", heading_lines) and "HĐTP" in top.upper()):
+    elif "NQ-HĐTP" in code_up or (re.search(r"(?:^|\n)\s*NGHỊ QUYẾT\b", heading_lines) and "HĐTP" in heading_lines):
         doc_type, doc_type_label = "nq_hdtp", "Nghị quyết HĐTP TANDTC"
     elif "/NQ-" in code_up or re.search(r"(?:^|\n)\s*NGHỊ QUYẾT\b", heading_lines):
         doc_type, doc_type_label = "nghi_quyet", "Nghị quyết"
+    elif "HDLN" in code_up or re.search(r"(?:^|\n)\s*HƯỚNG DẪN(?:\s+LIÊN\s+NGÀNH)?\s*$", heading_lines):
+        doc_type, doc_type_label = "cong_van_hd", "Hướng dẫn liên ngành"
+    elif is_giai_dap_hdtp or "/GĐ-TANDTC" in code_up or "/GĐ-" in code_up or re.search(r"(?:^|\n)\s*GIẢI\s+ĐÁP\b", heading_lines):
+        doc_type, doc_type_label = "cong_van_hd", "Giải đáp nghiệp vụ TANDTC"
     elif "/QĐ-" in code_up or re.search(r"(?:^|\n)\s*QUYẾT ĐỊNH\b", heading_lines):
         doc_type, doc_type_label = "quyet_dinh", "Quyết định"
-    elif "/CV-" in code_up or "CÔNG VĂN" in heading_lines or "V/V " in heading_lines or "VỀ VIỆC " in heading_lines:
+    elif "/CV-" in code_up or "CÔNG VĂN" in heading_lines or "V/V " in heading_lines or "VỀ VIỆC " in heading_lines or "/VKSTC-" in code_up or "/TANDTC-" in code_up:
         doc_type, doc_type_label = "cong_van_hd", "Công văn hướng dẫn"
     elif "ÁN LỆ" in heading_lines:
         doc_type, doc_type_label = "an_le", "Án lệ TANDTC"
@@ -485,6 +511,12 @@ def detect_doc_metadata(paragraphs: list) -> dict:
         "Bộ Quốc phòng",
         "Bộ Tài chính",
         "Bộ Nông nghiệp và Phát triển nông thôn",
+        "Bộ Y tế",
+    ]
+    body_aliases = [
+        ("viện ksnd tối cao", "Viện kiểm sát nhân dân tối cao"),
+        ("vksnd tối cao", "Viện kiểm sát nhân dân tối cao"),
+        ("tand tối cao", "Tòa án nhân dân tối cao"),
     ]
     def _find_bodies(scope_str: str) -> list:
         norm_scope = re.sub(r"\s+", " ", scope_str)
@@ -493,6 +525,10 @@ def detect_doc_metadata(paragraphs: list) -> dict:
             pos = norm_scope.find(bc.lower())
             if pos >= 0:
                 hits.append((pos, bc))
+        for pat, canon in body_aliases:
+            pos = norm_scope.find(pat)
+            if pos >= 0 and all(b != canon for _, b in hits):
+                hits.append((pos, canon))
         hits.sort(key=lambda t: t[0])
         out = [bc for _, bc in hits]
         if "Hội đồng Thẩm phán Tòa án nhân dân tối cao" in out and "Tòa án nhân dân tối cao" in out:
@@ -541,17 +577,18 @@ def detect_doc_metadata(paragraphs: list) -> dict:
     for i, p in enumerate(paragraphs[:25]):
         if re.match(r"^(NGHỊ ĐỊNH|THÔNG TƯ|QUYẾT ĐỊNH|NGHỊ QUYẾT)\s+[0-9]+/", p, flags=re.I):
             continue
-        if re.match(r"^(NGHỊ ĐỊNH|NGHỊ QUYẾT|THÔNG TƯ LIÊN TỊCH|THÔNG TƯ|QUYẾT ĐỊNH|CHỈ THỊ|HƯỚNG DẪN)\b", p, flags=re.I):
+        if re.match(r"^(NGHỊ ĐỊNH|NGHỊ QUYẾT|THÔNG TƯ LIÊN TỊCH|THÔNG TƯ|QUYẾT ĐỊNH|CHỈ THỊ|HƯỚNG DẪN|TỔNG HỢP)\b", p, flags=re.I):
             parts = [p]
+            is_tong_hop = p.upper().startswith("TỔNG HỢP")
             for j in range(i + 1, min(i + 7, len(paragraphs))):
                 nxt = paragraphs[j].strip()
                 if not nxt:
                     break
-                if re.match(r"^(?:căn cứ|theo đề nghị|kính gửi|chương\s+[ivxlcdm]+|điều\s+1\b|chính phủ\b|quốc hội\b|bộ trưởng\b|viện trưởng\b|chánh án\b|hội đồng thẩm phán\b|ủy ban thường vụ\b)", nxt, flags=re.I):
+                if re.match(r"^(?:căn cứ|theo đề nghị|kính gửi|cộng hòa|độc lập|chương\s+[ivxlcdm]+|điều\s+1\b|câu(?:\s+hỏi)?\s+0?1\b|quốc hội\b|bộ trưởng\b|viện trưởng\b|chánh án\b|hội đồng thẩm phán tòa án nhân dân tối cao$|chính phủ$|ủy ban thường vụ\b|[IVX]+\.\s|\()", nxt, flags=re.I):
                     break
                 if re.fullmatch(r"[\-—–_=*·•\s]{3,}", nxt):
                     break
-                if len(nxt) >= 4 and nxt == nxt.upper() and any(c.isalpha() for c in nxt):
+                if not is_tong_hop and len(nxt) >= 4 and nxt == nxt.upper() and any(c.isalpha() for c in nxt):
                     break
                 parts.append(nxt)
                 if len(" ".join(parts)) >= 320:
@@ -572,19 +609,27 @@ def detect_doc_metadata(paragraphs: list) -> dict:
     if not title:
         title = paragraphs[0][:180] if paragraphs else "Văn bản hướng dẫn thi hành"
 
-    short_prefix = {
-        "nghi_dinh": "NĐ",
-        "nq_hdtp": "NQ",
-        "nghi_quyet": "NQ",
-        "thong_tu_lt": "TTLT",
-        "thong_tu": "TT",
-        "quyet_dinh": "QĐ",
-        "an_le": "Án lệ",
-        "cong_van_hd": "CV",
-    }.get(doc_type, "VB")
+    if "HDLN" in code_up:
+        short_prefix = "HDLN"
+    elif is_giai_dap_hdtp and not doc_code:
+        short_prefix = "GĐ-HĐTP"
+    else:
+        short_prefix = {
+            "nghi_dinh": "NĐ",
+            "nq_hdtp": "NQ",
+            "nghi_quyet": "NQ",
+            "thong_tu_lt": "TTLT",
+            "thong_tu": "TT",
+            "quyet_dinh": "QĐ",
+            "an_le": "Án lệ",
+            "cong_van_hd": "CV",
+        }.get(doc_type, "VB")
     if doc_code:
-        display_code = doc_code if any(doc_code.upper().startswith(k) for k in ("NQ", "NĐ", "TT", "CV", "QĐ", "ÁN LỆ")) else f"{short_prefix} {doc_code}".strip()
+        display_code = doc_code if any(doc_code.upper().startswith(k) for k in ("NQ", "NĐ", "TT", "CV", "QĐ", "HDLN", "ÁN LỆ")) else f"{short_prefix} {doc_code}".strip()
         slug = re.sub(r"[^a-z0-9]+", "-", strip_accents(display_code)).strip("-")
+    elif is_giai_dap_hdtp:
+        display_code = f"Giải đáp HĐTP {issued_vn}"
+        slug = f"gd-hdtp-{issued_vn.replace('/', '-')}"
     else:
         hash6 = hashlib.sha256("\n".join(paragraphs).encode("utf-8")).hexdigest()[:6]
         display_code = f"{short_prefix} ({issued_vn})"
@@ -689,10 +734,21 @@ def extract_targets_and_links(
     seen = set()
 
     law_scan_re = re.compile(
-        r"(Luật\s+Tổ\s+chức\s+cơ\s+quan\s+điều\s+tra\s+hình\s+sự(?:\s+năm\s+(?!1999|2003)\d{4})?|Luật\s+(?:TC)?CQĐT(?:HS)?|"
+        r"(Bộ\s+luật\s+Tố\s+tụng\s+dân\s+sự(?:\s+năm\s+\d{4})?|\bBLTTDS\b|"
+        r"Bộ\s+luật\s+Dân\s+sự(?:\s+năm\s+\d{4})?|\bBLDS\b|"
+        r"Luật\s+Tố\s+tụng\s+hành\s+chính(?:\s+năm\s+\d{4})?|\bLTTHC\b|"
+        r"Luật\s+Thi\s+hành\s+án\s+hình\s+sự(?:\s+năm\s+\d{4})?|\bTHAHS\b|"
+        r"Luật\s+Thi\s+hành\s+án\s+dân\s+sự(?:\s+năm\s+\d{4})?|"
+        r"Luật\s+Giám\s+định\s+tư\s+pháp(?:\s+năm\s+\d{4})?|"
+        r"Luật\s+Tư\s+pháp\s+người\s+chưa\s+thành\s+niên(?:\s+năm\s+\d{4})?|"
+        r"Luật\s+Quản\s+lý,\s*sử\s+dụng\s+vũ\s+khí,\s*vật\s+liệu\s+nổ\s+và\s+công\s+cụ\s+hỗ\s+trợ|"
+        r"Luật\s+Hôn\s+nhân\s+và\s+gia\s+đình(?:\s+năm\s+\d{4})?|"
+        r"Luật\s+Đất\s+đai(?:\s+năm\s+\d{4})?|"
+        r"Luật\s+Tổ\s+chức\s+cơ\s+quan\s+điều\s+tra\s+hình\s+sự(?:\s+năm\s+(?!1999|2003)\d{4})?|Luật\s+(?:TC)?CQĐT(?:HS)?|"
         r"Bộ\s+luật\s+Tố\s+tụng\s+hình\s+sự(?:\s+năm\s+\d{4})?|\bBLTTHS\b|"
         r"Bộ\s+luật\s+Hình\s+sự(?:\s+năm\s+\d{4})?|\bBLHS\b|"
-        r"Luật\s+Xử\s+lý\s+vi\s+phạm\s+hành\s+chính(?:\s+năm\s+\d{4})?|Luật\s+XLVPHC)",
+        r"Luật\s+Xử\s+lý\s+vi\s+phạm\s+hành\s+chính(?:\s+năm\s+\d{4})?|Luật\s+XLVPHC|"
+        r"Bộ\s+luật\s+này)",
         flags=re.I,
     )
     ref_chunk_re = re.compile(
@@ -700,46 +756,138 @@ def extract_targets_and_links(
         flags=re.I,
     )
 
+    def roman_section_has_items(from_idx: int, exp_num: int):
+        exp_rx = re.compile(rf"^{exp_num}\.\s+") if exp_num > 1 else None
+        for k in range(from_idx + 1, len(paragraphs)):
+            probe = paragraphs[k]
+            if re.match(r"^([IVX]{1,4})\.\s+", probe) and len(probe) <= 130:
+                return ""
+            if re.match(r"^(?:1\.\s+|Câu(?:\s+hỏi)?\s+\d+\s*[.:])", probe, flags=re.I):
+                return "one"
+            if exp_rx and exp_rx.match(probe):
+                return "cont"
+        return ""
+
     cur_roman = ""
-    for p in paragraphs:
+    cur_anchor = "Toàn văn"
+    cur_src_ref = "Toàn văn văn bản"
+    in_statute_articles = False
+    expected_num = 1
+    quote_depth = 0
+    cur_article_paras = []
+    last_code_in_doc = target_codes[0] if len(target_codes) == 1 else ""
+    for idx_p, p in enumerate(paragraphs):
+        if re.match(r"^[AB]\.\s+[A-ZÀ-ỸĐ]", p) and p == p.upper() and len(p) <= 140:
+            cur_roman = ""
+            cur_anchor = "Toàn văn"
+            cur_src_ref = p[:75]
+            expected_num = 1
+            quote_depth = 0
+            cur_article_paras = []
         m_roman = re.match(r"^([IVX]{1,4})\.\s+(.+)$", p)
-        if m_roman and len(p) <= 130 and not p.endswith("."):
-            cur_roman = m_roman.group(1)
-        m_sub = re.match(r"^(\d+(?:\.\d+)?)\.\s+(.*)$", p)
+        rom_match_type = ""
+        if m_roman and len(p) <= 140 and not re.match(r"^\d", m_roman.group(2)):
+            rom_match_type = roman_section_has_items(idx_p, expected_num)
+        if m_roman and len(p) <= 140 and (not p.endswith(".") or rom_match_type) and not re.match(r"^\d", m_roman.group(2)):
+            cur_roman = m_roman.group(1).upper()
+            cur_anchor = f"Mục {cur_roman}"
+            cur_src_ref = f"Mục {cur_roman} ({m_roman.group(2)[:70]})"
+            if rom_match_type == "one" or cur_roman == "I" or not rom_match_type:
+                expected_num = 1
+            quote_depth = 0
+            cur_article_paras = []
+            if re.search(r"dân\s+sự|hành\s+chính|khiếu\s+kiện|tố\s+tụng\s+dân|kinh\s+doanh", m_roman.group(2), flags=re.I) and "xử lý hành chính" not in m_roman.group(2).lower():
+                last_code_in_doc = ""
+        m_cau = re.match(r"^(Câu(?:\s+hỏi)?\s+0*(\d+))\s*[.:]\s*(.*)$", p, flags=re.I)
+        m_dec = re.match(r"^(\d+\.\d+)\.\s+(.*)$", p)
+        m_sub = re.match(r"^(\d+)\.\s+(.*)$", p)
         m_head = re.match(r"^(Điều\s+\d+[a-z]?)\.\s*(.*)$", p)
+        is_statute_head = bool(m_head and (in_statute_articles or re.match(r"^Điều\s+0?1\b", p)))
         scan_p = p
-        if m_head:
+        if is_statute_head:
+            in_statute_articles = True
+            cur_anchor = m_head.group(1)
             cur_src_ref = f"{m_head.group(1)} ({m_head.group(2)[:70]})".strip()
             scan_p = m_head.group(2).strip()
-        elif m_sub and len(p) <= 360 and (p.endswith(("?", ":")) or len(m_sub.group(2)) <= 160):
-            prefix_sec = f"{cur_roman}." if cur_roman else ""
-            cur_src_ref = f"Mục {prefix_sec}{m_sub.group(1)} ({m_sub.group(2)[:70]})".strip()
+            quote_depth = 0
+            cur_article_paras = []
+        elif not in_statute_articles and m_cau and quote_depth <= 0:
+            cur_anchor = f"Câu {int(m_cau.group(2))}"
+            cur_src_ref = f"{cur_anchor} — {m_cau.group(3)[:75]}".strip(" —")
+            cur_article_paras = []
+        elif not in_statute_articles and m_dec and quote_depth <= 0 and int(m_dec.group(1).split(".")[0]) <= 120:
+            cur_anchor = f"Mục {m_dec.group(1)}"
+            cur_src_ref = f"{cur_anchor} ({m_dec.group(2)[:70]})".strip()
+            cur_article_paras = []
+        elif not in_statute_articles and m_sub and quote_depth <= 0 and 1 <= int(m_sub.group(1)) <= 120 and len(m_sub.group(2)) >= 4 and not p.startswith("“"):
+            num_val = int(m_sub.group(1))
+            prev_line = cur_article_paras[-1] if cur_article_paras else ""
+            has_upcoming_expected = num_val == 1 and expected_num > 2 and any(
+                re.match(rf"^{expected_num}\.\s+", paragraphs[k])
+                for k in range(idx_p + 1, min(len(paragraphs), idx_p + 20))
+            )
+            looks_answer_sub = (
+                num_val == 1
+                and expected_num > 2
+                and bool(re.match(r"^(?:trả\s+lời|giải\s+đáp)\s*:\s*$", prev_line, flags=re.I))
+            )
+            if num_val == expected_num or (num_val == 1 and not has_upcoming_expected and not looks_answer_sub):
+                expected_num = num_val + 1
+                prefix_sec = f"{cur_roman}." if cur_roman else ""
+                cur_anchor = f"Mục {prefix_sec}{m_sub.group(1)}"
+                cur_src_ref = f"{cur_anchor} ({m_sub.group(2)[:70]})".strip()
+                cur_article_paras = []
+            else:
+                cur_article_paras.append(p)
+        else:
+            cur_article_paras.append(p)
+        quote_depth = max(0, quote_depth + p.count("“") - p.count("”"))
+        if p.endswith("?") or re.match(r"^Về nội dung này\b", p, flags=re.I):
+            quote_depth = 0
         if not scan_p or scan_p.lower().startswith("căn cứ "):
             continue
 
         prev_law_end = 0
+        last_code_is_old = False
         for m_law in law_scan_re.finditer(scan_p):
             law_str = m_law.group(1)
             law_str_low = law_str.lower()
-            if "năm 1999" in law_str_low or "năm 2003" in law_str_low:
+            tail_after = scan_p[m_law.start():m_law.end() + 32].lower()
+            if any(tag in law_str_low or tag in tail_after for tag in ("năm 1999", "năm 2003", "19/2003/qh11", "19/2003/qhl1", "15/1999/qh10")):
                 prev_law_end = m_law.end()
+                last_code_in_doc = ""
+                last_code_is_old = True
                 continue
             prefix = re.sub(r"\s+của\s*$", "", scan_p[prev_law_end:m_law.start()], flags=re.I)
             prev_law_end = m_law.end()
+            t_code = None
+            if "bộ luật này" in law_str_low:
+                if last_code_is_old:
+                    continue
+                t_code = last_code_in_doc or (target_codes[0] if len(target_codes) == 1 else None)
+            else:
+                last_code_is_old = False
+                for cand_code, rx in LAW_NAME_TO_CODE:
+                    if rx.search(law_str):
+                        t_code = cand_code
+                        last_code_in_doc = cand_code
+                        break
+            if not t_code:
+                last_code_in_doc = ""
+                continue
+            # Also catch earlier "Điều X ... và [tên tội] quy định tại Điều Y của Bộ luật..." in the same sentence
             m_ref = ref_chunk_re.search(prefix)
             if not m_ref:
                 continue
-            cite_phrase = m_ref.group(1).strip(" ,;-")
-            if not re.search(r"\b(?:điều|các\s+điều)\b", cite_phrase, flags=re.I):
-                continue
-
-            t_code = None
-            for cand_code, rx in LAW_NAME_TO_CODE:
-                if rx.search(law_str):
-                    t_code = cand_code
-                    break
-            if not t_code:
-                continue
+            cite_phrases = [m_ref.group(1).strip(" ,;-")]
+            before_ref = prefix[:m_ref.start()]
+            # Look inside the same sentence (after last '.') for an earlier "Điều N ... (và|hoặc) Tội ... quy định tại" sharing this Law
+            last_sent = before_ref.split(".")[-1]
+            for extra_m in re.finditer(r"((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?(?:các\s+)?điều\s+\d+[a-z]?(?:\s*(?:,|và|hoặc|[–\-])\s*(?:điều\s+)?\d+[a-z]?)*)", last_sent, flags=re.I):
+                ep = extra_m.group(1).strip(" ,;-")
+                ctx_win = last_sent[max(0, extra_m.start() - 50):extra_m.end() + 55]
+                if ep and not re.search(r"\b(?:nghị\s+định|thông\s+tư|ttlt|nghị\s+quyết|quyết\s+định|pháp\s+lệnh|năm\s+1999|năm\s+2003|19/2003/qh11|luật\s+(?!hình|tố\s+tụng\s+hình|tổ\s+chức\s+cơ\s+quan|xử\s+lý\s+vi\s+phạm))", ctx_win, flags=re.I):
+                    cite_phrases.insert(0, ep)
             if t_code not in target_codes:
                 target_codes.append(t_code)
                 target_editions[t_code] = detect_law_edition_for_code(
@@ -756,77 +904,100 @@ def extract_targets_and_links(
             else:
                 cited_edition = target_editions.get(t_code, "2026")
 
-            # Extract clause/point prefix before "Điều" for clause-level specificity
-            m_clause_part = re.match(r"^(.*?)\b(?:các\s+)?điều\b", cite_phrase, flags=re.I)
-            cited_clause = m_clause_part.group(1).strip(" ,;-") if m_clause_part else ""
-            clause_match_nums = re.findall(r"\bkhoản\s+(\d+[a-z]?)", cited_clause, flags=re.I) if cited_clause else []
-
-            # Strip clause/point/chapter markers before extracting article IDs and ranges
-            clean_nums = re.sub(
-                r"\bkhoản\s+\d+[a-z]?(?:\s*(?:,|và|hoặc)\s*(?:khoản\s+)?\d+[a-z]?)*|"
-                r"\bđiểm\s+[a-zđ](?:\s*(?:,|và|hoặc)\s*(?:điểm\s+)?[a-zđ])*|"
-                r"\bchương\s+[ivxlcdm]+\b|\bmục\s+\d+\b",
-                " ",
-                cite_phrase,
-                flags=re.I,
-            )
-            art_nums = []
-            for rng in re.finditer(r"(\d+)\s*[–\-]\s*(\d+)", clean_nums):
-                a, b = int(rng.group(1)), int(rng.group(2))
-                if 0 < b - a <= 20:
-                    art_nums.extend(str(k) for k in range(a, b + 1))
-            for single in re.findall(r"\b(\d+[a-z]?)\b", clean_nums):
-                if single not in art_nums:
-                    art_nums.append(single)
-
-            code_reg = registry.get(t_code) or {"by_id": {}, "by_num": {}, "by_old": {}}
-            for anum in art_nums:
-                if cited_edition == "2026":
-                    art_obj = code_reg["by_id"].get(anum) or code_reg["by_num"].get(anum)
-                    if not art_obj:
-                        continue
-                    resolved_id = str(art_obj["id"])
-                    mapped_from_old = False
-                    relation = "huong_dan_thi_hanh"
-                    summary = f"Hướng dẫn / quy định chi tiết {cite_phrase} {law_str}."
-                else:
-                    # Legacy 2015 / 2012-2025 citation -> strictly map via oldNum / relatedOld (never blindly bind 2026 id!)
-                    art_obj = _pick_best_old_match(code_reg["by_old"].get(anum) or [], anum)
-                    if not art_obj:
-                        continue
-                    resolved_id = str(art_obj["id"])
-                    new_num = str(art_obj.get("num") or resolved_id.replace("old_", ""))
-                    mapped_from_old = (new_num != str(anum)) or (art_obj.get("status") == "abolished")
-                    relation = "huong_dan_luat_hien_hanh"
-                    old_lbl = LAW_EDITION_LABELS.get(t_code, {}).get(cited_edition, law_str)
-                    new_lbl = LAW_EDITION_LABELS.get(t_code, {}).get("2026", t_code.upper())
-                    if art_obj.get("status") == "abolished":
-                        summary = f"Áp dụng cho Điều {anum} {old_lbl} (điều đã bãi bỏ/chuyển hóa tại {new_lbl})."
-                    elif mapped_from_old:
-                        summary = f"Áp dụng cho Điều {anum} {old_lbl} (quy đổi tương ứng Điều {new_num} {new_lbl})."
-                    else:
-                        summary = f"Áp dụng cho Điều {anum} {old_lbl} (giữ nguyên số Điều {new_num} {new_lbl})."
-
-                key = (t_code, resolved_id, cur_src_ref, cited_edition, anum, cited_clause)
-                if key in seen:
+            for cite_phrase in cite_phrases:
+                if not re.search(r"\b(?:điều|các\s+điều)\b", cite_phrase, flags=re.I):
                     continue
-                seen.add(key)
-                link_obj = {
-                    "targetCode": t_code,
-                    "articleId": resolved_id,
-                    "citedEdition": cited_edition,
-                    "citedArticleNum": str(anum),
-                    "mappedFromOld": mapped_from_old,
-                    "sourceRef": cur_src_ref,
-                    "relation": relation,
-                    "summary": summary,
-                    "excerpt": p[:380]
-                }
-                if cited_clause:
-                    link_obj["citedClause"] = cited_clause
-                if clause_match_nums:
-                    link_obj["clauseMatchNums"] = clause_match_nums
-                links.append(link_obj)
+                # Split multi-Điều list like "khoản 1 Điều 141, khoản 1 Điều 142" so each Điều keeps only its own clause
+                sub_cites = re.split(
+                    r"(?:,\s*|\s+(?:và|hoặc)\s+)(?=(?:(?:điểm\s+[a-zđ](?:\s*(?:,|và|hoặc)\s*[a-zđ])*\s+)?(?:khoản\s+\d+[a-z]?(?:\s*(?:,|và|hoặc)\s*\d+[a-z]?)*\s+)?(?:các\s+)?điều\s+\d+))",
+                    cite_phrase,
+                    flags=re.I,
+                )
+                for sub_c in sub_cites:
+                    sub_c = sub_c.strip(" ,;-")
+                    if not re.search(r"\b(?:điều|các\s+điều)\b", sub_c, flags=re.I):
+                        continue
+                    # Extract clause/point prefix before "Điều" cleanly (only điểm/khoản tokens, never stray article numbers)
+                    m_clause_part = re.match(r"^(.*?)\b(?:các\s+)?điều\b", sub_c, flags=re.I)
+                    raw_cl = m_clause_part.group(1).strip(" ,;-") if m_clause_part else ""
+                    m_clean_cl = re.search(
+                        r"((?:các\s+)?(?:điểm\s+[a-zđ](?:\s*(?:,|và|hoặc)\s*(?:điểm\s+)?[a-zđ])*|khoản\s+\d+[a-z]?(?:\s*(?:,|và|hoặc)\s*(?:khoản\s+)?\d+[a-z]?)*)(?:\s*(?:,|và|hoặc|\s)\s*(?:(?:các\s+)?(?:điểm\s+[a-zđ](?:\s*(?:,|và|hoặc)\s*(?:điểm\s+)?[a-zđ])*|khoản\s+\d+[a-z]?(?:\s*(?:,|và|hoặc)\s*(?:khoản\s+)?\d+[a-z]?)*)))*)$",
+                        raw_cl,
+                        flags=re.I,
+                    )
+                    cited_clause = m_clean_cl.group(1).strip(" ,;-") if m_clean_cl else ""
+                    clause_match_nums = re.findall(r"\bkhoản\s+(\d+[a-z]?)", cited_clause, flags=re.I) if cited_clause else []
+                    clause_match_points = [pt.lower() for pt in re.findall(r"\bđiểm\s+([a-zđ])(?=\s|$|,)", cited_clause, flags=re.I)] if cited_clause else []
+
+                    # Strip clause/point/chapter markers before extracting article IDs and ranges
+                    clean_nums = re.sub(
+                        r"\bkhoản\s+\d+[a-z]?(?:\s*(?:,|và|hoặc)\s*(?:khoản\s+)?\d+[a-z]?)*|"
+                        r"\bđiểm\s+[a-zđ](?:\s*(?:,|và|hoặc)\s*(?:điểm\s+)?[a-zđ])*|"
+                        r"\bchương\s+[ivxlcdm]+\b|\bmục\s+\d+\b",
+                        " ",
+                        sub_c,
+                        flags=re.I,
+                    )
+                    art_nums = []
+                    for rng in re.finditer(r"(\d+)\s*[–\-]\s*(\d+)", clean_nums):
+                        a, b = int(rng.group(1)), int(rng.group(2))
+                        if 0 < b - a <= 20:
+                            art_nums.extend(str(k) for k in range(a, b + 1))
+                    for single in re.findall(r"\b(\d+[a-z]?)\b", clean_nums):
+                        if single not in art_nums:
+                            art_nums.append(single)
+
+                    code_reg = registry.get(t_code) or {"by_id": {}, "by_num": {}, "by_old": {}}
+                    for anum in art_nums:
+                        if cited_edition == "2026":
+                            art_obj = code_reg["by_id"].get(anum) or code_reg["by_num"].get(anum)
+                            if not art_obj:
+                                continue
+                            resolved_id = str(art_obj["id"])
+                            mapped_from_old = False
+                            relation = "huong_dan_thi_hanh"
+                            summary = f"Hướng dẫn / quy định chi tiết {sub_c} {law_str}."
+                        else:
+                            art_obj = _pick_best_old_match(code_reg["by_old"].get(anum) or [], anum)
+                            if not art_obj:
+                                continue
+                            resolved_id = str(art_obj["id"])
+                            new_num = str(art_obj.get("num") or resolved_id.replace("old_", ""))
+                            mapped_from_old = (new_num != str(anum)) or (art_obj.get("status") == "abolished")
+                            relation = "huong_dan_luat_hien_hanh"
+                            old_lbl = LAW_EDITION_LABELS.get(t_code, {}).get(cited_edition, law_str)
+                            new_lbl = LAW_EDITION_LABELS.get(t_code, {}).get("2026", t_code.upper())
+                            if art_obj.get("status") == "abolished":
+                                summary = f"Áp dụng cho Điều {anum} {old_lbl} (điều đã bãi bỏ/chuyển hóa tại {new_lbl})."
+                            elif mapped_from_old:
+                                summary = f"Áp dụng cho Điều {anum} {old_lbl} (quy đổi tương ứng Điều {new_num} {new_lbl})."
+                            else:
+                                summary = f"Áp dụng cho Điều {anum} {old_lbl} (giữ nguyên số Điều {new_num} {new_lbl})."
+
+                        key = (t_code, resolved_id, cur_src_ref, cited_edition, anum, cited_clause)
+                        if key in seen:
+                            continue
+                        seen.add(key)
+                        link_obj = {
+                            "targetCode": t_code,
+                            "articleId": resolved_id,
+                            "citedEdition": cited_edition,
+                            "citedArticleNum": str(anum),
+                            "mappedFromOld": mapped_from_old,
+                            "sectionAnchor": cur_anchor,
+                            "sourceRef": cur_src_ref,
+                            "relation": relation,
+                            "summary": summary,
+                            "excerpt": p[:380]
+                        }
+                        if cited_clause:
+                            link_obj["citedClause"] = cited_clause
+                            link_obj["clause2026"] = cited_clause
+                        if clause_match_nums:
+                            link_obj["clauseMatchNums"] = clause_match_nums
+                        if clause_match_points:
+                            link_obj["clauseMatchPoints"] = clause_match_points
+                        links.append(link_obj)
 
     if return_editions:
         return target_codes, links, target_editions
@@ -843,6 +1014,9 @@ def parse_legal_document(
     excluded, reason = is_excluded_document(paragraphs, filename=filename, cfg=cfg)
     if excluded:
         raise ValueError(f"Document rejected by safety filter: {reason}")
+    is_comp, comp_reason = is_compendium_document(paragraphs, filename=filename)
+    if is_comp:
+        raise ValueError(f"Compendium skipped: {comp_reason}")
 
     meta = detect_doc_metadata(paragraphs)
     target_codes, guiding_links, target_editions = extract_targets_and_links(
