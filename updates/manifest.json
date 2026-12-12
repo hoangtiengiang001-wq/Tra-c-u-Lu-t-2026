@@ -70,14 +70,14 @@
     }
   ],
   "appRelease": {
-    "versionName": "2.3.0",
-    "versionCode": 13,
-    "releasedAt": "2026-12-07T10:30:03.189935+00:00",
-    "apkUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/latest/download/TraCuuLuat2026.apk",
+    "versionName": "2.3.1",
+    "versionCode": 14,
+    "releasedAt": "2026-12-12T07:24:57Z",
+    "apkUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/download/v2.3.1/TraCuuLuat2026.apk",
     "apkName": "TraCuuLuat2026.apk",
-    "apkSizeBytes": 1463580,
-    "apkSha256": "bf80e0448c9f5eb570016ec359da56b759218d81aed727c43a0f353c2b150e3c",
-    "releasePageUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/latest",
-    "notes": "v2.3.0: Bộ công cụ Điều tra viên (Nhóm A: Tra hiệu lực theo tội danh, Bảng 319 khung hình phạt & Máy tính thời hạn tố tụng, Hồ sơ vụ việc cá nhân, Tìm kiếm nâng cao, Đối chiếu từng từ song song) + Tự động thông báo & tải bản APK mới trực tiếp từ GitHub Releases."
+    "apkSizeBytes": 2135324,
+    "apkSha256": "ccd5afae40e7500a666e177c948ec851d3547295103a80040ed3dd10e4c1d1c2",
+    "releasePageUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/tag/v2.3.1",
+    "notes": "cập nhật (tích hợp đủ 90 Án lệ, 27 văn bản hướng dẫn, giao diện Cờ đỏ – Sao vàng)"
   }
 }
