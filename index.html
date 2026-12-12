@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <meta name="theme-color" content="#0F2634">
+  <meta name="theme-color" content="#8C0D14">
   <title>Tra cứu Luật 2026 — Hệ thống Tra cứu &amp; Đối chiếu VBQPPL</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
@@ -62,32 +62,62 @@
 
   <!-- Main Lookup Page -->
   <div id="lookupPage">
-    <!-- Hero Banner -->
+    <!-- Hero Banner (Cờ đỏ Sao vàng Judicial Masthead) -->
     <section class="hero" aria-label="Giới thiệu ứng dụng">
-      <svg class="hero-bg-art" viewBox="0 0 800 320" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <svg class="hero-bg-art" viewBox="0 0 1120 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
         <defs>
-          <linearGradient id="colGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#90B4C7" stop-opacity="0.28"/>
-            <stop offset="100%" stop-color="#90B4C7" stop-opacity="0.03"/>
+          <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#FFD72A" stop-opacity="0.34"/>
+            <stop offset="65%" stop-color="#FFD72A" stop-opacity="0.06"/>
+            <stop offset="100%" stop-color="#FFD72A" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="goldArcGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FFE66D" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#D49B0B" stop-opacity="0.05"/>
           </linearGradient>
         </defs>
-        <polygon points="330,72 580,10 830,72" fill="url(#colGrad)"/>
-        <rect x="350" y="74" width="460" height="14" fill="url(#colGrad)"/>
-        <rect x="370" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
-        <rect x="440" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
-        <rect x="510" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
-        <rect x="580" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
-        <rect x="650" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
-        <rect x="720" y="92" width="32" height="228" rx="3" fill="url(#colGrad)"/>
+        <circle cx="885" cy="145" r="220" fill="url(#starGlow)"/>
+        <circle cx="885" cy="145" r="142" fill="none" stroke="url(#goldArcGrad)" stroke-width="1.4"/>
+        <circle cx="885" cy="145" r="178" fill="none" stroke="url(#goldArcGrad)" stroke-width="1" stroke-dasharray="6 8"/>
+        <g opacity="0.14" stroke="#FFD72A" stroke-width="1">
+          <line x1="885" y1="145" x2="620" y2="10"/>
+          <line x1="885" y1="145" x2="600" y2="95"/>
+          <line x1="885" y1="145" x2="610" y2="195"/>
+          <line x1="885" y1="145" x2="660" y2="290"/>
+          <line x1="885" y1="145" x2="1110" y2="30"/>
+          <line x1="885" y1="145" x2="1110" y2="265"/>
+        </g>
+        <!-- Crisp 5-point Vietnamese Golden Star motif -->
+        <polygon points="885,48 908,118 982,118 922,161 945,231 885,188 825,231 848,161 788,118 862,118" fill="#FFD72A" fill-opacity="0.18" stroke="#FFE66D" stroke-opacity="0.34" stroke-width="1.5"/>
       </svg>
       <div class="hero-inner">
-        <div class="hero-eyebrow">
-          <span class="hero-rule"></span>
-          <span>HỆ THỐNG TRA CỨU &amp; ĐỐI CHIẾU VBQPPL</span>
+        <div class="hero-main">
+          <div class="hero-eyebrow">
+            <span class="hero-star-badge" aria-hidden="true">★</span>
+            <span>HỆ THỐNG TRA CỨU &amp; ĐỐI CHIẾU VBQPPL VIỆT NAM</span>
+          </div>
+          <h1 class="hero-title">Tra cứu Luật <span class="gold">2026</span></h1>
+          <p class="hero-subtitle">Tra cứu toàn văn, đối chiếu điều khoản sửa đổi và gắn kết trực tiếp văn bản hướng dẫn cùng 90 Án lệ TANDTC.</p>
+          <p class="hero-credit">BLHS 36/2026 · BLTTHS 50/2026 · Luật CQĐT 35/2026 · Luật XLVPHC 40/2026 · 63/VBHN · NQ 54, NQ 60, CV 732 &amp; 90 Án lệ</p>
         </div>
-        <h1 class="hero-title">Tra cứu Luật <span class="gold">2026</span></h1>
-        <p class="hero-subtitle">Tra cứu toàn văn, đối chiếu từng điều khoản sửa đổi và cập nhật văn bản hướng dẫn thi hành gắn với từng bộ luật.</p>
-        <p class="hero-credit">BLHS 36/2026 · BLTTHS 50/2026 · Luật Tổ chức CQĐT 35/2026 · Luật XLVPHC 40/2026 · 63/VBHN · NQ 54, NQ 60 &amp; CV 732</p>
+        <div class="hero-metrics" aria-label="Tổng quan cơ sở dữ liệu pháp luật">
+          <div class="hero-metric-tile">
+            <div class="hero-metric-val">4 Bộ luật</div>
+            <div class="hero-metric-lbl">1.145 điều mục 2026</div>
+          </div>
+          <div class="hero-metric-tile">
+            <div class="hero-metric-val">27 VB</div>
+            <div class="hero-metric-lbl">NQ · TTLT · Giải đáp</div>
+          </div>
+          <div class="hero-metric-tile">
+            <div class="hero-metric-val">90 Án lệ</div>
+            <div class="hero-metric-lbl">01/2016 → 90/2026/AL</div>
+          </div>
+          <div class="hero-metric-tile hero-metric-gold">
+            <div class="hero-metric-val">Ngoại tuyến</div>
+            <div class="hero-metric-lbl">100% tra cứu &amp; hồ sơ</div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -115,7 +145,7 @@
         <div class="code-cards" role="tablist" aria-label="Chọn bộ luật tra cứu">
           <button type="button" class="code-card is-active" data-code="blhs" role="tab" aria-selected="true">
             <span class="code-check" aria-hidden="true">✓</span>
-            <span class="code-icon code-icon-teal">
+            <span class="code-icon code-icon-crimson">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 3v18M5 21h14M6 7h12"/>
                 <path d="M6 7l-3 7a3 3 0 0 0 6 0L6 7z"/>
@@ -128,7 +158,7 @@
 
           <button type="button" class="code-card" data-code="bltths" role="tab" aria-selected="false">
             <span class="code-check" aria-hidden="true">✓</span>
-            <span class="code-icon code-icon-slate">
+            <span class="code-icon code-icon-ruby">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M14 13l-7.5 7.5a2.1 2.1 0 0 1-3-3L11 10"/>
                 <path d="M16 16l6-6M8 8l6-6M9 7l8 8M21 11l-8-8"/>
@@ -140,7 +170,7 @@
 
           <button type="button" class="code-card" data-code="cqdt" role="tab" aria-selected="false">
             <span class="code-check" aria-hidden="true">✓</span>
-            <span class="code-icon code-icon-indigo">
+            <span class="code-icon code-icon-bronze">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 2l7 4v5c0 5-3.5 9.5-7 11-3.5-1.5-7-6-7-11V6l7-4z"/>
                 <path d="M9 12l2 2 4-4"/>
@@ -163,7 +193,7 @@
             <span class="code-count" id="count-xlvphc">136 mục</span>
           </button>
 
-          <button type="button" class="code-card code-card-wide" data-code="docs" role="tab" aria-selected="false">
+          <button type="button" class="code-card" data-code="docs" role="tab" aria-selected="false">
             <span class="code-check" aria-hidden="true">✓</span>
             <span class="code-icon code-icon-gold">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -172,10 +202,25 @@
               </svg>
             </span>
             <span class="code-name">Văn bản thi hành</span>
-            <span class="code-count" id="count-docs">18 văn bản</span>
+            <span class="code-count" id="count-docs">27 văn bản</span>
+          </button>
+
+          <button type="button" class="code-card" data-code="anle" role="tab" aria-selected="false">
+            <span class="code-check" aria-hidden="true">✓</span>
+            <span class="code-icon code-icon-starcrest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 3.5l6 6"/>
+                <path d="M12 6l6 6"/>
+                <path d="M11 7l-6.5 6.5a2.1 2.1 0 0 0 3 3L14 10"/>
+                <path d="M3 21h9"/>
+              </svg>
+            </span>
+            <span class="code-name">Án lệ TANDTC</span>
+            <span class="code-count" id="count-anle">90 án lệ</span>
           </button>
         </div>
 
+        <div class="command-panel">
         <!-- Search Bar -->
         <form class="search-box" id="searchForm">
           <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -190,7 +235,7 @@
         <!-- Search Scope & Bookmarks Bar -->
         <div class="search-scope-row">
           <div class="scope-pills">
-            <button type="button" class="scope-chip" id="globalSearchToggle" title="Tìm từ khóa đồng thời trên cả 4 Bộ luật &amp; Văn bản hướng dẫn">
+            <button type="button" class="scope-chip" id="globalSearchToggle" title="Tìm từ khóa đồng thời trên cả 4 Bộ luật, Văn bản hướng dẫn &amp; 90 Án lệ">
               🌐 Tìm toàn hệ thống
             </button>
             <button type="button" class="scope-chip" id="bookmarksToggleBtn" title="Xem các điều luật đã đánh dấu sao">
@@ -210,7 +255,7 @@
           <button type="button" class="history-clear-btn" id="clearSearchHistoryBtn" title="Xóa lịch sử tìm kiếm">Xóa</button>
         </div>
 
-        <!-- 2x2 Filter Grid -->
+        <!-- Segmented Filter Row (4-col desktop / 2x2 mobile) -->
         <div class="filter-grid" id="filterGrid">
           <button type="button" class="filter-card is-active" data-filter="all">
             <span>Tất cả</span>
@@ -224,6 +269,7 @@
           <button type="button" class="filter-card" data-filter="abolished">
             <span>Điều đã bị bãi bỏ</span>
           </button>
+        </div>
         </div>
       </section>
 
@@ -331,7 +377,7 @@
   <section id="aboutPage" class="about-shell" hidden>
     <div class="about-card">
       <div class="about-header">
-        <span class="code-pill-green">Phiên bản 2.3.0 · Dữ liệu 2026.12.3 · Bộ công cụ Điều tra viên</span>
+        <span class="code-pill-green">Phiên bản 2.3.1 · Dữ liệu 2026.12.5 · Bộ công cụ Điều tra viên</span>
         <h2>Giới thiệu ứng dụng Tra cứu Luật 2026</h2>
         <p>Ứng dụng tổng hợp, số hóa, đối chiếu từng điều khoản sửa đổi và tự động gắn kết các văn bản quy phạm pháp luật hướng dẫn thi hành đối với Bộ luật Hình sự, Bộ luật Tố tụng hình sự, Luật Tổ chức cơ quan điều tra hình sự và Luật Xử lý vi phạm hành chính năm 2026.</p>
       </div>
@@ -401,6 +447,9 @@
           <div class="source-item"><strong>8. Nghị quyết 54/2026/QH16:</strong> Thi hành Bộ luật Hình sự số 36/2026/QH16</div>
           <div class="source-item"><strong>9. Nghị quyết 60/2026/QH16:</strong> Thi hành Bộ luật Tố tụng hình sự số 50/2026/QH16</div>
           <div class="source-item"><strong>10. Công văn 732/TANDTC-PC ngày 03/12/2026:</strong> Hướng dẫn áp dụng ngay &amp; Phụ lục I (3 mục), Phụ lục II (85 mục)</div>
+          <div class="source-item"><strong>11. Các Thông tư liên tịch &amp; Nghị định hướng dẫn:</strong> TTLT 01/2017, 04/2025, 05/2025, 01/2026, 05/2026, 08/2026, 09/2026, 11/2026, 12/2026, 13/2026, 14/2026 &amp; NĐ 282/2025</div>
+          <div class="source-item"><strong>12. Văn bản hướng dẫn, giải đáp áp dụng pháp luật hình sự &amp; tố tụng hình sự:</strong> CV 45/TANDTC-PC, CV 64/TANDTC-PC, CV 89/TANDTC-PC, CV 136/TANDTC-PC, CV 196/TANDTC-PC, CV 212/TANDTC-PC, CV 233/TANDTC-PC, CV 300/TANDTC-V1, CV 1557/VKSTC-V1</div>
+          <div class="source-item"><strong>13. Hệ thống Án lệ Tòa án nhân dân tối cao hiện hành (90 án lệ):</strong> Toàn bộ 90 Án lệ từ 01/2016/AL đến 90/2026/AL (công bố đến QĐ 162/QĐ-CA ngày 15/6/2026), phân nhóm 8 lĩnh vực pháp luật và liên kết trực tiếp 21 Án lệ Hình sự &amp; Tố tụng hình sự vào từng điều, khoản BLHS 2026 &amp; BLTTHS 2026.</div>
         </div>
         <p style="font-size:13.5px;color:var(--muted);margin:0 0 18px;">
           Hệ thống hỗ trợ tự động đồng bộ gói cập nhật VBQPPL hướng dẫn mới (Nghị định, Nghị quyết HĐTP, Thông tư liên tịch, Án lệ) qua kho lưu trữ ngoại tuyến <code>IndexedDB</code> mà không cần cài đặt lại ứng dụng.
@@ -499,7 +548,7 @@
         <div class="install-option" id="appReleaseCard">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
             <h4 style="margin:0;">📱 Phiên bản ứng dụng Android (GitHub Releases)</h4>
-            <span class="code-pill-green" id="appReleaseVerPill">Hiện tại: v2.3.0 (Build 13)</span>
+            <span class="code-pill-green" id="appReleaseVerPill">Hiện tại: v2.3.1 (Build 14)</span>
           </div>
           <p id="appReleaseSummary" style="margin-bottom:10px;">
             Tự động kiểm tra bản phát hành APK mới từ GitHub Releases để tải và cập nhật trực tiếp trên điện thoại mà không cần chép tệp thủ công qua máy tính.
@@ -515,7 +564,7 @@
         <div class="install-option">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
             <h4 style="margin:0;">Trạng thái dữ liệu VBQPPL trên thiết bị</h4>
-            <span class="code-pill-green" id="otaCurrentVerPill">Phiên bản 2.3.0 · Dữ liệu 2026.12.3</span>
+            <span class="code-pill-green" id="otaCurrentVerPill">Phiên bản 2.3.1 · Dữ liệu 2026.12.5</span>
           </div>
           <p id="otaStatusSummary" style="margin-bottom:10px;">
             Ứng dụng hoạt động 100% ngoại tuyến và tự động lưu trữ các văn bản hướng dẫn mới vào bộ nhớ bền vững (IndexedDB), tự động gắn vào từng bộ luật &amp; điều luật tương ứng.

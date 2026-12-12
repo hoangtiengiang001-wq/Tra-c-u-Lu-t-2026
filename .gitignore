@@ -1,0 +1,17 @@
+# Android signing key & intermediate verification signatures (KHÔNG ĐẨY LÊN GITHUB CÔNG KHAI)
+Mobile_Android/*.jks
+Mobile_Android/*.keystore
+Mobile_Android/*.local.*
+*.idsig
+
+# Các bản sao APK cũ & tệp APK chưa ký trung gian
+LuatMoi2026*.apk
+Mobile_Android/*-unsigned*.apk
+
+# Python & IDE temporary files
+__pycache__/
+*.py[cod]
+crawler/_tmp_*
+.DS_Store
+Thumbs.db
+

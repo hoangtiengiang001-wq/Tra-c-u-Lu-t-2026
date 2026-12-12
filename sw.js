@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tra-cuu-luat-2026-v2.3.0-d3';
+const CACHE_NAME = 'tra-cuu-luat-2026-v2.3.1-ui2';
 const ASSETS = [
   './',
   './index.html',
@@ -13,6 +13,7 @@ const ASSETS = [
   './data/cqdt.js',
   './data/xlvphc.js',
   './data/docs.js',
+  './data/anle.js',
   './updates/manifest.json',
   './assets/icon-192.png',
   './assets/icon-512.png'
