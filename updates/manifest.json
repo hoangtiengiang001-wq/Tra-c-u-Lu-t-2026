@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "appName": "Tra cứu Luật 2026",
-  "version": "2026.12.5",
+  "version": "2026.12.6",
   "publishedAt": "2026-12-12T04:00:01.245684+00:00",
   "packs": [
     {
@@ -67,17 +67,314 @@
         "bltths",
         "xlvphc"
       ]
+    },
+    {
+      "version": "2026.12.6",
+      "url": "./updates/delta-2026.12.6.json",
+      "sha256": "fee6c33d55d7593f97212684e6a3ea03141793ba640ce396ff98a56cba8dfec5",
+      "sizeBytes": 3528514,
+      "releasedAt": "2026-12-12T15:28:56.911271+00:00",
+      "docCount": 28,
+      "notes": "Đợt cập nhật 28 văn bản hướng dẫn từ kho lưu trữ chuyên ngành: 11 Nghị quyết HĐTP TANDTC (2016–2022), TTLT 01/2025 (Giám định tư pháp), TT 22/2019/TT-BYT (Tỷ lệ % TTCT), 03 Hướng dẫn liên ngành (2010/HDLN, 14/HDLN, 218/HDLN), 03 Giải đáp TANDTC (01/GĐ-TANDTC, 01/2017/GĐ-TANDTC, Giải đáp HĐTP 01/4/2026) và 09 Công văn giải đáp VKSNDTC & TANDTC (5024, 5887, 5442, 2160, 3671, 4962, 163, 01/2026, 851).",
+      "documents": [
+        {
+          "id": "nq-01-2016-nq-hdtp",
+          "code": "NQ 01/2016/NQ-HĐTP",
+          "title": "Nghị quyết 01/2016/NQ-HĐTP hướng dẫn áp dụng một số quy định tại khoản 3 Điều 7 Bộ luật Hình sự số 100/2015/QH13",
+          "targetCodes": [
+            "blhs",
+            "bltths"
+          ],
+          "linkCount": 13
+        },
+        {
+          "id": "nq-01-2018-nq-hdtp",
+          "code": "NQ 01/2018/NQ-HĐTP",
+          "title": "Nghị quyết 01/2018/NQ-HĐTP hướng dẫn áp dụng Điều 66 và Điều 106 của Bộ luật Hình sự về tha tù trước thời hạn có điều kiện",
+          "targetCodes": [
+            "blhs"
+          ],
+          "linkCount": 3
+        },
+        {
+          "id": "nq-02-2018-nq-hdtp",
+          "code": "NQ 02/2018/NQ-HĐTP",
+          "title": "Nghị quyết 02/2018/NQ-HĐTP hướng dẫn áp dụng Điều 65 của Bộ luật Hình sự về án treo",
+          "targetCodes": [
+            "blhs",
+            "bltths"
+          ],
+          "linkCount": 11
+        },
+        {
+          "id": "nq-05-2018-nq-hdtp",
+          "code": "NQ 05/2018/NQ-HĐTP",
+          "title": "Nghị quyết 05/2018/NQ-HĐTP hướng dẫn áp dụng Điều 234 và Điều 244 của Bộ luật Hình sự (động vật hoang dã, nguy cấp, quý, hiếm)",
+          "targetCodes": [
+            "blhs",
+            "bltths",
+            "xlvphc"
+          ],
+          "linkCount": 14
+        },
+        {
+          "id": "nq-02-2019-nq-hdtp",
+          "code": "NQ 02/2019/NQ-HĐTP",
+          "title": "Nghị quyết 02/2019/NQ-HĐTP hướng dẫn áp dụng Điều 150 về tội mua bán người và Điều 151 về tội mua bán người dưới 16 tuổi của Bộ luật Hình sự",
+          "targetCodes": [
+            "blhs"
+          ],
+          "linkCount": 21
+        },
+        {
+          "id": "nq-03-2019-nq-hdtp",
+          "code": "NQ 03/2019/NQ-HĐTP",
+          "title": "Nghị quyết 03/2019/NQ-HĐTP hướng dẫn áp dụng Điều 324 của Bộ luật Hình sự về tội rửa tiền",
+          "targetCodes": [
+            "blhs"
+          ],
+          "linkCount": 13
+        },
+        {
+          "id": "nq-05-2019-nq-hdtp",
+          "code": "NQ 05/2019/NQ-HĐTP",
+          "title": "Nghị quyết 05/2019/NQ-HĐTP hướng dẫn áp dụng Điều 214 (gian lận BHXH, BHTN), Điều 215 (gian lận BHYT) và Điều 216 (trốn đóng BHXH, BHYT, BHTN) của Bộ luật Hình sự",
+          "targetCodes": [
+            "blhs",
+            "bltths",
+            "xlvphc"
+          ],
+          "linkCount": 30
+        },
+        {
+          "id": "nq-06-2019-nq-hdtp",
+          "code": "NQ 06/2019/NQ-HĐTP",
+          "title": "Nghị quyết 06/2019/NQ-HĐTP hướng dẫn áp dụng các điều 141, 142, 143, 144, 145, 146, 147 Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi",
+          "targetCodes": [
+            "blhs",
+            "bltths"
+          ],
+          "linkCount": 39
+        },
+        {
+          "id": "nq-07-2019-nq-hdtp",
+          "code": "NQ 07/2019/NQ-HĐTP",
+          "title": "Nghị quyết 07/2019/NQ-HĐTP hướng dẫn áp dụng một số quy định tại Điều 299 về tội khủng bố và Điều 300 về tội tài trợ khủng bố của Bộ luật Hình sự",
+          "targetCodes": [
+            "blhs",
+            "bltths"
+          ],
+          "linkCount": 10
+        },
+        {
+          "id": "nq-03-2020-nq-hdtp",
+          "code": "NQ 03/2020/NQ-HĐTP",
+          "title": "Nghị quyết 03/2020/NQ-HĐTP hướng dẫn áp dụng một số quy định của Bộ luật Hình sự trong xét xử tội phạm tham nhũng và tội phạm khác về chức vụ",
+          "targetCodes": [
+            "blhs"
+          ],
+          "linkCount": 50
+        },
+        {
+          "id": "nq-03-2022-nq-hdtp",
+          "code": "NQ 03/2022/NQ-HĐTP",
+          "title": "Nghị quyết 03/2022/NQ-HĐTP hướng dẫn áp dụng một số quy định tại Điều 304, Điều 305, Điều 306, Điều 307 và Điều 308 của Bộ luật Hình sự",
+          "targetCodes": [
+            "blhs"
+          ],
+          "linkCount": 59
+        },
+        {
+          "id": "ttlt-01-2025-ttlt-bca-bqp-btp-bnn-ptnt-btc-vksndtc-tandtc",
+          "code": "TTLT 01/2025/TTLT-BCA-BQP-BTP-BNN&PTNT-BTC-VKSNDTC-TANDTC",
+          "title": "Thông tư liên tịch 01/2025 quy định quan hệ phối hợp trong hoạt động giám định tư pháp trong tố tụng hình sự",
+          "targetCodes": [
+            "bltths"
+          ],
+          "linkCount": 5
+        },
+        {
+          "id": "tt-22-2019-tt-byt",
+          "code": "TT 22/2019/TT-BYT",
+          "title": "Thông tư 22/2019/TT-BYT quy định tỷ lệ phần trăm tổn thương cơ thể sử dụng trong giám định pháp y, giám định pháp y tâm thần (Điều 1–7)",
+          "targetCodes": [
+            "blhs",
+            "bltths"
+          ],
+          "linkCount": 4
+        },
+        {
+          "id": "hdln-2010-hdln",
+          "code": "HDLN 2010/HDLN",
+          "title": "Hướng dẫn liên ngành 2010/HDLN V/v giải đáp vướng mắc trong quá trình giải quyết các vụ án, vụ việc tạm đình chỉ, vụ việc tạm dừng giải quyết",
+          "targetCodes": [
+            "blhs",
+            "bltths"
+          ],
+          "linkCount": 5
+        },
+        {
+          "id": "hdln-14-hdln-bca-vksndtc",
+          "code": "HDLN 14/HDLN-BCA-VKSNDTC",
+          "title": "Hướng dẫn liên ngành 14/HDLN-BCA-VKSNDTC công tác phối hợp tiếp nhận, giải quyết tố giác, tin báo về tội phạm sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử",
+          "targetCodes": [
+            "blhs",
+            "bltths",
+            "cqdt"
+          ],
+          "linkCount": 25
+        },
+        {
+          "id": "hdln-218-hdln-vkstc-bca",
+          "code": "HDLN 218/HDLN-VKSTC-BCA",
+          "title": "Hướng dẫn liên ngành 218/HDLN-VKSTC-BCA áp dụng quy định BLTTHS, BLHS trong phối hợp tiếp nhận, thụ lý xác minh nguồn tin tội phạm, kiến nghị khởi tố và điều tra án TTXH",
+          "targetCodes": [
+            "blhs",
+            "bltths",
+            "xlvphc"
+          ],
+          "linkCount": 33
+        },
+        {
+          "id": "cv-01-gd-tandtc",
+          "code": "CV 01/GĐ-TANDTC",
+          "title": "Giải đáp 01/GĐ-TANDTC V/v giải đáp một số vấn đề về hình sự, tố tụng hình sự và dân sự",
+          "targetCodes": [
+            "blhs",
+            "bltths"
+          ],
+          "linkCount": 9
+        },
+        {
+          "id": "cv-01-2017-gd-tandtc",
+          "code": "CV 01/2017/GĐ-TANDTC",
+          "title": "Giải đáp 01/2017/GĐ-TANDTC một số vấn đề nghiệp vụ (Hình sự, Tố tụng hình sự, Thi hành án hình sự)",
+          "targetCodes": [
+            "blhs",
+            "bltths"
+          ],
+          "linkCount": 13
+        },
+        {
+          "id": "cv-5024-vkstc-v14",
+          "code": "CV 5024/VKSTC-V14",
+          "title": "Công văn 5024/VKSTC-V14 V/v giải đáp vướng mắc liên quan đến quy định của BLTTHS và nghiệp vụ THQCT, kiểm sát việc giải quyết VAHS trong ngành KSND",
+          "targetCodes": [
+            "blhs",
+            "bltths"
+          ],
+          "linkCount": 92
+        },
+        {
+          "id": "cv-5887-vkstc-v14",
+          "code": "CV 5887/VKSTC-V14",
+          "title": "Công văn 5887/VKSTC-V14 V/v giải đáp một số khó khăn, vướng mắc liên quan đến quy định của BLHS, BLTTHS năm 2015 và thi hành án hình sự",
+          "targetCodes": [
+            "blhs",
+            "bltths",
+            "xlvphc",
+            "cqdt"
+          ],
+          "linkCount": 61
+        },
+        {
+          "id": "cv-5442-vkstc-v14",
+          "code": "CV 5442/VKSTC-V14",
+          "title": "Công văn 5442/VKSTC-V14 V/v giải đáp một số khó khăn, vướng mắc liên quan đến quy định của BLHS, BLTTHS năm 2015 và thi hành án hình sự",
+          "targetCodes": [
+            "blhs",
+            "bltths",
+            "cqdt",
+            "xlvphc"
+          ],
+          "linkCount": 79
+        },
+        {
+          "id": "cv-2160-vkstc-v14",
+          "code": "CV 2160/VKSTC-V14",
+          "title": "Công văn 2160/VKSTC-V14 V/v giải đáp một số khó khăn, vướng mắc liên quan đến quy định của BLHS, BLTTHS, THTG và THAHS",
+          "targetCodes": [
+            "blhs",
+            "bltths",
+            "cqdt"
+          ],
+          "linkCount": 43
+        },
+        {
+          "id": "cv-3671-vkstc-v7",
+          "code": "CV 3671/VKSTC-V7",
+          "title": "Công văn 3671/VKSTC-V7 V/v giải đáp, hướng dẫn một số khó khăn, vướng mắc gặp phải trong quá trình áp dụng pháp luật",
+          "targetCodes": [
+            "blhs"
+          ],
+          "linkCount": 3
+        },
+        {
+          "id": "cv-4962-vkstc-v14",
+          "code": "CV 4962/VKSTC-V14",
+          "title": "Công văn 4962/VKSTC-V14 V/v giải đáp khó khăn, vướng mắc, kiến nghị, đề xuất của các đơn vị, VKS các cấp qua sơ kết 9 tháng năm 2023",
+          "targetCodes": [
+            "xlvphc",
+            "blhs",
+            "bltths"
+          ],
+          "linkCount": 17
+        },
+        {
+          "id": "cv-163-tandtc-pc",
+          "code": "CV 163/TANDTC-PC",
+          "title": "Công văn 163/TANDTC-PC V/v giải đáp một số vướng mắc trong xét xử",
+          "targetCodes": [
+            "blhs",
+            "bltths",
+            "xlvphc"
+          ],
+          "linkCount": 16
+        },
+        {
+          "id": "cv-01-tandtc-pc",
+          "code": "CV 01/TANDTC-PC",
+          "title": "Công văn 01/TANDTC-PC V/v hướng dẫn áp dụng một số quy định của Bộ luật Hình sự (Điều 51, 134, 190, 191, 304)",
+          "targetCodes": [
+            "blhs"
+          ],
+          "linkCount": 7
+        },
+        {
+          "id": "cv-851-vkstc-v2",
+          "code": "CV 851/VKSTC-V2",
+          "title": "Công văn 851/VKSTC-V2 V/v giải đáp, hướng dẫn nghiệp vụ giải quyết các vụ án đánh bạc, tổ chức đánh bạc, gá bạc",
+          "targetCodes": [
+            "blhs",
+            "bltths",
+            "xlvphc"
+          ],
+          "linkCount": 19
+        },
+        {
+          "id": "gd-hdtp-01-04-2026",
+          "code": "Giải đáp HĐTP 01/04/2026",
+          "title": "Giải đáp trực tuyến của Hội đồng Thẩm phán TANDTC tại Hội nghị ngày 01/4/2026 (Hình sự, Tố tụng hình sự, Thi hành án hình sự, Tư pháp người chưa thành niên)",
+          "targetCodes": [
+            "blhs",
+            "bltths",
+            "xlvphc"
+          ],
+          "linkCount": 37
+        }
+      ]
     }
   ],
   "appRelease": {
-    "versionName": "2.3.1",
-    "versionCode": 14,
-    "releasedAt": "2026-12-12T07:24:57Z",
-    "apkUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/download/v2.3.1/TraCuuLuat2026.apk",
+    "versionName": "2.3.2",
+    "versionCode": 15,
+    "releasedAt": "2026-12-12T15:30:00+00:00",
+    "apkUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/latest/download/TraCuuLuat2026.apk",
     "apkName": "TraCuuLuat2026.apk",
-    "apkSizeBytes": 2135324,
-    "apkSha256": "ccd5afae40e7500a666e177c948ec851d3547295103a80040ed3dd10e4c1d1c2",
-    "releasePageUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/tag/v2.3.1",
-    "notes": "cập nhật (tích hợp đủ 90 Án lệ, 27 văn bản hướng dẫn, giao diện Cờ đỏ – Sao vàng)"
-  }
+    "apkSizeBytes": 2651420,
+    "apkSha256": "4319ac0bba8719de2348c7e5d1ae6da0c7986ebb23798d114e2dbecd57e34524",
+    "releasePageUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/latest",
+    "notes": "v2.3.2 (dữ liệu 2026.12.6): Rà soát và tích hợp thêm 28 văn bản từ inbox (tổng 55 văn bản thi hành gồm 11 Nghị quyết HĐTP 2016–2022, TTLT 01/2025, TT 22/2019/TT-BYT, 03 Hướng dẫn liên ngành, 03 Giải đáp TANDTC gồm Giải đáp HĐTP 01/4/2026 và 09 Công văn nghiệp vụ VKSNDTC/TANDTC); chuẩn hóa liên kết điều/khoản BLHS & BLTTHS 2026 và nâng cấp bộ phân tích mục/hướng dẫn có đánh số liên tục."
+  },
+  "generatedAt": "2026-12-12T15:28:56.911271+00:00"
 }
