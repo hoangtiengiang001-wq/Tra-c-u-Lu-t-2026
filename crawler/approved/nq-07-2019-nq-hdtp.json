@@ -1,0 +1,255 @@
+{
+  "id": "nq-07-2019-nq-hdtp",
+  "code": "NQ 07/2019/NQ-HĐTP",
+  "category": "nghi_quyet",
+  "docType": "nq_hdtp",
+  "docTypeLabel": "Nghị quyết HĐTP TANDTC",
+  "issuingBody": "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+  "issuedDate": "2019-10-25",
+  "effectiveDate": "2019-12-01",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 01/12/2019",
+  "title": "Nghị quyết 07/2019/NQ-HĐTP hướng dẫn áp dụng một số quy định tại Điều 299 về tội khủng bố và Điều 300 về tội tài trợ khủng bố của Bộ luật Hình sự",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015, BLTTHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015",
+    "bltths": "2015"
+  },
+  "subtitle": "Hội đồng Thẩm phán Tòa án nhân dân tối cao · Hiệu lực từ 01/12/2019 · Áp dụng cho BLHS 2015, BLTTHS 2015 (đối chiếu Luật 2026) · Liên kết 10 nội dung hướng dẫn tới 4 điều khoản",
+  "sourceUrl": "local://Tổng hợp NQ HĐTP 1986-2019.pdf#nq-07-2019",
+  "targetCodes": [
+    "blhs",
+    "bltths"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "288",
+      "citedEdition": "2015",
+      "citedArticleNum": "299",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 299 BLHS 2015 (quy đổi tương ứng Điều 288 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Điều 300 của Bộ luật Hình sự\n1. \"Tình trạng hoảng sợ trong công chúng quy định tại khoản 1 Điều 299 ~của-Bộ luật Hình-sự-là-trang-théi-tâm-lý-lo-lắng; sợ hãi,hoang-mang-của-người_dân về an toàn tính mạng sức khỏe, tài sản;các quyền và lợi ích hợp pháp khác của họ (ví dụ: hành vi gây nổ ở khu vực bến xe làm cho người dân lo lắng về sự an toàn tính mạng, sức khỏe; tài sản của họ khi tham gia giao thông) Để gây ra tình trang hoảng sợ trong công chúng; các hành 'vi khủng bố quy định tại Điều 299 của Bộ luật Hình sự có thể được thực hiện ở nơi công cộng nơi tập trung đông người (ví dụ: quảng trường, trung tâm thương mại, nơi giao cẳt đường giao thông, tại nhà ga các phương tiện giao thông, trên các phương tiện giao thông, tại các nơi vui choi; giải trí, du lịch, trường học, bệnh viện; khu dân cu, tại các tòa nhà,.)\nHành vi được thực hiện ở những địa điểm có tính biệt lập, không phải nơi công cộng (ví dụ: tại nhà riêng hoặc trong trụ sở cơ quan;) nhưng nhằm gây ra tình trạng hoảng sợ trong công chúng thì cũng bị truy cứu trách nhiệm hình sự về tội khủng bố theo Điều 299 của Bộ luật Hình sự nếu thỏa mãn các dấu hiệu khác của cấu thành tội phạm này.\n2. 'Phá hủy tài sản của cơ quan; tổ chức; cá nhân quy định tại khoản 1 Điều 299 của Bộ luật Hình sự là hành vi làm cho tài sản mất giá trị sử dụng không thể khôi phục lại được. 3. \"Đe dọa thực hiện một trong các hành vi quy định tại khoản 1 Điều này\" quy định tại khoản 3 Điều 299 của Bộ luật Hình sự có thể được thực hiện bằng lời nói, gửi tin nhắn, hình ảnh..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "289",
+      "citedEdition": "2015",
+      "citedArticleNum": "300",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 300 BLHS 2015 (quy đổi tương ứng Điều 289 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Điều 300 của Bộ luật Hình sự\n1. \"Tình trạng hoảng sợ trong công chúng quy định tại khoản 1 Điều 299 ~của-Bộ luật Hình-sự-là-trang-théi-tâm-lý-lo-lắng; sợ hãi,hoang-mang-của-người_dân về an toàn tính mạng sức khỏe, tài sản;các quyền và lợi ích hợp pháp khác của họ (ví dụ: hành vi gây nổ ở khu vực bến xe làm cho người dân lo lắng về sự an toàn tính mạng, sức khỏe; tài sản của họ khi tham gia giao thông) Để gây ra tình trang hoảng sợ trong công chúng; các hành 'vi khủng bố quy định tại Điều 299 của Bộ luật Hình sự có thể được thực hiện ở nơi công cộng nơi tập trung đông người (ví dụ: quảng trường, trung tâm thương mại, nơi giao cẳt đường giao thông, tại nhà ga các phương tiện giao thông, trên các phương tiện giao thông, tại các nơi vui choi; giải trí, du lịch, trường học, bệnh viện; khu dân cu, tại các tòa nhà,.)\nHành vi được thực hiện ở những địa điểm có tính biệt lập, không phải nơi công cộng (ví dụ: tại nhà riêng hoặc trong trụ sở cơ quan;) nhưng nhằm gây ra tình trạng hoảng sợ trong công chúng thì cũng bị truy cứu trách nhiệm hình sự về tội khủng bố theo Điều 299 của Bộ luật Hình sự nếu thỏa mãn các dấu hiệu khác của cấu thành tội phạm này.\n2. 'Phá hủy tài sản của cơ quan; tổ chức; cá nhân quy định tại khoản 1 Điều 299 của Bộ luật Hình sự là hành vi làm cho tài sản mất giá trị sử dụng không thể khôi phục lại được. 3. \"Đe dọa thực hiện một trong các hành vi quy định tại khoản 1 Điều này\" quy định tại khoản 3 Điều 299 của Bộ luật Hình sự có thể được thực hiện bằng lời nói, gửi tin nhắn, hình ảnh..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "288",
+      "citedEdition": "2015",
+      "citedArticleNum": "299",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 299 BLHS 2015 (quy đổi tương ứng Điều 288 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Điều 300 của Bộ luật Hình sự\n1. \"Tình trạng hoảng sợ trong công chúng quy định tại khoản 1 Điều 299 ~của-Bộ luật Hình-sự-là-trang-théi-tâm-lý-lo-lắng; sợ hãi,hoang-mang-của-người_dân về an toàn tính mạng sức khỏe, tài sản;các quyền và lợi ích hợp pháp khác của họ (ví dụ: hành vi gây nổ ở khu vực bến xe làm cho người dân lo lắng về sự an toàn tính mạng, sức khỏe; tài sản của họ khi tham gia giao thông) Để gây ra tình trang hoảng sợ trong công chúng; các hành 'vi khủng bố quy định tại Điều 299 của Bộ luật Hình sự có thể được thực hiện ở nơi công cộng nơi tập trung đông người (ví dụ: quảng trường, trung tâm thương mại, nơi giao cẳt đường giao thông, tại nhà ga các phương tiện giao thông, trên các phương tiện giao thông, tại các nơi vui choi; giải trí, du lịch, trường học, bệnh viện; khu dân cu, tại các tòa nhà,.)\nHành vi được thực hiện ở những địa điểm có tính biệt lập, không phải nơi công cộng (ví dụ: tại nhà riêng hoặc trong trụ sở cơ quan;) nhưng nhằm gây ra tình trạng hoảng sợ trong công chúng thì cũng bị truy cứu trách nhiệm hình sự về tội khủng bố theo Điều 299 của Bộ luật Hình sự nếu thỏa mãn các dấu hiệu khác của cấu thành tội phạm này.\n2. 'Phá hủy tài sản của cơ quan; tổ chức; cá nhân quy định tại khoản 1 Điều 299 của Bộ luật Hình sự là hành vi làm cho tài sản mất giá trị sử dụng không thể khôi phục lại được. 3. \"Đe dọa thực hiện một trong các hành vi quy định tại khoản 1 Điều này\" quy định tại khoản 3 Điều 299 của Bộ luật Hình sự có thể được thực hiện bằng lời nói, gửi tin nhắn, hình ảnh...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "288",
+      "citedEdition": "2015",
+      "citedArticleNum": "299",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 299 BLHS 2015 (quy đổi tương ứng Điều 288 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Điều 300 của Bộ luật Hình sự\n1. \"Tình trạng hoảng sợ trong công chúng quy định tại khoản 1 Điều 299 ~của-Bộ luật Hình-sự-là-trang-théi-tâm-lý-lo-lắng; sợ hãi,hoang-mang-của-người_dân về an toàn tính mạng sức khỏe, tài sản;các quyền và lợi ích hợp pháp khác của họ (ví dụ: hành vi gây nổ ở khu vực bến xe làm cho người dân lo lắng về sự an toàn tính mạng, sức khỏe; tài sản của họ khi tham gia giao thông) Để gây ra tình trang hoảng sợ trong công chúng; các hành 'vi khủng bố quy định tại Điều 299 của Bộ luật Hình sự có thể được thực hiện ở nơi công cộng nơi tập trung đông người (ví dụ: quảng trường, trung tâm thương mại, nơi giao cẳt đường giao thông, tại nhà ga các phương tiện giao thông, trên các phương tiện giao thông, tại các nơi vui choi; giải trí, du lịch, trường học, bệnh viện; khu dân cu, tại các tòa nhà,.)\nHành vi được thực hiện ở những địa điểm có tính biệt lập, không phải nơi công cộng (ví dụ: tại nhà riêng hoặc trong trụ sở cơ quan;) nhưng nhằm gây ra tình trạng hoảng sợ trong công chúng thì cũng bị truy cứu trách nhiệm hình sự về tội khủng bố theo Điều 299 của Bộ luật Hình sự nếu thỏa mãn các dấu hiệu khác của cấu thành tội phạm này.\n2. 'Phá hủy tài sản của cơ quan; tổ chức; cá nhân quy định tại khoản 1 Điều 299 của Bộ luật Hình sự là hành vi làm cho tài sản mất giá trị sử dụng không thể khôi phục lại được. 3. \"Đe dọa thực hiện một trong các hành vi quy định tại khoản 1 Điều này\" quy định tại khoản 3 Điều 299 của Bộ luật Hình sự có thể được thực hiện bằng lời nói, gửi tin nhắn, hình ảnh...",
+      "citedClause": "khoản 3",
+      "clause2026": "khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "289",
+      "citedEdition": "2015",
+      "citedArticleNum": "300",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 300 BLHS 2015 (quy đổi tương ứng Điều 289 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Điều 300 của Bộ luật Hình sự\n1. \"Tình trạng hoảng sợ trong công chúng quy định tại khoản 1 Điều 299 ~của-Bộ luật Hình-sự-là-trang-théi-tâm-lý-lo-lắng; sợ hãi,hoang-mang-của-người_dân về an toàn tính mạng sức khỏe, tài sản;các quyền và lợi ích hợp pháp khác của họ (ví dụ: hành vi gây nổ ở khu vực bến xe làm cho người dân lo lắng về sự an toàn tính mạng, sức khỏe; tài sản của họ khi tham gia giao thông) Để gây ra tình trang hoảng sợ trong công chúng; các hành 'vi khủng bố quy định tại Điều 299 của Bộ luật Hình sự có thể được thực hiện ở nơi công cộng nơi tập trung đông người (ví dụ: quảng trường, trung tâm thương mại, nơi giao cẳt đường giao thông, tại nhà ga các phương tiện giao thông, trên các phương tiện giao thông, tại các nơi vui choi; giải trí, du lịch, trường học, bệnh viện; khu dân cu, tại các tòa nhà,.)\nHành vi được thực hiện ở những địa điểm có tính biệt lập, không phải nơi công cộng (ví dụ: tại nhà riêng hoặc trong trụ sở cơ quan;) nhưng nhằm gây ra tình trạng hoảng sợ trong công chúng thì cũng bị truy cứu trách nhiệm hình sự về tội khủng bố theo Điều 299 của Bộ luật Hình sự nếu thỏa mãn các dấu hiệu khác của cấu thành tội phạm này.\n2. 'Phá hủy tài sản của cơ quan; tổ chức; cá nhân quy định tại khoản 1 Điều 299 của Bộ luật Hình sự là hành vi làm cho tài sản mất giá trị sử dụng không thể khôi phục lại được. 3. \"Đe dọa thực hiện một trong các hành vi quy định tại khoản 1 Điều này\" quy định tại khoản 3 Điều 299 của Bộ luật Hình sự có thể được thực hiện bằng lời nói, gửi tin nhắn, hình ảnh...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "288",
+      "citedEdition": "2015",
+      "citedArticleNum": "299",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 299 BLHS 2015 (quy đổi tương ứng Điều 288 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt\n1. \"Chiếm giữ tài sản của cơ quan; tổ chức; cá nhân quy định tại điểm c khoản 2 Điều 299 của Bộ luật Hình sự là hành vi chiếm đoạt, nắm giữ, chi phối trái phép quyền quản lý,sở hữL, sử dụng, định đoạt tài sản của cơ quan,tổ chức, cá nhân\n2. \"Làm hư hại tài sản của cơ quan; tổ chức, cá nhân quy định tại điểm c khoản 2 Đỉều 299 của Bộ luật Hình sự là hành vi cố ý làm giảm giá trị sử dụng của tài sản hoặc làm hư hỏng tài sản nhưng có thể khôi phục lại được.\n3. Tấn công xâm hại mạng máy tính, mạng viễn thông, phương tiện điện tử của cơ quan; tổ chức, cá nhân quy định tại điểm d khoản 2 Điều 299 của Bộ luật Hình sự là hành vi sử dụng không gian mạng; công nghệ thông tin hoặc phương tiện điện tử để phá hoại, gây gián đoạn hoạt động bình thường, an toàn và bảo mật của mạng máy tính, mạng viễn thông; phương tiện điện tử, bao gồm một trong các hành vi sau đây:\na) Phát tán chương trình tin học gây hại cho mạng máy tính, mạng viễn thông; phương tiện điện tử;\nb) Làm tê liệt, gián đoạn, ngưng trệ hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử; Xâm nhập; làm tổn hại, chiếm đoạt dữ liệu được luu trữ, truyền đưa qua mạng máy tính; mạng viễn thông, phương tiện điện tử;\nd) Xâm nhập; tạo ra hoặc khai thác điểm yếu, lỗ hổng bảo mật và dịch vụ hệ thống của mạng máy tính; mạng viễn thông, phương tiện đỉện tử; Xâm nhập trái phép vào mạng máy tính, mạng viễn thông phương tiện điện tử của các cơ quan, tổ chức thiết yếu cơ mật (ví dụ: Chính phủ; cơ quan Quân sự, Công an, Ngân hàng Nhà nước Việt Nam,-);\ne). Chiếm quyền điều hành h...",
+      "citedClause": "điểm c khoản 2",
+      "clause2026": "điểm c khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "288",
+      "citedEdition": "2015",
+      "citedArticleNum": "299",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 299 BLHS 2015 (quy đổi tương ứng Điều 288 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt\n1. \"Chiếm giữ tài sản của cơ quan; tổ chức; cá nhân quy định tại điểm c khoản 2 Điều 299 của Bộ luật Hình sự là hành vi chiếm đoạt, nắm giữ, chi phối trái phép quyền quản lý,sở hữL, sử dụng, định đoạt tài sản của cơ quan,tổ chức, cá nhân\n2. \"Làm hư hại tài sản của cơ quan; tổ chức, cá nhân quy định tại điểm c khoản 2 Đỉều 299 của Bộ luật Hình sự là hành vi cố ý làm giảm giá trị sử dụng của tài sản hoặc làm hư hỏng tài sản nhưng có thể khôi phục lại được.\n3. Tấn công xâm hại mạng máy tính, mạng viễn thông, phương tiện điện tử của cơ quan; tổ chức, cá nhân quy định tại điểm d khoản 2 Điều 299 của Bộ luật Hình sự là hành vi sử dụng không gian mạng; công nghệ thông tin hoặc phương tiện điện tử để phá hoại, gây gián đoạn hoạt động bình thường, an toàn và bảo mật của mạng máy tính, mạng viễn thông; phương tiện điện tử, bao gồm một trong các hành vi sau đây:\na) Phát tán chương trình tin học gây hại cho mạng máy tính, mạng viễn thông; phương tiện điện tử;\nb) Làm tê liệt, gián đoạn, ngưng trệ hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử; Xâm nhập; làm tổn hại, chiếm đoạt dữ liệu được luu trữ, truyền đưa qua mạng máy tính; mạng viễn thông, phương tiện điện tử;\nd) Xâm nhập; tạo ra hoặc khai thác điểm yếu, lỗ hổng bảo mật và dịch vụ hệ thống của mạng máy tính; mạng viễn thông, phương tiện đỉện tử; Xâm nhập trái phép vào mạng máy tính, mạng viễn thông phương tiện điện tử của các cơ quan, tổ chức thiết yếu cơ mật (ví dụ: Chính phủ; cơ quan Quân sự, Công an, Ngân hàng Nhà nước Việt Nam,-);\ne). Chiếm quyền điều hành h...",
+      "citedClause": "điểm d khoản 2",
+      "clause2026": "điểm d khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "d"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "288",
+      "citedEdition": "2015",
+      "citedArticleNum": "299",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể 1. Trường )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 299 BLHS 2015 (quy đổi tương ứng Điều 288 BLHS 2026).",
+      "excerpt": "Điều 5. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể 1. Trường hợp người thực hiện một hành vi phạm tội vừa có dấu hiệu của tội_khủng_bố vừa có_dấu_hiệu_của_tội_pham_khác_nhe_hơn_thì bị_truy_cứu trách nhiệm hình sự về tội khủng bố.\nVí dụ: Nhằm gây ra tình trạng hoảng sợ trong công chúng, Nguyễn Văn A và đồng phạm đã dùng min phá hủy một số xe ô tô đang để trong sân của Công ty B Trong trường hợp này; A và đồng phạm bị truy cứu trách nhiệm hình sự về tội khủng bố quy định tại Điều 299 của Bộ luật Hình sự.\n2. Trường hợp người thực hiện nhiều hành vi phạm tội, trong đó có hành vi có dấu hiệu tội khủng bố, có hành vi có dấu hiệu của tội phạm khác;, thì bị truy cứu trách nhiệm hình sự về tội khủng bố và tội phạm khác; nếu thỏa mãn các dấu hiệu của cấu thành tội phạm.\nVí dụ: Nhằm gây ra tình trạng hoảng sợ trong công chúng, Nguyễn Văn A và đồng- phạm đã dùng mìn phá hủy một số xe ô tô đang để trong sân của Công ty\nB. Sau đó, Nguyễn Văn A lại lấy trộm xe máy trị giá 40 triệu đồng của anh Trần Văn C (là nhân viên của Công ty B) để cùng đồng phạm bỏ trốn. Trong trường hợp này, A và đồng phạm bị truy cứu trách nhiệm hình sự về tội khủng bố theo quy định tại Điều 299 của Bộ luật Hình sự và tội trộm cắp tài sản theo quy định tại Điều 173 của Bộ luật Hình sự.\n3. Trường hợp người thực hiện hành vi phạm tội xâm phạm tính mạng của người khác hoặc phá hủy tài sản của cơ quan; tổ chức, cá nhân nhưng không nhằm gây ra tình trạng hoảng sợ trong công chúng thì không bị truy cứu trách nhiệm hình sự về tội khủng bố mà tùy từng trường hợp cụ thể bị truy cứu trách nhiệm hình sự về..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "156",
+      "citedEdition": "2015",
+      "citedArticleNum": "173",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể 1. Trường )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 173 BLHS 2015 (quy đổi tương ứng Điều 156 BLHS 2026).",
+      "excerpt": "Điều 5. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể 1. Trường hợp người thực hiện một hành vi phạm tội vừa có dấu hiệu của tội_khủng_bố vừa có_dấu_hiệu_của_tội_pham_khác_nhe_hơn_thì bị_truy_cứu trách nhiệm hình sự về tội khủng bố.\nVí dụ: Nhằm gây ra tình trạng hoảng sợ trong công chúng, Nguyễn Văn A và đồng phạm đã dùng min phá hủy một số xe ô tô đang để trong sân của Công ty B Trong trường hợp này; A và đồng phạm bị truy cứu trách nhiệm hình sự về tội khủng bố quy định tại Điều 299 của Bộ luật Hình sự.\n2. Trường hợp người thực hiện nhiều hành vi phạm tội, trong đó có hành vi có dấu hiệu tội khủng bố, có hành vi có dấu hiệu của tội phạm khác;, thì bị truy cứu trách nhiệm hình sự về tội khủng bố và tội phạm khác; nếu thỏa mãn các dấu hiệu của cấu thành tội phạm.\nVí dụ: Nhằm gây ra tình trạng hoảng sợ trong công chúng, Nguyễn Văn A và đồng- phạm đã dùng mìn phá hủy một số xe ô tô đang để trong sân của Công ty\nB. Sau đó, Nguyễn Văn A lại lấy trộm xe máy trị giá 40 triệu đồng của anh Trần Văn C (là nhân viên của Công ty B) để cùng đồng phạm bỏ trốn. Trong trường hợp này, A và đồng phạm bị truy cứu trách nhiệm hình sự về tội khủng bố theo quy định tại Điều 299 của Bộ luật Hình sự và tội trộm cắp tài sản theo quy định tại Điều 173 của Bộ luật Hình sự.\n3. Trường hợp người thực hiện hành vi phạm tội xâm phạm tính mạng của người khác hoặc phá hủy tài sản của cơ quan; tổ chức, cá nhân nhưng không nhằm gây ra tình trạng hoảng sợ trong công chúng thì không bị truy cứu trách nhiệm hình sự về tội khủng bố mà tùy từng trường hợp cụ thể bị truy cứu trách nhiệm hình sự về..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "105",
+      "citedEdition": "2015",
+      "citedArticleNum": "123",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể 1. Trường )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 123 BLHS 2015 (quy đổi tương ứng Điều 105 BLHS 2026).",
+      "excerpt": "Điều 5. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể 1. Trường hợp người thực hiện một hành vi phạm tội vừa có dấu hiệu của tội_khủng_bố vừa có_dấu_hiệu_của_tội_pham_khác_nhe_hơn_thì bị_truy_cứu trách nhiệm hình sự về tội khủng bố.\nVí dụ: Nhằm gây ra tình trạng hoảng sợ trong công chúng, Nguyễn Văn A và đồng phạm đã dùng min phá hủy một số xe ô tô đang để trong sân của Công ty B Trong trường hợp này; A và đồng phạm bị truy cứu trách nhiệm hình sự về tội khủng bố quy định tại Điều 299 của Bộ luật Hình sự.\n2. Trường hợp người thực hiện nhiều hành vi phạm tội, trong đó có hành vi có dấu hiệu tội khủng bố, có hành vi có dấu hiệu của tội phạm khác;, thì bị truy cứu trách nhiệm hình sự về tội khủng bố và tội phạm khác; nếu thỏa mãn các dấu hiệu của cấu thành tội phạm.\nVí dụ: Nhằm gây ra tình trạng hoảng sợ trong công chúng, Nguyễn Văn A và đồng- phạm đã dùng mìn phá hủy một số xe ô tô đang để trong sân của Công ty\nB. Sau đó, Nguyễn Văn A lại lấy trộm xe máy trị giá 40 triệu đồng của anh Trần Văn C (là nhân viên của Công ty B) để cùng đồng phạm bỏ trốn. Trong trường hợp này, A và đồng phạm bị truy cứu trách nhiệm hình sự về tội khủng bố theo quy định tại Điều 299 của Bộ luật Hình sự và tội trộm cắp tài sản theo quy định tại Điều 173 của Bộ luật Hình sự.\n3. Trường hợp người thực hiện hành vi phạm tội xâm phạm tính mạng của người khác hoặc phá hủy tài sản của cơ quan; tổ chức, cá nhân nhưng không nhằm gây ra tình trạng hoảng sợ trong công chúng thì không bị truy cứu trách nhiệm hình sự về tội khủng bố mà tùy từng trường hợp cụ thể bị truy cứu trách nhiệm hình sự về..."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "288",
+      "citedNum": "299",
+      "citedEdition": "2015",
+      "label": "Đ.299 (2015) → Đ.288 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "289",
+      "citedNum": "300",
+      "citedEdition": "2015",
+      "label": "Đ.300 (2015) → Đ.289 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "156",
+      "citedNum": "173",
+      "citedEdition": "2015",
+      "label": "Đ.173 (2015) → Đ.156 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "105",
+      "citedNum": "123",
+      "citedEdition": "2015",
+      "label": "Đ.123 (2015) → Đ.105 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "HỘI ĐỎNG THẢM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "TÒA ÁN NHÂN DÂN TỐI CAO Độc lập - Tự do Hạnh phúc Số: 07/2019/NQ-HĐTP",
+    "Hà Nội, ngày 25 tháng 10 năm 2019",
+    "NGHỊ QUYẾT",
+    "Hướng dẫn áp dụng một số quy định tại Điều 299",
+    "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "QUYẾT NGHỊ:",
+    "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại: Điều 299 về tội khủng bố và Điều 300 về tội tài trợ khủng bố của Bộ luật Hình sự",
+    "Điều 2. Nguyên tắc áp dụng pháp luật Việc xử lý hình sự đối với tội khủng bố và tội tài trợ khủng bố phải tuân thủ quy định Bộ luật Hình sự, Bộ luật Tố tụng hình sự, hướng dẫn của Nghị quyết này và các văn bản pháp luật khác có liên quan;",
+    "Điều 3. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 299 và Điều 300 của Bộ luật Hình sự",
+    "1. \"Tình trạng hoảng sợ trong công chúng quy định tại khoản 1 Điều 299 ~của-Bộ luật Hình-sự-là-trang-théi-tâm-lý-lo-lắng; sợ hãi,hoang-mang-của-người_dân về an toàn tính mạng sức khỏe, tài sản;các quyền và lợi ích hợp pháp khác của họ (ví dụ: hành vi gây nổ ở khu vực bến xe làm cho người dân lo lắng về sự an toàn tính mạng, sức khỏe; tài sản của họ khi tham gia giao thông) Để gây ra tình trang hoảng sợ trong công chúng; các hành 'vi khủng bố quy định tại Điều 299 của Bộ luật Hình sự có thể được thực hiện ở nơi công cộng nơi tập trung đông người (ví dụ: quảng trường, trung tâm thương mại, nơi giao cẳt đường giao thông, tại nhà ga các phương tiện giao thông, trên các phương tiện giao thông, tại các nơi vui choi; giải trí, du lịch, trường học, bệnh viện; khu dân cu, tại các tòa nhà,.)",
+    "Hành vi được thực hiện ở những địa điểm có tính biệt lập, không phải nơi công cộng (ví dụ: tại nhà riêng hoặc trong trụ sở cơ quan;) nhưng nhằm gây ra tình trạng hoảng sợ trong công chúng thì cũng bị truy cứu trách nhiệm hình sự về tội khủng bố theo Điều 299 của Bộ luật Hình sự nếu thỏa mãn các dấu hiệu khác của cấu thành tội phạm này.",
+    "2. 'Phá hủy tài sản của cơ quan; tổ chức; cá nhân quy định tại khoản 1 Điều 299 của Bộ luật Hình sự là hành vi làm cho tài sản mất giá trị sử dụng không thể khôi phục lại được. 3. \"Đe dọa thực hiện một trong các hành vi quy định tại khoản 1 Điều này\" quy định tại khoản 3 Điều 299 của Bộ luật Hình sự có thể được thực hiện bằng lời nói, gửi tin nhắn, hình ảnh hoặc bằng các hành vi khác làm cho cơ quan; tổ chức; cá nhân biết được và lo sợ về sự an toàn tính mạng, sức khỏe, tài sản, các quyền và lợi ích hợp pháp khác của họ",
+    "4. 'Hành vi khác uy hiếp tinh thần quy định tại khoản 3 Điều 299 của Bộ luật Hình sự là hành vi lôi kéo, kích động, cổ vũ, khuyến khích, tạo điều kiện đe doa xâm phạm tính mạng; sức khỏe; tự do thân thể, tài sản, danh dự, nhân phẩm của người bị uy hiếp hoặc đe dọa xâm phạm tính mạng; sức khỏe, tự do thân thể, tài sản, danh dự, nhân phẩm củz thân nhân người bị uy hiếp hoặc các hành vi khác nhằm làm cho người bị uy hiếp lo sợ, cản trở khả năng nhận thức và đỉều khiển hành vi của họ một cách bình thường: 5. Huy động tiền; tài sản dưới bất kỳ hình thức nào cho tổ chức, cá nhân khủng bố\" quy định tại khoản 1 Điều 300 của Bộ luật Hình sự là hành vi vận động kêu gọi cá nhân, tổ chức cung cấp; tặng cho, cho vay tiền, cho muợn tài sản hoặc dưới hình thức khác cho tổ chức, cá nhân khủng bố.",
+    "6. \"Hỗ trợ tiền; tài sản dưới bất kỳ hình thức nào cho tổ chức, cá nhân khủng bố\" quy định tại khoản 1 Điều 300 của Bộ luật Hình sự là hành vi cung cấp; tặng cho, cho vay tiền, cho muợn tài sản hoặc dưới hình thức khác cho tổ chức, cá nhân khủng bố.",
+    "Điều 4. Về một số tình tiết định khung hình phạt",
+    "1. \"Chiếm giữ tài sản của cơ quan; tổ chức; cá nhân quy định tại điểm c khoản 2 Điều 299 của Bộ luật Hình sự là hành vi chiếm đoạt, nắm giữ, chi phối trái phép quyền quản lý,sở hữL, sử dụng, định đoạt tài sản của cơ quan,tổ chức, cá nhân",
+    "2. \"Làm hư hại tài sản của cơ quan; tổ chức, cá nhân quy định tại điểm c khoản 2 Đỉều 299 của Bộ luật Hình sự là hành vi cố ý làm giảm giá trị sử dụng của tài sản hoặc làm hư hỏng tài sản nhưng có thể khôi phục lại được.",
+    "3. Tấn công xâm hại mạng máy tính, mạng viễn thông, phương tiện điện tử của cơ quan; tổ chức, cá nhân quy định tại điểm d khoản 2 Điều 299 của Bộ luật Hình sự là hành vi sử dụng không gian mạng; công nghệ thông tin hoặc phương tiện điện tử để phá hoại, gây gián đoạn hoạt động bình thường, an toàn và bảo mật của mạng máy tính, mạng viễn thông; phương tiện điện tử, bao gồm một trong các hành vi sau đây:",
+    "a) Phát tán chương trình tin học gây hại cho mạng máy tính, mạng viễn thông; phương tiện điện tử;",
+    "b) Làm tê liệt, gián đoạn, ngưng trệ hoạt động của mạng máy tính, mạng viễn thông, phương tiện điện tử; Xâm nhập; làm tổn hại, chiếm đoạt dữ liệu được luu trữ, truyền đưa qua mạng máy tính; mạng viễn thông, phương tiện điện tử;",
+    "d) Xâm nhập; tạo ra hoặc khai thác điểm yếu, lỗ hổng bảo mật và dịch vụ hệ thống của mạng máy tính; mạng viễn thông, phương tiện đỉện tử; Xâm nhập trái phép vào mạng máy tính, mạng viễn thông phương tiện điện tử của các cơ quan, tổ chức thiết yếu cơ mật (ví dụ: Chính phủ; cơ quan Quân sự, Công an, Ngân hàng Nhà nước Việt Nam,-);",
+    "e). Chiếm quyền điều hành hệ thống mạng máy tính, mạng viễn thông phương tiện điện tử; Hành vi khác gây ảnh hưởng đến hoạt động bình thường của mạng máy tính, mạng viễn thông, phương tiện điện tử.",
+    "4. Cản trở, gây rối loạn hoạt động của mạng máy tính; mạng viễn thông phơng tiện điện tử của cơ quan, tổ chức; cá nhân quy định tại điểm d khoản 2 Điều 299 Bộ luật Hình sự là hành vi xóa, làm tổn hại hoặc thay đổi phần mềm, dữ liệu đíện tử hoặc ngăn chặn trái phép việc truyền tải dữ liệu của mạng máy tính mạng viễn thông; phương tiện điện tử hoặc có hành vi khác cản trở hoặc gây rối loạn hoạt động của mạng' máy tính, mạng viễn thông phương tiện điện tử của cơ quan; tổ chức, cá nhân.",
+    "Điều 5. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể 1. Trường hợp người thực hiện một hành vi phạm tội vừa có dấu hiệu của tội_khủng_bố vừa có_dấu_hiệu_của_tội_pham_khác_nhe_hơn_thì bị_truy_cứu trách nhiệm hình sự về tội khủng bố.",
+    "Ví dụ: Nhằm gây ra tình trạng hoảng sợ trong công chúng, Nguyễn Văn A và đồng phạm đã dùng min phá hủy một số xe ô tô đang để trong sân của Công ty B Trong trường hợp này; A và đồng phạm bị truy cứu trách nhiệm hình sự về tội khủng bố quy định tại Điều 299 của Bộ luật Hình sự.",
+    "2. Trường hợp người thực hiện nhiều hành vi phạm tội, trong đó có hành vi có dấu hiệu tội khủng bố, có hành vi có dấu hiệu của tội phạm khác;, thì bị truy cứu trách nhiệm hình sự về tội khủng bố và tội phạm khác; nếu thỏa mãn các dấu hiệu của cấu thành tội phạm.",
+    "Ví dụ: Nhằm gây ra tình trạng hoảng sợ trong công chúng, Nguyễn Văn A và đồng- phạm đã dùng mìn phá hủy một số xe ô tô đang để trong sân của Công ty",
+    "B. Sau đó, Nguyễn Văn A lại lấy trộm xe máy trị giá 40 triệu đồng của anh Trần Văn C (là nhân viên của Công ty B) để cùng đồng phạm bỏ trốn. Trong trường hợp này, A và đồng phạm bị truy cứu trách nhiệm hình sự về tội khủng bố theo quy định tại Điều 299 của Bộ luật Hình sự và tội trộm cắp tài sản theo quy định tại Điều 173 của Bộ luật Hình sự.",
+    "3. Trường hợp người thực hiện hành vi phạm tội xâm phạm tính mạng của người khác hoặc phá hủy tài sản của cơ quan; tổ chức, cá nhân nhưng không nhằm gây ra tình trạng hoảng sợ trong công chúng thì không bị truy cứu trách nhiệm hình sự về tội khủng bố mà tùy từng trường hợp cụ thể bị truy cứu trách nhiệm hình sự về tội phạm tương ứng;",
+    "Ví dụ: Do mâu thuẫn cá nhân, Nguyễn Văn A đã giết và phân xác chị Nguyễn Thị C ra làm nhiều phần rồi đem đi phi tang: Hành vi của Nguyễn Văn A gây hoang mang trong dư luận; nhưng khi thực hiện hành vi phạm tội A không nhằm mục đích gây hoảng sợ trong công chúng mà chỉ nhằm trả thù cá nhân: Do đó, À bị truy cứu trách nhiệm hình sự về tội giết người theo quy định tại Điều 123 của Bộ luật Hình sự.",
+    "Điều 6. Hiệu lực thi hành Nghị quyết này đã được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 16 tháng 10 năm 2019 và có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2019,",
+    "Nơi nhận:",
+    "TM. HỘI ĐỎNG THẨM PHÁN",
+    "Ủy ban Thường vụ Quốc hội (để giám sát);",
+    "CHÁNH ÁN",
+    "Ủy ban Pháp luật của Quốc hội (để giám Ủy ban Tư pháp của Quốc hội (để giám sát); sát); N H Â N 0 4 Ban Nội chính Trung ương (để báo cáo);",
+    "Wol",
+    "Văn phòng Trung ương Đảng (để báo cáo); Văn phòng Chủ tịch nước (đề báo cáo); Văn phòng Chính phủ 02 bản (để đăng Công báo); Viện kiếm sát nhân dân tối cao (để phối hợp); Bộ Tư pháp (để phối hợp);",
+    "K Agayễn Hồa Bình",
+    "Bộ Công an (để phối hợp); Ngân hàng Nhà nước Việt Nam (để phối hợp); Các TAND và TAQS các cấp (để thực hiện); Các Thẩm phán và các đon vị TANDTC (đế thực hiện); ~Cổng' thông tin điện tử TANDTC (để đăng tải); Luu: VT, Vụ PC&QLKH TANDTC."
+  ],
+  "searchKey": "nq 07/2019/nq-hdtp nghi quyet 07/2019/nq-hdtp huong dan ap dung mot so quy dinh tai dieu 299 ve toi khung bo va dieu 300 ve toi tai tro khung bo cua bo luat hinh su hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 01/12/2019 · ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) · lien ket 10 noi dung huong dan toi 4 dieu khoan",
+  "bodySearch": "nq 07/2019/nq-hdtp nghi quyet 07/2019/nq-hdtp huong dan ap dung mot so quy dinh tai dieu 299 ve toi khung bo va dieu 300 ve toi tai tro khung bo cua bo luat hinh su hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 01/12/2019 · ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) · lien ket 10 noi dung huong dan toi 4 dieu khoan dieu 3 (ve mot so thuat ngu duoc su dung trong huong dan ap dung dieu 299 va d) ap dung cho dieu 299 blhs 2015 (quy doi tuong ung dieu 288 blhs 2026).  dieu 3 (ve mot so thuat ngu duoc su dung trong huong dan ap dung dieu 299 va d) ap dung cho dieu 300 blhs 2015 (quy doi tuong ung dieu 289 blhs 2026).  dieu 3 (ve mot so thuat ngu duoc su dung trong huong dan ap dung dieu 299 va d) ap dung cho dieu 299 blhs 2015 (quy doi tuong ung dieu 288 blhs 2026). khoan 1 dieu 3 (ve mot so thuat ngu duoc su dung trong huong dan ap dung dieu 299 va d) ap dung cho dieu 299 blhs 2015 (quy doi tuong ung dieu 288 blhs 2026). khoan 3 dieu 3 (ve mot so thuat ngu duoc su dung trong huong dan ap dung dieu 299 va d) ap dung cho dieu 300 blhs 2015 (quy doi tuong ung dieu 289 blhs 2026). khoan 1 dieu 4 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 299 blhs 2015 (quy doi tuong ung dieu 288 blhs 2026). diem c khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 299 blhs 2015 (quy doi tuong ung dieu 288 blhs 2026). diem d khoan 2 dieu 5 (truy cuu trach nhiem hinh su trong mot so truong hop cu the 1. truong ) ap dung cho dieu 299 blhs 2015 (quy doi tuong ung dieu 288 blhs 2026).  dieu 5 (truy cuu trach nhiem hinh su trong mot so truong hop cu the 1. truong ) ap dung cho dieu 173 blhs 2015 (quy doi tuong ung dieu 156 blhs 2026).  dieu 5 (truy cuu trach nhiem hinh su trong mot so truong hop cu the 1. truong ) ap dung cho dieu 123 blhs 2015 (quy doi tuong ung dieu 105 blhs 2026).  hoi dong tham phan cong hoa xa hoi chu nghia viet nam toa an nhan dan toi cao doc lap - tu do hanh phuc so: 07/2019/nq-hdtp ha noi, ngay 25 thang 10 nam 2019 nghi quyet huong dan ap dung mot so quy dinh tai dieu 299 hoi dong tham phan toa an nhan dan toi cao quyet nghi: dieu 1. pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh tai: dieu 299 ve toi khung bo va dieu 300 ve toi tai tro khung bo cua bo luat hinh su dieu 2. nguyen tac ap dung phap luat viec xu ly hinh su doi voi toi khung bo va toi tai tro khung bo phai tuan thu quy dinh bo luat hinh su, bo luat to tung hinh su, huong dan cua nghi quyet nay va cac van ban phap luat khac co lien quan; dieu 3. ve mot so thuat ngu duoc su dung trong huong dan ap dung dieu 299 va dieu 300 cua bo luat hinh su 1. \"tinh trang hoang so trong cong chung quy dinh tai khoan 1 dieu 299 ~cua-bo luat hinh-su-la-trang-thei-tam-ly-lo-lang; so hai,hoang-mang-cua-nguoi_dan ve an toan tinh mang suc khoe, tai san;cac quyen va loi ich hop phap khac cua ho (vi du: hanh vi gay no o khu vuc ben xe lam cho nguoi dan lo lang ve su an toan tinh mang, suc khoe; tai san cua ho khi tham gia giao thong) de gay ra tinh trang hoang so trong cong chung; cac hanh 'vi khung bo quy dinh tai dieu 299 cua bo luat hinh su co the duoc thuc hien o noi cong cong noi tap trung dong nguoi (vi du: quang truong, trung tam thuong mai, noi giao cat duong giao thong, tai nha ga cac phuong tien giao thong, tren cac phuong tien giao thong, tai cac noi vui choi; giai tri, du lich, truong hoc, benh vien; khu dan cu, tai cac toa nha,.) hanh vi duoc thuc hien o nhung dia diem co tinh biet lap, khong phai noi cong cong (vi du: tai nha rieng hoac trong tru so co quan;) nhung nham gay ra tinh trang hoang so trong cong chung thi cung bi truy cuu trach nhiem hinh su ve toi khung bo theo dieu 299 cua bo luat hinh su neu thoa man cac dau hieu khac cua cau thanh toi pham nay. 2. 'pha huy tai san cua co quan; to chuc; ca nhan quy dinh tai khoan 1 dieu 299 cua bo luat hinh su la hanh vi lam cho tai san mat gia tri su dung khong the khoi phuc lai duoc. 3. \"de doa thuc hien mot trong cac hanh vi quy dinh tai khoan 1 dieu nay\" quy dinh tai khoan 3 dieu 299 cua bo luat hinh su co the duoc thuc hien bang loi noi, gui tin nhan, hinh anh hoac bang cac hanh vi khac lam cho co quan; to chuc; ca nhan biet duoc va lo so ve su an toan tinh mang, suc khoe, tai san, cac quyen va loi ich hop phap khac cua ho 4. 'hanh vi khac uy hiep tinh than quy dinh tai khoan 3 dieu 299 cua bo luat hinh su la hanh vi loi keo, kich dong, co vu, khuyen khich, tao dieu kien de doa xam pham tinh mang; suc khoe; tu do than the, tai san, danh du, nhan pham cua nguoi bi uy hiep hoac de doa xam pham tinh mang; suc khoe, tu do than the, tai san, danh du, nhan pham cuz than nhan nguoi bi uy hiep hoac cac hanh vi khac nham lam cho nguoi bi uy hiep lo so, can tro kha nang nhan thuc va dieu khien hanh vi cua ho mot cach binh thuong: 5. huy dong tien; tai san duoi bat ky hinh thuc nao cho to chuc, ca nhan khung bo\" quy dinh tai khoan 1 dieu 300 cua bo luat hinh su la hanh vi van dong keu goi ca nhan, to chuc cung cap; tang cho, cho vay tien, cho muon tai san hoac duoi hinh thuc khac cho to chuc, ca nhan khung bo. 6. \"ho tro tien; tai san duoi bat ky hinh thuc nao cho to chuc, ca nhan khung bo\" quy dinh tai khoan 1 dieu 300 cua bo luat hinh su la hanh vi cung cap; tang cho, cho vay tien, cho muon tai san hoac duoi hinh thuc khac cho to chuc, ca nhan khung bo. dieu 4. ve mot so tinh tiet dinh khung hinh phat 1. \"chiem giu tai san cua co quan; to chuc; ca nhan quy dinh tai diem c khoan 2 dieu 299 cua bo luat hinh su la hanh vi chiem doat, nam giu, chi phoi trai phep quyen quan ly,so hul, su dung, dinh doat tai san cua co quan,to chuc, ca nhan 2. \"lam hu hai tai san cua co quan; to chuc, ca nhan quy dinh tai diem c khoan 2 dieu 299 cua bo luat hinh su la hanh vi co y lam giam gia tri su dung cua tai san hoac lam hu hong tai san nhung co the khoi phuc lai duoc. 3. tan cong xam hai mang may tinh, mang vien thong, phuong tien dien tu cua co quan; to chuc, ca nhan quy dinh tai diem d khoan 2 dieu 299 cua bo luat hinh su la hanh vi su dung khong gian mang; cong nghe thong tin hoac phuong tien dien tu de pha hoai, gay gian doan hoat dong binh thuong, an toan va bao mat cua mang may tinh, mang vien thong; phuong tien dien tu, bao gom mot trong cac hanh vi sau day: a) phat tan chuong trinh tin hoc gay hai cho mang may tinh, mang vien thong; phuong tien dien tu; b) lam te liet, gian doan, ngung tre hoat dong cua mang may tinh, mang vien thong, phuong tien dien tu; xam nhap; lam ton hai, chiem doat du lieu duoc luu tru, truyen dua qua mang may tinh; mang vien thong, phuong tien dien tu; d) xam nhap; tao ra hoac khai thac diem yeu, lo hong bao mat va dich vu he thong cua mang may tinh; mang vien thong, phuong tien dien tu; xam nhap trai phep vao mang may tinh, mang vien thong phuong tien dien tu cua cac co quan, to chuc thiet yeu co mat (vi du: chinh phu; co quan quan su, cong an, ngan hang nha nuoc viet nam,-); e). chiem quyen dieu hanh he thong mang may tinh, mang vien thong phuong tien dien tu; hanh vi khac gay anh huong den hoat dong binh thuong cua mang may tinh, mang vien thong, phuong tien dien tu. 4. can tro, gay roi loan hoat dong cua mang may tinh; mang vien thong phong tien dien tu cua co quan, to chuc; ca nhan quy dinh tai diem d khoan 2 dieu 299 bo luat hinh su la hanh vi xoa, lam ton hai hoac thay doi phan mem, du lieu dien tu hoac ngan chan trai phep viec truyen tai du lieu cua mang may tinh mang vien thong; phuong tien dien tu hoac co hanh vi khac can tro hoac gay roi loan hoat dong cua mang' may tinh, mang vien thong phuong tien dien tu cua co quan; to chuc, ca nhan. dieu 5. truy cuu trach nhiem hinh su trong mot so truong hop cu the 1. truong hop nguoi thuc hien mot hanh vi pham toi vua co dau hieu cua toi_khung_bo vua co_dau_hieu_cua_toi_pham_khac_nhe_hon_thi bi_truy_cuu trach nhiem hinh su ve toi khung bo. vi du: nham gay ra tinh trang hoang so trong cong chung, nguyen van a va dong pham da dung min pha huy mot so xe o to dang de trong san cua cong ty b trong truong hop nay; a va dong pham bi truy cuu trach nhiem hinh su ve toi khung bo quy dinh tai dieu 299 cua bo luat hinh su. 2. truong hop nguoi thuc hien nhieu hanh vi pham toi, trong do co hanh vi co dau hieu toi khung bo, co hanh vi co dau hieu cua toi pham khac;, thi bi truy cuu trach nhiem hinh su ve toi khung bo va toi pham khac; neu thoa man cac dau hieu cua cau thanh toi pham. vi du: nham gay ra tinh trang hoang so trong cong chung, nguyen van a va dong- pham da dung min pha huy mot so xe o to dang de trong san cua cong ty b. sau do, nguyen van a lai lay trom xe may tri gia 40 trieu dong cua anh tran van c (la nhan vien cua cong ty b) de cung dong pham bo tron. trong truong hop nay, a va dong pham bi truy cuu trach nhiem hinh su ve toi khung bo theo quy dinh tai dieu 299 cua bo luat hinh su va toi trom cap tai san theo quy dinh tai dieu 173 cua bo luat hinh su. 3. truong hop nguoi thuc hien hanh vi pham toi xam pham tinh mang cua nguoi khac hoac pha huy tai san cua co quan; to chuc, ca nhan nhung khong nham gay ra tinh trang hoang so trong cong chung thi khong bi truy cuu trach nhiem hinh su ve toi khung bo ma tuy tung truong hop cu the bi truy cuu trach nhiem hinh su ve toi pham tuong ung; vi du: do mau thuan ca nhan, nguyen van a da giet va phan xac chi nguyen thi c ra lam nhieu phan roi dem di phi tang: hanh vi cua nguyen van a gay hoang mang trong du luan; nhung khi thuc hien hanh vi pham toi a khong nham muc dich gay hoang so trong cong chung ma chi nham tra thu ca nhan: do do, a bi truy cuu trach nhiem hinh su ve toi giet nguoi theo quy dinh tai dieu 123 cua bo luat hinh su. dieu 6. hieu luc thi hanh nghi quyet nay da duoc hoi dong tham phan toa an nhan dan toi cao thong qua ngay 16 thang 10 nam 2019 va co hieu luc thi hanh ke tu ngay 01 thang 12 nam 2019, noi nhan: tm. hoi dong tham phan uy ban thuong vu quoc hoi (de giam sat); chanh an uy ban phap luat cua quoc hoi (de giam uy ban tu phap cua quoc hoi (de giam sat); sat); n h a n 0 4 ban noi chinh trung uong (de bao cao); wol van phong trung uong dang (de bao cao); van phong chu tich nuoc (de bao cao); van phong chinh phu 02 ban (de dang cong bao); vien kiem sat nhan dan toi cao (de phoi hop); bo tu phap (de phoi hop); k agayen hoa binh bo cong an (de phoi hop); ngan hang nha nuoc viet nam (de phoi hop); cac tand va taqs cac cap (de thuc hien); cac tham phan va cac don vi tandtc (de thuc hien); ~cong' thong tin dien tu tandtc (de dang tai); luu: vt, vu pc&qlkh tandtc.",
+  "contentSha256": "98048e9064207ccb4031b810fe93fbb0d07f0d6ec604a767193c8185861976f5"
+}

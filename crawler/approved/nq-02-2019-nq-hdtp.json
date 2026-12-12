@@ -1,0 +1,505 @@
+{
+  "id": "nq-02-2019-nq-hdtp",
+  "code": "NQ 02/2019/NQ-HĐTP",
+  "category": "nghi_quyet",
+  "docType": "nq_hdtp",
+  "docTypeLabel": "Nghị quyết HĐTP TANDTC",
+  "issuingBody": "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+  "issuedDate": "2019-01-11",
+  "effectiveDate": "2019-03-15",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 15/03/2019",
+  "title": "Nghị quyết 02/2019/NQ-HĐTP hướng dẫn áp dụng Điều 150 về tội mua bán người và Điều 151 về tội mua bán người dưới 16 tuổi của Bộ luật Hình sự",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015"
+  },
+  "subtitle": "Hội đồng Thẩm phán Tòa án nhân dân tối cao · Hiệu lực từ 15/03/2019 · Áp dụng cho BLHS 2015 (đối chiếu Luật 2026) · Liên kết 21 nội dung hướng dẫn tới 4 điều khoản",
+  "sourceUrl": "local://Tổng hợp NQ HĐTP 1986-2019.pdf#nq-02-2019",
+  "targetCodes": [
+    "blhs"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số tình tiết định tội 1. Mua bán người là việc dùng vũ lực, đe )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số tình tiết định tội 1. Mua bán người là việc dùng vũ lực, đe dọa dùng vũ lực, lừa gạt hoặc thủ đoạn khác thực hiện một trong các hành vi sau đây:\na) Chuyển giao người để nhận tiền, tài sản hoặc lợi ích vật chất khác;\nb) Tiếp nhận người để giao tiền, tài sản hoặc lợi ích vật chất khác; Chuyển giao người để người khác bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác;\nd) Tiếp nhận người để bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác;\nđ) Tuyển mộ, vận chuyển; chứa chấp người khác để thực hiện hành vi chuyển giao người theo hướng dẫn tại điểm a và điểm c khoản này.\n2. Mua bán người dưới 16 tuổi là thực hiện một trong các hành vi sau đây: LUẬT SU FDVN\na) Chuyển giao người dưới 16 tuổi để nhận tiền, tài sản hoặc lợi ích vật chất khác, trừ trường hợp vì mục đích nhân đạo;\nb) Tiếp nhận người dưới 16 tuổi để giao tiền; tài sản hoặc lợi ích vật chất khác, trừ trường hợp vì mục đích nhân đạo; Chuyển giao người dưới 16 tuổi để bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác;\nd) Tiếp nhận người dưới 16 tuổi để bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác;\nđ) Tuyển mộ, vận chuyển; chứa chấp người dưới 16 tuổi để thực hiện hành vi chuyển giao người theo hướng dẫn tại điểm a và điểm c khoản này. 3 Thủ đoạn khác quy định tại khoản 1 Điều 150 của Bộ luật Hình sự là các thủ đoạn nhu: bắt cóc; cho nạn nhân uống thuốc ngủ; thuốc gây mê, uống rượu, bia hoặc các chất kích thích...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số tình tiết định tội 1. Mua bán người là việc dùng vũ lực, đe )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số tình tiết định tội 1. Mua bán người là việc dùng vũ lực, đe dọa dùng vũ lực, lừa gạt hoặc thủ đoạn khác thực hiện một trong các hành vi sau đây:\na) Chuyển giao người để nhận tiền, tài sản hoặc lợi ích vật chất khác;\nb) Tiếp nhận người để giao tiền, tài sản hoặc lợi ích vật chất khác; Chuyển giao người để người khác bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác;\nd) Tiếp nhận người để bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác;\nđ) Tuyển mộ, vận chuyển; chứa chấp người khác để thực hiện hành vi chuyển giao người theo hướng dẫn tại điểm a và điểm c khoản này.\n2. Mua bán người dưới 16 tuổi là thực hiện một trong các hành vi sau đây: LUẬT SU FDVN\na) Chuyển giao người dưới 16 tuổi để nhận tiền, tài sản hoặc lợi ích vật chất khác, trừ trường hợp vì mục đích nhân đạo;\nb) Tiếp nhận người dưới 16 tuổi để giao tiền; tài sản hoặc lợi ích vật chất khác, trừ trường hợp vì mục đích nhân đạo; Chuyển giao người dưới 16 tuổi để bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác;\nd) Tiếp nhận người dưới 16 tuổi để bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác;\nđ) Tuyển mộ, vận chuyển; chứa chấp người dưới 16 tuổi để thực hiện hành vi chuyển giao người theo hướng dẫn tại điểm a và điểm c khoản này. 3 Thủ đoạn khác quy định tại khoản 1 Điều 150 của Bộ luật Hình sự là các thủ đoạn nhu: bắt cóc; cho nạn nhân uống thuốc ngủ; thuốc gây mê, uống rượu, bia hoặc các chất kích thích...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "khoản 1 (2015: điểm b khoản 1)",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": []
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "133",
+      "citedEdition": "2015",
+      "citedArticleNum": "151",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số tình tiết định tội 1. Mua bán người là việc dùng vũ lực, đe )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 151 BLHS 2015 (quy đổi tương ứng Điều 133 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số tình tiết định tội 1. Mua bán người là việc dùng vũ lực, đe dọa dùng vũ lực, lừa gạt hoặc thủ đoạn khác thực hiện một trong các hành vi sau đây:\na) Chuyển giao người để nhận tiền, tài sản hoặc lợi ích vật chất khác;\nb) Tiếp nhận người để giao tiền, tài sản hoặc lợi ích vật chất khác; Chuyển giao người để người khác bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác;\nd) Tiếp nhận người để bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác;\nđ) Tuyển mộ, vận chuyển; chứa chấp người khác để thực hiện hành vi chuyển giao người theo hướng dẫn tại điểm a và điểm c khoản này.\n2. Mua bán người dưới 16 tuổi là thực hiện một trong các hành vi sau đây: LUẬT SU FDVN\na) Chuyển giao người dưới 16 tuổi để nhận tiền, tài sản hoặc lợi ích vật chất khác, trừ trường hợp vì mục đích nhân đạo;\nb) Tiếp nhận người dưới 16 tuổi để giao tiền; tài sản hoặc lợi ích vật chất khác, trừ trường hợp vì mục đích nhân đạo; Chuyển giao người dưới 16 tuổi để bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác;\nd) Tiếp nhận người dưới 16 tuổi để bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác;\nđ) Tuyển mộ, vận chuyển; chứa chấp người dưới 16 tuổi để thực hiện hành vi chuyển giao người theo hướng dẫn tại điểm a và điểm c khoản này. 3 Thủ đoạn khác quy định tại khoản 1 Điều 150 của Bộ luật Hình sự là các thủ đoạn nhu: bắt cóc; cho nạn nhân uống thuốc ngủ; thuốc gây mê, uống rượu, bia hoặc các chất kích thích...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "khoản 1 (2015: điểm b khoản 1)",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": []
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm a khoản 2",
+      "clause2026": "điểm a khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "133",
+      "citedEdition": "2015",
+      "citedArticleNum": "151",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 151 BLHS 2015 (quy đổi tương ứng Điều 133 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm a khoản 3",
+      "clause2026": "điểm a khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "133",
+      "citedEdition": "2015",
+      "citedArticleNum": "151",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 151 BLHS 2015 (quy đổi tương ứng Điều 133 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm g khoản 2",
+      "clause2026": "điểm h khoản 2 (2015: điểm g khoản 2)",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "h"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm d khoản 2",
+      "clause2026": "điểm d khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "d"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "133",
+      "citedEdition": "2015",
+      "citedArticleNum": "151",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 151 BLHS 2015 (quy đổi tương ứng Điều 133 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm đ khoản 2",
+      "clause2026": "điểm đ khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "đ"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm c khoản 2",
+      "clause2026": "điểm h khoản 2 (2015: điểm e khoản 2 / NQ02 ghi nhầm điểm c)",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "h"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "133",
+      "citedEdition": "2015",
+      "citedArticleNum": "151",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 151 BLHS 2015 (quy đổi tương ứng Điều 133 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm e khoản 2",
+      "clause2026": "điểm g khoản 2 (2015: điểm e khoản 2)",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "g"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm e khoản 2",
+      "clause2026": "điểm h khoản 2 (2015: điểm e khoản 2)",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "h"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "3",
+      "citedEdition": "2015",
+      "citedArticleNum": "3",
+      "mappedFromOld": false,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 3 BLHS 2015 (giữ nguyên số Điều 3 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "133",
+      "citedEdition": "2015",
+      "citedArticleNum": "151",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 151 BLHS 2015 (quy đổi tương ứng Điều 133 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm b khoản 3",
+      "clause2026": "điểm b khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm b khoản 3",
+      "clause2026": "điểm b khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "133",
+      "citedEdition": "2015",
+      "citedArticleNum": "151",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 151 BLHS 2015 (quy đổi tương ứng Điều 133 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:\n2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.\nVí dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2...",
+      "citedClause": "điểm d khoản 3",
+      "clause2026": "điểm d khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "d"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Truy cứu trách nhiệm hình sự trong trường hợp sử dụng thủ đoạn môi giớ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 4. Truy cứu trách nhiệm hình sự trong trường hợp sử dụng thủ đoạn môi giới hôn nhân với người nước ngoài 1 Người sử dụng thủ đoạn môi giới hôn nhân với người nước ngoài bị truy cứu trách nhiệm hình sự về tội mua bán người theo quy định tại Điều 150 của Bộ luật Hình sự nếu hành vi thuộc một trong các trường hợp sau đây:\na) Cưỡng bức, đe dọa hoặc lừa gat để buộc người khác kết hôn với người nước ngoài và chuyển giao người đó cho người nước ngoài để nhận tiền, tài sản, lợi ích vật chất khác;\nb) Cưỡng bức, đe dọa hoặc lừa gạt để buộc người khác kết hôn với người nước ngoài và chuyển giao người đó cho người nước ngoài bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác;\nc) Lợi dụng thủ đoạn môi giới hôn nhân với người nước ngoài để tuyển mộ, vận chuyển, chứa chấp người khác để chuyển giao cho người nước ngoài bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác.\n2. Trường hợp người môi giới biết mục đích của người nước ngoài là thông qua hoat động xem mặt; chon vợ (hoặc chồng) hoặc kết hôn để đưa người được chon ra nước ngoài bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân, bán cho người khác hoặc vì mục đích vô nhân đạo khác nhưng vẫn thực hiện hành vi môi giới để nhận tiền hoặc lợi ích vật chất khác của người nước ngoài thì bị truy cứu trách nhiệm hình sự về tội mua bán người theo quy định tại Điều 150 của Bộ luật Hình sự."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "105",
+      "citedEdition": "2015",
+      "citedArticleNum": "123",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 6",
+      "sourceRef": "Điều 6 (Truy cứu trách nhiệm hình sự trong trường hợp người phạm tội đã lấy bộ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 123 BLHS 2015 (quy đổi tương ứng Điều 105 BLHS 2026).",
+      "excerpt": "Điều 6. Truy cứu trách nhiệm hình sự trong trường hợp người phạm tội đã lấy bộ phận cơ thể của nạn nhân\n1. Người phạm tội đã lấy bộ phận cơ thể quyết định SỰ sống của nạn nhân (ví dụ: tim; buồng gan.), làm nạn nhân chết thì bị truy cứu trách nhiệm hình sự về tội giết người thco quy định tại điểm h khoản 1 Điều 123 của Bộ luật Hình sự.\n2. Người phạm tội đã lấy bộ phận cơ thể của nạn nhân nhưng không thuộc trường hợp hướng dẫn tại khoản 1 Điều này thì bị truy cứu trách nhiệm hình sự về tội mua bán người theo quy định tại điểm b khoản 3 Điều 150 của Bộ luật Hình sự. Trong trường hợp này, nếu gây thương tích, gây tổn hại sức khỏc, gây rối loan tâm thần và hành vi của nạn nhân mà tỷ lệ tổn thương cơ thể từ 61% trở lên hoặc làm nạn nhân chết do bị nhiễm trùng hoặc tự sát thì tùy từng trường hợp cụ thể người phạm tội còn bị truy cứu trách nhiệm hình sự theo quy định tại điểm c hoặc điểm d khoản 3 Điều 150 của Bộ luật Ilình sự:",
+      "citedClause": "điểm h khoản 1",
+      "clause2026": "điểm h khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "h"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "132",
+      "citedEdition": "2015",
+      "citedArticleNum": "150",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 6",
+      "sourceRef": "Điều 6 (Truy cứu trách nhiệm hình sự trong trường hợp người phạm tội đã lấy bộ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 150 BLHS 2015 (quy đổi tương ứng Điều 132 BLHS 2026).",
+      "excerpt": "Điều 6. Truy cứu trách nhiệm hình sự trong trường hợp người phạm tội đã lấy bộ phận cơ thể của nạn nhân\n1. Người phạm tội đã lấy bộ phận cơ thể quyết định SỰ sống của nạn nhân (ví dụ: tim; buồng gan.), làm nạn nhân chết thì bị truy cứu trách nhiệm hình sự về tội giết người thco quy định tại điểm h khoản 1 Điều 123 của Bộ luật Hình sự.\n2. Người phạm tội đã lấy bộ phận cơ thể của nạn nhân nhưng không thuộc trường hợp hướng dẫn tại khoản 1 Điều này thì bị truy cứu trách nhiệm hình sự về tội mua bán người theo quy định tại điểm b khoản 3 Điều 150 của Bộ luật Hình sự. Trong trường hợp này, nếu gây thương tích, gây tổn hại sức khỏc, gây rối loan tâm thần và hành vi của nạn nhân mà tỷ lệ tổn thương cơ thể từ 61% trở lên hoặc làm nạn nhân chết do bị nhiễm trùng hoặc tự sát thì tùy từng trường hợp cụ thể người phạm tội còn bị truy cứu trách nhiệm hình sự theo quy định tại điểm c hoặc điểm d khoản 3 Điều 150 của Bộ luật Ilình sự:",
+      "citedClause": "điểm b khoản 3",
+      "clause2026": "điểm b khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "133",
+      "citedEdition": "2015",
+      "citedArticleNum": "151",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 7",
+      "sourceRef": "Điều 7 (Truy cứu trách nhiệm hình sự trong trường hợp sử dụng thủ đoan môi giớ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 151 BLHS 2015 (quy đổi tương ứng Điều 133 BLHS 2026).",
+      "excerpt": "Điều 7. Truy cứu trách nhiệm hình sự trong trường hợp sử dụng thủ đoan môi giới nuôi con nuôi\n1. Người sử dụng thủ đoạn môi giới nuôi con nuôi dưới 16 tuổi bị truy cứu trách nhiệm hình sự về tội mua bán người dưới 16 tuổi theo quy định tại Điều 151 của Bộ luật Hình sự nếu thuộc một trong các truường hợp sau đây:\na) Biết mục đích của người nhận nuôi con nuôi dưới 16 tuổi là để bóc lột tình dục, cưỡng bức lao dộng, lấy bộ phận cơ thể, bán cho người khác hoặc vì mục đích vô nhân đạo khác nhưng vẫn chuyển giao nạn nhân để nhận tiền, tài sản hoặc lợi ích vật chất khác;\nb) Lợi dụng việc cho nhận con nuôi để tiếp nhận con nuôi Ia người dưới 16 tuổi để bóc Ỉột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác; Lợi dụng chức vụ, quyên hạn của mình nhận tiền, tài sản hoặc lợi ích vật chất khác để môi giới nhận nuôi con nuôi dưới 16 tuổi trái pháp luật hoặc tạo điều kiện cho việc môi giới, nhận nuôi con nuôi trái pháp luật mà biết mục đích của người nhận nuôi con nuôi là nhằm bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác.\n2. Người có chức vụ, quyền hạn đã lợi dụng chức vụ quyền hạn của mình để nhận tiền, tài sản hoặc lợi ích vật chất khác để môi giới nhận nuôi con nuôi trái pháp luật hoặc tạo điều kiện cho việc môi giới, nhận nuôi con nuôi trái pháp luật; nhưng không biết người nhận nuôi con nuôi nhằm bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác thì không bị truy cứu trách nhiệm hình sự về tội mua bán người dưới 16 tuổi, nhưng tùy từng trường hợp cụ thể mà tru..."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "132",
+      "citedNum": "150",
+      "citedEdition": "2015",
+      "label": "Đ.150 (2015) → Đ.132 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "133",
+      "citedNum": "151",
+      "citedEdition": "2015",
+      "label": "Đ.151 (2015) → Đ.133 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "3",
+      "citedNum": "3",
+      "citedEdition": "2015",
+      "label": "Đ.3 (2015 · giữ số Đ.3)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "HỘI ĐỒNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "TÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc Số: 02/2019/NQ-HĐTP — Hà Nội, ngày 11 tháng 01 năm 2019",
+    "NGHỊ QUYẾT",
+    "Hướng dẫn áp dụng Điều 150 về tội mua bán người và Điều 151 về tội mua bán người dưới 16 tuổi của Bộ luật Hình sự",
+    "HỘI ĐỎNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Căn cứ Luật Tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng và thống nhất Điều 150 vềtội mua bán người và Điều 151 về tội mua bán người dưới 16 tuổi của Bộ luật Hình sự; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp.",
+    "QUYẾT NGHỊ:",
+    "Chương I NHỮNG",
+    "HƯỚNG DẪN CHUNG",
+    "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng Điều 150 về tội mua bán người và Điều 151 về tội mua bán người dưới 16 tuổi của Bộ luật Hình sự.",
+    "Điều 2. Về một số tình tiết định tội 1. Mua bán người là việc dùng vũ lực, đe dọa dùng vũ lực, lừa gạt hoặc thủ đoạn khác thực hiện một trong các hành vi sau đây:",
+    "a) Chuyển giao người để nhận tiền, tài sản hoặc lợi ích vật chất khác;",
+    "b) Tiếp nhận người để giao tiền, tài sản hoặc lợi ích vật chất khác; Chuyển giao người để người khác bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác;",
+    "d) Tiếp nhận người để bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác;",
+    "đ) Tuyển mộ, vận chuyển; chứa chấp người khác để thực hiện hành vi chuyển giao người theo hướng dẫn tại điểm a và điểm c khoản này.",
+    "2. Mua bán người dưới 16 tuổi là thực hiện một trong các hành vi sau đây: LUẬT SU FDVN",
+    "a) Chuyển giao người dưới 16 tuổi để nhận tiền, tài sản hoặc lợi ích vật chất khác, trừ trường hợp vì mục đích nhân đạo;",
+    "b) Tiếp nhận người dưới 16 tuổi để giao tiền; tài sản hoặc lợi ích vật chất khác, trừ trường hợp vì mục đích nhân đạo; Chuyển giao người dưới 16 tuổi để bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác;",
+    "d) Tiếp nhận người dưới 16 tuổi để bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác;",
+    "đ) Tuyển mộ, vận chuyển; chứa chấp người dưới 16 tuổi để thực hiện hành vi chuyển giao người theo hướng dẫn tại điểm a và điểm c khoản này. 3 Thủ đoạn khác quy định tại khoản 1 Điều 150 của Bộ luật Hình sự là các thủ đoạn nhu: bắt cóc; cho nạn nhân uống thuốc ngủ; thuốc gây mê, uống rượu, bia hoặc các chất kích thích mạnh khác làm nạn nhân lâm vào tình trạng mất khả năng nhận thức, khả năng điều khiển hành vi; đầu độc nạn nhân; lợi dụng việc môi giới hôn nhân, môi giới đưa người đi lao dộng ở nước ngoài; lợi dụng chức vụ; quyền hạn; lợi dụng tình thế bị lệ thuộc; lợi dụng tình thế dễ bị tổn thương hoặc tình trang quẫn bách của nạn nhân (ví dụ: lợi dụng tình trạng nạn nhân có người thân bị bệnh hiểm nghèo cần tiền chữa trị ngay, nếu không sẽ nguy hiêm đến tính mạng) để thực hiện một trong các hành vi hướng dẫn tại khoản 1 Điều này.",
+    "4. Để bóc lột tình dục quy định tại điểm b khoản 1 Điều 150 và điểm b khoản 1 Điều 151 của Bộ luật Hình sự là trường hợp chuyển giao; tiếp nhận hoặc tuyển mộ, vận chuyển, chứa chấp nạn nhân nhằm chuyển giao cho người khác để thực hiện các hoạt động bóc lột tình dục (như tổ chức cho nạn nhân bán dâm; đưa nạn nhân đến các cơ sở chứa mại dâm để bán dâm; sử dụng nạn nhân để sản xuất ấn phẩm khiêu dâm; trình diễn khiêu dâm; làm nô lệ tình dục.. hoặc tiếp nhận nạn nhân để phục vụ nhu cầu tình dục của chính mình.",
+    "5. Để cưỡng bức lao động quy định tại điểm b khoản 1 Điều 150 và điểm b khoản 1 Điều 151 của Bộ luật Hình sự là việc dùng vũ lực, đe dọa dùng vũ lực hoặc các thủ đoạn khác nhằm buộc nạn nhân lao động trái ý muốn của họ",
+    "6. Để lấy bộ_ phận CƠ thể của nạn nhân quy định tại điểm b khoản 1 Điều 150 và điểm b khoản 1 Điều 151 của Bộ luật Hình sự là trường hợp chuyển giao, tiếp nhận hoặc tuyển mộ, vận chuyển, chứa chấp nạn nhân để chuyển giao nhằm lấy bộ phận cơ thể của nạn nhân. Bộ phận cơ thể là một phần của cơ thể được hình thành từ nhiều loại mô khác nhau để thực hiện các chức năng sinh lý nhất định của con người.",
+    "Ví dụ: Nguyễn Văn A dã chuyển giao Nguyễn Thị C cho Nguyễn Văn B để B lấy giác mạc của C (trên thực tế B chưa có hành vi lấy giác mạc của C).",
+    "7. Vì mục đích vô nhân đạo khác quy định tại điểm b khoản 1 Điều 150 LUẬT SU FDVN",
+    "và điểm b khoản 1 Điều 151 của Bộ luật Hình sự là sử dụng nạn nhân để làm thí nghiệm buộc nạn nhân phải đi ăn xin hoặc sử dụng nạn nhân vào các mục đích tàn ác khác.",
+    "Điều 3. Về một số tình tiết định khung hình phạt",
+    "1. Có tổ chức quy định tại điểm a khoản 2 Điều 150 và điểm a khoản 3 Điều 151 của Bộ luật Hình sự là hình thức đồng phạm có sự câu kết chặt chẽ và phân công, sắp đặt vai trò của những người cùng thực hiện tội phạm:",
+    "2. Vì động CƠ đê hèn quy định tại điểm b khoản 2 Điều 150 và điểm g khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi phạm tội để trả thù; phạm tội để trốn tránh trách nhiệm của bản thân; phạm tội đối với người mà mình mang ổn hoặc những hành vi phạm tội khác thể hiện sự bội bạc; phản trắc.",
+    "Ví dụ: Nguyễn Văn A mang Nguyễn Thị C (là người yêu của A) đi bán cho người khác sau khi biết C có thai với mình. 3 Đưa nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại điểm d khoản 2 Điều 150 và điểm đ khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã hoặc đang đưa nạn nhân ra khỏi biên giới quốc gia trên đất liên, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là đua nạn nhân ra khỏi biên giới của nước Cộng hòa xã hội chủ nghĩa Việt Nam nếu đã thực hiện thủ tục xuất cảnh đối với nạn nhân. 4 Pham tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 150 và điểm e khoản 2 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội mua bán người hoặc mua bán người dưới 16 tuổi từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.",
+    "Ví dụ: Ngày 15-6-2018, Nguyễn Văn A có hành vi mua bán người. Ngày 20-7-2018, A lại có hành vi mua bán người và bị bắt giữ. Cả hai lần pham tội trên; Nguyễn Văn A đều chua bị truy cứu trách nhiệm hình sự về tội mua bán người. Trong trường hợp này, Nguyễn Văn A bị truy cứu trách nhiệm về tội mua bán người theo quy định tại điểm e khoản 2 Điều 150 của Bộ luật Hình sự. 5. Có tính chất chuyên nghiệp quy định tại điểm a khuản 3 Điều 150 và điểm b khoản 3 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi mua bán người hoặc mua bán người dưới 16 tuổi từ 05 lần trở lên (lchông phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị tuy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chra đ1rợc xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc mua bán người hoặc mua bán người dưới 16 tuổi làm nguồn sống chính.",
+    "6. Đã lấy bộ phận cơ thể của nạn nhân quy định tại điểm b khoản 3 Điều 150 và điểm d khoản 3 Điều 151 của Bộ luật Hình sự là trường hợp người phạm tội mua bán người hoặc mua bán người dưới 16 tuổi, sau đó đã lấy đi bộ phận cơ thể của nạn nhân.",
+    "Ví dụ: Nguyễn Văn A đã bán Nguyễn Thị C cho Nguyễn Văn",
+    "B. B đã lấy giác mạc của C.",
+    "Chương II TRUY CỨU TRÁCII NIIIỆM HÌNH SỰ TRONG MỘT SỐ TRƯỜNG HỢP CỤ THỂ",
+    "Điều 4. Truy cứu trách nhiệm hình sự trong trường hợp sử dụng thủ đoạn môi giới hôn nhân với người nước ngoài 1 Người sử dụng thủ đoạn môi giới hôn nhân với người nước ngoài bị truy cứu trách nhiệm hình sự về tội mua bán người theo quy định tại Điều 150 của Bộ luật Hình sự nếu hành vi thuộc một trong các trường hợp sau đây:",
+    "a) Cưỡng bức, đe dọa hoặc lừa gat để buộc người khác kết hôn với người nước ngoài và chuyển giao người đó cho người nước ngoài để nhận tiền, tài sản, lợi ích vật chất khác;",
+    "b) Cưỡng bức, đe dọa hoặc lừa gạt để buộc người khác kết hôn với người nước ngoài và chuyển giao người đó cho người nước ngoài bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác;",
+    "c) Lợi dụng thủ đoạn môi giới hôn nhân với người nước ngoài để tuyển mộ, vận chuyển, chứa chấp người khác để chuyển giao cho người nước ngoài bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác.",
+    "2. Trường hợp người môi giới biết mục đích của người nước ngoài là thông qua hoat động xem mặt; chon vợ (hoặc chồng) hoặc kết hôn để đưa người được chon ra nước ngoài bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể của nạn nhân, bán cho người khác hoặc vì mục đích vô nhân đạo khác nhưng vẫn thực hiện hành vi môi giới để nhận tiền hoặc lợi ích vật chất khác của người nước ngoài thì bị truy cứu trách nhiệm hình sự về tội mua bán người theo quy định tại Điều 150 của Bộ luật Hình sự.",
+    "Điều 5. Truy cứu trách nhiệm hình sự trong trường hợp sử dụng thủ đoạn đưa người đi lao động nước ngoài [ Người sử dụng thủ đoạn đưa người đi lao động nước ngoài bị truy cứu trách nhiệm hình sự vể tội mua bán người theo quy định tại Điều 150 của Dộ luật Ilìul sự nếu Zànl vi thuộc một trong các trường hợp sau đây:",
+    "a) Biết người lao động (từ đủ 16 tuổi trở lên) ra nước ngoài sẽ bị bóc lột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác nhưng vẫn lừa gạt hoặc ép buộc người lao động và chuyển giao họ cho phía nước ngoài để lấy tiền hoặc lợi ích vật chất khác;",
+    "b) Chuyển giao người lao động (từ đủ 16 tuổi trở lên) cho phía nước ngoài bán người lao động cho người khác; Tuyển mộ, vận chuyển; chứa chấp người lao động (từ đủ 16 tuổi trở lên) để chuyển giao cho phía nước ngoài bóc lột tình dục; cưỡng bức Iao động, Iấy bộ phận cơ thể của nạn nhân hoặc vì mục đích vô nhân đạo khác.",
+    "2. Người sử dụng thủ đoạn môi giới đưa người đi lao động ở nước ngoài để lừa đảo, lạm dụng tín nhiệm chiếm đoạt tài sản (như: sau khi nhận tiền của người lao động đã chiếm đoạt và bỏ trốn, không thực hiện việc đưa người lao động đi làm việc ở nước ngoài) thì không bị truy cứu trách nhiệm hình sự về tội mua bán người nhưng tùy từng trường hợp cụ thể mà bị truy cứu trách nhiệm hình sự về tội lừa đảo chiếm đoạt tài sản hoặc tội lạm dụng tín nhiệm chiếm đoạt tài sản:",
+    "3. Người tổ chức, cưỡng ép người khác ở lại nước ngoài không nhằm mục đích bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể hoặc không vì mục đích vô nhân đạo khác thì không bị truy cứu trách nhiệm hình sự về tội mua bán người nhưng tùy từng trường hợp cụ thể mà bị truy cứu trách nhiệm hình sự về tội tổ chức, môi giới cho người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép hoặc tội cưỡng ép người khác trốn đi nước ngoài hoặc ở lại nước ngoài trái phép.",
+    "Điều 6. Truy cứu trách nhiệm hình sự trong trường hợp người phạm tội đã lấy bộ phận cơ thể của nạn nhân",
+    "1. Người phạm tội đã lấy bộ phận cơ thể quyết định SỰ sống của nạn nhân (ví dụ: tim; buồng gan.), làm nạn nhân chết thì bị truy cứu trách nhiệm hình sự về tội giết người thco quy định tại điểm h khoản 1 Điều 123 của Bộ luật Hình sự.",
+    "2. Người phạm tội đã lấy bộ phận cơ thể của nạn nhân nhưng không thuộc trường hợp hướng dẫn tại khoản 1 Điều này thì bị truy cứu trách nhiệm hình sự về tội mua bán người theo quy định tại điểm b khoản 3 Điều 150 của Bộ luật Hình sự. Trong trường hợp này, nếu gây thương tích, gây tổn hại sức khỏc, gây rối loan tâm thần và hành vi của nạn nhân mà tỷ lệ tổn thương cơ thể từ 61% trở lên hoặc làm nạn nhân chết do bị nhiễm trùng hoặc tự sát thì tùy từng trường hợp cụ thể người phạm tội còn bị truy cứu trách nhiệm hình sự theo quy định tại điểm c hoặc điểm d khoản 3 Điều 150 của Bộ luật Ilình sự:",
+    "Điều 7. Truy cứu trách nhiệm hình sự trong trường hợp sử dụng thủ đoan môi giới nuôi con nuôi",
+    "1. Người sử dụng thủ đoạn môi giới nuôi con nuôi dưới 16 tuổi bị truy cứu trách nhiệm hình sự về tội mua bán người dưới 16 tuổi theo quy định tại Điều 151 của Bộ luật Hình sự nếu thuộc một trong các truường hợp sau đây:",
+    "a) Biết mục đích của người nhận nuôi con nuôi dưới 16 tuổi là để bóc lột tình dục, cưỡng bức lao dộng, lấy bộ phận cơ thể, bán cho người khác hoặc vì mục đích vô nhân đạo khác nhưng vẫn chuyển giao nạn nhân để nhận tiền, tài sản hoặc lợi ích vật chất khác;",
+    "b) Lợi dụng việc cho nhận con nuôi để tiếp nhận con nuôi Ia người dưới 16 tuổi để bóc Ỉột tình dục, cưỡng bức lao động, lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác; Lợi dụng chức vụ, quyên hạn của mình nhận tiền, tài sản hoặc lợi ích vật chất khác để môi giới nhận nuôi con nuôi dưới 16 tuổi trái pháp luật hoặc tạo điều kiện cho việc môi giới, nhận nuôi con nuôi trái pháp luật mà biết mục đích của người nhận nuôi con nuôi là nhằm bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác.",
+    "2. Người có chức vụ, quyền hạn đã lợi dụng chức vụ quyền hạn của mình để nhận tiền, tài sản hoặc lợi ích vật chất khác để môi giới nhận nuôi con nuôi trái pháp luật hoặc tạo điều kiện cho việc môi giới, nhận nuôi con nuôi trái pháp luật; nhưng không biết người nhận nuôi con nuôi nhằm bóc lột tình dục, cưỡng bức lao động; lấy bộ phận cơ thể hoặc vì mục đích vô nhân đạo khác thì không bị truy cứu trách nhiệm hình sự về tội mua bán người dưới 16 tuổi, nhưng tùy từng trường hợp cụ thể mà truy cứu trách nhiệm hình sự về tội tương ứng theo quy định của Bộ luật Hình sự.",
+    "3. Người biết người khác thực Sự có nhu cầu nuôi con nuôi (do hiếm muộn hoặc có lòng yêu trẻ) đã môi giới cho người này xin con nuôi của người vì hoàn cảnh gia đình khó khăn không có điều kiện nuôi con muốn cho con đẻ của mình đi làm con nuôi và có nhận một khoản tiền từ việc cho con và việc môi giới. Đây là trường hợp vì mục đích nhân đạo nên người môi giới, người cho con mình đi làm con nuôi và người nhận con nuôi không bị truy cứu trách nhiệm hình sự về tội mua bán người dưới 16 tuổi.",
+    "Điều 8. Truy cứu trách nhiệm hình sự trong trường hợp có nhiều hành vi phạm tội Trường hợp trong quá trình thực hiện hành vi mua bán người, mua bán người dưới 16 tuổi, người phạm tội còn thực hiện các hành vi phạm tội khác thì ngoài việc bị truy cứu trách nhiệm hình sự về tội mua bán người, mua bán người dưới 16 tuổi, người pham tôi còn bị truy cứu trách nhiệm hình sự về tội khác tương ứng theo quy định của Bộ luật Hình sự.",
+    "Ví dụ: Nguyễn Văn A mua Nguyễn Thị C để bán. Trong quá trình đem C đi bán, A đã đánh C gây thương tích với tỷ Lệ tổn thương cơ thể là 30%. Trong trường hợp này, A bị truy cứu trách nhiệm hình sự về tội mua bán người và tội cố ý gây thương tích.",
+    "Chương III",
+    "ĐIỀU KHOẢN THI HÀNH",
+    "Điều 9. Hiệu lực thi hành Nghị quyết này đã được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 11 tháng 01 năm 2019 và có hiệu lực thi hành kể từ ngày 15 tháng 3 năm 2019.",
+    "Nơi nhận: %",
+    "'IM. HỘI ĐỒNG THẨM PHÁN",
+    "Uỷ ban Thưởng vụ Quốc hội;",
+    "CHÁNH ÁN",
+    "Uỷ ban Pháp luật của Quốc hội;",
+    "M#aw",
+    "Uỷ ban Tư pháp của Quốc hội; Ban Nội chính Trung uong;",
+    "Wsuv",
+    "Văn phòng Chủ tịch nước; Văn phòng Chính phủ 02 bản (để đăng công báo); Viện Kiểm sát nhân dân tối cao; Bộ Tư pháp;",
+    "Nguyễn Hòa Bình",
+    "Bộ Công an; Các Thẩm phán TANDTC; Các đơn vị thuộc TANDTC; Các TAND và TAQS các cấp; cổng 7 TTĐT TANDTC (để đăng tải); Lưu: VT VP, Vụ PC&QLKH (TANDTC)."
+  ],
+  "searchKey": "nq 02/2019/nq-hdtp nghi quyet 02/2019/nq-hdtp huong dan ap dung dieu 150 ve toi mua ban nguoi va dieu 151 ve toi mua ban nguoi duoi 16 tuoi cua bo luat hinh su hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 15/03/2019 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 21 noi dung huong dan toi 4 dieu khoan",
+  "bodySearch": "nq 02/2019/nq-hdtp nghi quyet 02/2019/nq-hdtp huong dan ap dung dieu 150 ve toi mua ban nguoi va dieu 151 ve toi mua ban nguoi duoi 16 tuoi cua bo luat hinh su hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 15/03/2019 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 21 noi dung huong dan toi 4 dieu khoan dieu 2 (ve mot so tinh tiet dinh toi 1. mua ban nguoi la viec dung vu luc, de ) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026). khoan 1 dieu 2 (ve mot so tinh tiet dinh toi 1. mua ban nguoi la viec dung vu luc, de ) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026). diem b khoan 1 dieu 2 (ve mot so tinh tiet dinh toi 1. mua ban nguoi la viec dung vu luc, de ) ap dung cho dieu 151 blhs 2015 (quy doi tuong ung dieu 133 blhs 2026). diem b khoan 1 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026). diem a khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 151 blhs 2015 (quy doi tuong ung dieu 133 blhs 2026). diem a khoan 3 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026). diem b khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 151 blhs 2015 (quy doi tuong ung dieu 133 blhs 2026). diem g khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026). diem d khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 151 blhs 2015 (quy doi tuong ung dieu 133 blhs 2026). diem d khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026). diem c khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 151 blhs 2015 (quy doi tuong ung dieu 133 blhs 2026). diem e khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026). diem e khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 3 blhs 2015 (giu nguyen so dieu 3 blhs 2026).  dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026).  dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 151 blhs 2015 (quy doi tuong ung dieu 133 blhs 2026). diem b khoan 3 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026). diem b khoan 3 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 151 blhs 2015 (quy doi tuong ung dieu 133 blhs 2026). diem d khoan 3 dieu 4 (truy cuu trach nhiem hinh su trong truong hop su dung thu doan moi gio) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026).  dieu 6 (truy cuu trach nhiem hinh su trong truong hop nguoi pham toi da lay bo) ap dung cho dieu 123 blhs 2015 (quy doi tuong ung dieu 105 blhs 2026). diem h khoan 1 dieu 6 (truy cuu trach nhiem hinh su trong truong hop nguoi pham toi da lay bo) ap dung cho dieu 150 blhs 2015 (quy doi tuong ung dieu 132 blhs 2026). diem b khoan 3 dieu 7 (truy cuu trach nhiem hinh su trong truong hop su dung thu doan moi gio) ap dung cho dieu 151 blhs 2015 (quy doi tuong ung dieu 133 blhs 2026).  hoi dong tham phan cong hoa xa hoi chu nghia viet nam toa an nhan dan toi cao doc lap tu do hanh phuc so: 02/2019/nq-hdtp — ha noi, ngay 11 thang 01 nam 2019 nghi quyet huong dan ap dung dieu 150 ve toi mua ban nguoi va dieu 151 ve toi mua ban nguoi duoi 16 tuoi cua bo luat hinh su hoi dong tham phan toa an nhan dan toi cao can cu luat to chuc toa an nhan dan ngay 24 thang 11 nam 2014; de ap dung dung va thong nhat dieu 150 vetoi mua ban nguoi va dieu 151 ve toi mua ban nguoi duoi 16 tuoi cua bo luat hinh su; sau khi co y kien cua vien truong vien kiem sat nhan dan toi cao va bo truong bo tu phap. quyet nghi: chuong i nhung huong dan chung dieu 1. pham vi dieu chinh nghi quyet nay huong dan ap dung dieu 150 ve toi mua ban nguoi va dieu 151 ve toi mua ban nguoi duoi 16 tuoi cua bo luat hinh su. dieu 2. ve mot so tinh tiet dinh toi 1. mua ban nguoi la viec dung vu luc, de doa dung vu luc, lua gat hoac thu doan khac thuc hien mot trong cac hanh vi sau day: a) chuyen giao nguoi de nhan tien, tai san hoac loi ich vat chat khac; b) tiep nhan nguoi de giao tien, tai san hoac loi ich vat chat khac; chuyen giao nguoi de nguoi khac boc lot tinh duc, cuong buc lao dong, lay bo phan co the cua nan nhan hoac vi muc dich vo nhan dao khac; d) tiep nhan nguoi de boc lot tinh duc, cuong buc lao dong, lay bo phan co the cua nan nhan hoac vi muc dich vo nhan dao khac; d) tuyen mo, van chuyen; chua chap nguoi khac de thuc hien hanh vi chuyen giao nguoi theo huong dan tai diem a va diem c khoan nay. 2. mua ban nguoi duoi 16 tuoi la thuc hien mot trong cac hanh vi sau day: luat su fdvn a) chuyen giao nguoi duoi 16 tuoi de nhan tien, tai san hoac loi ich vat chat khac, tru truong hop vi muc dich nhan dao; b) tiep nhan nguoi duoi 16 tuoi de giao tien; tai san hoac loi ich vat chat khac, tru truong hop vi muc dich nhan dao; chuyen giao nguoi duoi 16 tuoi de boc lot tinh duc, cuong buc lao dong; lay bo phan co the hoac vi muc dich vo nhan dao khac; d) tiep nhan nguoi duoi 16 tuoi de boc lot tinh duc, cuong buc lao dong, lay bo phan co the hoac vi muc dich vo nhan dao khac; d) tuyen mo, van chuyen; chua chap nguoi duoi 16 tuoi de thuc hien hanh vi chuyen giao nguoi theo huong dan tai diem a va diem c khoan nay. 3 thu doan khac quy dinh tai khoan 1 dieu 150 cua bo luat hinh su la cac thu doan nhu: bat coc; cho nan nhan uong thuoc ngu; thuoc gay me, uong ruou, bia hoac cac chat kich thich manh khac lam nan nhan lam vao tinh trang mat kha nang nhan thuc, kha nang dieu khien hanh vi; dau doc nan nhan; loi dung viec moi gioi hon nhan, moi gioi dua nguoi di lao dong o nuoc ngoai; loi dung chuc vu; quyen han; loi dung tinh the bi le thuoc; loi dung tinh the de bi ton thuong hoac tinh trang quan bach cua nan nhan (vi du: loi dung tinh trang nan nhan co nguoi than bi benh hiem ngheo can tien chua tri ngay, neu khong se nguy hiem den tinh mang) de thuc hien mot trong cac hanh vi huong dan tai khoan 1 dieu nay. 4. de boc lot tinh duc quy dinh tai diem b khoan 1 dieu 150 va diem b khoan 1 dieu 151 cua bo luat hinh su la truong hop chuyen giao; tiep nhan hoac tuyen mo, van chuyen, chua chap nan nhan nham chuyen giao cho nguoi khac de thuc hien cac hoat dong boc lot tinh duc (nhu to chuc cho nan nhan ban dam; dua nan nhan den cac co so chua mai dam de ban dam; su dung nan nhan de san xuat an pham khieu dam; trinh dien khieu dam; lam no le tinh duc.. hoac tiep nhan nan nhan de phuc vu nhu cau tinh duc cua chinh minh. 5. de cuong buc lao dong quy dinh tai diem b khoan 1 dieu 150 va diem b khoan 1 dieu 151 cua bo luat hinh su la viec dung vu luc, de doa dung vu luc hoac cac thu doan khac nham buoc nan nhan lao dong trai y muon cua ho 6. de lay bo_ phan co the cua nan nhan quy dinh tai diem b khoan 1 dieu 150 va diem b khoan 1 dieu 151 cua bo luat hinh su la truong hop chuyen giao, tiep nhan hoac tuyen mo, van chuyen, chua chap nan nhan de chuyen giao nham lay bo phan co the cua nan nhan. bo phan co the la mot phan cua co the duoc hinh thanh tu nhieu loai mo khac nhau de thuc hien cac chuc nang sinh ly nhat dinh cua con nguoi. vi du: nguyen van a da chuyen giao nguyen thi c cho nguyen van b de b lay giac mac cua c (tren thuc te b chua co hanh vi lay giac mac cua c). 7. vi muc dich vo nhan dao khac quy dinh tai diem b khoan 1 dieu 150 luat su fdvn va diem b khoan 1 dieu 151 cua bo luat hinh su la su dung nan nhan de lam thi nghiem buoc nan nhan phai di an xin hoac su dung nan nhan vao cac muc dich tan ac khac. dieu 3. ve mot so tinh tiet dinh khung hinh phat 1. co to chuc quy dinh tai diem a khoan 2 dieu 150 va diem a khoan 3 dieu 151 cua bo luat hinh su la hinh thuc dong pham co su cau ket chat che va phan cong, sap dat vai tro cua nhung nguoi cung thuc hien toi pham: 2. vi dong co de hen quy dinh tai diem b khoan 2 dieu 150 va diem g khoan 2 dieu 151 cua bo luat hinh su la truong hop nguoi pham toi thuc hien hanh vi pham toi de tra thu; pham toi de tron tranh trach nhiem cua ban than; pham toi doi voi nguoi ma minh mang on hoac nhung hanh vi pham toi khac the hien su boi bac; phan trac. vi du: nguyen van a mang nguyen thi c (la nguoi yeu cua a) di ban cho nguoi khac sau khi biet c co thai voi minh. 3 dua nan nhan ra khoi bien gioi cua nuoc cong hoa xa hoi chu nghia viet nam quy dinh tai diem d khoan 2 dieu 150 va diem d khoan 2 dieu 151 cua bo luat hinh su la truong hop nguoi pham toi da hoac dang dua nan nhan ra khoi bien gioi quoc gia tren dat lien, tren bien, tren khong va trong long dat cua nuoc cong hoa xa hoi chu nghia viet nam. cung duoc coi la dua nan nhan ra khoi bien gioi cua nuoc cong hoa xa hoi chu nghia viet nam neu da thuc hien thu tuc xuat canh doi voi nan nhan. 4 pham toi 02 lan tro len quy dinh tai diem c khoan 2 dieu 150 va diem e khoan 2 dieu 151 cua bo luat hinh su la truong hop nguoi pham toi da thuc hien hanh vi pham toi mua ban nguoi hoac mua ban nguoi duoi 16 tuoi tu 02 lan tro len nhung deu chua bi truy cuu trach nhiem hinh su va chua het thoi hieu truy cuu trach nhiem hinh su. vi du: ngay 15-6-2018, nguyen van a co hanh vi mua ban nguoi. ngay 20-7-2018, a lai co hanh vi mua ban nguoi va bi bat giu. ca hai lan pham toi tren; nguyen van a deu chua bi truy cuu trach nhiem hinh su ve toi mua ban nguoi. trong truong hop nay, nguyen van a bi truy cuu trach nhiem ve toi mua ban nguoi theo quy dinh tai diem e khoan 2 dieu 150 cua bo luat hinh su. 5. co tinh chat chuyen nghiep quy dinh tai diem a khuan 3 dieu 150 va diem b khoan 3 dieu 151 cua bo luat hinh su la truong hop nguoi pham toi thuc hien hanh vi mua ban nguoi hoac mua ban nguoi duoi 16 tuoi tu 05 lan tro len (lchong phan biet da bi truy cuu trach nhiem hinh su hay chua bi tuy cuu trach nhiem hinh su, neu chua het thoi hieu truy cuu trach nhiem hinh su hoac chra d1roc xoa an tich) va nguoi pham toi lay khoan loi bat chinh thu duoc tu viec mua ban nguoi hoac mua ban nguoi duoi 16 tuoi lam nguon song chinh. 6. da lay bo phan co the cua nan nhan quy dinh tai diem b khoan 3 dieu 150 va diem d khoan 3 dieu 151 cua bo luat hinh su la truong hop nguoi pham toi mua ban nguoi hoac mua ban nguoi duoi 16 tuoi, sau do da lay di bo phan co the cua nan nhan. vi du: nguyen van a da ban nguyen thi c cho nguyen van b. b da lay giac mac cua c. chuong ii truy cuu tracii niiiem hinh su trong mot so truong hop cu the dieu 4. truy cuu trach nhiem hinh su trong truong hop su dung thu doan moi gioi hon nhan voi nguoi nuoc ngoai 1 nguoi su dung thu doan moi gioi hon nhan voi nguoi nuoc ngoai bi truy cuu trach nhiem hinh su ve toi mua ban nguoi theo quy dinh tai dieu 150 cua bo luat hinh su neu hanh vi thuoc mot trong cac truong hop sau day: a) cuong buc, de doa hoac lua gat de buoc nguoi khac ket hon voi nguoi nuoc ngoai va chuyen giao nguoi do cho nguoi nuoc ngoai de nhan tien, tai san, loi ich vat chat khac; b) cuong buc, de doa hoac lua gat de buoc nguoi khac ket hon voi nguoi nuoc ngoai va chuyen giao nguoi do cho nguoi nuoc ngoai boc lot tinh duc, cuong buc lao dong; lay bo phan co the cua nan nhan hoac vi muc dich vo nhan dao khac; c) loi dung thu doan moi gioi hon nhan voi nguoi nuoc ngoai de tuyen mo, van chuyen, chua chap nguoi khac de chuyen giao cho nguoi nuoc ngoai boc lot tinh duc, cuong buc lao dong, lay bo phan co the cua nan nhan hoac vi muc dich vo nhan dao khac. 2. truong hop nguoi moi gioi biet muc dich cua nguoi nuoc ngoai la thong qua hoat dong xem mat; chon vo (hoac chong) hoac ket hon de dua nguoi duoc chon ra nuoc ngoai boc lot tinh duc, cuong buc lao dong, lay bo phan co the cua nan nhan, ban cho nguoi khac hoac vi muc dich vo nhan dao khac nhung van thuc hien hanh vi moi gioi de nhan tien hoac loi ich vat chat khac cua nguoi nuoc ngoai thi bi truy cuu trach nhiem hinh su ve toi mua ban nguoi theo quy dinh tai dieu 150 cua bo luat hinh su. dieu 5. truy cuu trach nhiem hinh su trong truong hop su dung thu doan dua nguoi di lao dong nuoc ngoai [ nguoi su dung thu doan dua nguoi di lao dong nuoc ngoai bi truy cuu trach nhiem hinh su ve toi mua ban nguoi theo quy dinh tai dieu 150 cua do luat iliul su neu zanl vi thuoc mot trong cac truong hop sau day: a) biet nguoi lao dong (tu du 16 tuoi tro len) ra nuoc ngoai se bi boc lot tinh duc, cuong buc lao dong, lay bo phan co the hoac vi muc dich vo nhan dao khac nhung van lua gat hoac ep buoc nguoi lao dong va chuyen giao ho cho phia nuoc ngoai de lay tien hoac loi ich vat chat khac; b) chuyen giao nguoi lao dong (tu du 16 tuoi tro len) cho phia nuoc ngoai ban nguoi lao dong cho nguoi khac; tuyen mo, van chuyen; chua chap nguoi lao dong (tu du 16 tuoi tro len) de chuyen giao cho phia nuoc ngoai boc lot tinh duc; cuong buc iao dong, iay bo phan co the cua nan nhan hoac vi muc dich vo nhan dao khac. 2. nguoi su dung thu doan moi gioi dua nguoi di lao dong o nuoc ngoai de lua dao, lam dung tin nhiem chiem doat tai san (nhu: sau khi nhan tien cua nguoi lao dong da chiem doat va bo tron, khong thuc hien viec dua nguoi lao dong di lam viec o nuoc ngoai) thi khong bi truy cuu trach nhiem hinh su ve toi mua ban nguoi nhung tuy tung truong hop cu the ma bi truy cuu trach nhiem hinh su ve toi lua dao chiem doat tai san hoac toi lam dung tin nhiem chiem doat tai san: 3. nguoi to chuc, cuong ep nguoi khac o lai nuoc ngoai khong nham muc dich boc lot tinh duc, cuong buc lao dong; lay bo phan co the hoac khong vi muc dich vo nhan dao khac thi khong bi truy cuu trach nhiem hinh su ve toi mua ban nguoi nhung tuy tung truong hop cu the ma bi truy cuu trach nhiem hinh su ve toi to chuc, moi gioi cho nguoi khac tron di nuoc ngoai hoac o lai nuoc ngoai trai phep hoac toi cuong ep nguoi khac tron di nuoc ngoai hoac o lai nuoc ngoai trai phep. dieu 6. truy cuu trach nhiem hinh su trong truong hop nguoi pham toi da lay bo phan co the cua nan nhan 1. nguoi pham toi da lay bo phan co the quyet dinh su song cua nan nhan (vi du: tim; buong gan.), lam nan nhan chet thi bi truy cuu trach nhiem hinh su ve toi giet nguoi thco quy dinh tai diem h khoan 1 dieu 123 cua bo luat hinh su. 2. nguoi pham toi da lay bo phan co the cua nan nhan nhung khong thuoc truong hop huong dan tai khoan 1 dieu nay thi bi truy cuu trach nhiem hinh su ve toi mua ban nguoi theo quy dinh tai diem b khoan 3 dieu 150 cua bo luat hinh su. trong truong hop nay, neu gay thuong tich, gay ton hai suc khoc, gay roi loan tam than va hanh vi cua nan nhan ma ty le ton thuong co the tu 61% tro len hoac lam nan nhan chet do bi nhiem trung hoac tu sat thi tuy tung truong hop cu the nguoi pham toi con bi truy cuu trach nhiem hinh su theo quy dinh tai diem c hoac diem d khoan 3 dieu 150 cua bo luat ilinh su: dieu 7. truy cuu trach nhiem hinh su trong truong hop su dung thu doan moi gioi nuoi con nuoi 1. nguoi su dung thu doan moi gioi nuoi con nuoi duoi 16 tuoi bi truy cuu trach nhiem hinh su ve toi mua ban nguoi duoi 16 tuoi theo quy dinh tai dieu 151 cua bo luat hinh su neu thuoc mot trong cac truuong hop sau day: a) biet muc dich cua nguoi nhan nuoi con nuoi duoi 16 tuoi la de boc lot tinh duc, cuong buc lao dong, lay bo phan co the, ban cho nguoi khac hoac vi muc dich vo nhan dao khac nhung van chuyen giao nan nhan de nhan tien, tai san hoac loi ich vat chat khac; b) loi dung viec cho nhan con nuoi de tiep nhan con nuoi ia nguoi duoi 16 tuoi de boc iot tinh duc, cuong buc lao dong, lay bo phan co the hoac vi muc dich vo nhan dao khac; loi dung chuc vu, quyen han cua minh nhan tien, tai san hoac loi ich vat chat khac de moi gioi nhan nuoi con nuoi duoi 16 tuoi trai phap luat hoac tao dieu kien cho viec moi gioi, nhan nuoi con nuoi trai phap luat ma biet muc dich cua nguoi nhan nuoi con nuoi la nham boc lot tinh duc, cuong buc lao dong; lay bo phan co the hoac vi muc dich vo nhan dao khac. 2. nguoi co chuc vu, quyen han da loi dung chuc vu quyen han cua minh de nhan tien, tai san hoac loi ich vat chat khac de moi gioi nhan nuoi con nuoi trai phap luat hoac tao dieu kien cho viec moi gioi, nhan nuoi con nuoi trai phap luat; nhung khong biet nguoi nhan nuoi con nuoi nham boc lot tinh duc, cuong buc lao dong; lay bo phan co the hoac vi muc dich vo nhan dao khac thi khong bi truy cuu trach nhiem hinh su ve toi mua ban nguoi duoi 16 tuoi, nhung tuy tung truong hop cu the ma truy cuu trach nhiem hinh su ve toi tuong ung theo quy dinh cua bo luat hinh su. 3. nguoi biet nguoi khac thuc su co nhu cau nuoi con nuoi (do hiem muon hoac co long yeu tre) da moi gioi cho nguoi nay xin con nuoi cua nguoi vi hoan canh gia dinh kho khan khong co dieu kien nuoi con muon cho con de cua minh di lam con nuoi va co nhan mot khoan tien tu viec cho con va viec moi gioi. day la truong hop vi muc dich nhan dao nen nguoi moi gioi, nguoi cho con minh di lam con nuoi va nguoi nhan con nuoi khong bi truy cuu trach nhiem hinh su ve toi mua ban nguoi duoi 16 tuoi. dieu 8. truy cuu trach nhiem hinh su trong truong hop co nhieu hanh vi pham toi truong hop trong qua trinh thuc hien hanh vi mua ban nguoi, mua ban nguoi duoi 16 tuoi, nguoi pham toi con thuc hien cac hanh vi pham toi khac thi ngoai viec bi truy cuu trach nhiem hinh su ve toi mua ban nguoi, mua ban nguoi duoi 16 tuoi, nguoi pham toi con bi truy cuu trach nhiem hinh su ve toi khac tuong ung theo quy dinh cua bo luat hinh su. vi du: nguyen van a mua nguyen thi c de ban. trong qua trinh dem c di ban, a da danh c gay thuong tich voi ty le ton thuong co the la 30%. trong truong hop nay, a bi truy cuu trach nhiem hinh su ve toi mua ban nguoi va toi co y gay thuong tich. chuong iii dieu khoan thi hanh dieu 9. hieu luc thi hanh nghi quyet nay da duoc hoi dong tham phan toa an nhan dan toi cao thong qua ngay 11 thang 01 nam 2019 va co hieu luc thi hanh ke tu ngay 15 thang 3 nam 2019. noi nhan: % 'im. hoi dong tham phan uy ban thuong vu quoc hoi; chanh an uy ban phap luat cua quoc hoi; m#aw uy ban tu phap cua quoc hoi; ban noi chinh trung uong; wsuv van phong chu tich nuoc; van phong chinh phu 02 ban (de dang cong bao); vien kiem sat nhan dan toi cao; bo tu phap; nguyen hoa binh bo cong an; cac tham phan tandtc; cac don vi thuoc tandtc; cac tand va taqs cac cap; cong 7 ttdt tandtc (de dang tai); luu: vt vp, vu pc&qlkh (tandtc).",
+  "contentSha256": "af31e47b53c8d00d92049c75f1c9761fd30867c2428a459c21e9458590545937"
+}

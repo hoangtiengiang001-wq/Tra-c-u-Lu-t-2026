@@ -1,0 +1,316 @@
+{
+  "id": "nq-05-2018-nq-hdtp",
+  "code": "NQ 05/2018/NQ-HĐTP",
+  "category": "nghi_quyet",
+  "docType": "nq_hdtp",
+  "docTypeLabel": "Nghị quyết HĐTP TANDTC",
+  "issuingBody": "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+  "issuedDate": "2018-11-05",
+  "effectiveDate": "2018-12-01",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 01/12/2018",
+  "title": "Nghị quyết 05/2018/NQ-HĐTP hướng dẫn áp dụng Điều 234 và Điều 244 của Bộ luật Hình sự (động vật hoang dã, nguy cấp, quý, hiếm)",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015, BLTTHS 2015, Luật XLVPHC 2012/2025 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015",
+    "bltths": "2015",
+    "xlvphc": "2012_2025"
+  },
+  "subtitle": "Hội đồng Thẩm phán Tòa án nhân dân tối cao · Hiệu lực từ 01/12/2018 · Áp dụng cho BLHS 2015, BLTTHS 2015, Luật XLVPHC 2012/2025 (đối chiếu Luật 2026) · Liên kết 14 nội dung hướng dẫn tới 2 điều khoản",
+  "sourceUrl": "local://Tổng hợp NQ HĐTP 1986-2019.pdf#nq-05-2018",
+  "targetCodes": [
+    "blhs",
+    "bltths",
+    "xlvphc"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "219",
+      "citedEdition": "2015",
+      "citedArticleNum": "234",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Hướng dẫn áp dụng một số tình tiết định tội)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 234 BLHS 2015 (quy đổi tương ứng Điều 219 BLHS 2026).",
+      "excerpt": "Điều 2. Hướng dẫn áp dụng một số tình tiết định tội\n1. Động vật hoang dã quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật thuộc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IIB theo quy định của Chính phủ hoặc Phụ lục II Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n2. Động vật hoang dã khác quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật rừng thông thường theo quy định của pháp luật và động vật hoang dã nguy cấp thuộc Phụ lục III Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n3. Động vật nguy cấp, quý, hiếm quy định tại Điều 244 của Bộ luật Hình sự là các loài động vật thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ hoặc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IB theo quy định của Chính phủ hoặc Phụ lục I Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n4. Cá thể là một cơ thể động vật còn sống hoặc đã chết. Cũng được coi là cá thể đối với cơ thể động vật đã chết mà thiếu một hoặc một số bộ phận cơ thể (ví dụ: cá thể tắc kè đã chết thiếu nội tạng hoặc cá thể hổ đã chết thiếu chân).\n5. Bộ phận cơ thể không thể tách rời sự sống là những bộ phận thực hiện các chức năng chuyên biệt của cơ thể động vật, ngay khi tách rời những bộ phận này khỏi cơ thể sống của động vật thì động vật đó chết (ví dụ: đầu, tim, bộ da, bộ xương, buồng gan...).\n6. Sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm là các loại sản phẩm có nguồn gốc từ động vật (ví dụ: thịt, trứng, sữa, tinh dịch, phôi động vật, huyết, nội tạ..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "230",
+      "citedEdition": "2015",
+      "citedArticleNum": "244",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Hướng dẫn áp dụng một số tình tiết định tội)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 244 BLHS 2015 (quy đổi tương ứng Điều 230 BLHS 2026).",
+      "excerpt": "Điều 2. Hướng dẫn áp dụng một số tình tiết định tội\n1. Động vật hoang dã quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật thuộc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IIB theo quy định của Chính phủ hoặc Phụ lục II Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n2. Động vật hoang dã khác quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật rừng thông thường theo quy định của pháp luật và động vật hoang dã nguy cấp thuộc Phụ lục III Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n3. Động vật nguy cấp, quý, hiếm quy định tại Điều 244 của Bộ luật Hình sự là các loài động vật thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ hoặc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IB theo quy định của Chính phủ hoặc Phụ lục I Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n4. Cá thể là một cơ thể động vật còn sống hoặc đã chết. Cũng được coi là cá thể đối với cơ thể động vật đã chết mà thiếu một hoặc một số bộ phận cơ thể (ví dụ: cá thể tắc kè đã chết thiếu nội tạng hoặc cá thể hổ đã chết thiếu chân).\n5. Bộ phận cơ thể không thể tách rời sự sống là những bộ phận thực hiện các chức năng chuyên biệt của cơ thể động vật, ngay khi tách rời những bộ phận này khỏi cơ thể sống của động vật thì động vật đó chết (ví dụ: đầu, tim, bộ da, bộ xương, buồng gan...).\n6. Sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm là các loại sản phẩm có nguồn gốc từ động vật (ví dụ: thịt, trứng, sữa, tinh dịch, phôi động vật, huyết, nội tạ..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "219",
+      "citedEdition": "2015",
+      "citedArticleNum": "234",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Hướng dẫn áp dụng một số tình tiết định tội)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 234 BLHS 2015 (quy đổi tương ứng Điều 219 BLHS 2026).",
+      "excerpt": "Điều 2. Hướng dẫn áp dụng một số tình tiết định tội\n1. Động vật hoang dã quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật thuộc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IIB theo quy định của Chính phủ hoặc Phụ lục II Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n2. Động vật hoang dã khác quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật rừng thông thường theo quy định của pháp luật và động vật hoang dã nguy cấp thuộc Phụ lục III Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n3. Động vật nguy cấp, quý, hiếm quy định tại Điều 244 của Bộ luật Hình sự là các loài động vật thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ hoặc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IB theo quy định của Chính phủ hoặc Phụ lục I Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n4. Cá thể là một cơ thể động vật còn sống hoặc đã chết. Cũng được coi là cá thể đối với cơ thể động vật đã chết mà thiếu một hoặc một số bộ phận cơ thể (ví dụ: cá thể tắc kè đã chết thiếu nội tạng hoặc cá thể hổ đã chết thiếu chân).\n5. Bộ phận cơ thể không thể tách rời sự sống là những bộ phận thực hiện các chức năng chuyên biệt của cơ thể động vật, ngay khi tách rời những bộ phận này khỏi cơ thể sống của động vật thì động vật đó chết (ví dụ: đầu, tim, bộ da, bộ xương, buồng gan...).\n6. Sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm là các loại sản phẩm có nguồn gốc từ động vật (ví dụ: thịt, trứng, sữa, tinh dịch, phôi động vật, huyết, nội tạ...",
+      "citedClause": "điểm c khoản 1",
+      "clause2026": "điểm c khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "230",
+      "citedEdition": "2015",
+      "citedArticleNum": "244",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Hướng dẫn áp dụng một số tình tiết định tội)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 244 BLHS 2015 (quy đổi tương ứng Điều 230 BLHS 2026).",
+      "excerpt": "Điều 2. Hướng dẫn áp dụng một số tình tiết định tội\n1. Động vật hoang dã quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật thuộc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IIB theo quy định của Chính phủ hoặc Phụ lục II Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n2. Động vật hoang dã khác quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật rừng thông thường theo quy định của pháp luật và động vật hoang dã nguy cấp thuộc Phụ lục III Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n3. Động vật nguy cấp, quý, hiếm quy định tại Điều 244 của Bộ luật Hình sự là các loài động vật thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ hoặc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IB theo quy định của Chính phủ hoặc Phụ lục I Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n4. Cá thể là một cơ thể động vật còn sống hoặc đã chết. Cũng được coi là cá thể đối với cơ thể động vật đã chết mà thiếu một hoặc một số bộ phận cơ thể (ví dụ: cá thể tắc kè đã chết thiếu nội tạng hoặc cá thể hổ đã chết thiếu chân).\n5. Bộ phận cơ thể không thể tách rời sự sống là những bộ phận thực hiện các chức năng chuyên biệt của cơ thể động vật, ngay khi tách rời những bộ phận này khỏi cơ thể sống của động vật thì động vật đó chết (ví dụ: đầu, tim, bộ da, bộ xương, buồng gan...).\n6. Sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm là các loại sản phẩm có nguồn gốc từ động vật (ví dụ: thịt, trứng, sữa, tinh dịch, phôi động vật, huyết, nội tạ...",
+      "citedClause": "điểm e khoản 1",
+      "clause2026": "điểm e khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "e"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "230",
+      "citedEdition": "2015",
+      "citedArticleNum": "244",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Hướng dẫn áp dụng một số tình tiết định tội)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 244 BLHS 2015 (quy đổi tương ứng Điều 230 BLHS 2026).",
+      "excerpt": "Điều 2. Hướng dẫn áp dụng một số tình tiết định tội\n1. Động vật hoang dã quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật thuộc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IIB theo quy định của Chính phủ hoặc Phụ lục II Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n2. Động vật hoang dã khác quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật rừng thông thường theo quy định của pháp luật và động vật hoang dã nguy cấp thuộc Phụ lục III Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n3. Động vật nguy cấp, quý, hiếm quy định tại Điều 244 của Bộ luật Hình sự là các loài động vật thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ hoặc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IB theo quy định của Chính phủ hoặc Phụ lục I Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.\n4. Cá thể là một cơ thể động vật còn sống hoặc đã chết. Cũng được coi là cá thể đối với cơ thể động vật đã chết mà thiếu một hoặc một số bộ phận cơ thể (ví dụ: cá thể tắc kè đã chết thiếu nội tạng hoặc cá thể hổ đã chết thiếu chân).\n5. Bộ phận cơ thể không thể tách rời sự sống là những bộ phận thực hiện các chức năng chuyên biệt của cơ thể động vật, ngay khi tách rời những bộ phận này khỏi cơ thể sống của động vật thì động vật đó chết (ví dụ: đầu, tim, bộ da, bộ xương, buồng gan...).\n6. Sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm là các loại sản phẩm có nguồn gốc từ động vật (ví dụ: thịt, trứng, sữa, tinh dịch, phôi động vật, huyết, nội tạ...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "219",
+      "citedEdition": "2015",
+      "citedArticleNum": "234",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Hướng dẫn áp dụng một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 234 BLHS 2015 (quy đổi tương ứng Điều 219 BLHS 2026).",
+      "excerpt": "Điều 3. Hướng dẫn áp dụng một số tình tiết định khung hình phạt\n1. Săn bắt trong khu vực bị cấm là săn bắt động vật hoang dã, động vật nguy cấp, quý, hiếm trong khu bảo tồn, vườn quốc gia, khu dự trữ thiên nhiên, khu bảo tồn loài - sinh cảnh, khu bảo vệ cảnh quan hoặc săn bắt trong các khu vực khác có quy định cấm theo quy định của cơ quan nhà nước có thẩm quyền.\n2. Săn bắt vào thời gian bị cấm là săn bắt động vật hoang dã, động vật nguy cấp, quý, hiếm vào mùa sinh sản hoặc mùa di cư của chúng. Việc xác định mùa sinh sản, mùa di cư của từng loài theo quy định của cơ quan có thẩm quyền.\n3. Sử dụng công cụ hoặc phương tiện săn bắt bị cấm là sử dụng các loại vũ khí, tên tẩm thuốc độc, chất nổ, chất độc, đào hầm, hố, cắm chông, bẫy kiềng lớn, bẫy cắm chông, bẫy gài lao, bẫy điện, bẫy sập, khúc gỗ lớn, răng sắt lớn hoặc các công cụ, phương tiện nguy hiểm khác mà cơ quan có thẩm quyền quy định không được phép sử dụng để săn bắt.\n4. Lợi dụng chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 234 của Bộ luật Hình sự là trường hợp người có chức vụ, quyền hạn sử dụng chức vụ, quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 234 của Bộ luật Hình sự.\n5. Lợi dụng chức vụ, quyền hạn quy định tại điểm e khoản 2 Điều 244 của Bộ luật Hình sự là trường hợp người có chức vụ, quyền hạn sử dụng chức vụ, quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 244 của Bộ luật Hình sự.\n6. Vận chuyển, buôn bán qua biên giới là trường hợp người phạm tội đã hoặc đang đưa động vật hoang dã, động vật nguy cấp, quý, hiếm, bộ phận cơ thể hoặc sản phẩm của chúng ra...",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "219",
+      "citedEdition": "2015",
+      "citedArticleNum": "234",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Hướng dẫn áp dụng một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 234 BLHS 2015 (quy đổi tương ứng Điều 219 BLHS 2026).",
+      "excerpt": "Điều 3. Hướng dẫn áp dụng một số tình tiết định khung hình phạt\n1. Săn bắt trong khu vực bị cấm là săn bắt động vật hoang dã, động vật nguy cấp, quý, hiếm trong khu bảo tồn, vườn quốc gia, khu dự trữ thiên nhiên, khu bảo tồn loài - sinh cảnh, khu bảo vệ cảnh quan hoặc săn bắt trong các khu vực khác có quy định cấm theo quy định của cơ quan nhà nước có thẩm quyền.\n2. Săn bắt vào thời gian bị cấm là săn bắt động vật hoang dã, động vật nguy cấp, quý, hiếm vào mùa sinh sản hoặc mùa di cư của chúng. Việc xác định mùa sinh sản, mùa di cư của từng loài theo quy định của cơ quan có thẩm quyền.\n3. Sử dụng công cụ hoặc phương tiện săn bắt bị cấm là sử dụng các loại vũ khí, tên tẩm thuốc độc, chất nổ, chất độc, đào hầm, hố, cắm chông, bẫy kiềng lớn, bẫy cắm chông, bẫy gài lao, bẫy điện, bẫy sập, khúc gỗ lớn, răng sắt lớn hoặc các công cụ, phương tiện nguy hiểm khác mà cơ quan có thẩm quyền quy định không được phép sử dụng để săn bắt.\n4. Lợi dụng chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 234 của Bộ luật Hình sự là trường hợp người có chức vụ, quyền hạn sử dụng chức vụ, quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 234 của Bộ luật Hình sự.\n5. Lợi dụng chức vụ, quyền hạn quy định tại điểm e khoản 2 Điều 244 của Bộ luật Hình sự là trường hợp người có chức vụ, quyền hạn sử dụng chức vụ, quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 244 của Bộ luật Hình sự.\n6. Vận chuyển, buôn bán qua biên giới là trường hợp người phạm tội đã hoặc đang đưa động vật hoang dã, động vật nguy cấp, quý, hiếm, bộ phận cơ thể hoặc sản phẩm của chúng ra...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "230",
+      "citedEdition": "2015",
+      "citedArticleNum": "244",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Hướng dẫn áp dụng một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 244 BLHS 2015 (quy đổi tương ứng Điều 230 BLHS 2026).",
+      "excerpt": "Điều 3. Hướng dẫn áp dụng một số tình tiết định khung hình phạt\n1. Săn bắt trong khu vực bị cấm là săn bắt động vật hoang dã, động vật nguy cấp, quý, hiếm trong khu bảo tồn, vườn quốc gia, khu dự trữ thiên nhiên, khu bảo tồn loài - sinh cảnh, khu bảo vệ cảnh quan hoặc săn bắt trong các khu vực khác có quy định cấm theo quy định của cơ quan nhà nước có thẩm quyền.\n2. Săn bắt vào thời gian bị cấm là săn bắt động vật hoang dã, động vật nguy cấp, quý, hiếm vào mùa sinh sản hoặc mùa di cư của chúng. Việc xác định mùa sinh sản, mùa di cư của từng loài theo quy định của cơ quan có thẩm quyền.\n3. Sử dụng công cụ hoặc phương tiện săn bắt bị cấm là sử dụng các loại vũ khí, tên tẩm thuốc độc, chất nổ, chất độc, đào hầm, hố, cắm chông, bẫy kiềng lớn, bẫy cắm chông, bẫy gài lao, bẫy điện, bẫy sập, khúc gỗ lớn, răng sắt lớn hoặc các công cụ, phương tiện nguy hiểm khác mà cơ quan có thẩm quyền quy định không được phép sử dụng để săn bắt.\n4. Lợi dụng chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 234 của Bộ luật Hình sự là trường hợp người có chức vụ, quyền hạn sử dụng chức vụ, quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 234 của Bộ luật Hình sự.\n5. Lợi dụng chức vụ, quyền hạn quy định tại điểm e khoản 2 Điều 244 của Bộ luật Hình sự là trường hợp người có chức vụ, quyền hạn sử dụng chức vụ, quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 244 của Bộ luật Hình sự.\n6. Vận chuyển, buôn bán qua biên giới là trường hợp người phạm tội đã hoặc đang đưa động vật hoang dã, động vật nguy cấp, quý, hiếm, bộ phận cơ thể hoặc sản phẩm của chúng ra...",
+      "citedClause": "điểm e khoản 2",
+      "clause2026": "điểm e khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "e"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "230",
+      "citedEdition": "2015",
+      "citedArticleNum": "244",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Hướng dẫn áp dụng một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 244 BLHS 2015 (quy đổi tương ứng Điều 230 BLHS 2026).",
+      "excerpt": "Điều 3. Hướng dẫn áp dụng một số tình tiết định khung hình phạt\n1. Săn bắt trong khu vực bị cấm là săn bắt động vật hoang dã, động vật nguy cấp, quý, hiếm trong khu bảo tồn, vườn quốc gia, khu dự trữ thiên nhiên, khu bảo tồn loài - sinh cảnh, khu bảo vệ cảnh quan hoặc săn bắt trong các khu vực khác có quy định cấm theo quy định của cơ quan nhà nước có thẩm quyền.\n2. Săn bắt vào thời gian bị cấm là săn bắt động vật hoang dã, động vật nguy cấp, quý, hiếm vào mùa sinh sản hoặc mùa di cư của chúng. Việc xác định mùa sinh sản, mùa di cư của từng loài theo quy định của cơ quan có thẩm quyền.\n3. Sử dụng công cụ hoặc phương tiện săn bắt bị cấm là sử dụng các loại vũ khí, tên tẩm thuốc độc, chất nổ, chất độc, đào hầm, hố, cắm chông, bẫy kiềng lớn, bẫy cắm chông, bẫy gài lao, bẫy điện, bẫy sập, khúc gỗ lớn, răng sắt lớn hoặc các công cụ, phương tiện nguy hiểm khác mà cơ quan có thẩm quyền quy định không được phép sử dụng để săn bắt.\n4. Lợi dụng chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 234 của Bộ luật Hình sự là trường hợp người có chức vụ, quyền hạn sử dụng chức vụ, quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 234 của Bộ luật Hình sự.\n5. Lợi dụng chức vụ, quyền hạn quy định tại điểm e khoản 2 Điều 244 của Bộ luật Hình sự là trường hợp người có chức vụ, quyền hạn sử dụng chức vụ, quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 244 của Bộ luật Hình sự.\n6. Vận chuyển, buôn bán qua biên giới là trường hợp người phạm tội đã hoặc đang đưa động vật hoang dã, động vật nguy cấp, quý, hiếm, bộ phận cơ thể hoặc sản phẩm của chúng ra...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "219",
+      "citedEdition": "2015",
+      "citedArticleNum": "234",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về hành vi tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 234 BLHS 2015 (quy đổi tương ứng Điều 219 BLHS 2026).",
+      "excerpt": "Điều 4. Về hành vi tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm\n1. Đối với hành vi tàng trữ trái phép cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm kể từ 0 giờ 00 phút ngày 01 tháng 01 năm 2018 (ngày Bộ luật Hình sự có hiệu lực thi hành) nếu đủ yếu tố cấu thành tội phạm thì tùy từng trường hợp cụ thể mà bị truy cứu trách nhiệm hình sự theo quy định tại Điều 234 hoặc Điều 244 của Bộ luật Hình sự.\n2. Đối với hành vi tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm có từ trước ngày 01 tháng 01 năm 2018 thì không bị truy cứu trách nhiệm hình sự, trừ trường hợp tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm nhằm mục đích buôn bán, thu lợi bất chính."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "230",
+      "citedEdition": "2015",
+      "citedArticleNum": "244",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về hành vi tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 244 BLHS 2015 (quy đổi tương ứng Điều 230 BLHS 2026).",
+      "excerpt": "Điều 4. Về hành vi tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm\n1. Đối với hành vi tàng trữ trái phép cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm kể từ 0 giờ 00 phút ngày 01 tháng 01 năm 2018 (ngày Bộ luật Hình sự có hiệu lực thi hành) nếu đủ yếu tố cấu thành tội phạm thì tùy từng trường hợp cụ thể mà bị truy cứu trách nhiệm hình sự theo quy định tại Điều 234 hoặc Điều 244 của Bộ luật Hình sự.\n2. Đối với hành vi tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm có từ trước ngày 01 tháng 01 năm 2018 thì không bị truy cứu trách nhiệm hình sự, trừ trường hợp tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm nhằm mục đích buôn bán, thu lợi bất chính."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "219",
+      "citedEdition": "2015",
+      "citedArticleNum": "234",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vậ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 234 BLHS 2015 (quy đổi tương ứng Điều 219 BLHS 2026).",
+      "excerpt": "Điều 5. Về hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm\n1. Người thực hiện hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm của người khác nếu đủ yếu tố cấu thành tội phạm thì tùy từng trường hợp cụ thể mà bị truy cứu trách nhiệm hình sự về tội phạm chiếm đoạt tương ứng quy định tại Chương các tội xâm phạm sở hữu của Bộ luật Hình sự.\n2. Người thực hiện hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm sau đó lại thực hiện một trong các hành vi vi phạm quy định tại Điều 234 hoặc Điều 244 của Bộ luật Hình sự nếu đủ yếu tố cấu thành tội phạm thì tùy từng trường hợp cụ thể còn bị truy cứu trách nhiệm hình sự về tội vi phạm quy định về bảo vệ động vật hoang dã hoặc tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm.\nVí dụ 1: Nguyễn Văn A trộm cắp 10 kilôgam ngà voi trị giá 130 triệu đồng, sau đó A đi bán cho Nguyễn Văn B thì bị bắt quả tang. Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội trộm cắp tài sản và tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm.\nVí dụ 2: Nguyễn Văn C trộm cắp 10 kilôgam ngà voi trị giá 130 triệu đồng.\nTrong khi C đang vận chuyển đi cất giấu thì bị phát hiện bắt giữ. Trường hợp này, C chỉ bị truy cứu trách nhiệm hình sự về tội trộm cắp tài sản."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "230",
+      "citedEdition": "2015",
+      "citedArticleNum": "244",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vậ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 244 BLHS 2015 (quy đổi tương ứng Điều 230 BLHS 2026).",
+      "excerpt": "Điều 5. Về hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm\n1. Người thực hiện hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm của người khác nếu đủ yếu tố cấu thành tội phạm thì tùy từng trường hợp cụ thể mà bị truy cứu trách nhiệm hình sự về tội phạm chiếm đoạt tương ứng quy định tại Chương các tội xâm phạm sở hữu của Bộ luật Hình sự.\n2. Người thực hiện hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm sau đó lại thực hiện một trong các hành vi vi phạm quy định tại Điều 234 hoặc Điều 244 của Bộ luật Hình sự nếu đủ yếu tố cấu thành tội phạm thì tùy từng trường hợp cụ thể còn bị truy cứu trách nhiệm hình sự về tội vi phạm quy định về bảo vệ động vật hoang dã hoặc tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm.\nVí dụ 1: Nguyễn Văn A trộm cắp 10 kilôgam ngà voi trị giá 130 triệu đồng, sau đó A đi bán cho Nguyễn Văn B thì bị bắt quả tang. Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội trộm cắp tài sản và tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm.\nVí dụ 2: Nguyễn Văn C trộm cắp 10 kilôgam ngà voi trị giá 130 triệu đồng.\nTrong khi C đang vận chuyển đi cất giấu thì bị phát hiện bắt giữ. Trường hợp này, C chỉ bị truy cứu trách nhiệm hình sự về tội trộm cắp tài sản."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "230",
+      "citedEdition": "2015",
+      "citedArticleNum": "244",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 6",
+      "sourceRef": "Điều 6 (Về trường hợp thu giữ được nhiều loài động vật nguy cấp, quý, hiếm thu)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 244 BLHS 2015 (quy đổi tương ứng Điều 230 BLHS 2026).",
+      "excerpt": "Điều 6. Về trường hợp thu giữ được nhiều loài động vật nguy cấp, quý, hiếm thuộc các lớp khác nhau Trường hợp trong cùng một vụ việc, nếu thu giữ được nhiều loài động vật có cả lớp thú, lớp chim, lớp bò sát và lớp khác thuộc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IB hoặc Phụ lục I Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp, nếu chưa đủ số lượng theo từng lớp quy định tại Điều 244 của Bộ luật Hình sự, thì người có hành vi vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm không bị truy cứu trách nhiệm hình sự về tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "219",
+      "citedNum": "234",
+      "citedEdition": "2015",
+      "label": "Đ.234 (2015) → Đ.219 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "230",
+      "citedNum": "244",
+      "citedEdition": "2015",
+      "label": "Đ.244 (2015) → Đ.230 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "HỘI ĐỒNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "TÒA ÁN NHÂN DÂN TỐI CAO Độc lập - Tự do - Hạnh phúc",
+    "Số: 05/2018/NQ-HĐTP Hà Nội, ngày 05 tháng 11 năm 2018",
+    "NGHỊ QUYẾT",
+    "Hướng dẫn áp dụng Điều 234 về tội vi phạm quy định về bảo vệ động vật hoang dã và Điều 244 về tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm của Bộ luật Hình sự",
+    "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Căn cứ Luật Tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014;",
+    "Để áp dụng đúng và thống nhất Điều 234 về tội vi phạm quy định về bảo vệ động vật hoang dã, Điều 244 về tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm của Bộ luật Hình sự và Điều 106 về xử lý vật chứng trong giai đoạn xét xử của Bộ luật Tố tụng hình sự;",
+    "Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp,",
+    "QUYẾT NGHỊ:",
+    "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng Điều 234 về tội vi phạm quy định về bảo vệ động vật hoang dã, Điều 244 về tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm của Bộ luật Hình sự và Điều 106 về xử lý vật chứng trong giai đoạn xét xử của Bộ luật Tố tụng hình sự.",
+    "Điều 2. Hướng dẫn áp dụng một số tình tiết định tội",
+    "1. Động vật hoang dã quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật thuộc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IIB theo quy định của Chính phủ hoặc Phụ lục II Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.",
+    "2. Động vật hoang dã khác quy định tại Điều 234 của Bộ luật Hình sự là các loài động vật rừng thông thường theo quy định của pháp luật và động vật hoang dã nguy cấp thuộc Phụ lục III Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.",
+    "3. Động vật nguy cấp, quý, hiếm quy định tại Điều 244 của Bộ luật Hình sự là các loài động vật thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ hoặc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IB theo quy định của Chính phủ hoặc Phụ lục I Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.",
+    "4. Cá thể là một cơ thể động vật còn sống hoặc đã chết. Cũng được coi là cá thể đối với cơ thể động vật đã chết mà thiếu một hoặc một số bộ phận cơ thể (ví dụ: cá thể tắc kè đã chết thiếu nội tạng hoặc cá thể hổ đã chết thiếu chân).",
+    "5. Bộ phận cơ thể không thể tách rời sự sống là những bộ phận thực hiện các chức năng chuyên biệt của cơ thể động vật, ngay khi tách rời những bộ phận này khỏi cơ thể sống của động vật thì động vật đó chết (ví dụ: đầu, tim, bộ da, bộ xương, buồng gan...).",
+    "6. Sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm là các loại sản phẩm có nguồn gốc từ động vật (ví dụ: thịt, trứng, sữa, tinh dịch, phôi động vật, huyết, nội tạng, da, lông, xương, sừng, ngà, chân, móng...); động vật thủy sản đã qua sơ chế, chế biến ở dạng nguyên con; vật phẩm có thành phần từ các bộ phận của động vật hoang dã, động vật nguy cấp, quý, hiếm đã qua chế biến (ví dụ: cao nấu từ xương động vật hoang dã; túi xách, ví, dây thắt lưng làm từ da động vật hoang dã).",
+    "7. Động vật lớp khác quy định tại Điều 244 của Bộ luật Hình sự là động vật nguy cấp, quý, hiếm ngoài lớp thú, lớp chim, lớp bò sát nhưng thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ hoặc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IB theo quy định của Chính phủ hoặc Phụ lục I Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp.",
+    "8. Đã bị xử phạt vi phạm hành chính về một trong các hành vi quy định tại Điều này theo điểm c khoản 1 Điều 234 của Bộ luật Hình sự là trước đó đã bị xử phạt hành chính về một trong những hành vi quy định tại Điều 234 của Bộ luật Hình sự, nhưng chưa hết thời hạn để được coi là chưa bị xử phạt hành chính theo quy định của Luật Xử lý vi phạm hành chính mà lại thực hiện một trong các hành vi quy định tại Điều 234 của Bộ luật Hình sự.",
+    "9. Đã bị xử phạt vi phạm hành chính về một trong các hành vi quy định tại Điều này theo điểm e khoản 1 Điều 244 của Bộ luật Hình sự là trước đó đã bị xử phạt hành chính về một trong những hành vi quy định tại điểm c, d và đ khoản 1",
+    "Điều 244 của Bộ luật Hình sự, nhưng chưa hết thời hạn để được coi là chưa bị xử phạt hành chính theo quy định của Luật Xử lý vi phạm hành chính mà lại thực hiện một trong các hành vi quy định tại điểm c, d và đ khoản 1 Điều 244 của Bộ luật Hình sự.",
+    "Điều 3. Hướng dẫn áp dụng một số tình tiết định khung hình phạt",
+    "1. Săn bắt trong khu vực bị cấm là săn bắt động vật hoang dã, động vật nguy cấp, quý, hiếm trong khu bảo tồn, vườn quốc gia, khu dự trữ thiên nhiên, khu bảo tồn loài - sinh cảnh, khu bảo vệ cảnh quan hoặc săn bắt trong các khu vực khác có quy định cấm theo quy định của cơ quan nhà nước có thẩm quyền.",
+    "2. Săn bắt vào thời gian bị cấm là săn bắt động vật hoang dã, động vật nguy cấp, quý, hiếm vào mùa sinh sản hoặc mùa di cư của chúng. Việc xác định mùa sinh sản, mùa di cư của từng loài theo quy định của cơ quan có thẩm quyền.",
+    "3. Sử dụng công cụ hoặc phương tiện săn bắt bị cấm là sử dụng các loại vũ khí, tên tẩm thuốc độc, chất nổ, chất độc, đào hầm, hố, cắm chông, bẫy kiềng lớn, bẫy cắm chông, bẫy gài lao, bẫy điện, bẫy sập, khúc gỗ lớn, răng sắt lớn hoặc các công cụ, phương tiện nguy hiểm khác mà cơ quan có thẩm quyền quy định không được phép sử dụng để săn bắt.",
+    "4. Lợi dụng chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 234 của Bộ luật Hình sự là trường hợp người có chức vụ, quyền hạn sử dụng chức vụ, quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 234 của Bộ luật Hình sự.",
+    "5. Lợi dụng chức vụ, quyền hạn quy định tại điểm e khoản 2 Điều 244 của Bộ luật Hình sự là trường hợp người có chức vụ, quyền hạn sử dụng chức vụ, quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 244 của Bộ luật Hình sự.",
+    "6. Vận chuyển, buôn bán qua biên giới là trường hợp người phạm tội đã hoặc đang đưa động vật hoang dã, động vật nguy cấp, quý, hiếm, bộ phận cơ thể hoặc sản phẩm của chúng ra khỏi biên giới quốc gia trên đất liền, trên biển, trên không và trong lòng đất của nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc ngược lại. Cũng được coi là buôn bán, vận chuyển qua biên giới nếu đã hoàn thành các thủ tục thông quan đối với động vật hoang dã, động vật nguy cấp, quý, hiếm, bộ phận cơ thể hoặc sản phẩm của chúng.",
+    "Điều 4. Về hành vi tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm",
+    "1. Đối với hành vi tàng trữ trái phép cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm kể từ 0 giờ 00 phút ngày 01 tháng 01 năm 2018 (ngày Bộ luật Hình sự có hiệu lực thi hành) nếu đủ yếu tố cấu thành tội phạm thì tùy từng trường hợp cụ thể mà bị truy cứu trách nhiệm hình sự theo quy định tại Điều 234 hoặc Điều 244 của Bộ luật Hình sự.",
+    "2. Đối với hành vi tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm có từ trước ngày 01 tháng 01 năm 2018 thì không bị truy cứu trách nhiệm hình sự, trừ trường hợp tàng trữ cá thể, bộ phận cơ thể không thể tách rời sự sống hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm nhằm mục đích buôn bán, thu lợi bất chính.",
+    "Điều 5. Về hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm",
+    "1. Người thực hiện hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm của người khác nếu đủ yếu tố cấu thành tội phạm thì tùy từng trường hợp cụ thể mà bị truy cứu trách nhiệm hình sự về tội phạm chiếm đoạt tương ứng quy định tại Chương các tội xâm phạm sở hữu của Bộ luật Hình sự.",
+    "2. Người thực hiện hành vi chiếm đoạt cá thể, bộ phận cơ thể hoặc sản phẩm của động vật hoang dã, động vật nguy cấp, quý, hiếm sau đó lại thực hiện một trong các hành vi vi phạm quy định tại Điều 234 hoặc Điều 244 của Bộ luật Hình sự nếu đủ yếu tố cấu thành tội phạm thì tùy từng trường hợp cụ thể còn bị truy cứu trách nhiệm hình sự về tội vi phạm quy định về bảo vệ động vật hoang dã hoặc tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm.",
+    "Ví dụ 1: Nguyễn Văn A trộm cắp 10 kilôgam ngà voi trị giá 130 triệu đồng, sau đó A đi bán cho Nguyễn Văn B thì bị bắt quả tang. Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội trộm cắp tài sản và tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm.",
+    "Ví dụ 2: Nguyễn Văn C trộm cắp 10 kilôgam ngà voi trị giá 130 triệu đồng.",
+    "Trong khi C đang vận chuyển đi cất giấu thì bị phát hiện bắt giữ. Trường hợp này, C chỉ bị truy cứu trách nhiệm hình sự về tội trộm cắp tài sản.",
+    "Điều 6. Về trường hợp thu giữ được nhiều loài động vật nguy cấp, quý, hiếm thuộc các lớp khác nhau Trường hợp trong cùng một vụ việc, nếu thu giữ được nhiều loài động vật có cả lớp thú, lớp chim, lớp bò sát và lớp khác thuộc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm Nhóm IB hoặc Phụ lục I Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp, nếu chưa đủ số lượng theo từng lớp quy định tại Điều 244 của Bộ luật Hình sự, thì người có hành vi vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm không bị truy cứu trách nhiệm hình sự về tội vi phạm quy định về bảo vệ động vật nguy cấp, quý, hiếm.",
+    "Điều 7. Về việc xử lý vật chứng",
+    "1. Việc xử lý vật chứng là động vật hoang dã, động vật nguy cấp, quý, hiếm hoặc sản phẩm của chúng được thực hiện như sau:",
+    "a) Vật chứng là động vật hoang dã, động vật nguy cấp, quý, hiếm còn sống thì ngay sau khi có kết luận giám định phải giao cho cơ quan quản lý chuyên ngành để trả về tự nhiên, giao cho trung tâm cứu hộ, khu bảo tồn thiên nhiên, vườn quốc gia hoặc giao cho cơ quan, tổ chức khác theo quy định của pháp luật;",
+    "b) Vật chứng là cá thể động vật chết hoặc sản phẩm động vật hoang dã, động vật nguy cấp, quý, hiếm thuộc loại mau hỏng, khó bảo quản thì tiêu hủy hoặc giao cho cơ quan quản lý chuyên ngành có thẩm quyền xử lý theo quy định của pháp luật;",
+    "c) Vật chứng khác không thuộc trường hợp hướng dẫn tại điểm a và điểm b khoản 1 Điều này thì tịch thu hoặc tiêu hủy theo quy định của pháp luật.",
+    "2. Đối với vật chứng đã được xử lý theo hướng dẫn tại điểm a và điểm b khoản 1 Điều này, khi xét xử, Tòa án căn cứ vào biên bản thu giữ, bản ảnh, dữ liệu điện tử, biên bản giám định, biên bản giao nhận, quyết định xử lý vật chứng và các tài liệu, chứng cứ khác có liên quan trong hồ sơ vụ án để giải quyết.",
+    "3. Thẩm quyền, trình tự, thủ tục xử lý vật chứng là động vật hoang dã, động vật nguy cấp, quý, hiếm hoặc sản phẩm của chúng được thực hiện theo quy định của Bộ luật Tố tụng hình sự và văn bản hướng dẫn thi hành.",
+    "Điều 8. Hiệu lực thi hành Nghị quyết này đã được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 27 tháng 9 năm 2018 và có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2018./.",
+    "TM. HỘI ĐỒNG THẨM PHÁN",
+    "CHÁNH ÁN Nguyễn Hòa Bình"
+  ],
+  "searchKey": "nq 05/2018/nq-hdtp nghi quyet 05/2018/nq-hdtp huong dan ap dung dieu 234 va dieu 244 cua bo luat hinh su (dong vat hoang da, nguy cap, quy, hiem) hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 01/12/2018 · ap dung cho blhs 2015, bltths 2015, luat xlvphc 2012/2025 (doi chieu luat 2026) · lien ket 14 noi dung huong dan toi 2 dieu khoan",
+  "bodySearch": "nq 05/2018/nq-hdtp nghi quyet 05/2018/nq-hdtp huong dan ap dung dieu 234 va dieu 244 cua bo luat hinh su (dong vat hoang da, nguy cap, quy, hiem) hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 01/12/2018 · ap dung cho blhs 2015, bltths 2015, luat xlvphc 2012/2025 (doi chieu luat 2026) · lien ket 14 noi dung huong dan toi 2 dieu khoan dieu 2 (huong dan ap dung mot so tinh tiet dinh toi) ap dung cho dieu 234 blhs 2015 (quy doi tuong ung dieu 219 blhs 2026).  dieu 2 (huong dan ap dung mot so tinh tiet dinh toi) ap dung cho dieu 244 blhs 2015 (quy doi tuong ung dieu 230 blhs 2026).  dieu 2 (huong dan ap dung mot so tinh tiet dinh toi) ap dung cho dieu 234 blhs 2015 (quy doi tuong ung dieu 219 blhs 2026). diem c khoan 1 dieu 2 (huong dan ap dung mot so tinh tiet dinh toi) ap dung cho dieu 244 blhs 2015 (quy doi tuong ung dieu 230 blhs 2026). diem e khoan 1 dieu 2 (huong dan ap dung mot so tinh tiet dinh toi) ap dung cho dieu 244 blhs 2015 (quy doi tuong ung dieu 230 blhs 2026). khoan 1 dieu 3 (huong dan ap dung mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 234 blhs 2015 (quy doi tuong ung dieu 219 blhs 2026). diem b khoan 2 dieu 3 (huong dan ap dung mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 234 blhs 2015 (quy doi tuong ung dieu 219 blhs 2026). khoan 1 dieu 3 (huong dan ap dung mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 244 blhs 2015 (quy doi tuong ung dieu 230 blhs 2026). diem e khoan 2 dieu 3 (huong dan ap dung mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 244 blhs 2015 (quy doi tuong ung dieu 230 blhs 2026). khoan 1 dieu 4 (ve hanh vi tang tru ca the, bo phan co the khong the tach roi su song ) ap dung cho dieu 234 blhs 2015 (quy doi tuong ung dieu 219 blhs 2026).  dieu 4 (ve hanh vi tang tru ca the, bo phan co the khong the tach roi su song ) ap dung cho dieu 244 blhs 2015 (quy doi tuong ung dieu 230 blhs 2026).  dieu 5 (ve hanh vi chiem doat ca the, bo phan co the hoac san pham cua dong va) ap dung cho dieu 234 blhs 2015 (quy doi tuong ung dieu 219 blhs 2026).  dieu 5 (ve hanh vi chiem doat ca the, bo phan co the hoac san pham cua dong va) ap dung cho dieu 244 blhs 2015 (quy doi tuong ung dieu 230 blhs 2026).  dieu 6 (ve truong hop thu giu duoc nhieu loai dong vat nguy cap, quy, hiem thu) ap dung cho dieu 244 blhs 2015 (quy doi tuong ung dieu 230 blhs 2026).  hoi dong tham phan toa an nhan dan toi cao hoi dong tham phan cong hoa xa hoi chu nghia viet nam toa an nhan dan toi cao doc lap - tu do - hanh phuc so: 05/2018/nq-hdtp ha noi, ngay 05 thang 11 nam 2018 nghi quyet huong dan ap dung dieu 234 ve toi vi pham quy dinh ve bao ve dong vat hoang da va dieu 244 ve toi vi pham quy dinh ve bao ve dong vat nguy cap, quy, hiem cua bo luat hinh su hoi dong tham phan toa an nhan dan toi cao can cu luat to chuc toa an nhan dan ngay 24 thang 11 nam 2014; de ap dung dung va thong nhat dieu 234 ve toi vi pham quy dinh ve bao ve dong vat hoang da, dieu 244 ve toi vi pham quy dinh ve bao ve dong vat nguy cap, quy, hiem cua bo luat hinh su va dieu 106 ve xu ly vat chung trong giai doan xet xu cua bo luat to tung hinh su; sau khi co y kien cua vien truong vien kiem sat nhan dan toi cao va bo truong bo tu phap, quyet nghi: dieu 1. pham vi dieu chinh nghi quyet nay huong dan ap dung dieu 234 ve toi vi pham quy dinh ve bao ve dong vat hoang da, dieu 244 ve toi vi pham quy dinh ve bao ve dong vat nguy cap, quy, hiem cua bo luat hinh su va dieu 106 ve xu ly vat chung trong giai doan xet xu cua bo luat to tung hinh su. dieu 2. huong dan ap dung mot so tinh tiet dinh toi 1. dong vat hoang da quy dinh tai dieu 234 cua bo luat hinh su la cac loai dong vat thuoc danh muc thuc vat rung, dong vat rung nguy cap, quy, hiem nhom iib theo quy dinh cua chinh phu hoac phu luc ii cong uoc ve buon ban quoc te cac loai dong vat, thuc vat hoang da nguy cap. 2. dong vat hoang da khac quy dinh tai dieu 234 cua bo luat hinh su la cac loai dong vat rung thong thuong theo quy dinh cua phap luat va dong vat hoang da nguy cap thuoc phu luc iii cong uoc ve buon ban quoc te cac loai dong vat, thuc vat hoang da nguy cap. 3. dong vat nguy cap, quy, hiem quy dinh tai dieu 244 cua bo luat hinh su la cac loai dong vat thuoc danh muc loai nguy cap, quy, hiem duoc uu tien bao ve hoac danh muc thuc vat rung, dong vat rung nguy cap, quy, hiem nhom ib theo quy dinh cua chinh phu hoac phu luc i cong uoc ve buon ban quoc te cac loai dong vat, thuc vat hoang da nguy cap. 4. ca the la mot co the dong vat con song hoac da chet. cung duoc coi la ca the doi voi co the dong vat da chet ma thieu mot hoac mot so bo phan co the (vi du: ca the tac ke da chet thieu noi tang hoac ca the ho da chet thieu chan). 5. bo phan co the khong the tach roi su song la nhung bo phan thuc hien cac chuc nang chuyen biet cua co the dong vat, ngay khi tach roi nhung bo phan nay khoi co the song cua dong vat thi dong vat do chet (vi du: dau, tim, bo da, bo xuong, buong gan...). 6. san pham cua dong vat hoang da, dong vat nguy cap, quy, hiem la cac loai san pham co nguon goc tu dong vat (vi du: thit, trung, sua, tinh dich, phoi dong vat, huyet, noi tang, da, long, xuong, sung, nga, chan, mong...); dong vat thuy san da qua so che, che bien o dang nguyen con; vat pham co thanh phan tu cac bo phan cua dong vat hoang da, dong vat nguy cap, quy, hiem da qua che bien (vi du: cao nau tu xuong dong vat hoang da; tui xach, vi, day that lung lam tu da dong vat hoang da). 7. dong vat lop khac quy dinh tai dieu 244 cua bo luat hinh su la dong vat nguy cap, quy, hiem ngoai lop thu, lop chim, lop bo sat nhung thuoc danh muc loai nguy cap, quy, hiem duoc uu tien bao ve hoac danh muc thuc vat rung, dong vat rung nguy cap, quy, hiem nhom ib theo quy dinh cua chinh phu hoac phu luc i cong uoc ve buon ban quoc te cac loai dong vat, thuc vat hoang da nguy cap. 8. da bi xu phat vi pham hanh chinh ve mot trong cac hanh vi quy dinh tai dieu nay theo diem c khoan 1 dieu 234 cua bo luat hinh su la truoc do da bi xu phat hanh chinh ve mot trong nhung hanh vi quy dinh tai dieu 234 cua bo luat hinh su, nhung chua het thoi han de duoc coi la chua bi xu phat hanh chinh theo quy dinh cua luat xu ly vi pham hanh chinh ma lai thuc hien mot trong cac hanh vi quy dinh tai dieu 234 cua bo luat hinh su. 9. da bi xu phat vi pham hanh chinh ve mot trong cac hanh vi quy dinh tai dieu nay theo diem e khoan 1 dieu 244 cua bo luat hinh su la truoc do da bi xu phat hanh chinh ve mot trong nhung hanh vi quy dinh tai diem c, d va d khoan 1 dieu 244 cua bo luat hinh su, nhung chua het thoi han de duoc coi la chua bi xu phat hanh chinh theo quy dinh cua luat xu ly vi pham hanh chinh ma lai thuc hien mot trong cac hanh vi quy dinh tai diem c, d va d khoan 1 dieu 244 cua bo luat hinh su. dieu 3. huong dan ap dung mot so tinh tiet dinh khung hinh phat 1. san bat trong khu vuc bi cam la san bat dong vat hoang da, dong vat nguy cap, quy, hiem trong khu bao ton, vuon quoc gia, khu du tru thien nhien, khu bao ton loai - sinh canh, khu bao ve canh quan hoac san bat trong cac khu vuc khac co quy dinh cam theo quy dinh cua co quan nha nuoc co tham quyen. 2. san bat vao thoi gian bi cam la san bat dong vat hoang da, dong vat nguy cap, quy, hiem vao mua sinh san hoac mua di cu cua chung. viec xac dinh mua sinh san, mua di cu cua tung loai theo quy dinh cua co quan co tham quyen. 3. su dung cong cu hoac phuong tien san bat bi cam la su dung cac loai vu khi, ten tam thuoc doc, chat no, chat doc, dao ham, ho, cam chong, bay kieng lon, bay cam chong, bay gai lao, bay dien, bay sap, khuc go lon, rang sat lon hoac cac cong cu, phuong tien nguy hiem khac ma co quan co tham quyen quy dinh khong duoc phep su dung de san bat. 4. loi dung chuc vu, quyen han quy dinh tai diem b khoan 2 dieu 234 cua bo luat hinh su la truong hop nguoi co chuc vu, quyen han su dung chuc vu, quyen han de thuc hien mot trong cac hanh vi quy dinh tai khoan 1 dieu 234 cua bo luat hinh su. 5. loi dung chuc vu, quyen han quy dinh tai diem e khoan 2 dieu 244 cua bo luat hinh su la truong hop nguoi co chuc vu, quyen han su dung chuc vu, quyen han de thuc hien mot trong cac hanh vi quy dinh tai khoan 1 dieu 244 cua bo luat hinh su. 6. van chuyen, buon ban qua bien gioi la truong hop nguoi pham toi da hoac dang dua dong vat hoang da, dong vat nguy cap, quy, hiem, bo phan co the hoac san pham cua chung ra khoi bien gioi quoc gia tren dat lien, tren bien, tren khong va trong long dat cua nuoc cong hoa xa hoi chu nghia viet nam hoac nguoc lai. cung duoc coi la buon ban, van chuyen qua bien gioi neu da hoan thanh cac thu tuc thong quan doi voi dong vat hoang da, dong vat nguy cap, quy, hiem, bo phan co the hoac san pham cua chung. dieu 4. ve hanh vi tang tru ca the, bo phan co the khong the tach roi su song hoac san pham cua dong vat hoang da, dong vat nguy cap, quy, hiem 1. doi voi hanh vi tang tru trai phep ca the, bo phan co the khong the tach roi su song hoac san pham cua dong vat hoang da, dong vat nguy cap, quy, hiem ke tu 0 gio 00 phut ngay 01 thang 01 nam 2018 (ngay bo luat hinh su co hieu luc thi hanh) neu du yeu to cau thanh toi pham thi tuy tung truong hop cu the ma bi truy cuu trach nhiem hinh su theo quy dinh tai dieu 234 hoac dieu 244 cua bo luat hinh su. 2. doi voi hanh vi tang tru ca the, bo phan co the khong the tach roi su song hoac san pham cua dong vat hoang da, dong vat nguy cap, quy, hiem co tu truoc ngay 01 thang 01 nam 2018 thi khong bi truy cuu trach nhiem hinh su, tru truong hop tang tru ca the, bo phan co the khong the tach roi su song hoac san pham cua dong vat hoang da, dong vat nguy cap, quy, hiem nham muc dich buon ban, thu loi bat chinh. dieu 5. ve hanh vi chiem doat ca the, bo phan co the hoac san pham cua dong vat hoang da, dong vat nguy cap, quy, hiem 1. nguoi thuc hien hanh vi chiem doat ca the, bo phan co the hoac san pham cua dong vat hoang da, dong vat nguy cap, quy, hiem cua nguoi khac neu du yeu to cau thanh toi pham thi tuy tung truong hop cu the ma bi truy cuu trach nhiem hinh su ve toi pham chiem doat tuong ung quy dinh tai chuong cac toi xam pham so huu cua bo luat hinh su. 2. nguoi thuc hien hanh vi chiem doat ca the, bo phan co the hoac san pham cua dong vat hoang da, dong vat nguy cap, quy, hiem sau do lai thuc hien mot trong cac hanh vi vi pham quy dinh tai dieu 234 hoac dieu 244 cua bo luat hinh su neu du yeu to cau thanh toi pham thi tuy tung truong hop cu the con bi truy cuu trach nhiem hinh su ve toi vi pham quy dinh ve bao ve dong vat hoang da hoac toi vi pham quy dinh ve bao ve dong vat nguy cap, quy, hiem. vi du 1: nguyen van a trom cap 10 kilogam nga voi tri gia 130 trieu dong, sau do a di ban cho nguyen van b thi bi bat qua tang. truong hop nay, a bi truy cuu trach nhiem hinh su ve toi trom cap tai san va toi vi pham quy dinh ve bao ve dong vat nguy cap, quy, hiem. vi du 2: nguyen van c trom cap 10 kilogam nga voi tri gia 130 trieu dong. trong khi c dang van chuyen di cat giau thi bi phat hien bat giu. truong hop nay, c chi bi truy cuu trach nhiem hinh su ve toi trom cap tai san. dieu 6. ve truong hop thu giu duoc nhieu loai dong vat nguy cap, quy, hiem thuoc cac lop khac nhau truong hop trong cung mot vu viec, neu thu giu duoc nhieu loai dong vat co ca lop thu, lop chim, lop bo sat va lop khac thuoc danh muc thuc vat rung, dong vat rung nguy cap, quy, hiem nhom ib hoac phu luc i cong uoc ve buon ban quoc te cac loai dong vat, thuc vat hoang da nguy cap, neu chua du so luong theo tung lop quy dinh tai dieu 244 cua bo luat hinh su, thi nguoi co hanh vi vi pham quy dinh ve bao ve dong vat nguy cap, quy, hiem khong bi truy cuu trach nhiem hinh su ve toi vi pham quy dinh ve bao ve dong vat nguy cap, quy, hiem. dieu 7. ve viec xu ly vat chung 1. viec xu ly vat chung la dong vat hoang da, dong vat nguy cap, quy, hiem hoac san pham cua chung duoc thuc hien nhu sau: a) vat chung la dong vat hoang da, dong vat nguy cap, quy, hiem con song thi ngay sau khi co ket luan giam dinh phai giao cho co quan quan ly chuyen nganh de tra ve tu nhien, giao cho trung tam cuu ho, khu bao ton thien nhien, vuon quoc gia hoac giao cho co quan, to chuc khac theo quy dinh cua phap luat; b) vat chung la ca the dong vat chet hoac san pham dong vat hoang da, dong vat nguy cap, quy, hiem thuoc loai mau hong, kho bao quan thi tieu huy hoac giao cho co quan quan ly chuyen nganh co tham quyen xu ly theo quy dinh cua phap luat; c) vat chung khac khong thuoc truong hop huong dan tai diem a va diem b khoan 1 dieu nay thi tich thu hoac tieu huy theo quy dinh cua phap luat. 2. doi voi vat chung da duoc xu ly theo huong dan tai diem a va diem b khoan 1 dieu nay, khi xet xu, toa an can cu vao bien ban thu giu, ban anh, du lieu dien tu, bien ban giam dinh, bien ban giao nhan, quyet dinh xu ly vat chung va cac tai lieu, chung cu khac co lien quan trong ho so vu an de giai quyet. 3. tham quyen, trinh tu, thu tuc xu ly vat chung la dong vat hoang da, dong vat nguy cap, quy, hiem hoac san pham cua chung duoc thuc hien theo quy dinh cua bo luat to tung hinh su va van ban huong dan thi hanh. dieu 8. hieu luc thi hanh nghi quyet nay da duoc hoi dong tham phan toa an nhan dan toi cao thong qua ngay 27 thang 9 nam 2018 va co hieu luc thi hanh ke tu ngay 01 thang 12 nam 2018./. tm. hoi dong tham phan chanh an nguyen hoa binh",
+  "contentSha256": "89c3cc083fd01ce36ba02d7a2c4ec68c666701c93c7607ded21886925966c06c"
+}

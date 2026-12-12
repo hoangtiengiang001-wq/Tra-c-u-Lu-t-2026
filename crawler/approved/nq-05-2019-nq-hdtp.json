@@ -1,0 +1,578 @@
+{
+  "id": "nq-05-2019-nq-hdtp",
+  "code": "NQ 05/2019/NQ-HĐTP",
+  "category": "nghi_quyet",
+  "docType": "nq_hdtp",
+  "docTypeLabel": "Nghị quyết HĐTP TANDTC",
+  "issuingBody": "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+  "issuedDate": "2019-08-15",
+  "effectiveDate": "2019-09-01",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 01/09/2019",
+  "title": "Nghị quyết 05/2019/NQ-HĐTP hướng dẫn áp dụng Điều 214 (gian lận BHXH, BHTN), Điều 215 (gian lận BHYT) và Điều 216 (trốn đóng BHXH, BHYT, BHTN) của Bộ luật Hình sự",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015, BLTTHS 2015, Luật XLVPHC 2012/2025 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015",
+    "bltths": "2015",
+    "xlvphc": "2012_2025"
+  },
+  "subtitle": "Hội đồng Thẩm phán Tòa án nhân dân tối cao · Hiệu lực từ 01/09/2019 · Áp dụng cho BLHS 2015, BLTTHS 2015, Luật XLVPHC 2012/2025 (đối chiếu Luật 2026) · Liên kết 30 nội dung hướng dẫn tới 5 điều khoản",
+  "sourceUrl": "local://Tổng hợp NQ HĐTP 1986-2019.pdf#nq-05-2019",
+  "targetCodes": [
+    "blhs",
+    "bltths",
+    "xlvphc"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nHỘI ĐỒNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập - Tự do - Hạnh phúc\nSố: 05/2019/NQ-HĐTP Hà Nội, ngày 15 tháng 8 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng Điều 214 về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, Điều 215 về tội gian lận bảo hiểm y tế và Điều 216 về tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động của Bộ luật Hình sự\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014;\nĐể áp dụng đúng và thống nhất quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự số 100/2015/QH13 được sửa đổi, bổ sung một số điều theo Luật số 12/2017/QH14; Bộ luật Tố tụng hình sự số 101/2015/QH13;\nSau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp,\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "199",
+      "citedEdition": "2015",
+      "citedArticleNum": "215",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 215 BLHS 2015 (quy đổi tương ứng Điều 199 BLHS 2026).",
+      "excerpt": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nHỘI ĐỒNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập - Tự do - Hạnh phúc\nSố: 05/2019/NQ-HĐTP Hà Nội, ngày 15 tháng 8 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng Điều 214 về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, Điều 215 về tội gian lận bảo hiểm y tế và Điều 216 về tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động của Bộ luật Hình sự\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014;\nĐể áp dụng đúng và thống nhất quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự số 100/2015/QH13 được sửa đổi, bổ sung một số điều theo Luật số 12/2017/QH14; Bộ luật Tố tụng hình sự số 101/2015/QH13;\nSau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp,\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "200",
+      "citedEdition": "2015",
+      "citedArticleNum": "216",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 216 BLHS 2015 (quy đổi tương ứng Điều 200 BLHS 2026).",
+      "excerpt": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nHỘI ĐỒNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập - Tự do - Hạnh phúc\nSố: 05/2019/NQ-HĐTP Hà Nội, ngày 15 tháng 8 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng Điều 214 về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, Điều 215 về tội gian lận bảo hiểm y tế và Điều 216 về tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động của Bộ luật Hình sự\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014;\nĐể áp dụng đúng và thống nhất quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự số 100/2015/QH13 được sửa đổi, bổ sung một số điều theo Luật số 12/2017/QH14; Bộ luật Tố tụng hình sự số 101/2015/QH13;\nSau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp,\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214, 215 và 216 của Bộ luật Hình sự\n1. Lập hồ sơ giả quy định tại điểm a khoản 1 Điều 214 của Bộ luật Hình sự là hành vi lập hồ sơ bảo hiểm xã hội, bảo hiểm thất nghiệp trong đó có giấy tờ, tài liệu giả (ví dụ: giấy tờ, tài liệu không có thật, không do cơ quan có thẩm quyền cấp hoặc cấp không đúng quy định, không đúng thẩm quyền, không đúng thời hạn...) để thanh toán các chế độ: ốm đau; thai sản; tai nạn lao động, bệnh nghề nghiệp; hưu trí; tử tuất; trợ cấp thất nghiệp; hỗ trợ tư vấn, giới thiệu việc làm; hỗ trợ học nghề; hỗ trợ đào tạo bồi dưỡng nâng cao trình độ kỹ năng để duy trì việc làm cho người lao động và chế độ khác theo quy định của pháp luật.\n2. Lập hồ sơ bệnh án khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng họ không phải điều trị mà vẫn lập hồ sơ bệnh án cho họ.\n3. Kê đơn thuốc khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng không có việc sử dụng thuốc mà vẫn kê đơn thuốc cho người có thẻ bảo hiểm y tế.\n4. Kê tăng số lượng hoặc thêm loại thuốc, vật tư y tế, dịch vụ kỹ thuật, chi phí giường bệnh quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng kê số lượng thuốc, vật tư y tế, dịch vụ kỹ thuật nhiều hơn số lượng thu..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "199",
+      "citedEdition": "2015",
+      "citedArticleNum": "215",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 215 BLHS 2015 (quy đổi tương ứng Điều 199 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214, 215 và 216 của Bộ luật Hình sự\n1. Lập hồ sơ giả quy định tại điểm a khoản 1 Điều 214 của Bộ luật Hình sự là hành vi lập hồ sơ bảo hiểm xã hội, bảo hiểm thất nghiệp trong đó có giấy tờ, tài liệu giả (ví dụ: giấy tờ, tài liệu không có thật, không do cơ quan có thẩm quyền cấp hoặc cấp không đúng quy định, không đúng thẩm quyền, không đúng thời hạn...) để thanh toán các chế độ: ốm đau; thai sản; tai nạn lao động, bệnh nghề nghiệp; hưu trí; tử tuất; trợ cấp thất nghiệp; hỗ trợ tư vấn, giới thiệu việc làm; hỗ trợ học nghề; hỗ trợ đào tạo bồi dưỡng nâng cao trình độ kỹ năng để duy trì việc làm cho người lao động và chế độ khác theo quy định của pháp luật.\n2. Lập hồ sơ bệnh án khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng họ không phải điều trị mà vẫn lập hồ sơ bệnh án cho họ.\n3. Kê đơn thuốc khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng không có việc sử dụng thuốc mà vẫn kê đơn thuốc cho người có thẻ bảo hiểm y tế.\n4. Kê tăng số lượng hoặc thêm loại thuốc, vật tư y tế, dịch vụ kỹ thuật, chi phí giường bệnh quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng kê số lượng thuốc, vật tư y tế, dịch vụ kỹ thuật nhiều hơn số lượng thu..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "200",
+      "citedEdition": "2015",
+      "citedArticleNum": "216",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 216 BLHS 2015 (quy đổi tương ứng Điều 200 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214, 215 và 216 của Bộ luật Hình sự\n1. Lập hồ sơ giả quy định tại điểm a khoản 1 Điều 214 của Bộ luật Hình sự là hành vi lập hồ sơ bảo hiểm xã hội, bảo hiểm thất nghiệp trong đó có giấy tờ, tài liệu giả (ví dụ: giấy tờ, tài liệu không có thật, không do cơ quan có thẩm quyền cấp hoặc cấp không đúng quy định, không đúng thẩm quyền, không đúng thời hạn...) để thanh toán các chế độ: ốm đau; thai sản; tai nạn lao động, bệnh nghề nghiệp; hưu trí; tử tuất; trợ cấp thất nghiệp; hỗ trợ tư vấn, giới thiệu việc làm; hỗ trợ học nghề; hỗ trợ đào tạo bồi dưỡng nâng cao trình độ kỹ năng để duy trì việc làm cho người lao động và chế độ khác theo quy định của pháp luật.\n2. Lập hồ sơ bệnh án khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng họ không phải điều trị mà vẫn lập hồ sơ bệnh án cho họ.\n3. Kê đơn thuốc khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng không có việc sử dụng thuốc mà vẫn kê đơn thuốc cho người có thẻ bảo hiểm y tế.\n4. Kê tăng số lượng hoặc thêm loại thuốc, vật tư y tế, dịch vụ kỹ thuật, chi phí giường bệnh quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng kê số lượng thuốc, vật tư y tế, dịch vụ kỹ thuật nhiều hơn số lượng thu..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214, 215 và 216 của Bộ luật Hình sự\n1. Lập hồ sơ giả quy định tại điểm a khoản 1 Điều 214 của Bộ luật Hình sự là hành vi lập hồ sơ bảo hiểm xã hội, bảo hiểm thất nghiệp trong đó có giấy tờ, tài liệu giả (ví dụ: giấy tờ, tài liệu không có thật, không do cơ quan có thẩm quyền cấp hoặc cấp không đúng quy định, không đúng thẩm quyền, không đúng thời hạn...) để thanh toán các chế độ: ốm đau; thai sản; tai nạn lao động, bệnh nghề nghiệp; hưu trí; tử tuất; trợ cấp thất nghiệp; hỗ trợ tư vấn, giới thiệu việc làm; hỗ trợ học nghề; hỗ trợ đào tạo bồi dưỡng nâng cao trình độ kỹ năng để duy trì việc làm cho người lao động và chế độ khác theo quy định của pháp luật.\n2. Lập hồ sơ bệnh án khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng họ không phải điều trị mà vẫn lập hồ sơ bệnh án cho họ.\n3. Kê đơn thuốc khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng không có việc sử dụng thuốc mà vẫn kê đơn thuốc cho người có thẻ bảo hiểm y tế.\n4. Kê tăng số lượng hoặc thêm loại thuốc, vật tư y tế, dịch vụ kỹ thuật, chi phí giường bệnh quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng kê số lượng thuốc, vật tư y tế, dịch vụ kỹ thuật nhiều hơn số lượng thu...",
+      "citedClause": "điểm a khoản 1",
+      "clause2026": "điểm a khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "199",
+      "citedEdition": "2015",
+      "citedArticleNum": "215",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 215 BLHS 2015 (quy đổi tương ứng Điều 199 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214, 215 và 216 của Bộ luật Hình sự\n1. Lập hồ sơ giả quy định tại điểm a khoản 1 Điều 214 của Bộ luật Hình sự là hành vi lập hồ sơ bảo hiểm xã hội, bảo hiểm thất nghiệp trong đó có giấy tờ, tài liệu giả (ví dụ: giấy tờ, tài liệu không có thật, không do cơ quan có thẩm quyền cấp hoặc cấp không đúng quy định, không đúng thẩm quyền, không đúng thời hạn...) để thanh toán các chế độ: ốm đau; thai sản; tai nạn lao động, bệnh nghề nghiệp; hưu trí; tử tuất; trợ cấp thất nghiệp; hỗ trợ tư vấn, giới thiệu việc làm; hỗ trợ học nghề; hỗ trợ đào tạo bồi dưỡng nâng cao trình độ kỹ năng để duy trì việc làm cho người lao động và chế độ khác theo quy định của pháp luật.\n2. Lập hồ sơ bệnh án khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng họ không phải điều trị mà vẫn lập hồ sơ bệnh án cho họ.\n3. Kê đơn thuốc khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng không có việc sử dụng thuốc mà vẫn kê đơn thuốc cho người có thẻ bảo hiểm y tế.\n4. Kê tăng số lượng hoặc thêm loại thuốc, vật tư y tế, dịch vụ kỹ thuật, chi phí giường bệnh quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng kê số lượng thuốc, vật tư y tế, dịch vụ kỹ thuật nhiều hơn số lượng thu...",
+      "citedClause": "điểm a khoản 1",
+      "clause2026": "điểm a khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "199",
+      "citedEdition": "2015",
+      "citedArticleNum": "215",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 215 BLHS 2015 (quy đổi tương ứng Điều 199 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214, 215 và 216 của Bộ luật Hình sự\n1. Lập hồ sơ giả quy định tại điểm a khoản 1 Điều 214 của Bộ luật Hình sự là hành vi lập hồ sơ bảo hiểm xã hội, bảo hiểm thất nghiệp trong đó có giấy tờ, tài liệu giả (ví dụ: giấy tờ, tài liệu không có thật, không do cơ quan có thẩm quyền cấp hoặc cấp không đúng quy định, không đúng thẩm quyền, không đúng thời hạn...) để thanh toán các chế độ: ốm đau; thai sản; tai nạn lao động, bệnh nghề nghiệp; hưu trí; tử tuất; trợ cấp thất nghiệp; hỗ trợ tư vấn, giới thiệu việc làm; hỗ trợ học nghề; hỗ trợ đào tạo bồi dưỡng nâng cao trình độ kỹ năng để duy trì việc làm cho người lao động và chế độ khác theo quy định của pháp luật.\n2. Lập hồ sơ bệnh án khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng họ không phải điều trị mà vẫn lập hồ sơ bệnh án cho họ.\n3. Kê đơn thuốc khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng không có việc sử dụng thuốc mà vẫn kê đơn thuốc cho người có thẻ bảo hiểm y tế.\n4. Kê tăng số lượng hoặc thêm loại thuốc, vật tư y tế, dịch vụ kỹ thuật, chi phí giường bệnh quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng kê số lượng thuốc, vật tư y tế, dịch vụ kỹ thuật nhiều hơn số lượng thu...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "điểm b khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "200",
+      "citedEdition": "2015",
+      "citedArticleNum": "216",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 216 BLHS 2015 (quy đổi tương ứng Điều 200 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214, 215 và 216 của Bộ luật Hình sự\n1. Lập hồ sơ giả quy định tại điểm a khoản 1 Điều 214 của Bộ luật Hình sự là hành vi lập hồ sơ bảo hiểm xã hội, bảo hiểm thất nghiệp trong đó có giấy tờ, tài liệu giả (ví dụ: giấy tờ, tài liệu không có thật, không do cơ quan có thẩm quyền cấp hoặc cấp không đúng quy định, không đúng thẩm quyền, không đúng thời hạn...) để thanh toán các chế độ: ốm đau; thai sản; tai nạn lao động, bệnh nghề nghiệp; hưu trí; tử tuất; trợ cấp thất nghiệp; hỗ trợ tư vấn, giới thiệu việc làm; hỗ trợ học nghề; hỗ trợ đào tạo bồi dưỡng nâng cao trình độ kỹ năng để duy trì việc làm cho người lao động và chế độ khác theo quy định của pháp luật.\n2. Lập hồ sơ bệnh án khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng họ không phải điều trị mà vẫn lập hồ sơ bệnh án cho họ.\n3. Kê đơn thuốc khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng không có việc sử dụng thuốc mà vẫn kê đơn thuốc cho người có thẻ bảo hiểm y tế.\n4. Kê tăng số lượng hoặc thêm loại thuốc, vật tư y tế, dịch vụ kỹ thuật, chi phí giường bệnh quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng kê số lượng thuốc, vật tư y tế, dịch vụ kỹ thuật nhiều hơn số lượng thu...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tính chất chuyên nghiệp quy định tại điểm b khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc phạm tội làm nguồn thu nhập.\n2. Dùng thủ đoạn tinh vi, xảo quyệt quy định tại điểm đ khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyền hạn trong cơ quan nhà nước hoặc thủ đoạn gian dối, mánh khóe khác để tiêu hủy chứng cứ, che giấu hành vi phạm tội, gây khó khăn cho việc phát hiện, điều tra, xử lý tội phạm.\n3. Phạm tội 02 lần trở lên quy định tại điểm a khoản 2 Điều 216 của Bộ luật Hình sự là trường hợp đã thực hiện hành vi phạm tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n4. Không đóng số tiền bảo hiểm đã thu hoặc đã khấu trừ của người lao động quy định tại điểm d khoản 2 và điểm c khoản 3 Điều 216 của Bộ luật Hình sự là trường hợp người sử dụng lao động đã thu hoặc đã khấu trừ tiền đóng bảo hiểm từ tiền lương tháng đóng bảo hiểm của người lao động nhưng không đóng cho cơ quan bảo hiểm.",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "199",
+      "citedEdition": "2015",
+      "citedArticleNum": "215",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 215 BLHS 2015 (quy đổi tương ứng Điều 199 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tính chất chuyên nghiệp quy định tại điểm b khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc phạm tội làm nguồn thu nhập.\n2. Dùng thủ đoạn tinh vi, xảo quyệt quy định tại điểm đ khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyền hạn trong cơ quan nhà nước hoặc thủ đoạn gian dối, mánh khóe khác để tiêu hủy chứng cứ, che giấu hành vi phạm tội, gây khó khăn cho việc phát hiện, điều tra, xử lý tội phạm.\n3. Phạm tội 02 lần trở lên quy định tại điểm a khoản 2 Điều 216 của Bộ luật Hình sự là trường hợp đã thực hiện hành vi phạm tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n4. Không đóng số tiền bảo hiểm đã thu hoặc đã khấu trừ của người lao động quy định tại điểm d khoản 2 và điểm c khoản 3 Điều 216 của Bộ luật Hình sự là trường hợp người sử dụng lao động đã thu hoặc đã khấu trừ tiền đóng bảo hiểm từ tiền lương tháng đóng bảo hiểm của người lao động nhưng không đóng cho cơ quan bảo hiểm.",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tính chất chuyên nghiệp quy định tại điểm b khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc phạm tội làm nguồn thu nhập.\n2. Dùng thủ đoạn tinh vi, xảo quyệt quy định tại điểm đ khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyền hạn trong cơ quan nhà nước hoặc thủ đoạn gian dối, mánh khóe khác để tiêu hủy chứng cứ, che giấu hành vi phạm tội, gây khó khăn cho việc phát hiện, điều tra, xử lý tội phạm.\n3. Phạm tội 02 lần trở lên quy định tại điểm a khoản 2 Điều 216 của Bộ luật Hình sự là trường hợp đã thực hiện hành vi phạm tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n4. Không đóng số tiền bảo hiểm đã thu hoặc đã khấu trừ của người lao động quy định tại điểm d khoản 2 và điểm c khoản 3 Điều 216 của Bộ luật Hình sự là trường hợp người sử dụng lao động đã thu hoặc đã khấu trừ tiền đóng bảo hiểm từ tiền lương tháng đóng bảo hiểm của người lao động nhưng không đóng cho cơ quan bảo hiểm.",
+      "citedClause": "điểm đ khoản 2",
+      "clause2026": "điểm đ khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "đ"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "199",
+      "citedEdition": "2015",
+      "citedArticleNum": "215",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 215 BLHS 2015 (quy đổi tương ứng Điều 199 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tính chất chuyên nghiệp quy định tại điểm b khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc phạm tội làm nguồn thu nhập.\n2. Dùng thủ đoạn tinh vi, xảo quyệt quy định tại điểm đ khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyền hạn trong cơ quan nhà nước hoặc thủ đoạn gian dối, mánh khóe khác để tiêu hủy chứng cứ, che giấu hành vi phạm tội, gây khó khăn cho việc phát hiện, điều tra, xử lý tội phạm.\n3. Phạm tội 02 lần trở lên quy định tại điểm a khoản 2 Điều 216 của Bộ luật Hình sự là trường hợp đã thực hiện hành vi phạm tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n4. Không đóng số tiền bảo hiểm đã thu hoặc đã khấu trừ của người lao động quy định tại điểm d khoản 2 và điểm c khoản 3 Điều 216 của Bộ luật Hình sự là trường hợp người sử dụng lao động đã thu hoặc đã khấu trừ tiền đóng bảo hiểm từ tiền lương tháng đóng bảo hiểm của người lao động nhưng không đóng cho cơ quan bảo hiểm.",
+      "citedClause": "điểm đ khoản 2",
+      "clause2026": "điểm đ khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "đ"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "200",
+      "citedEdition": "2015",
+      "citedArticleNum": "216",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 216 BLHS 2015 (quy đổi tương ứng Điều 200 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tính chất chuyên nghiệp quy định tại điểm b khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc phạm tội làm nguồn thu nhập.\n2. Dùng thủ đoạn tinh vi, xảo quyệt quy định tại điểm đ khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyền hạn trong cơ quan nhà nước hoặc thủ đoạn gian dối, mánh khóe khác để tiêu hủy chứng cứ, che giấu hành vi phạm tội, gây khó khăn cho việc phát hiện, điều tra, xử lý tội phạm.\n3. Phạm tội 02 lần trở lên quy định tại điểm a khoản 2 Điều 216 của Bộ luật Hình sự là trường hợp đã thực hiện hành vi phạm tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n4. Không đóng số tiền bảo hiểm đã thu hoặc đã khấu trừ của người lao động quy định tại điểm d khoản 2 và điểm c khoản 3 Điều 216 của Bộ luật Hình sự là trường hợp người sử dụng lao động đã thu hoặc đã khấu trừ tiền đóng bảo hiểm từ tiền lương tháng đóng bảo hiểm của người lao động nhưng không đóng cho cơ quan bảo hiểm.",
+      "citedClause": "điểm a khoản 2",
+      "clause2026": "điểm a khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "200",
+      "citedEdition": "2015",
+      "citedArticleNum": "216",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định khung hình phạt)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 216 BLHS 2015 (quy đổi tương ứng Điều 200 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định khung hình phạt\n1. Có tính chất chuyên nghiệp quy định tại điểm b khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc phạm tội làm nguồn thu nhập.\n2. Dùng thủ đoạn tinh vi, xảo quyệt quy định tại điểm đ khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyền hạn trong cơ quan nhà nước hoặc thủ đoạn gian dối, mánh khóe khác để tiêu hủy chứng cứ, che giấu hành vi phạm tội, gây khó khăn cho việc phát hiện, điều tra, xử lý tội phạm.\n3. Phạm tội 02 lần trở lên quy định tại điểm a khoản 2 Điều 216 của Bộ luật Hình sự là trường hợp đã thực hiện hành vi phạm tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n4. Không đóng số tiền bảo hiểm đã thu hoặc đã khấu trừ của người lao động quy định tại điểm d khoản 2 và điểm c khoản 3 Điều 216 của Bộ luật Hình sự là trường hợp người sử dụng lao động đã thu hoặc đã khấu trừ tiền đóng bảo hiểm từ tiền lương tháng đóng bảo hiểm của người lao động nhưng không đóng cho cơ quan bảo hiểm.",
+      "citedClause": "điểm c khoản 3",
+      "clause2026": "điểm c khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "Điều 4. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể\n1. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự chiếm đoạt tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền bảo hiểm của các lần bị chiếm đoạt bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần bị chiếm đoạt, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n2. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự gây thiệt hại cho quỹ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền của các lần bị thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần gây thiệt hại, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n3. Trường hợp người thực hiện hành vi phạm tội vừa chiếm đoạt tiền..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "199",
+      "citedEdition": "2015",
+      "citedArticleNum": "215",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 215 BLHS 2015 (quy đổi tương ứng Điều 199 BLHS 2026).",
+      "excerpt": "Điều 4. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể\n1. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự chiếm đoạt tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền bảo hiểm của các lần bị chiếm đoạt bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần bị chiếm đoạt, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n2. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự gây thiệt hại cho quỹ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền của các lần bị thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần gây thiệt hại, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n3. Trường hợp người thực hiện hành vi phạm tội vừa chiếm đoạt tiền..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "Điều 4. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể\n1. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự chiếm đoạt tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền bảo hiểm của các lần bị chiếm đoạt bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần bị chiếm đoạt, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n2. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự gây thiệt hại cho quỹ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền của các lần bị thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần gây thiệt hại, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n3. Trường hợp người thực hiện hành vi phạm tội vừa chiếm đoạt tiền...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "Điều 4. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể\n1. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự chiếm đoạt tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền bảo hiểm của các lần bị chiếm đoạt bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần bị chiếm đoạt, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n2. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự gây thiệt hại cho quỹ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền của các lần bị thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần gây thiệt hại, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n3. Trường hợp người thực hiện hành vi phạm tội vừa chiếm đoạt tiền...",
+      "citedClause": "điểm d khoản 2",
+      "clause2026": "điểm d khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "d"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "Điều 4. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể\n1. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự chiếm đoạt tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền bảo hiểm của các lần bị chiếm đoạt bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần bị chiếm đoạt, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n2. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự gây thiệt hại cho quỹ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền của các lần bị thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần gây thiệt hại, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n3. Trường hợp người thực hiện hành vi phạm tội vừa chiếm đoạt tiền...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "333",
+      "citedEdition": "2015",
+      "citedArticleNum": "341",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 341 BLHS 2015 (quy đổi tương ứng Điều 333 BLHS 2026).",
+      "excerpt": "Điều 4. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể\n1. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự chiếm đoạt tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền bảo hiểm của các lần bị chiếm đoạt bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần bị chiếm đoạt, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n2. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự gây thiệt hại cho quỹ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền của các lần bị thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần gây thiệt hại, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.\n3. Trường hợp người thực hiện hành vi phạm tội vừa chiếm đoạt tiền..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "200",
+      "citedEdition": "2015",
+      "citedArticleNum": "216",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Xử lý hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 216 BLHS 2015 (quy đổi tương ứng Điều 200 BLHS 2026).",
+      "excerpt": "Điều 5. Xử lý hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động thực hiện trước 0 giờ 00 phút ngày 01 tháng 01 năm 2018\n1. Đối với hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp thực hiện trước 0 giờ 00 phút ngày 01 tháng 01 năm 2018 thì không xử lý về hình sự theo quy định tại Điều 216 của Bộ luật Hình sự mà tùy từng trường hợp xử lý như sau:\na) Trường hợp chưa xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính thì cơ quan có thẩm quyền xem xét xử phạt vi phạm hành chính.\nb) Trường hợp đã xử phạt vi phạm hành chính mà cá nhân, tổ chức bị xử phạt cố tình trốn tránh, trì hoãn việc thi hành thì thời hiệu thi hành quyết định xử phạt vi phạm hành chính được xác định theo quy định tại khoản 2 Điều 74 của Luật Xử lý vi phạm hành chính. Việc thi hành, cưỡng chế thi hành quyết định xử phạt vi phạm hành chính này thực hiện theo pháp luật về thi hành, cưỡng chế thi hành quyết định xử phạt vi phạm hành chính.\nc) Trường hợp gây thiệt hại cho người lao động, cơ quan bảo hiểm xã hội hoặc tổ chức, cá nhân khác thì người bị thiệt hại có thể khởi kiện yêu cầu bồi thường thiệt hại ngoài hợp đồng đối với người vi phạm theo quy định của pháp luật tố tụng dân sự.\n2. Không coi việc đã bị xử phạt vi phạm hành chính về hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động trước 0 giờ 00 phút ngày 01 tháng 01 năm 2018 là căn cứ để truy cứu trách nhiệm hình sự theo quy định tại Điều 216 của Bộ luật Hình sự."
+    },
+    {
+      "targetCode": "xlvphc",
+      "articleId": "63",
+      "citedEdition": "2012_2025",
+      "citedArticleNum": "74",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Xử lý hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 74 Luật XLVPHC 2012/2025 (quy đổi tương ứng Điều 63 Luật XLVPHC 2026).",
+      "excerpt": "Điều 5. Xử lý hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động thực hiện trước 0 giờ 00 phút ngày 01 tháng 01 năm 2018\n1. Đối với hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp thực hiện trước 0 giờ 00 phút ngày 01 tháng 01 năm 2018 thì không xử lý về hình sự theo quy định tại Điều 216 của Bộ luật Hình sự mà tùy từng trường hợp xử lý như sau:\na) Trường hợp chưa xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính thì cơ quan có thẩm quyền xem xét xử phạt vi phạm hành chính.\nb) Trường hợp đã xử phạt vi phạm hành chính mà cá nhân, tổ chức bị xử phạt cố tình trốn tránh, trì hoãn việc thi hành thì thời hiệu thi hành quyết định xử phạt vi phạm hành chính được xác định theo quy định tại khoản 2 Điều 74 của Luật Xử lý vi phạm hành chính. Việc thi hành, cưỡng chế thi hành quyết định xử phạt vi phạm hành chính này thực hiện theo pháp luật về thi hành, cưỡng chế thi hành quyết định xử phạt vi phạm hành chính.\nc) Trường hợp gây thiệt hại cho người lao động, cơ quan bảo hiểm xã hội hoặc tổ chức, cá nhân khác thì người bị thiệt hại có thể khởi kiện yêu cầu bồi thường thiệt hại ngoài hợp đồng đối với người vi phạm theo quy định của pháp luật tố tụng dân sự.\n2. Không coi việc đã bị xử phạt vi phạm hành chính về hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động trước 0 giờ 00 phút ngày 01 tháng 01 năm 2018 là căn cứ để truy cứu trách nhiệm hình sự theo quy định tại Điều 216 của Bộ luật Hình sự.",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 6",
+      "sourceRef": "Điều 6 (Xác định tư cách tố tụng của cơ quan bảo hiểm xã hội Trong các vụ án h)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "Điều 6. Xác định tư cách tố tụng của cơ quan bảo hiểm xã hội Trong các vụ án hình sự mà bị can, bị cáo bị truy cứu trách nhiệm hình sự về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp theo Điều 214 của Bộ luật Hình sự; tội gian lận bảo hiểm y tế theo Điều 215 của Bộ luật Hình sự; tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động theo Điều 216 của Bộ luật Hình sự, cơ quan bảo hiểm xã hội tham gia tố tụng với tư cách là bị hại."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "199",
+      "citedEdition": "2015",
+      "citedArticleNum": "215",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 6",
+      "sourceRef": "Điều 6 (Xác định tư cách tố tụng của cơ quan bảo hiểm xã hội Trong các vụ án h)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 215 BLHS 2015 (quy đổi tương ứng Điều 199 BLHS 2026).",
+      "excerpt": "Điều 6. Xác định tư cách tố tụng của cơ quan bảo hiểm xã hội Trong các vụ án hình sự mà bị can, bị cáo bị truy cứu trách nhiệm hình sự về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp theo Điều 214 của Bộ luật Hình sự; tội gian lận bảo hiểm y tế theo Điều 215 của Bộ luật Hình sự; tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động theo Điều 216 của Bộ luật Hình sự, cơ quan bảo hiểm xã hội tham gia tố tụng với tư cách là bị hại."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "200",
+      "citedEdition": "2015",
+      "citedArticleNum": "216",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 6",
+      "sourceRef": "Điều 6 (Xác định tư cách tố tụng của cơ quan bảo hiểm xã hội Trong các vụ án h)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 216 BLHS 2015 (quy đổi tương ứng Điều 200 BLHS 2026).",
+      "excerpt": "Điều 6. Xác định tư cách tố tụng của cơ quan bảo hiểm xã hội Trong các vụ án hình sự mà bị can, bị cáo bị truy cứu trách nhiệm hình sự về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp theo Điều 214 của Bộ luật Hình sự; tội gian lận bảo hiểm y tế theo Điều 215 của Bộ luật Hình sự; tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động theo Điều 216 của Bộ luật Hình sự, cơ quan bảo hiểm xã hội tham gia tố tụng với tư cách là bị hại."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "198",
+      "citedEdition": "2015",
+      "citedArticleNum": "214",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 7",
+      "sourceRef": "Điều 7 (Tổ chức thực hiện)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 214 BLHS 2015 (quy đổi tương ứng Điều 198 BLHS 2026).",
+      "excerpt": "Điều 7. Tổ chức thực hiện\n1. Khi phát hiện hành vi có dấu hiệu tội phạm quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự, trong phạm vi nhiệm vụ, quyền hạn của mình, cơ quan bảo hiểm xã hội gửi văn bản kiến nghị khởi tố kèm theo chứng cứ, tài liệu có liên quan đến cơ quan có thẩm quyền tiến hành tố tụng để xem xét, khởi tố theo quy định của Bộ luật Tố tụng hình sự.\nĐối với tổ chức công đoàn, tổ chức đại diện cho người lao động và cơ quan, tổ chức, cá nhân khác phát hiện hành vi có dấu hiệu tội phạm quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự thì thông báo ngay đến cơ quan có thẩm quyền tiến hành tố tụng để xem xét, khởi tố theo quy định của Bộ luật Tố tụng hình sự.\n2. Khi nhận được tin báo về tội phạm hoặc văn bản kiến nghị khởi tố và chứng cứ, tài liệu có liên quan, cơ quan có thẩm quyền tiến hành tố tụng phải xem xét, thụ lý, giải quyết theo quy định của pháp luật.\n3. Việc gửi văn bản kiến nghị khởi tố và chuyển chứng cứ, tài liệu có liên quan đến cơ quan tiến hành tố tụng có thẩm quyền thực hiện theo quy định của Bộ luật Tố tụng hình sự và Thông tư liên tịch số 01/2017/TTLT-BCA-BQP-BTC- BNN&PTNT-VKSNDTC ngày 29 tháng 12 năm 2017 của Bộ Công an, Bộ Quốc phòng, Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn, Viện Kiểm sát nhân dân tối cao quy định việc phối hợp giữa các cơ quan có thẩm quyền trong việc thực hiện một số quy định của Bộ luật Tố tụng hình sự năm 2015 về tiếp nhận, giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "199",
+      "citedEdition": "2015",
+      "citedArticleNum": "215",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 7",
+      "sourceRef": "Điều 7 (Tổ chức thực hiện)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 215 BLHS 2015 (quy đổi tương ứng Điều 199 BLHS 2026).",
+      "excerpt": "Điều 7. Tổ chức thực hiện\n1. Khi phát hiện hành vi có dấu hiệu tội phạm quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự, trong phạm vi nhiệm vụ, quyền hạn của mình, cơ quan bảo hiểm xã hội gửi văn bản kiến nghị khởi tố kèm theo chứng cứ, tài liệu có liên quan đến cơ quan có thẩm quyền tiến hành tố tụng để xem xét, khởi tố theo quy định của Bộ luật Tố tụng hình sự.\nĐối với tổ chức công đoàn, tổ chức đại diện cho người lao động và cơ quan, tổ chức, cá nhân khác phát hiện hành vi có dấu hiệu tội phạm quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự thì thông báo ngay đến cơ quan có thẩm quyền tiến hành tố tụng để xem xét, khởi tố theo quy định của Bộ luật Tố tụng hình sự.\n2. Khi nhận được tin báo về tội phạm hoặc văn bản kiến nghị khởi tố và chứng cứ, tài liệu có liên quan, cơ quan có thẩm quyền tiến hành tố tụng phải xem xét, thụ lý, giải quyết theo quy định của pháp luật.\n3. Việc gửi văn bản kiến nghị khởi tố và chuyển chứng cứ, tài liệu có liên quan đến cơ quan tiến hành tố tụng có thẩm quyền thực hiện theo quy định của Bộ luật Tố tụng hình sự và Thông tư liên tịch số 01/2017/TTLT-BCA-BQP-BTC- BNN&PTNT-VKSNDTC ngày 29 tháng 12 năm 2017 của Bộ Công an, Bộ Quốc phòng, Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn, Viện Kiểm sát nhân dân tối cao quy định việc phối hợp giữa các cơ quan có thẩm quyền trong việc thực hiện một số quy định của Bộ luật Tố tụng hình sự năm 2015 về tiếp nhận, giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "200",
+      "citedEdition": "2015",
+      "citedArticleNum": "216",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 7",
+      "sourceRef": "Điều 7 (Tổ chức thực hiện)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 216 BLHS 2015 (quy đổi tương ứng Điều 200 BLHS 2026).",
+      "excerpt": "Điều 7. Tổ chức thực hiện\n1. Khi phát hiện hành vi có dấu hiệu tội phạm quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự, trong phạm vi nhiệm vụ, quyền hạn của mình, cơ quan bảo hiểm xã hội gửi văn bản kiến nghị khởi tố kèm theo chứng cứ, tài liệu có liên quan đến cơ quan có thẩm quyền tiến hành tố tụng để xem xét, khởi tố theo quy định của Bộ luật Tố tụng hình sự.\nĐối với tổ chức công đoàn, tổ chức đại diện cho người lao động và cơ quan, tổ chức, cá nhân khác phát hiện hành vi có dấu hiệu tội phạm quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự thì thông báo ngay đến cơ quan có thẩm quyền tiến hành tố tụng để xem xét, khởi tố theo quy định của Bộ luật Tố tụng hình sự.\n2. Khi nhận được tin báo về tội phạm hoặc văn bản kiến nghị khởi tố và chứng cứ, tài liệu có liên quan, cơ quan có thẩm quyền tiến hành tố tụng phải xem xét, thụ lý, giải quyết theo quy định của pháp luật.\n3. Việc gửi văn bản kiến nghị khởi tố và chuyển chứng cứ, tài liệu có liên quan đến cơ quan tiến hành tố tụng có thẩm quyền thực hiện theo quy định của Bộ luật Tố tụng hình sự và Thông tư liên tịch số 01/2017/TTLT-BCA-BQP-BTC- BNN&PTNT-VKSNDTC ngày 29 tháng 12 năm 2017 của Bộ Công an, Bộ Quốc phòng, Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn, Viện Kiểm sát nhân dân tối cao quy định việc phối hợp giữa các cơ quan có thẩm quyền trong việc thực hiện một số quy định của Bộ luật Tố tụng hình sự năm 2015 về tiếp nhận, giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "198",
+      "citedNum": "214",
+      "citedEdition": "2015",
+      "label": "Đ.214 (2015) → Đ.198 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "199",
+      "citedNum": "215",
+      "citedEdition": "2015",
+      "label": "Đ.215 (2015) → Đ.199 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "200",
+      "citedNum": "216",
+      "citedEdition": "2015",
+      "label": "Đ.216 (2015) → Đ.200 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "HỘI ĐỒNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "TÒA ÁN NHÂN DÂN TỐI CAO Độc lập - Tự do - Hạnh phúc",
+    "Số: 05/2019/NQ-HĐTP Hà Nội, ngày 15 tháng 8 năm 2019",
+    "NGHỊ QUYẾT",
+    "Hướng dẫn áp dụng Điều 214 về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, Điều 215 về tội gian lận bảo hiểm y tế và Điều 216 về tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động của Bộ luật Hình sự",
+    "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Căn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014;",
+    "Để áp dụng đúng và thống nhất quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự số 100/2015/QH13 được sửa đổi, bổ sung một số điều theo Luật số 12/2017/QH14; Bộ luật Tố tụng hình sự số 101/2015/QH13;",
+    "Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp,",
+    "QUYẾT NGHỊ:",
+    "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại Điều 214 về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, Điều 215 về tội gian lận bảo hiểm y tế và Điều 216 về tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động của Bộ luật Hình sự.",
+    "Điều 2. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng các điều 214, 215 và 216 của Bộ luật Hình sự",
+    "1. Lập hồ sơ giả quy định tại điểm a khoản 1 Điều 214 của Bộ luật Hình sự là hành vi lập hồ sơ bảo hiểm xã hội, bảo hiểm thất nghiệp trong đó có giấy tờ, tài liệu giả (ví dụ: giấy tờ, tài liệu không có thật, không do cơ quan có thẩm quyền cấp hoặc cấp không đúng quy định, không đúng thẩm quyền, không đúng thời hạn...) để thanh toán các chế độ: ốm đau; thai sản; tai nạn lao động, bệnh nghề nghiệp; hưu trí; tử tuất; trợ cấp thất nghiệp; hỗ trợ tư vấn, giới thiệu việc làm; hỗ trợ học nghề; hỗ trợ đào tạo bồi dưỡng nâng cao trình độ kỹ năng để duy trì việc làm cho người lao động và chế độ khác theo quy định của pháp luật.",
+    "2. Lập hồ sơ bệnh án khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng họ không phải điều trị mà vẫn lập hồ sơ bệnh án cho họ.",
+    "3. Kê đơn thuốc khống quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp không có sự việc khám bệnh, chữa bệnh hoặc có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng không có việc sử dụng thuốc mà vẫn kê đơn thuốc cho người có thẻ bảo hiểm y tế.",
+    "4. Kê tăng số lượng hoặc thêm loại thuốc, vật tư y tế, dịch vụ kỹ thuật, chi phí giường bệnh quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là trường hợp có sự việc khám bệnh, chữa bệnh của người tham gia bảo hiểm y tế nhưng kê số lượng thuốc, vật tư y tế, dịch vụ kỹ thuật nhiều hơn số lượng thuốc, vật tư y tế, dịch vụ kỹ thuật mà thực tế người bệnh sử dụng hoặc kê thêm các loại thuốc, vật tư y tế, dịch vụ kỹ thuật mà thực tế người bệnh không sử dụng; kê tăng số lượng ngày điều trị nội trú tại cơ sở khám bệnh, chữa bệnh hoặc kê không đúng tên thuốc, vật tư y tế, loại giường và các dịch vụ kỹ thuật khác mà thực tế người bệnh đã sử dụng để làm tăng tiền chi phí khám bệnh, chữa bệnh thanh toán với quỹ bảo hiểm y tế.",
+    "5. Chi phí khác quy định tại điểm a khoản 1 Điều 215 của Bộ luật Hình sự là các chi phí phát sinh trong quá trình khám bệnh, chữa bệnh tại cơ sở khám bệnh, chữa bệnh không bao gồm chi phí tiền thuốc, vật tư y tế, dịch vụ kỹ thuật và chi phí giường bệnh (ví dụ: tiền công khám, chi phí vận chuyển người bệnh…).",
+    "6. Giả mạo hồ sơ, thẻ bảo hiểm y tế quy định tại điểm b khoản 1 Điều 215 của Bộ luật Hình sự là hành vi lập, sử dụng hồ sơ, thẻ bảo hiểm y tế không do cơ quan có thẩm quyền cấp hoặc giả mạo hồ sơ, thẻ bảo hiểm y tế của người khác để hưởng chế độ bảo hiểm y tế trái quy định.",
+    "7. Thẻ bảo hiểm y tế được cấp khống quy định tại điểm b khoản 1 Điều 215 của Bộ luật Hình sự là thẻ bảo hiểm y tế do cơ quan nhà nước có thẩm quyền cấp cho người không đóng hoặc không thuộc diện được các tổ chức, nguồn quỹ khác đóng bảo hiểm y tế theo quy định.",
+    "8. Thẻ bảo hiểm y tế giả quy định tại điểm b khoản 1 Điều 215 của Bộ luật Hình sự là thẻ bảo hiểm y tế không do cơ quan nhà nước có thẩm quyền cấp.",
+    "9. Thẻ đã bị thu hồi, thẻ bị sửa chữa quy định tại điểm b khoản 1 Điều 215 của Bộ luật Hình sự là thẻ bảo hiểm y tế được cơ quan nhà nước có thẩm quyền cấp cho người tham gia bảo hiểm y tế nhưng đã bị thu hồi theo quy định của pháp luật về bảo hiểm y tế hoặc thẻ đã bị sửa chữa, làm sai lệch thông tin của người có thẻ.",
+    "10. Trốn đóng bảo hiểm quy định tại Điều 216 của Bộ luật Hình sự là hành vi của người sử dụng lao động có nghĩa vụ đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động mà gian dối hoặc bằng thủ đoạn khác để không đóng hoặc không đóng đầy đủ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động thuộc đối tượng phải tham gia bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp.",
+    "11. Gian dối để không đóng, không đóng đầy đủ tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp quy định tại khoản 1 Điều 216 của Bộ luật Hình sự là trường hợp cố ý không kê khai hoặc kê khai không đúng thực tế việc đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp với cơ quan có thẩm quyền.",
+    "12. Không đóng tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp quy định tại khoản 1 Điều 216 của Bộ luật Hình sự là trường hợp người sử dụng lao động không gửi hồ sơ đăng ký đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp đối với người lao động hoặc có gửi hồ sơ và đã xác định rõ, đầy đủ số người phải đóng hoặc các khoản phải đóng, lập chứng từ, hồ sơ quyết toán lương cho người lao động, thu nhập doanh nghiệp, nhưng không đóng tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho cơ quan bảo hiểm xã hội theo quy định.",
+    "13. Không đóng đầy đủ quy định tại khoản 1 Điều 216 của Bộ luật Hình sự là việc người sử dụng lao động đã xác định rõ, đầy đủ các khoản đóng bảo hiểm, lập chứng từ, hồ sơ quyết toán lương cho người lao động, thu nhập doanh nghiệp nhưng chỉ đóng một phần tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho cơ quan bảo hiểm xã hội theo quy định.",
+    "14. 06 tháng trở lên quy định tại khoản 1 Điều 216 của Bộ luật Hình sự được xác định là 06 tháng liên tục hoặc 06 tháng cộng dồn trở lên.",
+    "Ví dụ: Trong thời gian từ tháng 5 năm 2018 đến tháng 3 năm 2019, Doanh nghiệp A không đóng bảo hiểm xã hội 04 tháng trong năm 2018 (gồm các tháng 5, 7, 9 và 11) và 02 tháng trong năm 2019 (tháng 01 và tháng 02) là không đóng bảo hiểm xã hội 06 tháng cộng dồn trở lên.",
+    "15. Thiệt hại do hành vi phạm tội gian lận bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp quy định tại Điều 214 và Điều 215 của Bộ luật Hình sự gây ra không bao gồm số tiền bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế bị chiếm đoạt.",
+    "Điều 3. Về một số tình tiết định khung hình phạt",
+    "1. Có tính chất chuyên nghiệp quy định tại điểm b khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc phạm tội làm nguồn thu nhập.",
+    "2. Dùng thủ đoạn tinh vi, xảo quyệt quy định tại điểm đ khoản 2 các điều 214 và 215 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyền hạn trong cơ quan nhà nước hoặc thủ đoạn gian dối, mánh khóe khác để tiêu hủy chứng cứ, che giấu hành vi phạm tội, gây khó khăn cho việc phát hiện, điều tra, xử lý tội phạm.",
+    "3. Phạm tội 02 lần trở lên quy định tại điểm a khoản 2 Điều 216 của Bộ luật Hình sự là trường hợp đã thực hiện hành vi phạm tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.",
+    "4. Không đóng số tiền bảo hiểm đã thu hoặc đã khấu trừ của người lao động quy định tại điểm d khoản 2 và điểm c khoản 3 Điều 216 của Bộ luật Hình sự là trường hợp người sử dụng lao động đã thu hoặc đã khấu trừ tiền đóng bảo hiểm từ tiền lương tháng đóng bảo hiểm của người lao động nhưng không đóng cho cơ quan bảo hiểm.",
+    "Điều 4. Truy cứu trách nhiệm hình sự trong một số trường hợp cụ thể",
+    "1. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự chiếm đoạt tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền bảo hiểm của các lần bị chiếm đoạt bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần bị chiếm đoạt, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.",
+    "2. Trường hợp một người thực hiện nhiều lần cùng một loại hành vi quy định tại các điều 214 và 215 của Bộ luật Hình sự gây thiệt hại cho quỹ bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và trong các hành vi đó chưa có lần nào bị xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính hoặc chưa hết thời hiệu truy cứu trách nhiệm hình sự, nếu tổng số tiền của các lần bị thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng loại hành vi phải bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng số tiền của các lần gây thiệt hại, nếu các hành vi được thực hiện liên tục, kế tiếp nhau về mặt thời gian.",
+    "3. Trường hợp người thực hiện hành vi phạm tội vừa chiếm đoạt tiền bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp vừa gây thiệt hại mà số tiền bị chiếm đoạt, số tiền bị thiệt hại đều trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định tại các điều 214 và 215 của Bộ luật Hình sự thì xử lý như sau:",
+    "a) Nếu số tiền bảo hiểm bị chiếm đoạt, số tiền bị thiệt hại đều thuộc khung hình phạt cơ bản thì người phạm tội bị truy cứu trách nhiệm hình sự theo khung hình phạt cơ bản.",
+    "Ví dụ: Nguyễn Văn A thực hiện hành vi lập hồ sơ giả bảo hiểm xã hội chiếm đoạt 20.000.000 đồng và gây thiệt hại 150.000.000 đồng thì Nguyễn Văn A bị truy cứu trách nhiệm hình sự về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp quy định tại khoản 1 Điều 214 của Bộ luật Hình sự.",
+    "b) Nếu số tiền bảo hiểm bị chiếm đoạt, số tiền bị thiệt hại thuộc các khung hình phạt khác nhau thì người phạm tội bị truy cứu trách nhiệm hình sự theo khung hình phạt cao hơn.",
+    "Ví dụ: Nguyễn Văn A thực hiện hành vi lập hồ sơ giả bảo hiểm xã hội chiếm đoạt 20.000.000 đồng và gây thiệt hại 250.000.000 đồng thì Nguyễn Văn A bị truy cứu trách nhiệm hình sự về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp quy định tại điểm d khoản 2 Điều 214 của Bộ luật Hình sự.",
+    "c) Nếu số tiền bảo hiểm bị chiếm đoạt, số tiền bị thiệt hại cùng một khung hình phạt tăng nặng thì người phạm tội bị truy cứu trách nhiệm hình sự theo cả hai tình tiết định khung tăng nặng trách nhiệm hình sự.",
+    "Ví dụ: Nguyễn Văn B thực hiện hành vi lập hồ sơ giả bảo hiểm xã hội chiếm đoạt 150.000.000 đồng và gây thiệt hại 250.000.000 đồng thì Nguyễn Văn B bị truy cứu trách nhiệm hình sự về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp với tình tiết định khung tăng nặng quy định tại điểm c, d khoản 2 Điều 214 của Bộ luật Hình sự.",
+    "4. Người thực hiện hành vi làm giả hồ sơ bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế, thẻ bảo hiểm y tế để chiếm đoạt tiền bảo hiểm xã hội, bảo hiểm thất nghiệp, bảo hiểm y tế hoặc gây thiệt hại, ngoài việc bị truy cứu trách nhiệm hình sự về tội phạm tương ứng quy định tại các điều 214 hoặc 215 của Bộ luật Hình sự, người phạm tội còn bị truy cứu trách nhiệm hình sự về tội làm giả con dấu, tài liệu của cơ quan, tổ chức; tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức quy định tại Điều 341 của Bộ luật Hình sự nếu có đủ yếu tố cấu thành tội phạm.",
+    "Điều 5. Xử lý hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động thực hiện trước 0 giờ 00 phút ngày 01 tháng 01 năm 2018",
+    "1. Đối với hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp thực hiện trước 0 giờ 00 phút ngày 01 tháng 01 năm 2018 thì không xử lý về hình sự theo quy định tại Điều 216 của Bộ luật Hình sự mà tùy từng trường hợp xử lý như sau:",
+    "a) Trường hợp chưa xử phạt vi phạm hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính thì cơ quan có thẩm quyền xem xét xử phạt vi phạm hành chính.",
+    "b) Trường hợp đã xử phạt vi phạm hành chính mà cá nhân, tổ chức bị xử phạt cố tình trốn tránh, trì hoãn việc thi hành thì thời hiệu thi hành quyết định xử phạt vi phạm hành chính được xác định theo quy định tại khoản 2 Điều 74 của Luật Xử lý vi phạm hành chính. Việc thi hành, cưỡng chế thi hành quyết định xử phạt vi phạm hành chính này thực hiện theo pháp luật về thi hành, cưỡng chế thi hành quyết định xử phạt vi phạm hành chính.",
+    "c) Trường hợp gây thiệt hại cho người lao động, cơ quan bảo hiểm xã hội hoặc tổ chức, cá nhân khác thì người bị thiệt hại có thể khởi kiện yêu cầu bồi thường thiệt hại ngoài hợp đồng đối với người vi phạm theo quy định của pháp luật tố tụng dân sự.",
+    "2. Không coi việc đã bị xử phạt vi phạm hành chính về hành vi trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động trước 0 giờ 00 phút ngày 01 tháng 01 năm 2018 là căn cứ để truy cứu trách nhiệm hình sự theo quy định tại Điều 216 của Bộ luật Hình sự.",
+    "Điều 6. Xác định tư cách tố tụng của cơ quan bảo hiểm xã hội Trong các vụ án hình sự mà bị can, bị cáo bị truy cứu trách nhiệm hình sự về tội gian lận bảo hiểm xã hội, bảo hiểm thất nghiệp theo Điều 214 của Bộ luật Hình sự; tội gian lận bảo hiểm y tế theo Điều 215 của Bộ luật Hình sự; tội trốn đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động theo Điều 216 của Bộ luật Hình sự, cơ quan bảo hiểm xã hội tham gia tố tụng với tư cách là bị hại.",
+    "Điều 7. Tổ chức thực hiện",
+    "1. Khi phát hiện hành vi có dấu hiệu tội phạm quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự, trong phạm vi nhiệm vụ, quyền hạn của mình, cơ quan bảo hiểm xã hội gửi văn bản kiến nghị khởi tố kèm theo chứng cứ, tài liệu có liên quan đến cơ quan có thẩm quyền tiến hành tố tụng để xem xét, khởi tố theo quy định của Bộ luật Tố tụng hình sự.",
+    "Đối với tổ chức công đoàn, tổ chức đại diện cho người lao động và cơ quan, tổ chức, cá nhân khác phát hiện hành vi có dấu hiệu tội phạm quy định tại các điều 214, 215 và 216 của Bộ luật Hình sự thì thông báo ngay đến cơ quan có thẩm quyền tiến hành tố tụng để xem xét, khởi tố theo quy định của Bộ luật Tố tụng hình sự.",
+    "2. Khi nhận được tin báo về tội phạm hoặc văn bản kiến nghị khởi tố và chứng cứ, tài liệu có liên quan, cơ quan có thẩm quyền tiến hành tố tụng phải xem xét, thụ lý, giải quyết theo quy định của pháp luật.",
+    "3. Việc gửi văn bản kiến nghị khởi tố và chuyển chứng cứ, tài liệu có liên quan đến cơ quan tiến hành tố tụng có thẩm quyền thực hiện theo quy định của Bộ luật Tố tụng hình sự và Thông tư liên tịch số 01/2017/TTLT-BCA-BQP-BTC- BNN&PTNT-VKSNDTC ngày 29 tháng 12 năm 2017 của Bộ Công an, Bộ Quốc phòng, Bộ Tài chính, Bộ Nông nghiệp và Phát triển nông thôn, Viện Kiểm sát nhân dân tối cao quy định việc phối hợp giữa các cơ quan có thẩm quyền trong việc thực hiện một số quy định của Bộ luật Tố tụng hình sự năm 2015 về tiếp nhận, giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố.",
+    "Điều 8. Hiệu lực thi hành Nghị quyết này đã được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 25 tháng 6 năm 2019 và có hiệu lực thi hành kể từ ngày 01 tháng 9 năm 2019.",
+    "TM. HỘI ĐỒNG THẨM PHÁN",
+    "CHÁNH ÁN Nguyễn Hòa Bình"
+  ],
+  "searchKey": "nq 05/2019/nq-hdtp nghi quyet 05/2019/nq-hdtp huong dan ap dung dieu 214 (gian lan bhxh, bhtn), dieu 215 (gian lan bhyt) va dieu 216 (tron dong bhxh, bhyt, bhtn) cua bo luat hinh su hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 01/09/2019 · ap dung cho blhs 2015, bltths 2015, luat xlvphc 2012/2025 (doi chieu luat 2026) · lien ket 30 noi dung huong dan toi 5 dieu khoan",
+  "bodySearch": "nq 05/2019/nq-hdtp nghi quyet 05/2019/nq-hdtp huong dan ap dung dieu 214 (gian lan bhxh, bhtn), dieu 215 (gian lan bhyt) va dieu 216 (tron dong bhxh, bhyt, bhtn) cua bo luat hinh su hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 01/09/2019 · ap dung cho blhs 2015, bltths 2015, luat xlvphc 2012/2025 (doi chieu luat 2026) · lien ket 30 noi dung huong dan toi 5 dieu khoan toan van van ban ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026).  toan van van ban ap dung cho dieu 215 blhs 2015 (quy doi tuong ung dieu 199 blhs 2026).  toan van van ban ap dung cho dieu 216 blhs 2015 (quy doi tuong ung dieu 200 blhs 2026).  dieu 2 (ve mot so thuat ngu duoc su dung trong huong dan ap dung cac dieu 214,) ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026).  dieu 2 (ve mot so thuat ngu duoc su dung trong huong dan ap dung cac dieu 214,) ap dung cho dieu 215 blhs 2015 (quy doi tuong ung dieu 199 blhs 2026).  dieu 2 (ve mot so thuat ngu duoc su dung trong huong dan ap dung cac dieu 214,) ap dung cho dieu 216 blhs 2015 (quy doi tuong ung dieu 200 blhs 2026).  dieu 2 (ve mot so thuat ngu duoc su dung trong huong dan ap dung cac dieu 214,) ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026). diem a khoan 1 dieu 2 (ve mot so thuat ngu duoc su dung trong huong dan ap dung cac dieu 214,) ap dung cho dieu 215 blhs 2015 (quy doi tuong ung dieu 199 blhs 2026). diem a khoan 1 dieu 2 (ve mot so thuat ngu duoc su dung trong huong dan ap dung cac dieu 214,) ap dung cho dieu 215 blhs 2015 (quy doi tuong ung dieu 199 blhs 2026). diem b khoan 1 dieu 2 (ve mot so thuat ngu duoc su dung trong huong dan ap dung cac dieu 214,) ap dung cho dieu 216 blhs 2015 (quy doi tuong ung dieu 200 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026). diem b khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 215 blhs 2015 (quy doi tuong ung dieu 199 blhs 2026). diem b khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026). diem d khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 215 blhs 2015 (quy doi tuong ung dieu 199 blhs 2026). diem d khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 216 blhs 2015 (quy doi tuong ung dieu 200 blhs 2026). diem a khoan 2 dieu 3 (ve mot so tinh tiet dinh khung hinh phat) ap dung cho dieu 216 blhs 2015 (quy doi tuong ung dieu 200 blhs 2026). diem c khoan 3 dieu 4 (truy cuu trach nhiem hinh su trong mot so truong hop cu the) ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026).  dieu 4 (truy cuu trach nhiem hinh su trong mot so truong hop cu the) ap dung cho dieu 215 blhs 2015 (quy doi tuong ung dieu 199 blhs 2026).  dieu 4 (truy cuu trach nhiem hinh su trong mot so truong hop cu the) ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026). khoan 1 dieu 4 (truy cuu trach nhiem hinh su trong mot so truong hop cu the) ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026). diem d khoan 2 dieu 4 (truy cuu trach nhiem hinh su trong mot so truong hop cu the) ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026). khoan 2 dieu 4 (truy cuu trach nhiem hinh su trong mot so truong hop cu the) ap dung cho dieu 341 blhs 2015 (quy doi tuong ung dieu 333 blhs 2026).  dieu 5 (xu ly hanh vi tron dong bao hiem xa hoi, bao hiem y te, bao hiem that ) ap dung cho dieu 216 blhs 2015 (quy doi tuong ung dieu 200 blhs 2026).  dieu 5 (xu ly hanh vi tron dong bao hiem xa hoi, bao hiem y te, bao hiem that ) ap dung cho dieu 74 luat xlvphc 2012/2025 (quy doi tuong ung dieu 63 luat xlvphc 2026). khoan 2 dieu 6 (xac dinh tu cach to tung cua co quan bao hiem xa hoi trong cac vu an h) ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026).  dieu 6 (xac dinh tu cach to tung cua co quan bao hiem xa hoi trong cac vu an h) ap dung cho dieu 215 blhs 2015 (quy doi tuong ung dieu 199 blhs 2026).  dieu 6 (xac dinh tu cach to tung cua co quan bao hiem xa hoi trong cac vu an h) ap dung cho dieu 216 blhs 2015 (quy doi tuong ung dieu 200 blhs 2026).  dieu 7 (to chuc thuc hien) ap dung cho dieu 214 blhs 2015 (quy doi tuong ung dieu 198 blhs 2026).  dieu 7 (to chuc thuc hien) ap dung cho dieu 215 blhs 2015 (quy doi tuong ung dieu 199 blhs 2026).  dieu 7 (to chuc thuc hien) ap dung cho dieu 216 blhs 2015 (quy doi tuong ung dieu 200 blhs 2026).  hoi dong tham phan toa an nhan dan toi cao hoi dong tham phan cong hoa xa hoi chu nghia viet nam toa an nhan dan toi cao doc lap - tu do - hanh phuc so: 05/2019/nq-hdtp ha noi, ngay 15 thang 8 nam 2019 nghi quyet huong dan ap dung dieu 214 ve toi gian lan bao hiem xa hoi, bao hiem that nghiep, dieu 215 ve toi gian lan bao hiem y te va dieu 216 ve toi tron dong bao hiem xa hoi, bao hiem y te, bao hiem that nghiep cho nguoi lao dong cua bo luat hinh su hoi dong tham phan toa an nhan dan toi cao can cu luat to chuc toa an nhan dan ngay 24 thang 11 nam 2014; de ap dung dung va thong nhat quy dinh tai cac dieu 214, 215 va 216 cua bo luat hinh su so 100/2015/qh13 duoc sua doi, bo sung mot so dieu theo luat so 12/2017/qh14; bo luat to tung hinh su so 101/2015/qh13; sau khi co y kien cua vien truong vien kiem sat nhan dan toi cao va bo truong bo tu phap, quyet nghi: dieu 1. pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh tai dieu 214 ve toi gian lan bao hiem xa hoi, bao hiem that nghiep, dieu 215 ve toi gian lan bao hiem y te va dieu 216 ve toi tron dong bao hiem xa hoi, bao hiem y te, bao hiem that nghiep cho nguoi lao dong cua bo luat hinh su. dieu 2. ve mot so thuat ngu duoc su dung trong huong dan ap dung cac dieu 214, 215 va 216 cua bo luat hinh su 1. lap ho so gia quy dinh tai diem a khoan 1 dieu 214 cua bo luat hinh su la hanh vi lap ho so bao hiem xa hoi, bao hiem that nghiep trong do co giay to, tai lieu gia (vi du: giay to, tai lieu khong co that, khong do co quan co tham quyen cap hoac cap khong dung quy dinh, khong dung tham quyen, khong dung thoi han...) de thanh toan cac che do: om dau; thai san; tai nan lao dong, benh nghe nghiep; huu tri; tu tuat; tro cap that nghiep; ho tro tu van, gioi thieu viec lam; ho tro hoc nghe; ho tro dao tao boi duong nang cao trinh do ky nang de duy tri viec lam cho nguoi lao dong va che do khac theo quy dinh cua phap luat. 2. lap ho so benh an khong quy dinh tai diem a khoan 1 dieu 215 cua bo luat hinh su la truong hop khong co su viec kham benh, chua benh hoac co su viec kham benh, chua benh cua nguoi tham gia bao hiem y te nhung ho khong phai dieu tri ma van lap ho so benh an cho ho. 3. ke don thuoc khong quy dinh tai diem a khoan 1 dieu 215 cua bo luat hinh su la truong hop khong co su viec kham benh, chua benh hoac co su viec kham benh, chua benh cua nguoi tham gia bao hiem y te nhung khong co viec su dung thuoc ma van ke don thuoc cho nguoi co the bao hiem y te. 4. ke tang so luong hoac them loai thuoc, vat tu y te, dich vu ky thuat, chi phi giuong benh quy dinh tai diem a khoan 1 dieu 215 cua bo luat hinh su la truong hop co su viec kham benh, chua benh cua nguoi tham gia bao hiem y te nhung ke so luong thuoc, vat tu y te, dich vu ky thuat nhieu hon so luong thuoc, vat tu y te, dich vu ky thuat ma thuc te nguoi benh su dung hoac ke them cac loai thuoc, vat tu y te, dich vu ky thuat ma thuc te nguoi benh khong su dung; ke tang so luong ngay dieu tri noi tru tai co so kham benh, chua benh hoac ke khong dung ten thuoc, vat tu y te, loai giuong va cac dich vu ky thuat khac ma thuc te nguoi benh da su dung de lam tang tien chi phi kham benh, chua benh thanh toan voi quy bao hiem y te. 5. chi phi khac quy dinh tai diem a khoan 1 dieu 215 cua bo luat hinh su la cac chi phi phat sinh trong qua trinh kham benh, chua benh tai co so kham benh, chua benh khong bao gom chi phi tien thuoc, vat tu y te, dich vu ky thuat va chi phi giuong benh (vi du: tien cong kham, chi phi van chuyen nguoi benh…). 6. gia mao ho so, the bao hiem y te quy dinh tai diem b khoan 1 dieu 215 cua bo luat hinh su la hanh vi lap, su dung ho so, the bao hiem y te khong do co quan co tham quyen cap hoac gia mao ho so, the bao hiem y te cua nguoi khac de huong che do bao hiem y te trai quy dinh. 7. the bao hiem y te duoc cap khong quy dinh tai diem b khoan 1 dieu 215 cua bo luat hinh su la the bao hiem y te do co quan nha nuoc co tham quyen cap cho nguoi khong dong hoac khong thuoc dien duoc cac to chuc, nguon quy khac dong bao hiem y te theo quy dinh. 8. the bao hiem y te gia quy dinh tai diem b khoan 1 dieu 215 cua bo luat hinh su la the bao hiem y te khong do co quan nha nuoc co tham quyen cap. 9. the da bi thu hoi, the bi sua chua quy dinh tai diem b khoan 1 dieu 215 cua bo luat hinh su la the bao hiem y te duoc co quan nha nuoc co tham quyen cap cho nguoi tham gia bao hiem y te nhung da bi thu hoi theo quy dinh cua phap luat ve bao hiem y te hoac the da bi sua chua, lam sai lech thong tin cua nguoi co the. 10. tron dong bao hiem quy dinh tai dieu 216 cua bo luat hinh su la hanh vi cua nguoi su dung lao dong co nghia vu dong bao hiem xa hoi, bao hiem y te, bao hiem that nghiep cho nguoi lao dong ma gian doi hoac bang thu doan khac de khong dong hoac khong dong day du bao hiem xa hoi, bao hiem y te, bao hiem that nghiep cho nguoi lao dong thuoc doi tuong phai tham gia bao hiem xa hoi, bao hiem y te, bao hiem that nghiep. 11. gian doi de khong dong, khong dong day du tien bao hiem xa hoi, bao hiem y te, bao hiem that nghiep quy dinh tai khoan 1 dieu 216 cua bo luat hinh su la truong hop co y khong ke khai hoac ke khai khong dung thuc te viec dong bao hiem xa hoi, bao hiem y te, bao hiem that nghiep voi co quan co tham quyen. 12. khong dong tien bao hiem xa hoi, bao hiem y te, bao hiem that nghiep quy dinh tai khoan 1 dieu 216 cua bo luat hinh su la truong hop nguoi su dung lao dong khong gui ho so dang ky dong bao hiem xa hoi, bao hiem y te, bao hiem that nghiep doi voi nguoi lao dong hoac co gui ho so va da xac dinh ro, day du so nguoi phai dong hoac cac khoan phai dong, lap chung tu, ho so quyet toan luong cho nguoi lao dong, thu nhap doanh nghiep, nhung khong dong tien bao hiem xa hoi, bao hiem y te, bao hiem that nghiep cho co quan bao hiem xa hoi theo quy dinh. 13. khong dong day du quy dinh tai khoan 1 dieu 216 cua bo luat hinh su la viec nguoi su dung lao dong da xac dinh ro, day du cac khoan dong bao hiem, lap chung tu, ho so quyet toan luong cho nguoi lao dong, thu nhap doanh nghiep nhung chi dong mot phan tien bao hiem xa hoi, bao hiem y te, bao hiem that nghiep cho co quan bao hiem xa hoi theo quy dinh. 14. 06 thang tro len quy dinh tai khoan 1 dieu 216 cua bo luat hinh su duoc xac dinh la 06 thang lien tuc hoac 06 thang cong don tro len. vi du: trong thoi gian tu thang 5 nam 2018 den thang 3 nam 2019, doanh nghiep a khong dong bao hiem xa hoi 04 thang trong nam 2018 (gom cac thang 5, 7, 9 va 11) va 02 thang trong nam 2019 (thang 01 va thang 02) la khong dong bao hiem xa hoi 06 thang cong don tro len. 15. thiet hai do hanh vi pham toi gian lan bao hiem xa hoi, bao hiem y te, bao hiem that nghiep quy dinh tai dieu 214 va dieu 215 cua bo luat hinh su gay ra khong bao gom so tien bao hiem xa hoi, bao hiem that nghiep, bao hiem y te bi chiem doat. dieu 3. ve mot so tinh tiet dinh khung hinh phat 1. co tinh chat chuyen nghiep quy dinh tai diem b khoan 2 cac dieu 214 va 215 cua bo luat hinh su la truong hop nguoi pham toi thuc hien hanh vi gian lan bao hiem xa hoi, bao hiem that nghiep, bao hiem y te tu 05 lan tro len (khong phan biet da bi truy cuu trach nhiem hinh su hay chua bi truy cuu trach nhiem hinh su, neu chua het thoi hieu truy cuu trach nhiem hinh su hoac chua duoc xoa an tich) va nguoi pham toi lay khoan loi bat chinh thu duoc tu viec pham toi lam nguon thu nhap. 2. dung thu doan tinh vi, xao quyet quy dinh tai diem d khoan 2 cac dieu 214 va 215 cua bo luat hinh su la truong hop nguoi pham toi su dung cong nghe cao, moc noi voi nguoi co chuc vu, quyen han trong co quan nha nuoc hoac thu doan gian doi, manh khoe khac de tieu huy chung cu, che giau hanh vi pham toi, gay kho khan cho viec phat hien, dieu tra, xu ly toi pham. 3. pham toi 02 lan tro len quy dinh tai diem a khoan 2 dieu 216 cua bo luat hinh su la truong hop da thuc hien hanh vi pham toi tron dong bao hiem xa hoi, bao hiem y te, bao hiem that nghiep cho nguoi lao dong tu 02 lan tro len nhung deu chua bi truy cuu trach nhiem hinh su va chua het thoi hieu truy cuu trach nhiem hinh su. 4. khong dong so tien bao hiem da thu hoac da khau tru cua nguoi lao dong quy dinh tai diem d khoan 2 va diem c khoan 3 dieu 216 cua bo luat hinh su la truong hop nguoi su dung lao dong da thu hoac da khau tru tien dong bao hiem tu tien luong thang dong bao hiem cua nguoi lao dong nhung khong dong cho co quan bao hiem. dieu 4. truy cuu trach nhiem hinh su trong mot so truong hop cu the 1. truong hop mot nguoi thuc hien nhieu lan cung mot loai hanh vi quy dinh tai cac dieu 214 va 215 cua bo luat hinh su chiem doat tien bao hiem xa hoi, bao hiem y te, bao hiem that nghiep va trong cac hanh vi do chua co lan nao bi xu phat vi pham hanh chinh va chua het thoi hieu xu phat vi pham hanh chinh hoac chua het thoi hieu truy cuu trach nhiem hinh su, neu tong so tien bao hiem cua cac lan bi chiem doat bang hoac tren muc toi thieu de truy cuu trach nhiem hinh su theo quy dinh cua bo luat hinh su, thi nguoi thuc hien nhieu lan cung loai hanh vi phai bi truy cuu trach nhiem hinh su ve toi pham tuong ung theo tong so tien cua cac lan bi chiem doat, neu cac hanh vi duoc thuc hien lien tuc, ke tiep nhau ve mat thoi gian. 2. truong hop mot nguoi thuc hien nhieu lan cung mot loai hanh vi quy dinh tai cac dieu 214 va 215 cua bo luat hinh su gay thiet hai cho quy bao hiem xa hoi, bao hiem y te, bao hiem that nghiep va trong cac hanh vi do chua co lan nao bi xu phat vi pham hanh chinh va chua het thoi hieu xu phat vi pham hanh chinh hoac chua het thoi hieu truy cuu trach nhiem hinh su, neu tong so tien cua cac lan bi thiet hai bang hoac tren muc toi thieu de truy cuu trach nhiem hinh su theo quy dinh cua bo luat hinh su, thi nguoi thuc hien nhieu lan cung loai hanh vi phai bi truy cuu trach nhiem hinh su ve toi pham tuong ung theo tong so tien cua cac lan gay thiet hai, neu cac hanh vi duoc thuc hien lien tuc, ke tiep nhau ve mat thoi gian. 3. truong hop nguoi thuc hien hanh vi pham toi vua chiem doat tien bao hiem xa hoi, bao hiem y te, bao hiem that nghiep vua gay thiet hai ma so tien bi chiem doat, so tien bi thiet hai deu tren muc toi thieu de truy cuu trach nhiem hinh su theo quy dinh tai cac dieu 214 va 215 cua bo luat hinh su thi xu ly nhu sau: a) neu so tien bao hiem bi chiem doat, so tien bi thiet hai deu thuoc khung hinh phat co ban thi nguoi pham toi bi truy cuu trach nhiem hinh su theo khung hinh phat co ban. vi du: nguyen van a thuc hien hanh vi lap ho so gia bao hiem xa hoi chiem doat 20.000.000 dong va gay thiet hai 150.000.000 dong thi nguyen van a bi truy cuu trach nhiem hinh su ve toi gian lan bao hiem xa hoi, bao hiem that nghiep quy dinh tai khoan 1 dieu 214 cua bo luat hinh su. b) neu so tien bao hiem bi chiem doat, so tien bi thiet hai thuoc cac khung hinh phat khac nhau thi nguoi pham toi bi truy cuu trach nhiem hinh su theo khung hinh phat cao hon. vi du: nguyen van a thuc hien hanh vi lap ho so gia bao hiem xa hoi chiem doat 20.000.000 dong va gay thiet hai 250.000.000 dong thi nguyen van a bi truy cuu trach nhiem hinh su ve toi gian lan bao hiem xa hoi, bao hiem that nghiep quy dinh tai diem d khoan 2 dieu 214 cua bo luat hinh su. c) neu so tien bao hiem bi chiem doat, so tien bi thiet hai cung mot khung hinh phat tang nang thi nguoi pham toi bi truy cuu trach nhiem hinh su theo ca hai tinh tiet dinh khung tang nang trach nhiem hinh su. vi du: nguyen van b thuc hien hanh vi lap ho so gia bao hiem xa hoi chiem doat 150.000.000 dong va gay thiet hai 250.000.000 dong thi nguyen van b bi truy cuu trach nhiem hinh su ve toi gian lan bao hiem xa hoi, bao hiem that nghiep voi tinh tiet dinh khung tang nang quy dinh tai diem c, d khoan 2 dieu 214 cua bo luat hinh su. 4. nguoi thuc hien hanh vi lam gia ho so bao hiem xa hoi, bao hiem that nghiep, bao hiem y te, the bao hiem y te de chiem doat tien bao hiem xa hoi, bao hiem that nghiep, bao hiem y te hoac gay thiet hai, ngoai viec bi truy cuu trach nhiem hinh su ve toi pham tuong ung quy dinh tai cac dieu 214 hoac 215 cua bo luat hinh su, nguoi pham toi con bi truy cuu trach nhiem hinh su ve toi lam gia con dau, tai lieu cua co quan, to chuc; toi su dung con dau hoac tai lieu gia cua co quan, to chuc quy dinh tai dieu 341 cua bo luat hinh su neu co du yeu to cau thanh toi pham. dieu 5. xu ly hanh vi tron dong bao hiem xa hoi, bao hiem y te, bao hiem that nghiep cho nguoi lao dong thuc hien truoc 0 gio 00 phut ngay 01 thang 01 nam 2018 1. doi voi hanh vi tron dong bao hiem xa hoi, bao hiem y te, bao hiem that nghiep thuc hien truoc 0 gio 00 phut ngay 01 thang 01 nam 2018 thi khong xu ly ve hinh su theo quy dinh tai dieu 216 cua bo luat hinh su ma tuy tung truong hop xu ly nhu sau: a) truong hop chua xu phat vi pham hanh chinh va chua het thoi hieu xu phat vi pham hanh chinh thi co quan co tham quyen xem xet xu phat vi pham hanh chinh. b) truong hop da xu phat vi pham hanh chinh ma ca nhan, to chuc bi xu phat co tinh tron tranh, tri hoan viec thi hanh thi thoi hieu thi hanh quyet dinh xu phat vi pham hanh chinh duoc xac dinh theo quy dinh tai khoan 2 dieu 74 cua luat xu ly vi pham hanh chinh. viec thi hanh, cuong che thi hanh quyet dinh xu phat vi pham hanh chinh nay thuc hien theo phap luat ve thi hanh, cuong che thi hanh quyet dinh xu phat vi pham hanh chinh. c) truong hop gay thiet hai cho nguoi lao dong, co quan bao hiem xa hoi hoac to chuc, ca nhan khac thi nguoi bi thiet hai co the khoi kien yeu cau boi thuong thiet hai ngoai hop dong doi voi nguoi vi pham theo quy dinh cua phap luat to tung dan su. 2. khong coi viec da bi xu phat vi pham hanh chinh ve hanh vi tron dong bao hiem xa hoi, bao hiem y te, bao hiem that nghiep cho nguoi lao dong truoc 0 gio 00 phut ngay 01 thang 01 nam 2018 la can cu de truy cuu trach nhiem hinh su theo quy dinh tai dieu 216 cua bo luat hinh su. dieu 6. xac dinh tu cach to tung cua co quan bao hiem xa hoi trong cac vu an hinh su ma bi can, bi cao bi truy cuu trach nhiem hinh su ve toi gian lan bao hiem xa hoi, bao hiem that nghiep theo dieu 214 cua bo luat hinh su; toi gian lan bao hiem y te theo dieu 215 cua bo luat hinh su; toi tron dong bao hiem xa hoi, bao hiem y te, bao hiem that nghiep cho nguoi lao dong theo dieu 216 cua bo luat hinh su, co quan bao hiem xa hoi tham gia to tung voi tu cach la bi hai. dieu 7. to chuc thuc hien 1. khi phat hien hanh vi co dau hieu toi pham quy dinh tai cac dieu 214, 215 va 216 cua bo luat hinh su, trong pham vi nhiem vu, quyen han cua minh, co quan bao hiem xa hoi gui van ban kien nghi khoi to kem theo chung cu, tai lieu co lien quan den co quan co tham quyen tien hanh to tung de xem xet, khoi to theo quy dinh cua bo luat to tung hinh su. doi voi to chuc cong doan, to chuc dai dien cho nguoi lao dong va co quan, to chuc, ca nhan khac phat hien hanh vi co dau hieu toi pham quy dinh tai cac dieu 214, 215 va 216 cua bo luat hinh su thi thong bao ngay den co quan co tham quyen tien hanh to tung de xem xet, khoi to theo quy dinh cua bo luat to tung hinh su. 2. khi nhan duoc tin bao ve toi pham hoac van ban kien nghi khoi to va chung cu, tai lieu co lien quan, co quan co tham quyen tien hanh to tung phai xem xet, thu ly, giai quyet theo quy dinh cua phap luat. 3. viec gui van ban kien nghi khoi to va chuyen chung cu, tai lieu co lien quan den co quan tien hanh to tung co tham quyen thuc hien theo quy dinh cua bo luat to tung hinh su va thong tu lien tich so 01/2017/ttlt-bca-bqp-btc- bnn&ptnt-vksndtc ngay 29 thang 12 nam 2017 cua bo cong an, bo quoc phong, bo tai chinh, bo nong nghiep va phat trien nong thon, vien kiem sat nhan dan toi cao quy dinh viec phoi hop giua cac co quan co tham quyen trong viec thuc hien mot so quy dinh cua bo luat to tung hinh su nam 2015 ve tiep nhan, giai quyet to giac, tin bao ve toi pham, kien nghi khoi to. dieu 8. hieu luc thi hanh nghi quyet nay da duoc hoi dong tham phan toa an nhan dan toi cao thong qua ngay 25 thang 6 nam 2019 va co hieu luc thi hanh ke tu ngay 01 thang 9 nam 2019. tm. hoi dong tham phan chanh an nguyen hoa binh",
+  "contentSha256": "2f36cf83a1558aef5e56eaba56caf70c57edab15394fe9864fa40ce72060a71a"
+}

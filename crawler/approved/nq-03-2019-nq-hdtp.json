@@ -1,0 +1,318 @@
+{
+  "id": "nq-03-2019-nq-hdtp",
+  "code": "NQ 03/2019/NQ-HĐTP",
+  "category": "nghi_quyet",
+  "docType": "nq_hdtp",
+  "docTypeLabel": "Nghị quyết HĐTP TANDTC",
+  "issuingBody": "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+  "issuedDate": "2019-05-24",
+  "effectiveDate": "2019-07-07",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 07/07/2019",
+  "title": "Nghị quyết 03/2019/NQ-HĐTP hướng dẫn áp dụng Điều 324 của Bộ luật Hình sự về tội rửa tiền",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015"
+  },
+  "subtitle": "Hội đồng Thẩm phán Tòa án nhân dân tối cao · Hiệu lực từ 07/07/2019 · Áp dụng cho BLHS 2015 (đối chiếu Luật 2026) · Liên kết 13 nội dung hướng dẫn tới 1 điều khoản",
+  "sourceUrl": "local://Tổng hợp NQ HĐTP 1986-2019.pdf#nq-03-2019",
+  "targetCodes": [
+    "blhs"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "HỘI ĐỎNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc\nSố: 03/2019/NQ-HĐTP Hà Nội, ngày 24 tháng 5 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng Điều 324 của Bộ luật Hình sự về tội rửa tiền\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật Tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng và thống nhất quy định tại Điều 324 của Bộ luật Hình sự số 100/2015/QH13 được sửa đổi, bổ sung một số điều theo Luật số 12/2017/QH14; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp;\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 1",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tạ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại Điều 324 của Bộ luật Hình sự về tội rửa tiền:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 324 của )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 324 của Bộ luật Hình sự\n1. Tiền bao gồm Việt Nam đồng, ngoại tệ; có thể là tiền mặt hoặc tiền trong tài khoản. 2 Tài sản bao gồm vật, giấy tờ có giá, các quyền tài sản theo quy định của Bộ luật Dân sự, có thể tôn tại dưới hình thức vật chất hoặc phi vật chất; động sản hoặc bất động sản; hữu hình hoặc vô hình; các chứng từ hoặc công cụ pháp lý chứng minh quyền sở hữu hoặc lợi ích đối với tài sản đó.\n3. Tiền; tài sản do phạm tội mà có là tiền, tài sản có được từ hành vi phạm tội. Việc xác định hành vi phạmn tội ẩược căn cứ vào một trong các tài liệu sau đây:\na) Bản án, quyết định của Tòa án;\nb) Tài liệu, chứng cứ do các cơ quan có thẩm quyền tiến hành tố tụng cung cấp (ví dụ: Quyết định khởi tố vụ án, Kết luận điều tra, Cáo trạng-.); Tài liệu; chứng cứ khác để xác định hành vi phạm tội (ví dụ: tài liệu; chứng cứ của Tổ chức Cảnh sát hình sự quốc tế (Interpol), Lực ương đặc nhiệm tài chính quốc tế (FATF); tài liệu tương trợ tư pháp về hình sự.)\n4. Biết hay có cơ sở để biết là do người khác phạm tội mà có là một trong các trường hợp sau đây:\na) Người phạm tội trực tiếp biết được tiền, tài sản do người khác phạm tội mà có (ví dụ: người phạm tội được người thực hiện hành vi phạm tội nguồn cho biết là tiền, tài sản do họ phạm tội mà có);\nb) Qua các phương tiện thông tin đại chúng; người phạm tội biết được người khác thực hiện hành vi phạm tội nguồn (ví dụ: hành vi phạm tội của người thực hiện tội phạm nguồn đã được báo, đài phát thanh, truyền hình đưa tin); Bằng nhận thức thông thường, người phạm tội có thể b..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định tội)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định tội\n1. Hành vi tham gia trực tiếp hoặc gián tiếp vào các giao dịch tài chính; ngân hàng quy định tại điểm a khoản 1 Điều 324 của Bộ luật Hình sự là thực hiện; hỗ trợ thực hiện hoặc thông qua người khác để thực hiện; hỗ trợ thực hiện một trong các hành vi sau đây nhằm che giấu nguồn gốc bất hợp pháp của tiền; tài sản do mình phạm tội mà có hoặc có cơ sở đế biết là do người khác phạm tội mà có:\na) Mở tài khoản và gửi tiền, rút tiền tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài;\nb) Góp vốn, huy động vốn vào doanh nghiệp bằng tiền, tài sản dưới mọi hình thức; Rút tiền với bất kỳ hình thức nào và bằng các công cụ khác nhau như: séc, hối phiếu, các phương tiện thanh toán hợp pháp theo quy định của pháp luật.\nd) Cầm cố, thế chấp tài sản; Cho vay, cho thuê tài chính; Chuyển tiền hoặc chuyển giá trị; g Giao dịch cổ phiếu, trái phiếu, giấy tờ có giá khác;\nh) Tham gia phát hành chứng khoán;\ni) Bảo lãnh và cam kết về tài chính, kinh doanh ngoại tệ công cụ thị trường tiền tệ và chứng khoán có thể chuyển nhượng;\nk) Quản lý danh mục đầu tư cá nhân và tập thể; 1) Quản lý tiền mặt hoặc chứng khoán cho tổ chức, cá nhân khác;\nm) Quản lý hoặc cung cấp bảo hiểm nhân thọ và bảo hiểm liên quan đến đầu tư khác;\nn) Các hành vi khác trong giao dịch tài chính, ngân hàng theo quy định của pháp luật.\n2. Hành vi tham gia trực tiếp hoặc gián tiếp vào các giao dịch khác quy định tại điểm a khoản 1 Điều 324 của Bộ luật Hình sự là thực hiện, hỗ trợ thực hiện hoặc thông qua người khác để thực hiện; hỗ trợ thực hiện một trong các hành vi sau đây nhăm che giấu nguồn g...",
+      "citedClause": "điểm a khoản 1",
+      "clause2026": "điểm a khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định tội)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định tội\n1. Hành vi tham gia trực tiếp hoặc gián tiếp vào các giao dịch tài chính; ngân hàng quy định tại điểm a khoản 1 Điều 324 của Bộ luật Hình sự là thực hiện; hỗ trợ thực hiện hoặc thông qua người khác để thực hiện; hỗ trợ thực hiện một trong các hành vi sau đây nhằm che giấu nguồn gốc bất hợp pháp của tiền; tài sản do mình phạm tội mà có hoặc có cơ sở đế biết là do người khác phạm tội mà có:\na) Mở tài khoản và gửi tiền, rút tiền tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài;\nb) Góp vốn, huy động vốn vào doanh nghiệp bằng tiền, tài sản dưới mọi hình thức; Rút tiền với bất kỳ hình thức nào và bằng các công cụ khác nhau như: séc, hối phiếu, các phương tiện thanh toán hợp pháp theo quy định của pháp luật.\nd) Cầm cố, thế chấp tài sản; Cho vay, cho thuê tài chính; Chuyển tiền hoặc chuyển giá trị; g Giao dịch cổ phiếu, trái phiếu, giấy tờ có giá khác;\nh) Tham gia phát hành chứng khoán;\ni) Bảo lãnh và cam kết về tài chính, kinh doanh ngoại tệ công cụ thị trường tiền tệ và chứng khoán có thể chuyển nhượng;\nk) Quản lý danh mục đầu tư cá nhân và tập thể; 1) Quản lý tiền mặt hoặc chứng khoán cho tổ chức, cá nhân khác;\nm) Quản lý hoặc cung cấp bảo hiểm nhân thọ và bảo hiểm liên quan đến đầu tư khác;\nn) Các hành vi khác trong giao dịch tài chính, ngân hàng theo quy định của pháp luật.\n2. Hành vi tham gia trực tiếp hoặc gián tiếp vào các giao dịch khác quy định tại điểm a khoản 1 Điều 324 của Bộ luật Hình sự là thực hiện, hỗ trợ thực hiện hoặc thông qua người khác để thực hiện; hỗ trợ thực hiện một trong các hành vi sau đây nhăm che giấu nguồn g...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "điểm b khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định tội)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định tội\n1. Hành vi tham gia trực tiếp hoặc gián tiếp vào các giao dịch tài chính; ngân hàng quy định tại điểm a khoản 1 Điều 324 của Bộ luật Hình sự là thực hiện; hỗ trợ thực hiện hoặc thông qua người khác để thực hiện; hỗ trợ thực hiện một trong các hành vi sau đây nhằm che giấu nguồn gốc bất hợp pháp của tiền; tài sản do mình phạm tội mà có hoặc có cơ sở đế biết là do người khác phạm tội mà có:\na) Mở tài khoản và gửi tiền, rút tiền tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài;\nb) Góp vốn, huy động vốn vào doanh nghiệp bằng tiền, tài sản dưới mọi hình thức; Rút tiền với bất kỳ hình thức nào và bằng các công cụ khác nhau như: séc, hối phiếu, các phương tiện thanh toán hợp pháp theo quy định của pháp luật.\nd) Cầm cố, thế chấp tài sản; Cho vay, cho thuê tài chính; Chuyển tiền hoặc chuyển giá trị; g Giao dịch cổ phiếu, trái phiếu, giấy tờ có giá khác;\nh) Tham gia phát hành chứng khoán;\ni) Bảo lãnh và cam kết về tài chính, kinh doanh ngoại tệ công cụ thị trường tiền tệ và chứng khoán có thể chuyển nhượng;\nk) Quản lý danh mục đầu tư cá nhân và tập thể; 1) Quản lý tiền mặt hoặc chứng khoán cho tổ chức, cá nhân khác;\nm) Quản lý hoặc cung cấp bảo hiểm nhân thọ và bảo hiểm liên quan đến đầu tư khác;\nn) Các hành vi khác trong giao dịch tài chính, ngân hàng theo quy định của pháp luật.\n2. Hành vi tham gia trực tiếp hoặc gián tiếp vào các giao dịch khác quy định tại điểm a khoản 1 Điều 324 của Bộ luật Hình sự là thực hiện, hỗ trợ thực hiện hoặc thông qua người khác để thực hiện; hỗ trợ thực hiện một trong các hành vi sau đây nhăm che giấu nguồn g...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định tội)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định tội\n1. Hành vi tham gia trực tiếp hoặc gián tiếp vào các giao dịch tài chính; ngân hàng quy định tại điểm a khoản 1 Điều 324 của Bộ luật Hình sự là thực hiện; hỗ trợ thực hiện hoặc thông qua người khác để thực hiện; hỗ trợ thực hiện một trong các hành vi sau đây nhằm che giấu nguồn gốc bất hợp pháp của tiền; tài sản do mình phạm tội mà có hoặc có cơ sở đế biết là do người khác phạm tội mà có:\na) Mở tài khoản và gửi tiền, rút tiền tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài;\nb) Góp vốn, huy động vốn vào doanh nghiệp bằng tiền, tài sản dưới mọi hình thức; Rút tiền với bất kỳ hình thức nào và bằng các công cụ khác nhau như: séc, hối phiếu, các phương tiện thanh toán hợp pháp theo quy định của pháp luật.\nd) Cầm cố, thế chấp tài sản; Cho vay, cho thuê tài chính; Chuyển tiền hoặc chuyển giá trị; g Giao dịch cổ phiếu, trái phiếu, giấy tờ có giá khác;\nh) Tham gia phát hành chứng khoán;\ni) Bảo lãnh và cam kết về tài chính, kinh doanh ngoại tệ công cụ thị trường tiền tệ và chứng khoán có thể chuyển nhượng;\nk) Quản lý danh mục đầu tư cá nhân và tập thể; 1) Quản lý tiền mặt hoặc chứng khoán cho tổ chức, cá nhân khác;\nm) Quản lý hoặc cung cấp bảo hiểm nhân thọ và bảo hiểm liên quan đến đầu tư khác;\nn) Các hành vi khác trong giao dịch tài chính, ngân hàng theo quy định của pháp luật.\n2. Hành vi tham gia trực tiếp hoặc gián tiếp vào các giao dịch khác quy định tại điểm a khoản 1 Điều 324 của Bộ luật Hình sự là thực hiện, hỗ trợ thực hiện hoặc thông qua người khác để thực hiện; hỗ trợ thực hiện một trong các hành vi sau đây nhăm che giấu nguồn g...",
+      "citedClause": "điểm c khoản 1",
+      "clause2026": "điểm c khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 5. Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người có chức vụ; quyền hạn sử dụng chức vụ; quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 324 của Bộ luật Hình sự và hướng dẫn tại Điều 4 của Nghị quyết này.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội rửa tiền từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-5-2018, Nguyễn Văn A có hành vi rửa tiền Ngày 15-2-2019, A lại có hành vi rửa tiền và bị bắt giữ. Cả hai lần phạm tội trên, Nguyễn Văn A đều chưa bị truy cứu trách nhiệm hình sự về tội rửa tiền. Trong trường hợp này, Nguyễn Văn A bị truy cứu trách nhiệm về tội rửa tiền theo quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự.\n3. Có tính chất chuyên nghiệp quy định tại điểm d khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi rửa tiền từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc rửa tiền làm nguồn thu nhập. 4 Dùng thủ đoan tinh vi; xảo quyệt quy định tại điểm đ khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyên hạn trong cơ quan Nhà nước hoặc thủ đoan gi...",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 5. Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người có chức vụ; quyền hạn sử dụng chức vụ; quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 324 của Bộ luật Hình sự và hướng dẫn tại Điều 4 của Nghị quyết này.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội rửa tiền từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-5-2018, Nguyễn Văn A có hành vi rửa tiền Ngày 15-2-2019, A lại có hành vi rửa tiền và bị bắt giữ. Cả hai lần phạm tội trên, Nguyễn Văn A đều chưa bị truy cứu trách nhiệm hình sự về tội rửa tiền. Trong trường hợp này, Nguyễn Văn A bị truy cứu trách nhiệm về tội rửa tiền theo quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự.\n3. Có tính chất chuyên nghiệp quy định tại điểm d khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi rửa tiền từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc rửa tiền làm nguồn thu nhập. 4 Dùng thủ đoan tinh vi; xảo quyệt quy định tại điểm đ khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyên hạn trong cơ quan Nhà nước hoặc thủ đoan gi...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 5. Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người có chức vụ; quyền hạn sử dụng chức vụ; quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 324 của Bộ luật Hình sự và hướng dẫn tại Điều 4 của Nghị quyết này.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội rửa tiền từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-5-2018, Nguyễn Văn A có hành vi rửa tiền Ngày 15-2-2019, A lại có hành vi rửa tiền và bị bắt giữ. Cả hai lần phạm tội trên, Nguyễn Văn A đều chưa bị truy cứu trách nhiệm hình sự về tội rửa tiền. Trong trường hợp này, Nguyễn Văn A bị truy cứu trách nhiệm về tội rửa tiền theo quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự.\n3. Có tính chất chuyên nghiệp quy định tại điểm d khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi rửa tiền từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc rửa tiền làm nguồn thu nhập. 4 Dùng thủ đoan tinh vi; xảo quyệt quy định tại điểm đ khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyên hạn trong cơ quan Nhà nước hoặc thủ đoan gi...",
+      "citedClause": "điểm c khoản 2",
+      "clause2026": "điểm c khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 5. Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người có chức vụ; quyền hạn sử dụng chức vụ; quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 324 của Bộ luật Hình sự và hướng dẫn tại Điều 4 của Nghị quyết này.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội rửa tiền từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-5-2018, Nguyễn Văn A có hành vi rửa tiền Ngày 15-2-2019, A lại có hành vi rửa tiền và bị bắt giữ. Cả hai lần phạm tội trên, Nguyễn Văn A đều chưa bị truy cứu trách nhiệm hình sự về tội rửa tiền. Trong trường hợp này, Nguyễn Văn A bị truy cứu trách nhiệm về tội rửa tiền theo quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự.\n3. Có tính chất chuyên nghiệp quy định tại điểm d khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi rửa tiền từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc rửa tiền làm nguồn thu nhập. 4 Dùng thủ đoan tinh vi; xảo quyệt quy định tại điểm đ khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyên hạn trong cơ quan Nhà nước hoặc thủ đoan gi...",
+      "citedClause": "điểm d khoản 2",
+      "clause2026": "điểm d khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "d"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 5. Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người có chức vụ; quyền hạn sử dụng chức vụ; quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 324 của Bộ luật Hình sự và hướng dẫn tại Điều 4 của Nghị quyết này.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội rửa tiền từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-5-2018, Nguyễn Văn A có hành vi rửa tiền Ngày 15-2-2019, A lại có hành vi rửa tiền và bị bắt giữ. Cả hai lần phạm tội trên, Nguyễn Văn A đều chưa bị truy cứu trách nhiệm hình sự về tội rửa tiền. Trong trường hợp này, Nguyễn Văn A bị truy cứu trách nhiệm về tội rửa tiền theo quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự.\n3. Có tính chất chuyên nghiệp quy định tại điểm d khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi rửa tiền từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc rửa tiền làm nguồn thu nhập. 4 Dùng thủ đoan tinh vi; xảo quyệt quy định tại điểm đ khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyên hạn trong cơ quan Nhà nước hoặc thủ đoan gi...",
+      "citedClause": "điểm đ khoản 2",
+      "clause2026": "điểm đ khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "đ"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 5. Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người có chức vụ; quyền hạn sử dụng chức vụ; quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 324 của Bộ luật Hình sự và hướng dẫn tại Điều 4 của Nghị quyết này.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội rửa tiền từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-5-2018, Nguyễn Văn A có hành vi rửa tiền Ngày 15-2-2019, A lại có hành vi rửa tiền và bị bắt giữ. Cả hai lần phạm tội trên, Nguyễn Văn A đều chưa bị truy cứu trách nhiệm hình sự về tội rửa tiền. Trong trường hợp này, Nguyễn Văn A bị truy cứu trách nhiệm về tội rửa tiền theo quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự.\n3. Có tính chất chuyên nghiệp quy định tại điểm d khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi rửa tiền từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc rửa tiền làm nguồn thu nhập. 4 Dùng thủ đoan tinh vi; xảo quyệt quy định tại điểm đ khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyên hạn trong cơ quan Nhà nước hoặc thủ đoan gi...",
+      "citedClause": "điểm c khoản 3",
+      "clause2026": "điểm c khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "316",
+      "citedNum": "324",
+      "citedEdition": "2015",
+      "label": "Đ.324 (2015) → Đ.316 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "HỘI ĐỎNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "TÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc",
+    "Số: 03/2019/NQ-HĐTP Hà Nội, ngày 24 tháng 5 năm 2019",
+    "NGHỊ QUYẾT",
+    "Hướng dẫn áp dụng Điều 324 của Bộ luật Hình sự về tội rửa tiền",
+    "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Căn cứ Luật Tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng và thống nhất quy định tại Điều 324 của Bộ luật Hình sự số 100/2015/QH13 được sửa đổi, bổ sung một số điều theo Luật số 12/2017/QH14; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp;",
+    "QUYẾT NGHỊ:",
+    "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại Điều 324 của Bộ luật Hình sự về tội rửa tiền:",
+    "Điều 2. Về một số thuật ngữ được sử dụng trong hướng dẫn áp dụng Điều 324 của Bộ luật Hình sự",
+    "1. Tiền bao gồm Việt Nam đồng, ngoại tệ; có thể là tiền mặt hoặc tiền trong tài khoản. 2 Tài sản bao gồm vật, giấy tờ có giá, các quyền tài sản theo quy định của Bộ luật Dân sự, có thể tôn tại dưới hình thức vật chất hoặc phi vật chất; động sản hoặc bất động sản; hữu hình hoặc vô hình; các chứng từ hoặc công cụ pháp lý chứng minh quyền sở hữu hoặc lợi ích đối với tài sản đó.",
+    "3. Tiền; tài sản do phạm tội mà có là tiền, tài sản có được từ hành vi phạm tội. Việc xác định hành vi phạmn tội ẩược căn cứ vào một trong các tài liệu sau đây:",
+    "a) Bản án, quyết định của Tòa án;",
+    "b) Tài liệu, chứng cứ do các cơ quan có thẩm quyền tiến hành tố tụng cung cấp (ví dụ: Quyết định khởi tố vụ án, Kết luận điều tra, Cáo trạng-.); Tài liệu; chứng cứ khác để xác định hành vi phạm tội (ví dụ: tài liệu; chứng cứ của Tổ chức Cảnh sát hình sự quốc tế (Interpol), Lực ương đặc nhiệm tài chính quốc tế (FATF); tài liệu tương trợ tư pháp về hình sự.)",
+    "4. Biết hay có cơ sở để biết là do người khác phạm tội mà có là một trong các trường hợp sau đây:",
+    "a) Người phạm tội trực tiếp biết được tiền, tài sản do người khác phạm tội mà có (ví dụ: người phạm tội được người thực hiện hành vi phạm tội nguồn cho biết là tiền, tài sản do họ phạm tội mà có);",
+    "b) Qua các phương tiện thông tin đại chúng; người phạm tội biết được người khác thực hiện hành vi phạm tội nguồn (ví dụ: hành vi phạm tội của người thực hiện tội phạm nguồn đã được báo, đài phát thanh, truyền hình đưa tin); Bằng nhận thức thông thường, người phạm tội có thể biết được tiền, tài sản do người khác phạm tội mà có (ví dụ: biết chồng Ia nhân viên của cơ quan nhà nước có mức lương là 08 triệu đồngJtháng và không có nguồn thu nhập khác nhưng A vẫn nhận của chồng số tiền 10 tỷ đồng để góp vốn vào doanh nghiệp mà không hỏi rõ về nguồn tiền); Theo quy định của pháp luật, người phạm tội buộc phải biết nguồn gốc tiền, tài sản do người khác phạm tội mà có (ví dụ: A mua xe ô tô của B không có giấy tờ với giá bằng một phần mười trị giá của chiếc xe đó).",
+    "Điều 3. Tội phạm nguồn",
+    "1. Tội phạm nguồn là tội phạm được quy đinh trong Bộ luật Hình sự và tài sản có được từ tội phạm đó trở thành đối tượng của tội rửa tiền (ví dụ: Tội giết người; Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác; Tội mua bán người; Tội mua bán người dưới 16 tuổi; Tội cướp tài sản; Tội bắt cóc nhằm chiếm đoạt tài sản; Tội trộm cắp tài sản; Tội lừa đảo chiếm đoạt tài sản; Tội lạm dụng tín nhiệm chiếm đoạt tài sản; Tội buôn lậu; Tội vận chuyển trái phép hàng hoá, tiền tệ qua biên giới; Tội sản xuất; buôn bán hàng cấm; Tội tàng trữ, vận chuyển hàng cấm; Tội sản xuất, buôn bán hàng giả; Tội trốn thuế; Tội âm; tàng trữ, vận chuyển, Lưu hành tiền giả; Tội thao túng thị trường chứng khoán; Tội xâm phạm quyền tác giả, quyền liên quan; Tội vi phạm quy định về bảo vệ động vật hoang dã; Tội gây ô nhiễm môi trường; Tội vi phạm quy định về bảo vệ động vật nguy cấp; quý, hiếm; Tội tàng trữ trái phép chất ma tuý; Tội vận chuyển trái phép chất ma túy; Tội mua bán trái phép chất ma túy; Tội chiếm đoạt chất ma túy; Tội khủng bố; Tội tài trợ khủng bố; Tội bắt cóc con tin; Tội chế tao, tàng trữ, vận chuyển; sử dung; mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự; Tội đánh bạc; Tội tổ chức đánh bạc hoặc gá bạc; Tội tham ô tài sản; Tội nhận hối lộ; Tội lam dụng chức vụ, quyền hạn chiếm đoạt tài sản) Hành vi pham tội nguồn có thể do công dân Việt Nam; pháp nhân thương mại Việt Nam; người không quốc tịch thường trú tại Việt Nam thực hiện trong hoặc ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam. Cũng được coi là tội phạm nguồn đối với hành vi phạm tội thực hiện ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam; do công dân nước ngoài, pháp nhân thương mại nước ngoài thực hiện mà theo quy đinh của Bộ luật Hình sự Việt Nam, pháp luật của quốc gia, vùng lãnh thổ sở tại quy định là tội phạm. 2 Việc truy cứu trách nhiệm hình sự về tội rửa tiền có thể được tiến hành đồng thời với việc truy cứu trách nhiệm hình sự về tội phạm nguồn và không loai trừ việc truy cứu trách nhiệm hình sự tội phạm nguồn.",
+    "Điều 4. Về một số tình tiết định tội",
+    "1. Hành vi tham gia trực tiếp hoặc gián tiếp vào các giao dịch tài chính; ngân hàng quy định tại điểm a khoản 1 Điều 324 của Bộ luật Hình sự là thực hiện; hỗ trợ thực hiện hoặc thông qua người khác để thực hiện; hỗ trợ thực hiện một trong các hành vi sau đây nhằm che giấu nguồn gốc bất hợp pháp của tiền; tài sản do mình phạm tội mà có hoặc có cơ sở đế biết là do người khác phạm tội mà có:",
+    "a) Mở tài khoản và gửi tiền, rút tiền tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài;",
+    "b) Góp vốn, huy động vốn vào doanh nghiệp bằng tiền, tài sản dưới mọi hình thức; Rút tiền với bất kỳ hình thức nào và bằng các công cụ khác nhau như: séc, hối phiếu, các phương tiện thanh toán hợp pháp theo quy định của pháp luật.",
+    "d) Cầm cố, thế chấp tài sản; Cho vay, cho thuê tài chính; Chuyển tiền hoặc chuyển giá trị; g Giao dịch cổ phiếu, trái phiếu, giấy tờ có giá khác;",
+    "h) Tham gia phát hành chứng khoán;",
+    "i) Bảo lãnh và cam kết về tài chính, kinh doanh ngoại tệ công cụ thị trường tiền tệ và chứng khoán có thể chuyển nhượng;",
+    "k) Quản lý danh mục đầu tư cá nhân và tập thể; 1) Quản lý tiền mặt hoặc chứng khoán cho tổ chức, cá nhân khác;",
+    "m) Quản lý hoặc cung cấp bảo hiểm nhân thọ và bảo hiểm liên quan đến đầu tư khác;",
+    "n) Các hành vi khác trong giao dịch tài chính, ngân hàng theo quy định của pháp luật.",
+    "2. Hành vi tham gia trực tiếp hoặc gián tiếp vào các giao dịch khác quy định tại điểm a khoản 1 Điều 324 của Bộ luật Hình sự là thực hiện, hỗ trợ thực hiện hoặc thông qua người khác để thực hiện; hỗ trợ thực hiện một trong các hành vi sau đây nhăm che giấu nguồn gốc bất hợp_ pháp của tiền; tài sản do mình phạm tội mà có hoặc có cơ sở để biết là do người khác phạm tội mà có:",
+    "a) Hoạt động (chơi, kinh doanh) casino;",
+    "b) Tham gia (chơi, kinh doanh) trò chơi có thưởng; Mua bán cổ vật;",
+    "d) Các hành vi khác không liên quan đến tài chính, ngân hàng. 3 Hành vi sử dung tiền; tài sản do mình phạm tội mà có hoặc biết hay có cơ sở để biết là do người khác thực hiện hành vi phạm tội mà có vào việc tiến hành các hoat động kinh doanh quy định tại điểm b khoản 1 Điều 324 của Bộ luật Hình sự là hành vi dùng tiền, tài sản thực hiện một, một số hoặc tất cả các công đoạn của quá trình đầu tư, từ sản xuất đến tiêu thụ sản phẩm hoặc cung ứng dịch vụ trên thị trường nhằm mục đích sinh lợi.",
+    "4. Hành vi sử dung tiền, tài sản do mình phạm tội mà có hoặc biết hay có CƠ sở để biết là do người khác thực hiện hành vi phạm tội mà có vào việc tiến hành các hoạt động khác quy định tại điểmn b khoản 1 Điều 324 của Bộ luật Hình sự là hành vi dùng tiền; tài sản để làm dịch vụ; xây dựng trường học, bệnh viện hoặc sử dụng dưới danh nghĩa tài trợ; từ thiện, viện trợ nhân đạo hoặc các hoạt động khác.",
+    "5. Hành vi cản trở việc xác minh thông tin về nguồn gốc, bản chất thực sự, vị trí, quá trình di chuyên hoặc quyền sở hữu đối với tiền, tài sản do mình phạm tội mà có hoặc biết hay có cơ sở để biết do người khác phạm tội mà có quy định tại điểm c khoản 1 Điều 324 của Bộ luật Hình sự là hành vi cố ý gây khó khăn, trở ngại cho việc làm rõ nguồn gốc, bản chất thực sự, vị trí, quá trình di chuyển hoặc quyền sở hữu đối với tiền, tài sản (ví dụ: cung cấp tài liệu; thông tin giả; không cung cấp, cung cấp không đầy đủ; hủy bỏ, tiêu hủy, sửa chữa, tẩy xóa tài liệu, chứng cứ_)",
+    "Điều 5. Về một số tình tiết định khung hình phạt 1 Lợi dung chức vụ, quyền hạn quy định tại điểm b khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người có chức vụ; quyền hạn sử dụng chức vụ; quyền hạn để thực hiện một trong các hành vi quy định tại khoản 1 Điều 324 của Bộ luật Hình sự và hướng dẫn tại Điều 4 của Nghị quyết này.",
+    "2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội rửa tiền từ 02 lần trở lên nhưng đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.",
+    "Ví dụ: Ngày 15-5-2018, Nguyễn Văn A có hành vi rửa tiền Ngày 15-2-2019, A lại có hành vi rửa tiền và bị bắt giữ. Cả hai lần phạm tội trên, Nguyễn Văn A đều chưa bị truy cứu trách nhiệm hình sự về tội rửa tiền. Trong trường hợp này, Nguyễn Văn A bị truy cứu trách nhiệm về tội rửa tiền theo quy định tại điểm c khoản 2 Điều 324 của Bộ luật Hình sự.",
+    "3. Có tính chất chuyên nghiệp quy định tại điểm d khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội thực hiện hành vi rửa tiền từ 05 lần trở lên (không phân biệt đã bị truy cứu trách nhiệm hình sự hay chưa bị truy cứu trách nhiệm hình sự, nếu chưa hết thời hiệu truy cứu trách nhiệm hình sự hoặc chưa được xóa án tích) và người phạm tội lấy khoản lợi bất chính thu được từ việc rửa tiền làm nguồn thu nhập. 4 Dùng thủ đoan tinh vi; xảo quyệt quy định tại điểm đ khoản 2 Điều 324 của Bộ luật Hình sự là trường hợp người phạm tội sử dụng công nghệ cao, móc nối với người có chức vụ, quyên hạn trong cơ quan Nhà nước hoặc thủ đoan gian dối, mánh khỏe khác để tiêu hủy chứng cứ, che giấu hành vi phạm tội, gây khó khăn cho việc phát hiện, điều tra, xử lý tội phạm.",
+    "5. Gây ảnh hưởng xấu đến an toàn hệ thống tài chính; tiền tệ quốc gia quy định tại điểm c khoản 3 Điều 324 của Bộ luật Hình sự là trường hợp hành vi pham tội làm ảnh hưởng đến tính ổn định hoặc gây ra nguy cơ mất ổn định hệ thống tài chính, tiền tệ quốc gia (ví dụ: làm mẩt lòng tin của công chúng, làm mất khả năng thanh khoản; mất cân bằng hệ thống tài chính, tiền tệ-).",
+    "Điều 6. Hiệu lực thi hành Nghị quyết này đã được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 23 tháng 5 năm 2019 và có hiệu lực thi hành kể từ ngày 07 tháng 7 năm 2019.",
+    "Nơi nhận:",
+    "TM HỘI ĐỒNG THẨM PHÁN",
+    "Uỷ ban Thường vu Quốc hội; Uỷ ban Pháp luật của Quốc hội; ^HÂN DÂ CHÁNH ÁN Uỷ ban Tư pháp của Quốc hội; Ban Dân nguyện thuộc UBTVQH; Ban Nội chính Trung ương;",
+    "Iubhy /",
+    "Văn phòng Chủ tịch nước; Văn phòng Chính phủ 02 bản (để đăng công báo); Viện kiểm sát nhân dân tối cao; Bộ Tư pháp; Bộ Công an;",
+    "Nguyễn Hòa Bình",
+    "Ngân hàng Nhà nước Việt Nam; Các Thẩm phán TANDTC; Các đơn vị thuộc TANDTC; Các TAND và TAQS các cấp; Cổng \" TTĐT TANDTC (để đăng tải); Lưu: VT VP, Vụ PC&QLKH (TANDTC)."
+  ],
+  "searchKey": "nq 03/2019/nq-hdtp nghi quyet 03/2019/nq-hdtp huong dan ap dung dieu 324 cua bo luat hinh su ve toi rua tien hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 07/07/2019 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 13 noi dung huong dan toi 1 dieu khoan",
+  "bodySearch": "nq 03/2019/nq-hdtp nghi quyet 03/2019/nq-hdtp huong dan ap dung dieu 324 cua bo luat hinh su ve toi rua tien hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 07/07/2019 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 13 noi dung huong dan toi 1 dieu khoan toan van van ban ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026).  dieu 1 (pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh ta) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026).  dieu 2 (ve mot so thuat ngu duoc su dung trong huong dan ap dung dieu 324 cua ) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026).  dieu 4 (ve mot so tinh tiet dinh toi) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026). diem a khoan 1 dieu 4 (ve mot so tinh tiet dinh toi) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026). diem b khoan 1 dieu 4 (ve mot so tinh tiet dinh toi) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026). khoan 1 dieu 4 (ve mot so tinh tiet dinh toi) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026). diem c khoan 1 dieu 5 (ve mot so tinh tiet dinh khung hinh phat 1 loi dung chuc vu, quyen han) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026). diem b khoan 2 dieu 5 (ve mot so tinh tiet dinh khung hinh phat 1 loi dung chuc vu, quyen han) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026). khoan 1 dieu 5 (ve mot so tinh tiet dinh khung hinh phat 1 loi dung chuc vu, quyen han) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026). diem c khoan 2 dieu 5 (ve mot so tinh tiet dinh khung hinh phat 1 loi dung chuc vu, quyen han) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026). diem d khoan 2 dieu 5 (ve mot so tinh tiet dinh khung hinh phat 1 loi dung chuc vu, quyen han) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026). diem d khoan 2 dieu 5 (ve mot so tinh tiet dinh khung hinh phat 1 loi dung chuc vu, quyen han) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026). diem c khoan 3 hoi dong tham phan cong hoa xa hoi chu nghia viet nam toa an nhan dan toi cao doc lap tu do hanh phuc so: 03/2019/nq-hdtp ha noi, ngay 24 thang 5 nam 2019 nghi quyet huong dan ap dung dieu 324 cua bo luat hinh su ve toi rua tien hoi dong tham phan toa an nhan dan toi cao can cu luat to chuc toa an nhan dan ngay 24 thang 11 nam 2014; de ap dung dung va thong nhat quy dinh tai dieu 324 cua bo luat hinh su so 100/2015/qh13 duoc sua doi, bo sung mot so dieu theo luat so 12/2017/qh14; sau khi co y kien cua vien truong vien kiem sat nhan dan toi cao va bo truong bo tu phap; quyet nghi: dieu 1. pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh tai dieu 324 cua bo luat hinh su ve toi rua tien: dieu 2. ve mot so thuat ngu duoc su dung trong huong dan ap dung dieu 324 cua bo luat hinh su 1. tien bao gom viet nam dong, ngoai te; co the la tien mat hoac tien trong tai khoan. 2 tai san bao gom vat, giay to co gia, cac quyen tai san theo quy dinh cua bo luat dan su, co the ton tai duoi hinh thuc vat chat hoac phi vat chat; dong san hoac bat dong san; huu hinh hoac vo hinh; cac chung tu hoac cong cu phap ly chung minh quyen so huu hoac loi ich doi voi tai san do. 3. tien; tai san do pham toi ma co la tien, tai san co duoc tu hanh vi pham toi. viec xac dinh hanh vi phamn toi auoc can cu vao mot trong cac tai lieu sau day: a) ban an, quyet dinh cua toa an; b) tai lieu, chung cu do cac co quan co tham quyen tien hanh to tung cung cap (vi du: quyet dinh khoi to vu an, ket luan dieu tra, cao trang-.); tai lieu; chung cu khac de xac dinh hanh vi pham toi (vi du: tai lieu; chung cu cua to chuc canh sat hinh su quoc te (interpol), luc uong dac nhiem tai chinh quoc te (fatf); tai lieu tuong tro tu phap ve hinh su.) 4. biet hay co co so de biet la do nguoi khac pham toi ma co la mot trong cac truong hop sau day: a) nguoi pham toi truc tiep biet duoc tien, tai san do nguoi khac pham toi ma co (vi du: nguoi pham toi duoc nguoi thuc hien hanh vi pham toi nguon cho biet la tien, tai san do ho pham toi ma co); b) qua cac phuong tien thong tin dai chung; nguoi pham toi biet duoc nguoi khac thuc hien hanh vi pham toi nguon (vi du: hanh vi pham toi cua nguoi thuc hien toi pham nguon da duoc bao, dai phat thanh, truyen hinh dua tin); bang nhan thuc thong thuong, nguoi pham toi co the biet duoc tien, tai san do nguoi khac pham toi ma co (vi du: biet chong ia nhan vien cua co quan nha nuoc co muc luong la 08 trieu dongjthang va khong co nguon thu nhap khac nhung a van nhan cua chong so tien 10 ty dong de gop von vao doanh nghiep ma khong hoi ro ve nguon tien); theo quy dinh cua phap luat, nguoi pham toi buoc phai biet nguon goc tien, tai san do nguoi khac pham toi ma co (vi du: a mua xe o to cua b khong co giay to voi gia bang mot phan muoi tri gia cua chiec xe do). dieu 3. toi pham nguon 1. toi pham nguon la toi pham duoc quy dinh trong bo luat hinh su va tai san co duoc tu toi pham do tro thanh doi tuong cua toi rua tien (vi du: toi giet nguoi; toi co y gay thuong tich hoac gay ton hai cho suc khoe cua nguoi khac; toi mua ban nguoi; toi mua ban nguoi duoi 16 tuoi; toi cuop tai san; toi bat coc nham chiem doat tai san; toi trom cap tai san; toi lua dao chiem doat tai san; toi lam dung tin nhiem chiem doat tai san; toi buon lau; toi van chuyen trai phep hang hoa, tien te qua bien gioi; toi san xuat; buon ban hang cam; toi tang tru, van chuyen hang cam; toi san xuat, buon ban hang gia; toi tron thue; toi am; tang tru, van chuyen, luu hanh tien gia; toi thao tung thi truong chung khoan; toi xam pham quyen tac gia, quyen lien quan; toi vi pham quy dinh ve bao ve dong vat hoang da; toi gay o nhiem moi truong; toi vi pham quy dinh ve bao ve dong vat nguy cap; quy, hiem; toi tang tru trai phep chat ma tuy; toi van chuyen trai phep chat ma tuy; toi mua ban trai phep chat ma tuy; toi chiem doat chat ma tuy; toi khung bo; toi tai tro khung bo; toi bat coc con tin; toi che tao, tang tru, van chuyen; su dung; mua ban trai phep hoac chiem doat vu khi quan dung, phuong tien ky thuat quan su; toi danh bac; toi to chuc danh bac hoac ga bac; toi tham o tai san; toi nhan hoi lo; toi lam dung chuc vu, quyen han chiem doat tai san) hanh vi pham toi nguon co the do cong dan viet nam; phap nhan thuong mai viet nam; nguoi khong quoc tich thuong tru tai viet nam thuc hien trong hoac ngoai lanh tho nuoc cong hoa xa hoi chu nghia viet nam. cung duoc coi la toi pham nguon doi voi hanh vi pham toi thuc hien ngoai lanh tho nuoc cong hoa xa hoi chu nghia viet nam; do cong dan nuoc ngoai, phap nhan thuong mai nuoc ngoai thuc hien ma theo quy dinh cua bo luat hinh su viet nam, phap luat cua quoc gia, vung lanh tho so tai quy dinh la toi pham. 2 viec truy cuu trach nhiem hinh su ve toi rua tien co the duoc tien hanh dong thoi voi viec truy cuu trach nhiem hinh su ve toi pham nguon va khong loai tru viec truy cuu trach nhiem hinh su toi pham nguon. dieu 4. ve mot so tinh tiet dinh toi 1. hanh vi tham gia truc tiep hoac gian tiep vao cac giao dich tai chinh; ngan hang quy dinh tai diem a khoan 1 dieu 324 cua bo luat hinh su la thuc hien; ho tro thuc hien hoac thong qua nguoi khac de thuc hien; ho tro thuc hien mot trong cac hanh vi sau day nham che giau nguon goc bat hop phap cua tien; tai san do minh pham toi ma co hoac co co so de biet la do nguoi khac pham toi ma co: a) mo tai khoan va gui tien, rut tien tai to chuc tin dung, chi nhanh ngan hang nuoc ngoai; b) gop von, huy dong von vao doanh nghiep bang tien, tai san duoi moi hinh thuc; rut tien voi bat ky hinh thuc nao va bang cac cong cu khac nhau nhu: sec, hoi phieu, cac phuong tien thanh toan hop phap theo quy dinh cua phap luat. d) cam co, the chap tai san; cho vay, cho thue tai chinh; chuyen tien hoac chuyen gia tri; g giao dich co phieu, trai phieu, giay to co gia khac; h) tham gia phat hanh chung khoan; i) bao lanh va cam ket ve tai chinh, kinh doanh ngoai te cong cu thi truong tien te va chung khoan co the chuyen nhuong; k) quan ly danh muc dau tu ca nhan va tap the; 1) quan ly tien mat hoac chung khoan cho to chuc, ca nhan khac; m) quan ly hoac cung cap bao hiem nhan tho va bao hiem lien quan den dau tu khac; n) cac hanh vi khac trong giao dich tai chinh, ngan hang theo quy dinh cua phap luat. 2. hanh vi tham gia truc tiep hoac gian tiep vao cac giao dich khac quy dinh tai diem a khoan 1 dieu 324 cua bo luat hinh su la thuc hien, ho tro thuc hien hoac thong qua nguoi khac de thuc hien; ho tro thuc hien mot trong cac hanh vi sau day nham che giau nguon goc bat hop_ phap cua tien; tai san do minh pham toi ma co hoac co co so de biet la do nguoi khac pham toi ma co: a) hoat dong (choi, kinh doanh) casino; b) tham gia (choi, kinh doanh) tro choi co thuong; mua ban co vat; d) cac hanh vi khac khong lien quan den tai chinh, ngan hang. 3 hanh vi su dung tien; tai san do minh pham toi ma co hoac biet hay co co so de biet la do nguoi khac thuc hien hanh vi pham toi ma co vao viec tien hanh cac hoat dong kinh doanh quy dinh tai diem b khoan 1 dieu 324 cua bo luat hinh su la hanh vi dung tien, tai san thuc hien mot, mot so hoac tat ca cac cong doan cua qua trinh dau tu, tu san xuat den tieu thu san pham hoac cung ung dich vu tren thi truong nham muc dich sinh loi. 4. hanh vi su dung tien, tai san do minh pham toi ma co hoac biet hay co co so de biet la do nguoi khac thuc hien hanh vi pham toi ma co vao viec tien hanh cac hoat dong khac quy dinh tai diemn b khoan 1 dieu 324 cua bo luat hinh su la hanh vi dung tien; tai san de lam dich vu; xay dung truong hoc, benh vien hoac su dung duoi danh nghia tai tro; tu thien, vien tro nhan dao hoac cac hoat dong khac. 5. hanh vi can tro viec xac minh thong tin ve nguon goc, ban chat thuc su, vi tri, qua trinh di chuyen hoac quyen so huu doi voi tien, tai san do minh pham toi ma co hoac biet hay co co so de biet do nguoi khac pham toi ma co quy dinh tai diem c khoan 1 dieu 324 cua bo luat hinh su la hanh vi co y gay kho khan, tro ngai cho viec lam ro nguon goc, ban chat thuc su, vi tri, qua trinh di chuyen hoac quyen so huu doi voi tien, tai san (vi du: cung cap tai lieu; thong tin gia; khong cung cap, cung cap khong day du; huy bo, tieu huy, sua chua, tay xoa tai lieu, chung cu_) dieu 5. ve mot so tinh tiet dinh khung hinh phat 1 loi dung chuc vu, quyen han quy dinh tai diem b khoan 2 dieu 324 cua bo luat hinh su la truong hop nguoi co chuc vu; quyen han su dung chuc vu; quyen han de thuc hien mot trong cac hanh vi quy dinh tai khoan 1 dieu 324 cua bo luat hinh su va huong dan tai dieu 4 cua nghi quyet nay. 2. pham toi 02 lan tro len quy dinh tai diem c khoan 2 dieu 324 cua bo luat hinh su la truong hop nguoi pham toi da thuc hien hanh vi pham toi rua tien tu 02 lan tro len nhung deu chua bi truy cuu trach nhiem hinh su va chua het thoi hieu truy cuu trach nhiem hinh su. vi du: ngay 15-5-2018, nguyen van a co hanh vi rua tien ngay 15-2-2019, a lai co hanh vi rua tien va bi bat giu. ca hai lan pham toi tren, nguyen van a deu chua bi truy cuu trach nhiem hinh su ve toi rua tien. trong truong hop nay, nguyen van a bi truy cuu trach nhiem ve toi rua tien theo quy dinh tai diem c khoan 2 dieu 324 cua bo luat hinh su. 3. co tinh chat chuyen nghiep quy dinh tai diem d khoan 2 dieu 324 cua bo luat hinh su la truong hop nguoi pham toi thuc hien hanh vi rua tien tu 05 lan tro len (khong phan biet da bi truy cuu trach nhiem hinh su hay chua bi truy cuu trach nhiem hinh su, neu chua het thoi hieu truy cuu trach nhiem hinh su hoac chua duoc xoa an tich) va nguoi pham toi lay khoan loi bat chinh thu duoc tu viec rua tien lam nguon thu nhap. 4 dung thu doan tinh vi; xao quyet quy dinh tai diem d khoan 2 dieu 324 cua bo luat hinh su la truong hop nguoi pham toi su dung cong nghe cao, moc noi voi nguoi co chuc vu, quyen han trong co quan nha nuoc hoac thu doan gian doi, manh khoe khac de tieu huy chung cu, che giau hanh vi pham toi, gay kho khan cho viec phat hien, dieu tra, xu ly toi pham. 5. gay anh huong xau den an toan he thong tai chinh; tien te quoc gia quy dinh tai diem c khoan 3 dieu 324 cua bo luat hinh su la truong hop hanh vi pham toi lam anh huong den tinh on dinh hoac gay ra nguy co mat on dinh he thong tai chinh, tien te quoc gia (vi du: lam mat long tin cua cong chung, lam mat kha nang thanh khoan; mat can bang he thong tai chinh, tien te-). dieu 6. hieu luc thi hanh nghi quyet nay da duoc hoi dong tham phan toa an nhan dan toi cao thong qua ngay 23 thang 5 nam 2019 va co hieu luc thi hanh ke tu ngay 07 thang 7 nam 2019. noi nhan: tm hoi dong tham phan uy ban thuong vu quoc hoi; uy ban phap luat cua quoc hoi; ^han da chanh an uy ban tu phap cua quoc hoi; ban dan nguyen thuoc ubtvqh; ban noi chinh trung uong; iubhy / van phong chu tich nuoc; van phong chinh phu 02 ban (de dang cong bao); vien kiem sat nhan dan toi cao; bo tu phap; bo cong an; nguyen hoa binh ngan hang nha nuoc viet nam; cac tham phan tandtc; cac don vi thuoc tandtc; cac tand va taqs cac cap; cong \" ttdt tandtc (de dang tai); luu: vt vp, vu pc&qlkh (tandtc).",
+  "contentSha256": "80e6dbb3ecefaee1d6a0f1d61a15f73261f96fa99fc898d52442d7e24bd66ad9"
+}

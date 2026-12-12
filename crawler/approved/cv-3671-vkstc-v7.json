@@ -1,0 +1,105 @@
+{
+  "id": "cv-3671-vkstc-v7",
+  "code": "CV 3671/VKSTC-V7",
+  "category": "nghi_quyet",
+  "docType": "cong_van_hd",
+  "docTypeLabel": "Công văn giải đáp VKSNDTC",
+  "issuingBody": "Viện kiểm sát nhân dân tối cao (Vụ 7)",
+  "issuedDate": "2023-09-07",
+  "effectiveDate": "2023-09-07",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 07/09/2023",
+  "title": "Công văn 3671/VKSTC-V7 V/v giải đáp, hướng dẫn một số khó khăn, vướng mắc gặp phải trong quá trình áp dụng pháp luật",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015"
+  },
+  "subtitle": "Viện kiểm sát nhân dân tối cao (Vụ 7) · Hiệu lực từ 07/09/2023 · Áp dụng cho BLHS 2015 (đối chiếu Luật 2026) · Liên kết 3 nội dung hướng dẫn tới 3 điều khoản",
+  "sourceUrl": "local://cv-3671-v7.pdf",
+  "targetCodes": [
+    "blhs"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "333",
+      "citedEdition": "2015",
+      "citedArticleNum": "341",
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 1",
+      "sourceRef": "Mục 1 (Xác định tội danh 'tội làm giả con dấu, tài liệu của cơ quan, tổ chức?)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 341 BLHS 2015 (quy đổi tương ứng Điều 333 BLHS 2026).",
+      "excerpt": "1. Xác định tội danh 'tội làm giả con dấu, tài liệu của cơ quan, tổ chức?, hay <tội sử dụng con dấu, tài liệu giả của cơ quan, tổ chức\" Điều 341 Bộ luật hình sự là tội danh ghép của tội \"làm giả hoặc sử dụng tài liệu giả?. Hành vi khách quan của các tội này là <làm\" hoặc \"sử dụng? cũng như ý thức chủ quan của người đặt mua tài liệu giả đó về nhằm mục đích để sử dụng, giữa người đặt mua và người trực tiếp làm ra tài liệu giả không có mối quan hệ gì, không có thỏa thuận gì trước vể việc mỗi người sẽ thực hiện một công đoan trong việc làm ra tài liệu giả để bán lại cho người khác và mục đích của 02 đối tượng này đều hoàn toàn khác nhau. Một bên làm giả theo yêu cầu để bán lại cho người mua nhằm hưởng lợi, một bên cung cấp thông tin, trả tiền cho người làm để mua tài liệu giả theo đúng yêu cầu của mình về nhằm mục đích sử dụng Theo quy định tại Điều 17 của Bộ luật hình sự thì đồng phạm là trường hợp 02 người trở lên cố ý cùng thực hiện một tội phạm. Tuy nhiên, như đã phân tích ở trên thì thấy rằng ý thức chủ quan giữa người trực tiếp làm và người đặt mua là hoàn toàn khác nhau; do đó với các hành vi đặt mua tài liệu giả về sử dụng như trên khi bị phát hiện thì xử lý về tội \"Sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức? mới đúng về tội danh và lý luận. Hơn nữa, trước đó vào ngày 27/4/2021 Viện kiểm sát nhân dân tối cao cũng đã có Văn bản số 1648/VKSTC để trả lời thỉnh thị đối với Viện kiểm sát nhân dân tỉnh Bình Phước, tại mục 2 của Văn bản nêu rõ:' Trường hợp không xác định được người trực tiếp làm giả mà chỉ sử dụng thì xử lý tội \"Sử dụng con dấu hoặc tài liệu giả..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "17",
+      "citedEdition": "2015",
+      "citedArticleNum": "17",
+      "mappedFromOld": false,
+      "sectionAnchor": "Mục 1",
+      "sourceRef": "Mục 1 (Xác định tội danh 'tội làm giả con dấu, tài liệu của cơ quan, tổ chức?)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 17 BLHS 2015 (giữ nguyên số Điều 17 BLHS 2026).",
+      "excerpt": "1. Xác định tội danh 'tội làm giả con dấu, tài liệu của cơ quan, tổ chức?, hay <tội sử dụng con dấu, tài liệu giả của cơ quan, tổ chức\" Điều 341 Bộ luật hình sự là tội danh ghép của tội \"làm giả hoặc sử dụng tài liệu giả?. Hành vi khách quan của các tội này là <làm\" hoặc \"sử dụng? cũng như ý thức chủ quan của người đặt mua tài liệu giả đó về nhằm mục đích để sử dụng, giữa người đặt mua và người trực tiếp làm ra tài liệu giả không có mối quan hệ gì, không có thỏa thuận gì trước vể việc mỗi người sẽ thực hiện một công đoan trong việc làm ra tài liệu giả để bán lại cho người khác và mục đích của 02 đối tượng này đều hoàn toàn khác nhau. Một bên làm giả theo yêu cầu để bán lại cho người mua nhằm hưởng lợi, một bên cung cấp thông tin, trả tiền cho người làm để mua tài liệu giả theo đúng yêu cầu của mình về nhằm mục đích sử dụng Theo quy định tại Điều 17 của Bộ luật hình sự thì đồng phạm là trường hợp 02 người trở lên cố ý cùng thực hiện một tội phạm. Tuy nhiên, như đã phân tích ở trên thì thấy rằng ý thức chủ quan giữa người trực tiếp làm và người đặt mua là hoàn toàn khác nhau; do đó với các hành vi đặt mua tài liệu giả về sử dụng như trên khi bị phát hiện thì xử lý về tội \"Sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức? mới đúng về tội danh và lý luận. Hơn nữa, trước đó vào ngày 27/4/2021 Viện kiểm sát nhân dân tối cao cũng đã có Văn bản số 1648/VKSTC để trả lời thỉnh thị đối với Viện kiểm sát nhân dân tỉnh Bình Phước, tại mục 2 của Văn bản nêu rõ:' Trường hợp không xác định được người trực tiếp làm giả mà chỉ sử dụng thì xử lý tội \"Sử dụng con dấu hoặc tài liệu giả..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "313",
+      "citedEdition": "2015",
+      "citedArticleNum": "321",
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2",
+      "sourceRef": "Mục 2 (Xác định tội danh \"đánh bạc?, \"tổ chức đánh bạc\" hay \"gá bạc\" A phạm t)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 321 BLHS 2015 (quy đổi tương ứng Điều 313 BLHS 2026).",
+      "excerpt": "2. Xác định tội danh \"đánh bạc?, \"tổ chức đánh bạc\" hay \"gá bạc\" A phạm tội \"đánh bạc\" do A có hành yi tham gia đánh bạc cùng các con bạc khác tại địa điểm do A quản lý với tổng số tiền dùng để đánh bạc từ 20.000.000 đồng trở lên, thỏa mãn cấu thành tội phạm của tội 66 'đánh bạc\" theo quy định tại Điều 321 Bộ luật hình sự: Do việc đánh bạc là ngẫu nhiên; không thường xuyên; không có hành vi rủ rê, lôi kéo và các hành vi khác thể hiện việc tổ chức đánh bạc và gá bạc nên không xử lý về tội 'tổ chức đánh bạc\"' hay (6 'gá bạc\". Để thống nhất khái niệm như thế nào là Gá bạc và Tổ chức đánh bạc thì cần phải có Nghị quyết hướng dẫn của Hội đồng Thẩm phán Tòa án nhân dân tối cao."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "333",
+      "citedNum": "341",
+      "citedEdition": "2015",
+      "label": "Đ.341 (2015) → Đ.333 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "17",
+      "citedNum": "17",
+      "citedEdition": "2015",
+      "label": "Đ.17 (2015 · giữ số Đ.17)"
+    },
+    {
+      "code": "blhs",
+      "num": "313",
+      "citedNum": "321",
+      "citedEdition": "2015",
+      "label": "Đ.321 (2015) → Đ.313 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO",
+    "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập ~ Tự do Hạnh phúc",
+    "Số: 3671/VKSTC-V7 — Hà Nội, ngày 07 tháng 9 năm 2023",
+    "V/v đề nghị giải đáp, hướng dẫn một số khó khăn, vướng mắc gặp phải trong quá trình áp dụng pháp luật",
+    "Kính gửi: Đoàn Đại biểu Quốc hội tỉnh Bình Dương",
+    "Viện kiểm sát nhân dân tối cao nhận được văn bản số 742/BDN ngày 14/6/2023 của Ban Dân nguyện đề nghị trả lời kiến nghị cử tri tỉnh Bình Dương đề nghị giải đáp, hướng dẫn một số khó khăn, vướng mắc gặp phải trong quá trình áp dụng pháp luật, Viện kiểm sát nhân dân tối cao báo cáo như sau:",
+    "1. Xác định tội danh 'tội làm giả con dấu, tài liệu của cơ quan, tổ chức?, hay <tội sử dụng con dấu, tài liệu giả của cơ quan, tổ chức\" Điều 341 Bộ luật hình sự là tội danh ghép của tội \"làm giả hoặc sử dụng tài liệu giả?. Hành vi khách quan của các tội này là <làm\" hoặc \"sử dụng? cũng như ý thức chủ quan của người đặt mua tài liệu giả đó về nhằm mục đích để sử dụng, giữa người đặt mua và người trực tiếp làm ra tài liệu giả không có mối quan hệ gì, không có thỏa thuận gì trước vể việc mỗi người sẽ thực hiện một công đoan trong việc làm ra tài liệu giả để bán lại cho người khác và mục đích của 02 đối tượng này đều hoàn toàn khác nhau. Một bên làm giả theo yêu cầu để bán lại cho người mua nhằm hưởng lợi, một bên cung cấp thông tin, trả tiền cho người làm để mua tài liệu giả theo đúng yêu cầu của mình về nhằm mục đích sử dụng Theo quy định tại Điều 17 của Bộ luật hình sự thì đồng phạm là trường hợp 02 người trở lên cố ý cùng thực hiện một tội phạm. Tuy nhiên, như đã phân tích ở trên thì thấy rằng ý thức chủ quan giữa người trực tiếp làm và người đặt mua là hoàn toàn khác nhau; do đó với các hành vi đặt mua tài liệu giả về sử dụng như trên khi bị phát hiện thì xử lý về tội \"Sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức? mới đúng về tội danh và lý luận. Hơn nữa, trước đó vào ngày 27/4/2021 Viện kiểm sát nhân dân tối cao cũng đã có Văn bản số 1648/VKSTC để trả lời thỉnh thị đối với Viện kiểm sát nhân dân tỉnh Bình Phước, tại mục 2 của Văn bản nêu rõ:' Trường hợp không xác định được người trực tiếp làm giả mà chỉ sử dụng thì xử lý tội \"Sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức. 1) cho đến nay Viện kiểm sát nhân dân tối cao vẫn giữ nguyên quan điểm hướng dẫn như trên.",
+    "2. Xác định tội danh \"đánh bạc?, \"tổ chức đánh bạc\" hay \"gá bạc\" A phạm tội \"đánh bạc\" do A có hành yi tham gia đánh bạc cùng các con bạc khác tại địa điểm do A quản lý với tổng số tiền dùng để đánh bạc từ 20.000.000 đồng trở lên, thỏa mãn cấu thành tội phạm của tội 66 'đánh bạc\" theo quy định tại Điều 321 Bộ luật hình sự: Do việc đánh bạc là ngẫu nhiên; không thường xuyên; không có hành vi rủ rê, lôi kéo và các hành vi khác thể hiện việc tổ chức đánh bạc và gá bạc nên không xử lý về tội 'tổ chức đánh bạc\"' hay (6 'gá bạc\". Để thống nhất khái niệm như thế nào là Gá bạc và Tổ chức đánh bạc thì cần phải có Nghị quyết hướng dẫn của Hội đồng Thẩm phán Tòa án nhân dân tối cao.",
+    "3. Vấn đề xác định tiền đánh bạc dưới hình thức cá độ bóng đá trong trường hợp A và B là bạn, cùng xem bóng đá, trong đó A tham khảo tỷ số cá cược của nhà mạng rồi cá cược cùng B Trong trường hợp này cần xem xét kỹ nội dung, cách thức thỏa thuận cá cược của A và B để xác định hình thức dánh bạc;, không phụ thuộc vào việc tham khảo tỷ số cá cược của nhà mạng. Nếu A và B là bạn, cùng xem bóng đá và cùng tham gia cá độ với nhau; A trực tiếp chung chi thắng thua với B, A chỉ tham khảo tỷ lệ cá cược của nhà mạng để cùng B thống nhất dựa vào tỉ lệ cá cược mà thắng thua với nhau thì A không phải chủ cá độ bóng đá, xác định tiền đánh bạc như trong trường hợp nhiều người cùng đánh bạc với nhau.",
+    "4. Việc mua bán số đề dựa theo kết quả xổ số của nhiều công ty xổ số của tỉnh, thành phố trong cùng 1 ngày có cộng dồn tính là 01 lần đánh bạc không? Theo quy định tại điểm b khoản 4 Điều 1 Nghị quyết 01/201O/NQ-HĐTP ngày 22/10/2010 của Hội đồng Thẩm phán Tòa án nhân dân tối cao thì trường hợp đánh bạc dưới hình thức chơi số đề thì một lần chơi số đề được hiểu là tham gia chơi trong một lô đề trong đó người chơi có thể chơi làm nhiều đợt, số tiền để xác định trách nhiệm hình sự là tổng số tiền, giá trị hiện vật dùng để chơi trong các đợt đó. Như vậy, trong cùng 1 ngày với 01 lần mở thưởng ở các đài, nếu người chơi số đề mua số đề của 01 chủ đề mà lấy kết quả ở các đài xổ số các tỉnh, thành phố khác nhau nhưng cùng thuộc một đài xổ số miền Trung hoặc miền Nam thì số tiền đánh bạc được xác định là tổng số tiền của tất cả các đài xổ số ở các tỉnh, thành phố thuộc 01 đài cộng lại cho 01 lần đánh bạc, vì trong cùng 01 ngày các đài xổ số ở các tỉnh, thành phố thuộc 01 đài xổ số miền Trung hoặc miền Nam đều mở thưởng cùng một thời điểm (hoàn thành 01 lần đánh bạc)",
+    "Viện kiểm sát nhân dân tối cao trân trọng báo cáo Đoàn Đại biểu Quốc hội tỉnh Bình Dương được biết./.",
+    "Nơi nhận: Như kính gửi; Ban Dân nguyện; Viện trưởng VKSNDTC; Vụ 12; Lưu: VT (Ib), V7 (2b),",
+    "KT: VIÊN TRƯỞNG PHÓ VIỆN TRƯỞNG",
+    "(Đã ký)",
+    "Nguyễn Quang Dũng"
+  ],
+  "searchKey": "cv 3671/vkstc-v7 cong van 3671/vkstc-v7 v/v giai dap, huong dan mot so kho khan, vuong mac gap phai trong qua trinh ap dung phap luat vien kiem sat nhan dan toi cao (vu 7) · hieu luc tu 07/09/2023 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 3 noi dung huong dan toi 3 dieu khoan",
+  "bodySearch": "cv 3671/vkstc-v7 cong van 3671/vkstc-v7 v/v giai dap, huong dan mot so kho khan, vuong mac gap phai trong qua trinh ap dung phap luat vien kiem sat nhan dan toi cao (vu 7) · hieu luc tu 07/09/2023 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 3 noi dung huong dan toi 3 dieu khoan muc 1 (xac dinh toi danh 'toi lam gia con dau, tai lieu cua co quan, to chuc?) ap dung cho dieu 341 blhs 2015 (quy doi tuong ung dieu 333 blhs 2026).  muc 1 (xac dinh toi danh 'toi lam gia con dau, tai lieu cua co quan, to chuc?) ap dung cho dieu 17 blhs 2015 (giu nguyen so dieu 17 blhs 2026).  muc 2 (xac dinh toi danh \"danh bac?, \"to chuc danh bac\" hay \"ga bac\" a pham t) ap dung cho dieu 321 blhs 2015 (quy doi tuong ung dieu 313 blhs 2026).  vien kiem sat nhan dan toi cao cong hoa xa hoi chu nghia viet nam doc lap ~ tu do hanh phuc so: 3671/vkstc-v7 — ha noi, ngay 07 thang 9 nam 2023 v/v de nghi giai dap, huong dan mot so kho khan, vuong mac gap phai trong qua trinh ap dung phap luat kinh gui: doan dai bieu quoc hoi tinh binh duong vien kiem sat nhan dan toi cao nhan duoc van ban so 742/bdn ngay 14/6/2023 cua ban dan nguyen de nghi tra loi kien nghi cu tri tinh binh duong de nghi giai dap, huong dan mot so kho khan, vuong mac gap phai trong qua trinh ap dung phap luat, vien kiem sat nhan dan toi cao bao cao nhu sau: 1. xac dinh toi danh 'toi lam gia con dau, tai lieu cua co quan, to chuc?, hay <toi su dung con dau, tai lieu gia cua co quan, to chuc\" dieu 341 bo luat hinh su la toi danh ghep cua toi \"lam gia hoac su dung tai lieu gia?. hanh vi khach quan cua cac toi nay la <lam\" hoac \"su dung? cung nhu y thuc chu quan cua nguoi dat mua tai lieu gia do ve nham muc dich de su dung, giua nguoi dat mua va nguoi truc tiep lam ra tai lieu gia khong co moi quan he gi, khong co thoa thuan gi truoc ve viec moi nguoi se thuc hien mot cong doan trong viec lam ra tai lieu gia de ban lai cho nguoi khac va muc dich cua 02 doi tuong nay deu hoan toan khac nhau. mot ben lam gia theo yeu cau de ban lai cho nguoi mua nham huong loi, mot ben cung cap thong tin, tra tien cho nguoi lam de mua tai lieu gia theo dung yeu cau cua minh ve nham muc dich su dung theo quy dinh tai dieu 17 cua bo luat hinh su thi dong pham la truong hop 02 nguoi tro len co y cung thuc hien mot toi pham. tuy nhien, nhu da phan tich o tren thi thay rang y thuc chu quan giua nguoi truc tiep lam va nguoi dat mua la hoan toan khac nhau; do do voi cac hanh vi dat mua tai lieu gia ve su dung nhu tren khi bi phat hien thi xu ly ve toi \"su dung con dau hoac tai lieu gia cua co quan, to chuc? moi dung ve toi danh va ly luan. hon nua, truoc do vao ngay 27/4/2021 vien kiem sat nhan dan toi cao cung da co van ban so 1648/vkstc de tra loi thinh thi doi voi vien kiem sat nhan dan tinh binh phuoc, tai muc 2 cua van ban neu ro:' truong hop khong xac dinh duoc nguoi truc tiep lam gia ma chi su dung thi xu ly toi \"su dung con dau hoac tai lieu gia cua co quan, to chuc. 1) cho den nay vien kiem sat nhan dan toi cao van giu nguyen quan diem huong dan nhu tren. 2. xac dinh toi danh \"danh bac?, \"to chuc danh bac\" hay \"ga bac\" a pham toi \"danh bac\" do a co hanh yi tham gia danh bac cung cac con bac khac tai dia diem do a quan ly voi tong so tien dung de danh bac tu 20.000.000 dong tro len, thoa man cau thanh toi pham cua toi 66 'danh bac\" theo quy dinh tai dieu 321 bo luat hinh su: do viec danh bac la ngau nhien; khong thuong xuyen; khong co hanh vi ru re, loi keo va cac hanh vi khac the hien viec to chuc danh bac va ga bac nen khong xu ly ve toi 'to chuc danh bac\"' hay (6 'ga bac\". de thong nhat khai niem nhu the nao la ga bac va to chuc danh bac thi can phai co nghi quyet huong dan cua hoi dong tham phan toa an nhan dan toi cao. 3. van de xac dinh tien danh bac duoi hinh thuc ca do bong da trong truong hop a va b la ban, cung xem bong da, trong do a tham khao ty so ca cuoc cua nha mang roi ca cuoc cung b trong truong hop nay can xem xet ky noi dung, cach thuc thoa thuan ca cuoc cua a va b de xac dinh hinh thuc danh bac;, khong phu thuoc vao viec tham khao ty so ca cuoc cua nha mang. neu a va b la ban, cung xem bong da va cung tham gia ca do voi nhau; a truc tiep chung chi thang thua voi b, a chi tham khao ty le ca cuoc cua nha mang de cung b thong nhat dua vao ti le ca cuoc ma thang thua voi nhau thi a khong phai chu ca do bong da, xac dinh tien danh bac nhu trong truong hop nhieu nguoi cung danh bac voi nhau. 4. viec mua ban so de dua theo ket qua xo so cua nhieu cong ty xo so cua tinh, thanh pho trong cung 1 ngay co cong don tinh la 01 lan danh bac khong? theo quy dinh tai diem b khoan 4 dieu 1 nghi quyet 01/201o/nq-hdtp ngay 22/10/2010 cua hoi dong tham phan toa an nhan dan toi cao thi truong hop danh bac duoi hinh thuc choi so de thi mot lan choi so de duoc hieu la tham gia choi trong mot lo de trong do nguoi choi co the choi lam nhieu dot, so tien de xac dinh trach nhiem hinh su la tong so tien, gia tri hien vat dung de choi trong cac dot do. nhu vay, trong cung 1 ngay voi 01 lan mo thuong o cac dai, neu nguoi choi so de mua so de cua 01 chu de ma lay ket qua o cac dai xo so cac tinh, thanh pho khac nhau nhung cung thuoc mot dai xo so mien trung hoac mien nam thi so tien danh bac duoc xac dinh la tong so tien cua tat ca cac dai xo so o cac tinh, thanh pho thuoc 01 dai cong lai cho 01 lan danh bac, vi trong cung 01 ngay cac dai xo so o cac tinh, thanh pho thuoc 01 dai xo so mien trung hoac mien nam deu mo thuong cung mot thoi diem (hoan thanh 01 lan danh bac) vien kiem sat nhan dan toi cao tran trong bao cao doan dai bieu quoc hoi tinh binh duong duoc biet./. noi nhan: nhu kinh gui; ban dan nguyen; vien truong vksndtc; vu 12; luu: vt (ib), v7 (2b), kt: vien truong pho vien truong (da ky) nguyen quang dung",
+  "contentSha256": "c58174cac452bd17afa70e45e8f9061fb2cebb84420ff51e0018e9f227efa667"
+}

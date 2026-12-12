@@ -1,0 +1,414 @@
+{
+  "id": "cv-851-vkstc-v2",
+  "code": "CV 851/VKSTC-V2",
+  "category": "nghi_quyet",
+  "docType": "cong_van_hd",
+  "docTypeLabel": "Công văn giải đáp VKSNDTC",
+  "issuingBody": "Viện kiểm sát nhân dân tối cao (Vụ 2)",
+  "issuedDate": "2026-02-23",
+  "effectiveDate": "2026-02-23",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 23/02/2026",
+  "title": "Công văn 851/VKSTC-V2 V/v giải đáp, hướng dẫn nghiệp vụ giải quyết các vụ án đánh bạc, tổ chức đánh bạc, gá bạc",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015, BLTTHS 2015, Luật XLVPHC 2012/2025 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015",
+    "bltths": "2015",
+    "xlvphc": "2012_2025"
+  },
+  "subtitle": "Viện kiểm sát nhân dân tối cao (Vụ 2) · Hiệu lực từ 23/02/2026 · Áp dụng cho BLHS 2015, BLTTHS 2015, Luật XLVPHC 2012/2025 (đối chiếu Luật 2026) · Liên kết 19 nội dung hướng dẫn tới 12 điều khoản",
+  "sourceUrl": "local://Cv 851 23-02-2026 hướng dẫn 321, 322.pdf",
+  "targetCodes": [
+    "blhs",
+    "bltths",
+    "xlvphc"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "313",
+      "citedEdition": "2015",
+      "citedArticleNum": "321",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 1",
+      "sourceRef": "Câu 1 — Về truy cứu trách nhiệm hình sự của thư ký ghi số đề vừa chuyển một phần ch",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 321 BLHS 2015 (quy đổi tương ứng Điều 313 BLHS 2026).",
+      "excerpt": "Câu hỏi 1: Về truy cứu trách nhiệm hình sự của thư ký ghi số đề vừa chuyển một phần cho chủ đề vừa giữ lại để ăn thua trực tiếp đối với các con bạc thì bị xử lý về tội gì?\nTrả lời: Hành vi thư ký đề giữ lại một phần lô, đề để ăn thua trực tiếp đối với các con bạc thì xử lý về tội Đánh bạc theo Điều 321 Bộ luật hình sự. Hành vi thư ký chuyển một phần lô, đề cho chủ đề thì xử lý về tội Tổ chức đánh bạc hoặc tội Đánh bạc quy định tại Điều 321 hoặc Điều 322 Bộ luật hình sự với vai trò đồng phạm."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "314",
+      "citedEdition": "2015",
+      "citedArticleNum": "322",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 1",
+      "sourceRef": "Câu 1 — Về truy cứu trách nhiệm hình sự của thư ký ghi số đề vừa chuyển một phần ch",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 322 BLHS 2015 (quy đổi tương ứng Điều 314 BLHS 2026).",
+      "excerpt": "Câu hỏi 1: Về truy cứu trách nhiệm hình sự của thư ký ghi số đề vừa chuyển một phần cho chủ đề vừa giữ lại để ăn thua trực tiếp đối với các con bạc thì bị xử lý về tội gì?\nTrả lời: Hành vi thư ký đề giữ lại một phần lô, đề để ăn thua trực tiếp đối với các con bạc thì xử lý về tội Đánh bạc theo Điều 321 Bộ luật hình sự. Hành vi thư ký chuyển một phần lô, đề cho chủ đề thì xử lý về tội Tổ chức đánh bạc hoặc tội Đánh bạc quy định tại Điều 321 hoặc Điều 322 Bộ luật hình sự với vai trò đồng phạm."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "314",
+      "citedEdition": "2015",
+      "citedArticleNum": "322",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 2",
+      "sourceRef": "Câu 2 — Về hành vi bán số đề của một người mà trực tiếp người này ăn thua với người",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 322 BLHS 2015 (quy đổi tương ứng Điều 314 BLHS 2026).",
+      "excerpt": "Câu hỏi 2: Về hành vi bán số đề của một người mà trực tiếp người này ăn thua với người chơi đề, trong đó có ngày thu được số tiền bán đề trên 20 triệu đồng; có ngày dưới 20 triệu đồng Vậy xử lý người này về một tội Tổ chức đánh bạc hay cả hai tội Đánh bạc và tội Tổ chức đánh bạc?\nTrả lời: Mặc dù số tiền trên 20 triệu đồng đủ định lượng được quy định tại Điều 322 Bộ luật hình sự; nhưng về bản chất người này ghi đề để trực tiếp ăn thua với các người chơi đề, do đó xử lý về tội Đánh bạc theo quy định tại Điều 321 Bộ luật hình sự."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "313",
+      "citedEdition": "2015",
+      "citedArticleNum": "321",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 2",
+      "sourceRef": "Câu 2 — Về hành vi bán số đề của một người mà trực tiếp người này ăn thua với người",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 321 BLHS 2015 (quy đổi tương ứng Điều 313 BLHS 2026).",
+      "excerpt": "Câu hỏi 2: Về hành vi bán số đề của một người mà trực tiếp người này ăn thua với người chơi đề, trong đó có ngày thu được số tiền bán đề trên 20 triệu đồng; có ngày dưới 20 triệu đồng Vậy xử lý người này về một tội Tổ chức đánh bạc hay cả hai tội Đánh bạc và tội Tổ chức đánh bạc?\nTrả lời: Mặc dù số tiền trên 20 triệu đồng đủ định lượng được quy định tại Điều 322 Bộ luật hình sự; nhưng về bản chất người này ghi đề để trực tiếp ăn thua với các người chơi đề, do đó xử lý về tội Đánh bạc theo quy định tại Điều 321 Bộ luật hình sự."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "314",
+      "citedEdition": "2015",
+      "citedArticleNum": "322",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 6",
+      "sourceRef": "Câu 6 — Đối với tội Gá bạc quy định tại Điều 322 Bộ luật hình sự có bắt buộc phải c",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 322 BLHS 2015 (quy đổi tương ứng Điều 314 BLHS 2026).",
+      "excerpt": "Câu hỏi 6: Đối với tội Gá bạc quy định tại Điều 322 Bộ luật hình sự có bắt buộc phải có hành vi thu tiền hồ hay không?\nTrả lời: Gá bạc cần hiểu là cho người khác sử dụng địa điểm thuộc quyền sở hữu hoặc quản lý của mình (nhà ở, cửa hàng khách sạn, phòng trọ tàu, xe, thuyền; bè. dùng để đánh bạc trái phép nhằm mục đích thu lợi bất chính. Trường hợp không thu lợi bất chính thì xem xét về hành vi đồng phạm tội Tổ chức đánh bạc hoặc đồng phạm tội Đánh bạc."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "314",
+      "citedEdition": "2015",
+      "citedArticleNum": "322",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 7",
+      "sourceRef": "Câu 7 — Tại điểm c khoản 1 Điều 322 Bộ luật Hình sự: \"Có tổ chức nơi cầm cố tài sản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 322 BLHS 2015 (quy đổi tương ứng Điều 314 BLHS 2026).",
+      "excerpt": "Câu hỏi 7: Tại điểm c khoản 1 Điều 322 Bộ luật Hình sự: \"Có tổ chức nơi cầm cố tài sản cho người tham gia đánh bạc; có lắp đặt trang thiết bị phục vụ cho việc đánh bạc hoặc phân công người canh gác, người phục vụ khi đánh bạc; sắp đặt lối thoát khi bị vây bắt, sử dụng phương tiện để trợ giúp cho việc đánh bạc Như vậy, có phải thỏa mãn hết các dấu hiệu này không?\nTrả lời: Chỉ cần thỏa mãn một trong các hành vi được mô tả trong cấu thành là đủ điều kiện có thể truy cứu trách nhiệm hình sự người phạm tội về tội Tổ chức đánh bạc.",
+      "citedClause": "điểm c khoản 1",
+      "clause2026": "điểm c khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "314",
+      "citedEdition": "2015",
+      "citedArticleNum": "322",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 8",
+      "sourceRef": "Câu 8 — Cách hiểu dúng về tình tiết 'trong cùng một lần quy định tại điểm c khoản 1",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 322 BLHS 2015 (quy đổi tương ứng Điều 314 BLHS 2026).",
+      "excerpt": "Câu hỏi 8: Cách hiểu dúng về tình tiết 'trong cùng một lần quy định tại điểm c khoản 1 Điều 322 Bộ luật hình sự.\nTrả lời: Một lần có thể chỉ 1 hoặc bao gồm nhiều đợt, vì vậy 'trong cùng một lần cần được hiểu là tham gia chơi trong một lô đề, tham gia cá độ trong một trận bóng đá, tham gia cá độ trong một kỳ dua ngựa.. trong đó số tiền, hiện vật dùng đánh bạc để làm căn cứ xác định có cấu thành tội phạm hay không là số tiền mà tổng nhiều đợt có trị giá 20 triệu đồng trở lên",
+      "citedClause": "điểm c khoản 1",
+      "clause2026": "điểm c khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "157",
+      "citedEdition": "2015",
+      "citedArticleNum": "174",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 12",
+      "sourceRef": "Câu 12 — Trường hợp một người sử dụng các thiết bị để gian lận khi thực hiện hành vi",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 174 BLHS 2015 (quy đổi tương ứng Điều 157 BLHS 2026).",
+      "excerpt": "Câu hỏi 12. Trường hợp một người sử dụng các thiết bị để gian lận khi thực hiện hành vi đánh bạc nhằm mục đích chiếm đoạt tài sản thì xử lý về tội gì?\nTrả lời: Trường hợp người đánh bạc, tổ chức đánh bạc không phải vì mục dích thẳng thua bằng tiền; hiện vật mà sử dụng thiết bị gian lận nhằm mục đích chiếm đoạt tài sản của những người tham gia đánh bạc khác thì phải xác định việc đánh bạc, tổ chức đánh bạc là phương thức, thủ đoạn để thực hiện hành vi lừa đảo nhằm chiếm đoạt tài sản của người khác. Trường hợp này phải xác định hành vi này cấu thành tội Lừa đảo chiếm đoạt tài sản quy định tại Điều 174 của Bộ luật hình sự."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "314",
+      "citedEdition": "2015",
+      "citedArticleNum": "322",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 13",
+      "sourceRef": "Câu 13 — Phân biệt 'trang thiết bị phục vụ cho việc đánh bạc và 'phương tiện để trợ",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 322 BLHS 2015 (quy đổi tương ứng Điều 314 BLHS 2026).",
+      "excerpt": "Câu hỏi 13: Phân biệt 'trang thiết bị phục vụ cho việc đánh bạc và 'phương tiện để trợ giúp cho việc đánh bạc theo quy định tại điểm d khoản 1 Điều 322 Bộ luật Hình sự?\nTrả lời: Trang thiết bị phục vụ đánh bạc là thiết bị mà đối tượng lắp đặt nhằm cảnh giới, quan sát người lạ. để đối phó; che dấu hành vi đánh bạc.\nVí dụ: Camera; thiết bị ghi âm, ghi hình. Phương tiện trợ giúp cho việc đánh bạc là công cụ dùng vào việc đánh bạc.\nVí dụ: tivi kết nối Internet để tải các trận đá gà trực tuyển nhằm cá cược ăn thua bằng tiền.",
+      "citedClause": "điểm d khoản 1",
+      "clause2026": "điểm d khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "d"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "92",
+      "citedEdition": "2015",
+      "citedArticleNum": "87",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; t",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 87 BLTTHS 2015 (quy đổi tương ứng Điều 92 BLTTHS 2026).",
+      "excerpt": "Câu hỏi 16: Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; tài khoản mạng xã hội, ứng dụng nhắn tin (Zalo; Telegram; Signal. 2) khi không có mặt người sử dụng hoặc không cung cấp mật khẩu, có được coi là hợp pháp không? Căn cứ pháp lý?\nTrả lời: Được coi là hợp pháp, nếu đảm bảo: Có quyết định tố tụng hợp pháp (khám xét, thu giữ); việc mở khóa; trích xuất do cơ quan có chuyên môn thực hiện; lập biên bản đầy đủ, có người chứng kiến. Căn cứ: Điều 87, 88, 89, 106, 192, 195 Bộ luật Tố tụng hình sự năm 2015; Điều 26 của Luật An ninh mạng năm 2018."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "93",
+      "citedEdition": "2015",
+      "citedArticleNum": "88",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; t",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 88 BLTTHS 2015 (quy đổi tương ứng Điều 93 BLTTHS 2026).",
+      "excerpt": "Câu hỏi 16: Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; tài khoản mạng xã hội, ứng dụng nhắn tin (Zalo; Telegram; Signal. 2) khi không có mặt người sử dụng hoặc không cung cấp mật khẩu, có được coi là hợp pháp không? Căn cứ pháp lý?\nTrả lời: Được coi là hợp pháp, nếu đảm bảo: Có quyết định tố tụng hợp pháp (khám xét, thu giữ); việc mở khóa; trích xuất do cơ quan có chuyên môn thực hiện; lập biên bản đầy đủ, có người chứng kiến. Căn cứ: Điều 87, 88, 89, 106, 192, 195 Bộ luật Tố tụng hình sự năm 2015; Điều 26 của Luật An ninh mạng năm 2018."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "94",
+      "citedEdition": "2015",
+      "citedArticleNum": "89",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; t",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 89 BLTTHS 2015 (quy đổi tương ứng Điều 94 BLTTHS 2026).",
+      "excerpt": "Câu hỏi 16: Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; tài khoản mạng xã hội, ứng dụng nhắn tin (Zalo; Telegram; Signal. 2) khi không có mặt người sử dụng hoặc không cung cấp mật khẩu, có được coi là hợp pháp không? Căn cứ pháp lý?\nTrả lời: Được coi là hợp pháp, nếu đảm bảo: Có quyết định tố tụng hợp pháp (khám xét, thu giữ); việc mở khóa; trích xuất do cơ quan có chuyên môn thực hiện; lập biên bản đầy đủ, có người chứng kiến. Căn cứ: Điều 87, 88, 89, 106, 192, 195 Bộ luật Tố tụng hình sự năm 2015; Điều 26 của Luật An ninh mạng năm 2018."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "111",
+      "citedEdition": "2015",
+      "citedArticleNum": "106",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; t",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 106 BLTTHS 2015 (quy đổi tương ứng Điều 111 BLTTHS 2026).",
+      "excerpt": "Câu hỏi 16: Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; tài khoản mạng xã hội, ứng dụng nhắn tin (Zalo; Telegram; Signal. 2) khi không có mặt người sử dụng hoặc không cung cấp mật khẩu, có được coi là hợp pháp không? Căn cứ pháp lý?\nTrả lời: Được coi là hợp pháp, nếu đảm bảo: Có quyết định tố tụng hợp pháp (khám xét, thu giữ); việc mở khóa; trích xuất do cơ quan có chuyên môn thực hiện; lập biên bản đầy đủ, có người chứng kiến. Căn cứ: Điều 87, 88, 89, 106, 192, 195 Bộ luật Tố tụng hình sự năm 2015; Điều 26 của Luật An ninh mạng năm 2018."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "209",
+      "citedEdition": "2015",
+      "citedArticleNum": "192",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; t",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 192 BLTTHS 2015 (quy đổi tương ứng Điều 209 BLTTHS 2026).",
+      "excerpt": "Câu hỏi 16: Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; tài khoản mạng xã hội, ứng dụng nhắn tin (Zalo; Telegram; Signal. 2) khi không có mặt người sử dụng hoặc không cung cấp mật khẩu, có được coi là hợp pháp không? Căn cứ pháp lý?\nTrả lời: Được coi là hợp pháp, nếu đảm bảo: Có quyết định tố tụng hợp pháp (khám xét, thu giữ); việc mở khóa; trích xuất do cơ quan có chuyên môn thực hiện; lập biên bản đầy đủ, có người chứng kiến. Căn cứ: Điều 87, 88, 89, 106, 192, 195 Bộ luật Tố tụng hình sự năm 2015; Điều 26 của Luật An ninh mạng năm 2018."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "212",
+      "citedEdition": "2015",
+      "citedArticleNum": "195",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; t",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 195 BLTTHS 2015 (quy đổi tương ứng Điều 212 BLTTHS 2026).",
+      "excerpt": "Câu hỏi 16: Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; tài khoản mạng xã hội, ứng dụng nhắn tin (Zalo; Telegram; Signal. 2) khi không có mặt người sử dụng hoặc không cung cấp mật khẩu, có được coi là hợp pháp không? Căn cứ pháp lý?\nTrả lời: Được coi là hợp pháp, nếu đảm bảo: Có quyết định tố tụng hợp pháp (khám xét, thu giữ); việc mở khóa; trích xuất do cơ quan có chuyên môn thực hiện; lập biên bản đầy đủ, có người chứng kiến. Căn cứ: Điều 87, 88, 89, 106, 192, 195 Bộ luật Tố tụng hình sự năm 2015; Điều 26 của Luật An ninh mạng năm 2018."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "92",
+      "citedEdition": "2015",
+      "citedArticleNum": "87",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 17",
+      "sourceRef": "Câu 17 — Trường hợp dữ liệu điện tử gốc bị xóa hoặc bị thất thoát, chỉ còn bản sao,",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 87 BLTTHS 2015 (quy đổi tương ứng Điều 92 BLTTHS 2026).",
+      "excerpt": "Câu hỏi 17: Trường hợp dữ liệu điện tử gốc bị xóa hoặc bị thất thoát, chỉ còn bản sao, bản chụp màn hình được thu thập từ nguồn khác, thì có được coi là nguồn chứng cứ chứng minh trong vụ án theo quy định tại Điều 87 Bộ luật tố tụng hình sự hay không?\nTrả lời: Nếu có căn cứ xác định dữ liệu điện tử này có nguồn gốc từ bản sao, bản chụp màn hình được thu thập từ nguồn khác là thông tin có liên quan đến vụ án do người có thẩm quyền tố tụng thu thập và được thu thập theo đúng trình tự tố tụng hình sự và phù hợp với các tài liệu; chứng cứ khác (lời khai; sao kê ngân hàng: dữ liệu nhà mạng; giám định kỹ thuật số."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "187",
+      "citedEdition": "2015",
+      "citedArticleNum": "170",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 18",
+      "sourceRef": "Câu 18 — Khi bắt giữ quả tang vụ tổ chức đánh bạc và đánh bạc, Cơ quan điều tra đã t",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 170 BLTTHS 2015 (quy đổi tương ứng Điều 187 BLTTHS 2026).",
+      "excerpt": "Câu hỏi 18. Khi bắt giữ quả tang vụ tổ chức đánh bạc và đánh bạc, Cơ quan điều tra đã thu giữ được 01 chiếc xe máy do đối tượng tham gia đánh bạc bỏ lại khi chạy trốn. Đến khi kết thúc điều tra vụ án vẫn chưa xác định được đối tượng bỏ trốn thì Cơ quan điều tra có ra quyết định tách hành vi của đối tượng bỏ trốn kèm theo chiếc xe máy đã thu giữ để tiếp tục điều tra làm rõ hay không?\nTrả lời: Nếu kết thúc điều tra vụ án vẫn chưa chứng minh được hành vi phạm tội của đối tượng đến đánh bạc bỏ trốn thì phải tách vụ án về hành vi và chiếc xe máy của đối tượng bỏ trốn để tạm đình chỉ theo Điều 170 và điểm a khoản 1 Điều 229 Bộ luật tố tụng hình sự:"
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "246",
+      "citedEdition": "2015",
+      "citedArticleNum": "229",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 18",
+      "sourceRef": "Câu 18 — Khi bắt giữ quả tang vụ tổ chức đánh bạc và đánh bạc, Cơ quan điều tra đã t",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 229 BLTTHS 2015 (quy đổi tương ứng Điều 246 BLTTHS 2026).",
+      "excerpt": "Câu hỏi 18. Khi bắt giữ quả tang vụ tổ chức đánh bạc và đánh bạc, Cơ quan điều tra đã thu giữ được 01 chiếc xe máy do đối tượng tham gia đánh bạc bỏ lại khi chạy trốn. Đến khi kết thúc điều tra vụ án vẫn chưa xác định được đối tượng bỏ trốn thì Cơ quan điều tra có ra quyết định tách hành vi của đối tượng bỏ trốn kèm theo chiếc xe máy đã thu giữ để tiếp tục điều tra làm rõ hay không?\nTrả lời: Nếu kết thúc điều tra vụ án vẫn chưa chứng minh được hành vi phạm tội của đối tượng đến đánh bạc bỏ trốn thì phải tách vụ án về hành vi và chiếc xe máy của đối tượng bỏ trốn để tạm đình chỉ theo Điều 170 và điểm a khoản 1 Điều 229 Bộ luật tố tụng hình sự:",
+      "citedClause": "điểm a khoản 1",
+      "clause2026": "điểm a khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "xlvphc",
+      "articleId": "52",
+      "citedEdition": "2012_2025",
+      "citedArticleNum": "63",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 20",
+      "sourceRef": "Câu 20 — Đối tượng B có đơn gửi Cơ quan điều tra tố giác A có hành vi gây thương tíc",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 63 Luật XLVPHC 2012/2025 (quy đổi tương ứng Điều 52 Luật XLVPHC 2026).",
+      "excerpt": "Câu hỏi 20: Đối tượng B có đơn gửi Cơ quan điều tra tố giác A có hành vi gây thương tích cho\nB. Kết quả xác minh xác định khi A và B cùng các đối tượng khác đánh bạc thì xảy ra mâu thuẫn, A đã dùng gây gây thương tích cho B, bị tổn hại 9% sức khỏe. Trước khi kết thúc xác minh, B rút đơn tố giác đối với A, tài liệu thu thập đủ căn cứ chứng minh A và B phạm tội đánh bạc, Cơ quan điều tra ra quyết định khởi tố vụ án để điều tra về tội đánh bạc, không ra quyết định không khởi tố về hành vi cố ý gây thương tích có dúng hay không?\nTrả lời: Trong trường hợp này cùng một thời điểm Cơ quan điều tra vừa thụ lý tố giác vừa giải quyết nguồn tin về tội phạm, kết quả xác minh Cơ quan điều tra ra quyết định khởi tố vụ án để điều tra về tội đánh bạc. Đồng thời làm thủ tục chuyển Cơ quan Công an có thẩm quyền xử phạt hành chính về hành vi cố ý gây thương tích do người bị hại rút đơn tố giác theo quy định tại Điều 63 Luật Xử lý vi phạm hành chính. Trên đây là những khó khăn; vướng mắc, Vụ 2 sao gửi để các đơn vị tham khảo vận dụng trong quá trình giải quyết các vụ án đánh bạc; tổ chức đánh bạc./.\nNơi nhận: Như kính gửi; Đlc Nguyễn Quang Dũng Phó VT VKSNDTC (để báo cáo); Lưu: VT, Vụ 2.\nTL. VIỆN TRƯỞNG VỤ TRƯỞNG\nVỤ CÔNG TÓ VÀ KIỂM SÁT ĐIỀU TRA ÁN TRẬT TỰ XÃ HỘI\nLê Minh Long"
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "313",
+      "citedNum": "321",
+      "citedEdition": "2015",
+      "label": "Đ.321 (2015) → Đ.313 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "314",
+      "citedNum": "322",
+      "citedEdition": "2015",
+      "label": "Đ.322 (2015) → Đ.314 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "157",
+      "citedNum": "174",
+      "citedEdition": "2015",
+      "label": "Đ.174 (2015) → Đ.157 (BLHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "92",
+      "citedNum": "87",
+      "citedEdition": "2015",
+      "label": "Đ.87 (2015) → Đ.92 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "93",
+      "citedNum": "88",
+      "citedEdition": "2015",
+      "label": "Đ.88 (2015) → Đ.93 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "94",
+      "citedNum": "89",
+      "citedEdition": "2015",
+      "label": "Đ.89 (2015) → Đ.94 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "111",
+      "citedNum": "106",
+      "citedEdition": "2015",
+      "label": "Đ.106 (2015) → Đ.111 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "209",
+      "citedNum": "192",
+      "citedEdition": "2015",
+      "label": "Đ.192 (2015) → Đ.209 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "212",
+      "citedNum": "195",
+      "citedEdition": "2015",
+      "label": "Đ.195 (2015) → Đ.212 (BLTTHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO",
+    "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập Tự do Hạnh phúc",
+    "Số: 851/VKSTC-V2",
+    "V/v giải đáp, hướng dẫn nghiệp vụ giải quyết các vụ án đánh bạc, tổ chức đánh bạc, gá bạc",
+    "Hà Nội, ngày 23 tháng 02 năm 2026",
+    "Kính gửi: Viện kiểm sát nhân dân các tỉnh, thành phố trực thuộc Trung ương",
+    "Thực hiện Kết luận chỉ đạo của đồng chí Nguyễn Quang Dũng Phó Viện trưởng Viện kiểm sát nhân dân tối cao tại Hội nghị: Tăng cường trách nhiệm công tố, kiểm sát việc khởi tố, điều tra; truy tố các vụ án Đánh bạc, Tổ chức đánh bạc và Gá bạc đáp ứng yêu cầu đấu tranh phòng, chống tội phạm trong tình hình mới tổ chức ngày 20/01/2026. Sau khi trao đổi thống nhất với Vụ 14, Vụ 2 hướng dẫn giải quyết tạm thời một số khó khăn; vướng mắc trong việc giải quyết các vụ án đánh bạc, tổ chức đánh bạc;, gá bạc như sau:",
+    "Câu hỏi 1: Về truy cứu trách nhiệm hình sự của thư ký ghi số đề vừa chuyển một phần cho chủ đề vừa giữ lại để ăn thua trực tiếp đối với các con bạc thì bị xử lý về tội gì?",
+    "Trả lời: Hành vi thư ký đề giữ lại một phần lô, đề để ăn thua trực tiếp đối với các con bạc thì xử lý về tội Đánh bạc theo Điều 321 Bộ luật hình sự. Hành vi thư ký chuyển một phần lô, đề cho chủ đề thì xử lý về tội Tổ chức đánh bạc hoặc tội Đánh bạc quy định tại Điều 321 hoặc Điều 322 Bộ luật hình sự với vai trò đồng phạm.",
+    "Câu hỏi 2: Về hành vi bán số đề của một người mà trực tiếp người này ăn thua với người chơi đề, trong đó có ngày thu được số tiền bán đề trên 20 triệu đồng; có ngày dưới 20 triệu đồng Vậy xử lý người này về một tội Tổ chức đánh bạc hay cả hai tội Đánh bạc và tội Tổ chức đánh bạc?",
+    "Trả lời: Mặc dù số tiền trên 20 triệu đồng đủ định lượng được quy định tại Điều 322 Bộ luật hình sự; nhưng về bản chất người này ghi đề để trực tiếp ăn thua với các người chơi đề, do đó xử lý về tội Đánh bạc theo quy định tại Điều 321 Bộ luật hình sự.",
+    "Câu hỏi 3: Đối tượng đăng nhập vào tài khoan của mình trên trang Website để cá độ bóng đá, chơi bài, đặt cược nhiều lần mà mỗi lần đặt cược đều dưới 5 triệu đồng nhưng tổng số tiền các lần đặt cược trên 5 triệu đồng thì có cấu thành tội Đánh bạc không?",
+    "Trả lời: Một lần đánh bạc trực tuyến trên trang Website để cá độ bóng đá, chơi bài_được tính kể từ khi đăng nhập đến khi đăng xuất tài khoản ra khỏi trang Web hoặc phần mềm đó. Số tiền đánh bạc là tổng số tiền đã sử dụng đặt cược các lần trong lần đăng nhập đó.",
+    "Câu hỏi 4: Số tiền phải chịu trách nhiệm hình sự đối với những người tham gia đánh bạc bằng hình thức đá gà mà có người ghi 'biện gà khi đang diễn ra mà chưa kết thúc?",
+    "Trả lời: Việc tổ chức đánh bạc, đánh bạc thông thông qua đá gà có người ghi biện gà đang diễn ra chưa kết thúc mà bị bắt; thì số tiền những người đá gà phải chịu trách nhiệm là số tiền mà 'biện gà đã ghi cho người đó.",
+    "Câu hỏi 5: Chủ sới gà tổ chức nhiều trận đá gà cá cược ăn tiền, nhưng mỗi trận đều dưới 5 triệu đồng. Xác định số tiền tổ chức đánh bạc như thế nào?",
+    "Trả lời: Chủ sới gà tổ chức nhiều trận đá gà, nếu tổ chức các trận có tính liên tục, kế tiếp nhau về mặt thời gian hoặc đồng thời tổ chức trong một giải đấu có kế hoạch rõ ràng thì phải cộng tổng số tiền cá cược của các trận đá gà, nếu tổng số tiền cá cược trên 5 triệu thì xử lý về tội đánh bạc; nếu trên 20 triệu đồng hoặc trên 10 người tham gia cá cược thì xử lý về tội Tổ chức đánh bạc. Trường hợp các trận không có tính liên tục; kế tiếp nhau về mặt thời gian thì phải xem xét xử lý trách nhiệm theo từng trận; nếu không đủ căn cứ truy cứu trách nhiệm hình sự từng trận thì không xử lý hình sự.",
+    "Câu hỏi 6: Đối với tội Gá bạc quy định tại Điều 322 Bộ luật hình sự có bắt buộc phải có hành vi thu tiền hồ hay không?",
+    "Trả lời: Gá bạc cần hiểu là cho người khác sử dụng địa điểm thuộc quyền sở hữu hoặc quản lý của mình (nhà ở, cửa hàng khách sạn, phòng trọ tàu, xe, thuyền; bè. dùng để đánh bạc trái phép nhằm mục đích thu lợi bất chính. Trường hợp không thu lợi bất chính thì xem xét về hành vi đồng phạm tội Tổ chức đánh bạc hoặc đồng phạm tội Đánh bạc.",
+    "Câu hỏi 7: Tại điểm c khoản 1 Điều 322 Bộ luật Hình sự: \"Có tổ chức nơi cầm cố tài sản cho người tham gia đánh bạc; có lắp đặt trang thiết bị phục vụ cho việc đánh bạc hoặc phân công người canh gác, người phục vụ khi đánh bạc; sắp đặt lối thoát khi bị vây bắt, sử dụng phương tiện để trợ giúp cho việc đánh bạc Như vậy, có phải thỏa mãn hết các dấu hiệu này không?",
+    "Trả lời: Chỉ cần thỏa mãn một trong các hành vi được mô tả trong cấu thành là đủ điều kiện có thể truy cứu trách nhiệm hình sự người phạm tội về tội Tổ chức đánh bạc.",
+    "Câu hỏi 8: Cách hiểu dúng về tình tiết 'trong cùng một lần quy định tại điểm c khoản 1 Điều 322 Bộ luật hình sự.",
+    "Trả lời: Một lần có thể chỉ 1 hoặc bao gồm nhiều đợt, vì vậy 'trong cùng một lần cần được hiểu là tham gia chơi trong một lô đề, tham gia cá độ trong một trận bóng đá, tham gia cá độ trong một kỳ dua ngựa.. trong đó số tiền, hiện vật dùng đánh bạc để làm căn cứ xác định có cấu thành tội phạm hay không là số tiền mà tổng nhiều đợt có trị giá 20 triệu đồng trở lên",
+    "Câu hỏi 9: Trường hợp một người nhiều lần thực hiện hành vi đánh bạc mà tổng số tiền; giá trị hiện vật dùng đánh bạc của từng lần đều dưới 5 triệu đồng và các hành vi này chưa bị xử phạt vi phạm hành chính, chưa hết thời hiệu xử phạt vi phạm hành chính?",
+    "Trả lời: Nếu tất cả các lần đánh bạc đều dưới 5 triệu đồng mà chưa bị xử phạt hành chính và chưa hết thời hiệu xử phạt vi phạm hành chính thì không phải chịu trách nhiệm hình sự.",
+    "Câu hỏi 10: Trường hợp một người nhiều lần thực hiện hành vi đánh bạc mà tổng số tiền sử dụng để đánh bạc là 100 triệu đồng trong đó có 1 lần đánh bạc là 5 triệu đồng, những lần còn lại mỗi lần đều dưới 5 triệu đồng và về nhân thân người này chưa có tiền án, tiền sự về hành vi tổ chức đánh bạc, gá bạc, đánh bạc thì số tiền phải chịu trách nhiệm hình sự là 5 triệu đồng 7 hay 100 triệu đồng?",
+    "Trả lời: Người dó phải chịu trách nhiệm hình sự với số tiền là 5 triệu đồng và bị truy thu cả số tiền 95 triệu đồng để sung công quỹ.",
+    "Câu hỏi 11: Trường hợp một người đã bị xử phạt vi phạm hành chính về hành vi đánh bạc chưa hết thời hạn để được coi là chưa bị xử phạt vi phạm hành chính nay lại tiếp tục thực hiện 03 hành vi đánh bạc, tổ chức đánh bạc hoặc gá bạc đều dưới mức truy cứu trách nhiệm hình sự thì có được áp dụng là tình tiết định tội đối với cả 03 hành vi trên hay không?",
+    "Trả lời: Trường hợp này tình tiết đã bị xử phạt hành chính được áp dụng đối với cả 03 hành vi đánh bạc, tổ chức đánh bạc hoặc gá bạc dưới mức truy cứu trách nhiệm hình sự để xử lý về các tội Đánh bạc; Tổ chức đánh bạc, gá bạc.",
+    "Câu hỏi 12. Trường hợp một người sử dụng các thiết bị để gian lận khi thực hiện hành vi đánh bạc nhằm mục đích chiếm đoạt tài sản thì xử lý về tội gì?",
+    "Trả lời: Trường hợp người đánh bạc, tổ chức đánh bạc không phải vì mục dích thẳng thua bằng tiền; hiện vật mà sử dụng thiết bị gian lận nhằm mục đích chiếm đoạt tài sản của những người tham gia đánh bạc khác thì phải xác định việc đánh bạc, tổ chức đánh bạc là phương thức, thủ đoạn để thực hiện hành vi lừa đảo nhằm chiếm đoạt tài sản của người khác. Trường hợp này phải xác định hành vi này cấu thành tội Lừa đảo chiếm đoạt tài sản quy định tại Điều 174 của Bộ luật hình sự.",
+    "Câu hỏi 13: Phân biệt 'trang thiết bị phục vụ cho việc đánh bạc và 'phương tiện để trợ giúp cho việc đánh bạc theo quy định tại điểm d khoản 1 Điều 322 Bộ luật Hình sự?",
+    "Trả lời: Trang thiết bị phục vụ đánh bạc là thiết bị mà đối tượng lắp đặt nhằm cảnh giới, quan sát người lạ. để đối phó; che dấu hành vi đánh bạc.",
+    "Ví dụ: Camera; thiết bị ghi âm, ghi hình. Phương tiện trợ giúp cho việc đánh bạc là công cụ dùng vào việc đánh bạc.",
+    "Ví dụ: tivi kết nối Internet để tải các trận đá gà trực tuyển nhằm cá cược ăn thua bằng tiền.",
+    "Câu hỏi 14: Khi thi hành lệnh bắt khẩn cấp; phát hiện đối tượng đang thực hiện phạm tội quả tang thì có lập biên bản bắt người phạm tội quả tang hay không?",
+    "Trả lời: Trường hợp này lập biên bản bắt người bị giữ trong trường hợp khẩn cấp đồng thời lập biên bản bắt người có hành vi phạm tội quả tang để xử lý.",
+    "Câu hỏi 15: Bị can Nguyễn Văn B phạm tội \"Đánh bạc bằng hình thức xóc đĩa, với vai trò đồng phạm giản đơn, hành vi rõ ràng Tính đến thời điểm khởi tố bị can là 17 tuổi 9 tháng 20 ngày. Do vậy, có cần tiến hành tách vụ án ngay sau khi khởi tố bị can theo quy định của Luật Tư pháp người chưa thành niên không?",
+    "Trả lời: Trường hợp này phải tiến hành tách vụ án theo quy định của Luật Tư pháp người chưa thành niên.",
+    "Câu hỏi 16: Việc thu giữ, trích xuất dữ liệu từ điện thoại di động; máy tính cá nhân; tài khoản mạng xã hội, ứng dụng nhắn tin (Zalo; Telegram; Signal. 2) khi không có mặt người sử dụng hoặc không cung cấp mật khẩu, có được coi là hợp pháp không? Căn cứ pháp lý?",
+    "Trả lời: Được coi là hợp pháp, nếu đảm bảo: Có quyết định tố tụng hợp pháp (khám xét, thu giữ); việc mở khóa; trích xuất do cơ quan có chuyên môn thực hiện; lập biên bản đầy đủ, có người chứng kiến. Căn cứ: Điều 87, 88, 89, 106, 192, 195 Bộ luật Tố tụng hình sự năm 2015; Điều 26 của Luật An ninh mạng năm 2018.",
+    "Câu hỏi 17: Trường hợp dữ liệu điện tử gốc bị xóa hoặc bị thất thoát, chỉ còn bản sao, bản chụp màn hình được thu thập từ nguồn khác, thì có được coi là nguồn chứng cứ chứng minh trong vụ án theo quy định tại Điều 87 Bộ luật tố tụng hình sự hay không?",
+    "Trả lời: Nếu có căn cứ xác định dữ liệu điện tử này có nguồn gốc từ bản sao, bản chụp màn hình được thu thập từ nguồn khác là thông tin có liên quan đến vụ án do người có thẩm quyền tố tụng thu thập và được thu thập theo đúng trình tự tố tụng hình sự và phù hợp với các tài liệu; chứng cứ khác (lời khai; sao kê ngân hàng: dữ liệu nhà mạng; giám định kỹ thuật số.",
+    "Câu hỏi 18. Khi bắt giữ quả tang vụ tổ chức đánh bạc và đánh bạc, Cơ quan điều tra đã thu giữ được 01 chiếc xe máy do đối tượng tham gia đánh bạc bỏ lại khi chạy trốn. Đến khi kết thúc điều tra vụ án vẫn chưa xác định được đối tượng bỏ trốn thì Cơ quan điều tra có ra quyết định tách hành vi của đối tượng bỏ trốn kèm theo chiếc xe máy đã thu giữ để tiếp tục điều tra làm rõ hay không?",
+    "Trả lời: Nếu kết thúc điều tra vụ án vẫn chưa chứng minh được hành vi phạm tội của đối tượng đến đánh bạc bỏ trốn thì phải tách vụ án về hành vi và chiếc xe máy của đối tượng bỏ trốn để tạm đình chỉ theo Điều 170 và điểm a khoản 1 Điều 229 Bộ luật tố tụng hình sự:",
+    "Câu hỏi 19: Sau khi xét xử vụ án đánh bạc; án đã có hiệu lực pháp luật, bị can A là đối tượng trốn truy nã đã đến đầu thú và khai nhận hành vi phạm tội đánh bạc của mình. Cơ quan điều tra đã phục hồi điều tra vụ án nhưng do hồ sơ gốc của vụ án bị cháy do hỏa hoạn; chỉ còn các tài liệu do Cơ quan điều tra đã sao y lưu giữ trong hồ sơ nghiệp vụ của lực lượng Công an nhân dân thì có được sử dụng nguồn tài liệu này để buộc tội đối với bị can hay không?",
+    "Trả lời: Nếu có căn cứ xác định nguồn tài liệu chứng cứ này có nguồn gổc từ hồ sơ vụ án đã xét xử thì được sử dụng làm chứng cứ chứng minh hành vi phạm tội đánh bạc của bị can.",
+    "Câu hỏi 20: Đối tượng B có đơn gửi Cơ quan điều tra tố giác A có hành vi gây thương tích cho",
+    "B. Kết quả xác minh xác định khi A và B cùng các đối tượng khác đánh bạc thì xảy ra mâu thuẫn, A đã dùng gây gây thương tích cho B, bị tổn hại 9% sức khỏe. Trước khi kết thúc xác minh, B rút đơn tố giác đối với A, tài liệu thu thập đủ căn cứ chứng minh A và B phạm tội đánh bạc, Cơ quan điều tra ra quyết định khởi tố vụ án để điều tra về tội đánh bạc, không ra quyết định không khởi tố về hành vi cố ý gây thương tích có dúng hay không?",
+    "Trả lời: Trong trường hợp này cùng một thời điểm Cơ quan điều tra vừa thụ lý tố giác vừa giải quyết nguồn tin về tội phạm, kết quả xác minh Cơ quan điều tra ra quyết định khởi tố vụ án để điều tra về tội đánh bạc. Đồng thời làm thủ tục chuyển Cơ quan Công an có thẩm quyền xử phạt hành chính về hành vi cố ý gây thương tích do người bị hại rút đơn tố giác theo quy định tại Điều 63 Luật Xử lý vi phạm hành chính. Trên đây là những khó khăn; vướng mắc, Vụ 2 sao gửi để các đơn vị tham khảo vận dụng trong quá trình giải quyết các vụ án đánh bạc; tổ chức đánh bạc./.",
+    "Nơi nhận: Như kính gửi; Đlc Nguyễn Quang Dũng Phó VT VKSNDTC (để báo cáo); Lưu: VT, Vụ 2.",
+    "TL. VIỆN TRƯỞNG VỤ TRƯỞNG",
+    "VỤ CÔNG TÓ VÀ KIỂM SÁT ĐIỀU TRA ÁN TRẬT TỰ XÃ HỘI",
+    "Lê Minh Long"
+  ],
+  "searchKey": "cv 851/vkstc-v2 cong van 851/vkstc-v2 v/v giai dap, huong dan nghiep vu giai quyet cac vu an danh bac, to chuc danh bac, ga bac vien kiem sat nhan dan toi cao (vu 2) · hieu luc tu 23/02/2026 · ap dung cho blhs 2015, bltths 2015, luat xlvphc 2012/2025 (doi chieu luat 2026) · lien ket 19 noi dung huong dan toi 12 dieu khoan",
+  "bodySearch": "cv 851/vkstc-v2 cong van 851/vkstc-v2 v/v giai dap, huong dan nghiep vu giai quyet cac vu an danh bac, to chuc danh bac, ga bac vien kiem sat nhan dan toi cao (vu 2) · hieu luc tu 23/02/2026 · ap dung cho blhs 2015, bltths 2015, luat xlvphc 2012/2025 (doi chieu luat 2026) · lien ket 19 noi dung huong dan toi 12 dieu khoan cau 1 — ve truy cuu trach nhiem hinh su cua thu ky ghi so de vua chuyen mot phan ch ap dung cho dieu 321 blhs 2015 (quy doi tuong ung dieu 313 blhs 2026).  cau 1 — ve truy cuu trach nhiem hinh su cua thu ky ghi so de vua chuyen mot phan ch ap dung cho dieu 322 blhs 2015 (quy doi tuong ung dieu 314 blhs 2026).  cau 2 — ve hanh vi ban so de cua mot nguoi ma truc tiep nguoi nay an thua voi nguoi ap dung cho dieu 322 blhs 2015 (quy doi tuong ung dieu 314 blhs 2026).  cau 2 — ve hanh vi ban so de cua mot nguoi ma truc tiep nguoi nay an thua voi nguoi ap dung cho dieu 321 blhs 2015 (quy doi tuong ung dieu 313 blhs 2026).  cau 6 — doi voi toi ga bac quy dinh tai dieu 322 bo luat hinh su co bat buoc phai c ap dung cho dieu 322 blhs 2015 (quy doi tuong ung dieu 314 blhs 2026).  cau 7 — tai diem c khoan 1 dieu 322 bo luat hinh su: \"co to chuc noi cam co tai san ap dung cho dieu 322 blhs 2015 (quy doi tuong ung dieu 314 blhs 2026). diem c khoan 1 cau 8 — cach hieu dung ve tinh tiet 'trong cung mot lan quy dinh tai diem c khoan 1 ap dung cho dieu 322 blhs 2015 (quy doi tuong ung dieu 314 blhs 2026). diem c khoan 1 cau 12 — truong hop mot nguoi su dung cac thiet bi de gian lan khi thuc hien hanh vi ap dung cho dieu 174 blhs 2015 (quy doi tuong ung dieu 157 blhs 2026).  cau 13 — phan biet 'trang thiet bi phuc vu cho viec danh bac va 'phuong tien de tro ap dung cho dieu 322 blhs 2015 (quy doi tuong ung dieu 314 blhs 2026). diem d khoan 1 cau 16 — viec thu giu, trich xuat du lieu tu dien thoai di dong; may tinh ca nhan; t ap dung cho dieu 87 bltths 2015 (quy doi tuong ung dieu 92 bltths 2026).  cau 16 — viec thu giu, trich xuat du lieu tu dien thoai di dong; may tinh ca nhan; t ap dung cho dieu 88 bltths 2015 (quy doi tuong ung dieu 93 bltths 2026).  cau 16 — viec thu giu, trich xuat du lieu tu dien thoai di dong; may tinh ca nhan; t ap dung cho dieu 89 bltths 2015 (quy doi tuong ung dieu 94 bltths 2026).  cau 16 — viec thu giu, trich xuat du lieu tu dien thoai di dong; may tinh ca nhan; t ap dung cho dieu 106 bltths 2015 (quy doi tuong ung dieu 111 bltths 2026).  cau 16 — viec thu giu, trich xuat du lieu tu dien thoai di dong; may tinh ca nhan; t ap dung cho dieu 192 bltths 2015 (quy doi tuong ung dieu 209 bltths 2026).  cau 16 — viec thu giu, trich xuat du lieu tu dien thoai di dong; may tinh ca nhan; t ap dung cho dieu 195 bltths 2015 (quy doi tuong ung dieu 212 bltths 2026).  cau 17 — truong hop du lieu dien tu goc bi xoa hoac bi that thoat, chi con ban sao, ap dung cho dieu 87 bltths 2015 (quy doi tuong ung dieu 92 bltths 2026).  cau 18 — khi bat giu qua tang vu to chuc danh bac va danh bac, co quan dieu tra da t ap dung cho dieu 170 bltths 2015 (quy doi tuong ung dieu 187 bltths 2026).  cau 18 — khi bat giu qua tang vu to chuc danh bac va danh bac, co quan dieu tra da t ap dung cho dieu 229 bltths 2015 (quy doi tuong ung dieu 246 bltths 2026). diem a khoan 1 cau 20 — doi tuong b co don gui co quan dieu tra to giac a co hanh vi gay thuong tic ap dung cho dieu 63 luat xlvphc 2012/2025 (quy doi tuong ung dieu 52 luat xlvphc 2026).  vien kiem sat nhan dan toi cao cong hoa xa hoi chu nghia viet nam doc lap tu do hanh phuc so: 851/vkstc-v2 v/v giai dap, huong dan nghiep vu giai quyet cac vu an danh bac, to chuc danh bac, ga bac ha noi, ngay 23 thang 02 nam 2026 kinh gui: vien kiem sat nhan dan cac tinh, thanh pho truc thuoc trung uong thuc hien ket luan chi dao cua dong chi nguyen quang dung pho vien truong vien kiem sat nhan dan toi cao tai hoi nghi: tang cuong trach nhiem cong to, kiem sat viec khoi to, dieu tra; truy to cac vu an danh bac, to chuc danh bac va ga bac dap ung yeu cau dau tranh phong, chong toi pham trong tinh hinh moi to chuc ngay 20/01/2026. sau khi trao doi thong nhat voi vu 14, vu 2 huong dan giai quyet tam thoi mot so kho khan; vuong mac trong viec giai quyet cac vu an danh bac, to chuc danh bac;, ga bac nhu sau: cau hoi 1: ve truy cuu trach nhiem hinh su cua thu ky ghi so de vua chuyen mot phan cho chu de vua giu lai de an thua truc tiep doi voi cac con bac thi bi xu ly ve toi gi? tra loi: hanh vi thu ky de giu lai mot phan lo, de de an thua truc tiep doi voi cac con bac thi xu ly ve toi danh bac theo dieu 321 bo luat hinh su. hanh vi thu ky chuyen mot phan lo, de cho chu de thi xu ly ve toi to chuc danh bac hoac toi danh bac quy dinh tai dieu 321 hoac dieu 322 bo luat hinh su voi vai tro dong pham. cau hoi 2: ve hanh vi ban so de cua mot nguoi ma truc tiep nguoi nay an thua voi nguoi choi de, trong do co ngay thu duoc so tien ban de tren 20 trieu dong; co ngay duoi 20 trieu dong vay xu ly nguoi nay ve mot toi to chuc danh bac hay ca hai toi danh bac va toi to chuc danh bac? tra loi: mac du so tien tren 20 trieu dong du dinh luong duoc quy dinh tai dieu 322 bo luat hinh su; nhung ve ban chat nguoi nay ghi de de truc tiep an thua voi cac nguoi choi de, do do xu ly ve toi danh bac theo quy dinh tai dieu 321 bo luat hinh su. cau hoi 3: doi tuong dang nhap vao tai khoan cua minh tren trang website de ca do bong da, choi bai, dat cuoc nhieu lan ma moi lan dat cuoc deu duoi 5 trieu dong nhung tong so tien cac lan dat cuoc tren 5 trieu dong thi co cau thanh toi danh bac khong? tra loi: mot lan danh bac truc tuyen tren trang website de ca do bong da, choi bai_duoc tinh ke tu khi dang nhap den khi dang xuat tai khoan ra khoi trang web hoac phan mem do. so tien danh bac la tong so tien da su dung dat cuoc cac lan trong lan dang nhap do. cau hoi 4: so tien phai chiu trach nhiem hinh su doi voi nhung nguoi tham gia danh bac bang hinh thuc da ga ma co nguoi ghi 'bien ga khi dang dien ra ma chua ket thuc? tra loi: viec to chuc danh bac, danh bac thong thong qua da ga co nguoi ghi bien ga dang dien ra chua ket thuc ma bi bat; thi so tien nhung nguoi da ga phai chiu trach nhiem la so tien ma 'bien ga da ghi cho nguoi do. cau hoi 5: chu soi ga to chuc nhieu tran da ga ca cuoc an tien, nhung moi tran deu duoi 5 trieu dong. xac dinh so tien to chuc danh bac nhu the nao? tra loi: chu soi ga to chuc nhieu tran da ga, neu to chuc cac tran co tinh lien tuc, ke tiep nhau ve mat thoi gian hoac dong thoi to chuc trong mot giai dau co ke hoach ro rang thi phai cong tong so tien ca cuoc cua cac tran da ga, neu tong so tien ca cuoc tren 5 trieu thi xu ly ve toi danh bac; neu tren 20 trieu dong hoac tren 10 nguoi tham gia ca cuoc thi xu ly ve toi to chuc danh bac. truong hop cac tran khong co tinh lien tuc; ke tiep nhau ve mat thoi gian thi phai xem xet xu ly trach nhiem theo tung tran; neu khong du can cu truy cuu trach nhiem hinh su tung tran thi khong xu ly hinh su. cau hoi 6: doi voi toi ga bac quy dinh tai dieu 322 bo luat hinh su co bat buoc phai co hanh vi thu tien ho hay khong? tra loi: ga bac can hieu la cho nguoi khac su dung dia diem thuoc quyen so huu hoac quan ly cua minh (nha o, cua hang khach san, phong tro tau, xe, thuyen; be. dung de danh bac trai phep nham muc dich thu loi bat chinh. truong hop khong thu loi bat chinh thi xem xet ve hanh vi dong pham toi to chuc danh bac hoac dong pham toi danh bac. cau hoi 7: tai diem c khoan 1 dieu 322 bo luat hinh su: \"co to chuc noi cam co tai san cho nguoi tham gia danh bac; co lap dat trang thiet bi phuc vu cho viec danh bac hoac phan cong nguoi canh gac, nguoi phuc vu khi danh bac; sap dat loi thoat khi bi vay bat, su dung phuong tien de tro giup cho viec danh bac nhu vay, co phai thoa man het cac dau hieu nay khong? tra loi: chi can thoa man mot trong cac hanh vi duoc mo ta trong cau thanh la du dieu kien co the truy cuu trach nhiem hinh su nguoi pham toi ve toi to chuc danh bac. cau hoi 8: cach hieu dung ve tinh tiet 'trong cung mot lan quy dinh tai diem c khoan 1 dieu 322 bo luat hinh su. tra loi: mot lan co the chi 1 hoac bao gom nhieu dot, vi vay 'trong cung mot lan can duoc hieu la tham gia choi trong mot lo de, tham gia ca do trong mot tran bong da, tham gia ca do trong mot ky dua ngua.. trong do so tien, hien vat dung danh bac de lam can cu xac dinh co cau thanh toi pham hay khong la so tien ma tong nhieu dot co tri gia 20 trieu dong tro len cau hoi 9: truong hop mot nguoi nhieu lan thuc hien hanh vi danh bac ma tong so tien; gia tri hien vat dung danh bac cua tung lan deu duoi 5 trieu dong va cac hanh vi nay chua bi xu phat vi pham hanh chinh, chua het thoi hieu xu phat vi pham hanh chinh? tra loi: neu tat ca cac lan danh bac deu duoi 5 trieu dong ma chua bi xu phat hanh chinh va chua het thoi hieu xu phat vi pham hanh chinh thi khong phai chiu trach nhiem hinh su. cau hoi 10: truong hop mot nguoi nhieu lan thuc hien hanh vi danh bac ma tong so tien su dung de danh bac la 100 trieu dong trong do co 1 lan danh bac la 5 trieu dong, nhung lan con lai moi lan deu duoi 5 trieu dong va ve nhan than nguoi nay chua co tien an, tien su ve hanh vi to chuc danh bac, ga bac, danh bac thi so tien phai chiu trach nhiem hinh su la 5 trieu dong 7 hay 100 trieu dong? tra loi: nguoi do phai chiu trach nhiem hinh su voi so tien la 5 trieu dong va bi truy thu ca so tien 95 trieu dong de sung cong quy. cau hoi 11: truong hop mot nguoi da bi xu phat vi pham hanh chinh ve hanh vi danh bac chua het thoi han de duoc coi la chua bi xu phat vi pham hanh chinh nay lai tiep tuc thuc hien 03 hanh vi danh bac, to chuc danh bac hoac ga bac deu duoi muc truy cuu trach nhiem hinh su thi co duoc ap dung la tinh tiet dinh toi doi voi ca 03 hanh vi tren hay khong? tra loi: truong hop nay tinh tiet da bi xu phat hanh chinh duoc ap dung doi voi ca 03 hanh vi danh bac, to chuc danh bac hoac ga bac duoi muc truy cuu trach nhiem hinh su de xu ly ve cac toi danh bac; to chuc danh bac, ga bac. cau hoi 12. truong hop mot nguoi su dung cac thiet bi de gian lan khi thuc hien hanh vi danh bac nham muc dich chiem doat tai san thi xu ly ve toi gi? tra loi: truong hop nguoi danh bac, to chuc danh bac khong phai vi muc dich thang thua bang tien; hien vat ma su dung thiet bi gian lan nham muc dich chiem doat tai san cua nhung nguoi tham gia danh bac khac thi phai xac dinh viec danh bac, to chuc danh bac la phuong thuc, thu doan de thuc hien hanh vi lua dao nham chiem doat tai san cua nguoi khac. truong hop nay phai xac dinh hanh vi nay cau thanh toi lua dao chiem doat tai san quy dinh tai dieu 174 cua bo luat hinh su. cau hoi 13: phan biet 'trang thiet bi phuc vu cho viec danh bac va 'phuong tien de tro giup cho viec danh bac theo quy dinh tai diem d khoan 1 dieu 322 bo luat hinh su? tra loi: trang thiet bi phuc vu danh bac la thiet bi ma doi tuong lap dat nham canh gioi, quan sat nguoi la. de doi pho; che dau hanh vi danh bac. vi du: camera; thiet bi ghi am, ghi hinh. phuong tien tro giup cho viec danh bac la cong cu dung vao viec danh bac. vi du: tivi ket noi internet de tai cac tran da ga truc tuyen nham ca cuoc an thua bang tien. cau hoi 14: khi thi hanh lenh bat khan cap; phat hien doi tuong dang thuc hien pham toi qua tang thi co lap bien ban bat nguoi pham toi qua tang hay khong? tra loi: truong hop nay lap bien ban bat nguoi bi giu trong truong hop khan cap dong thoi lap bien ban bat nguoi co hanh vi pham toi qua tang de xu ly. cau hoi 15: bi can nguyen van b pham toi \"danh bac bang hinh thuc xoc dia, voi vai tro dong pham gian don, hanh vi ro rang tinh den thoi diem khoi to bi can la 17 tuoi 9 thang 20 ngay. do vay, co can tien hanh tach vu an ngay sau khi khoi to bi can theo quy dinh cua luat tu phap nguoi chua thanh nien khong? tra loi: truong hop nay phai tien hanh tach vu an theo quy dinh cua luat tu phap nguoi chua thanh nien. cau hoi 16: viec thu giu, trich xuat du lieu tu dien thoai di dong; may tinh ca nhan; tai khoan mang xa hoi, ung dung nhan tin (zalo; telegram; signal. 2) khi khong co mat nguoi su dung hoac khong cung cap mat khau, co duoc coi la hop phap khong? can cu phap ly? tra loi: duoc coi la hop phap, neu dam bao: co quyet dinh to tung hop phap (kham xet, thu giu); viec mo khoa; trich xuat do co quan co chuyen mon thuc hien; lap bien ban day du, co nguoi chung kien. can cu: dieu 87, 88, 89, 106, 192, 195 bo luat to tung hinh su nam 2015; dieu 26 cua luat an ninh mang nam 2018. cau hoi 17: truong hop du lieu dien tu goc bi xoa hoac bi that thoat, chi con ban sao, ban chup man hinh duoc thu thap tu nguon khac, thi co duoc coi la nguon chung cu chung minh trong vu an theo quy dinh tai dieu 87 bo luat to tung hinh su hay khong? tra loi: neu co can cu xac dinh du lieu dien tu nay co nguon goc tu ban sao, ban chup man hinh duoc thu thap tu nguon khac la thong tin co lien quan den vu an do nguoi co tham quyen to tung thu thap va duoc thu thap theo dung trinh tu to tung hinh su va phu hop voi cac tai lieu; chung cu khac (loi khai; sao ke ngan hang: du lieu nha mang; giam dinh ky thuat so. cau hoi 18. khi bat giu qua tang vu to chuc danh bac va danh bac, co quan dieu tra da thu giu duoc 01 chiec xe may do doi tuong tham gia danh bac bo lai khi chay tron. den khi ket thuc dieu tra vu an van chua xac dinh duoc doi tuong bo tron thi co quan dieu tra co ra quyet dinh tach hanh vi cua doi tuong bo tron kem theo chiec xe may da thu giu de tiep tuc dieu tra lam ro hay khong? tra loi: neu ket thuc dieu tra vu an van chua chung minh duoc hanh vi pham toi cua doi tuong den danh bac bo tron thi phai tach vu an ve hanh vi va chiec xe may cua doi tuong bo tron de tam dinh chi theo dieu 170 va diem a khoan 1 dieu 229 bo luat to tung hinh su: cau hoi 19: sau khi xet xu vu an danh bac; an da co hieu luc phap luat, bi can a la doi tuong tron truy na da den dau thu va khai nhan hanh vi pham toi danh bac cua minh. co quan dieu tra da phuc hoi dieu tra vu an nhung do ho so goc cua vu an bi chay do hoa hoan; chi con cac tai lieu do co quan dieu tra da sao y luu giu trong ho so nghiep vu cua luc luong cong an nhan dan thi co duoc su dung nguon tai lieu nay de buoc toi doi voi bi can hay khong? tra loi: neu co can cu xac dinh nguon tai lieu chung cu nay co nguon goc tu ho so vu an da xet xu thi duoc su dung lam chung cu chung minh hanh vi pham toi danh bac cua bi can. cau hoi 20: doi tuong b co don gui co quan dieu tra to giac a co hanh vi gay thuong tich cho b. ket qua xac minh xac dinh khi a va b cung cac doi tuong khac danh bac thi xay ra mau thuan, a da dung gay gay thuong tich cho b, bi ton hai 9% suc khoe. truoc khi ket thuc xac minh, b rut don to giac doi voi a, tai lieu thu thap du can cu chung minh a va b pham toi danh bac, co quan dieu tra ra quyet dinh khoi to vu an de dieu tra ve toi danh bac, khong ra quyet dinh khong khoi to ve hanh vi co y gay thuong tich co dung hay khong? tra loi: trong truong hop nay cung mot thoi diem co quan dieu tra vua thu ly to giac vua giai quyet nguon tin ve toi pham, ket qua xac minh co quan dieu tra ra quyet dinh khoi to vu an de dieu tra ve toi danh bac. dong thoi lam thu tuc chuyen co quan cong an co tham quyen xu phat hanh chinh ve hanh vi co y gay thuong tich do nguoi bi hai rut don to giac theo quy dinh tai dieu 63 luat xu ly vi pham hanh chinh. tren day la nhung kho khan; vuong mac, vu 2 sao gui de cac don vi tham khao van dung trong qua trinh giai quyet cac vu an danh bac; to chuc danh bac./. noi nhan: nhu kinh gui; dlc nguyen quang dung pho vt vksndtc (de bao cao); luu: vt, vu 2. tl. vien truong vu truong vu cong to va kiem sat dieu tra an trat tu xa hoi le minh long",
+  "contentSha256": "a6400b146d69da498d371ea66730c8037f1fbe7541e745e45f3df2359e408cc0"
+}

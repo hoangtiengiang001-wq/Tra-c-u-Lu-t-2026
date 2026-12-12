@@ -1,0 +1,729 @@
+{
+  "id": "hdln-218-hdln-vkstc-bca",
+  "code": "HDLN 218/HDLN-VKSTC-BCA",
+  "category": "nghi_quyet",
+  "docType": "cong_van_hd",
+  "docTypeLabel": "Hướng dẫn liên ngành",
+  "issuingBody": "Viện kiểm sát nhân dân tối cao – Bộ Công an",
+  "issuedDate": "2024-04-24",
+  "effectiveDate": "2024-04-24",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 24/04/2024",
+  "title": "Hướng dẫn liên ngành 218/HDLN-VKSTC-BCA áp dụng quy định BLTTHS, BLHS trong phối hợp tiếp nhận, thụ lý xác minh nguồn tin tội phạm, kiến nghị khởi tố và điều tra án TTXH",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015, BLTTHS 2015, Luật XLVPHC 2012/2025 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015",
+    "bltths": "2015",
+    "xlvphc": "2012_2025"
+  },
+  "subtitle": "Viện kiểm sát nhân dân tối cao – Bộ Công an · Hiệu lực từ 24/04/2024 · Áp dụng cho BLHS 2015, BLTTHS 2015, Luật XLVPHC 2012/2025 (đối chiếu Luật 2026) · Liên kết 33 nội dung hướng dẫn tới 26 điều khoản",
+  "sourceUrl": "local://huong-dan-218-lien-nganh.pdf",
+  "targetCodes": [
+    "blhs",
+    "bltths",
+    "xlvphc"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "bltths",
+      "articleId": "162",
+      "citedEdition": "2015",
+      "citedArticleNum": "145",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 2",
+      "sourceRef": "Câu 2 — Đối với tin báo về tội phạm được nêu trên các phương tiện thông tin đại chú",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 145 BLTTHS 2015 (quy đổi tương ứng Điều 162 BLTTHS 2026).",
+      "excerpt": "Câu 02. Đối với tin báo về tội phạm được nêu trên các phương tiện thông tin đại chúng thì cơ quan nào có trách nhiệm, thẩm quyền tiếp nhận, giải quyết và Viện kiểm sát nào có thẩm quyền thụ lý kiểm sát việc giải quyết?\n'Trả lời: Iheo quy định tại khoản 1 Điều 145 BLTTHS, khoản 7 Điều 8 TTLT số 01/2017: Đối với nguồn tin tội phạm trên các phương tiện thông tin đại chúng chưa xác định được nơi xảy ra sự việc hoặc liên quan đến nhiều địa bàn thì\nCơ quan điều tra Công an cấp huyện nơi có trụ sở chính của phương tiện thông tin đại chúng có trách nhiệm tiếp nhận, xử lý ban đầu: Viện kiểm sát cùng cấp có thẩm quyền kiểm sát việc giải quyết.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "163",
+      "citedEdition": "2015",
+      "citedArticleNum": "146",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 3",
+      "sourceRef": "Câu 3 — Trường hợp công dân gửi đơn tố giác đến cả CQĐT và Viện kiểm sát cùng cấp,",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 146 BLTTHS 2015 (quy đổi tương ứng Điều 163 BLTTHS 2026).",
+      "excerpt": "Câu 03. Trường hợp công dân gửi đơn tố giác đến cả CQĐT và Viện kiểm sát cùng cấp, nếu CQĐT đã thụ lý giải quyết tố giác đó thì Viện kiểm sát chuyển nguồn tin đến CQĐT hay lưu đơn vào vụ việc đang kiểm sátgiải quyết?\nTrả lời: Căn cứ khoản 2 Điều 146 BLTTHS và khoản 3 Điều 8 TTLT số 01/2017 nếu vụ việc đã được CQĐT cùng cấp thụ lý giải quyết thì Viện kiểm sát vẫn phải làm thủ tục chuyển nguồn tin đó đến CQĐT để nhập vào hồ sơ vụ việc đang giải quyết; không ra quyết định phân công, không thống kê thụ lý, giải quyết thêm.",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "163",
+      "citedEdition": "2015",
+      "citedArticleNum": "146",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 5",
+      "sourceRef": "Câu 5 — Theo quy định tại khoản 1 Điều 7 TTLT số 01/2017 thì các biện pháp thực hiệ",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 146 BLTTHS 2015 (quy đổi tương ứng Điều 163 BLTTHS 2026).",
+      "excerpt": "Câu 05. Theo quy định tại khoản 1 Điều 7 TTLT số 01/2017 thì các biện pháp thực hiện và quy trình tiếp nhận tố giác, tin báo về tội phạm trên các phương tiện thông tin đại chúng (báo chí, trang tin điện tử, Đài phát thanh, Đài truyền hình..) của Viện kiểm sát các cấp được thực hiện như thế nào?\nTrả lời: Khi tiếp nhận, Kiểm sát viên được phân công nhiệm vụ phải ghi chép vào Sổ tiếp nhận nguồn tin về tội phạm; ghi rõ nguồn, thời gian đăng tải thông tin và các nội dung khác. phải tuân thủ theo quy định tại khoản 1 Điều 146 BLTTHS, khoản 2 Điều 7 TTLT số 01/2017 và Quy chế\n111. Trường hợp tố giác; tin báo thuộc thẩm quyền của Cơ quan điều tra VKSND tối cao thì thực hiện theo cả khoản 2 Điều 5 Quyết định số 565/QĐ-VKSTC ngày 29/12/2017 của Viện trưởng VKSND tối cao.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "164",
+      "citedEdition": "2015",
+      "citedArticleNum": "147",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 6",
+      "sourceRef": "Câu 6 — Trường hợp Điều tra viên chủ trì khám nghiệm hiện trường, khám nghiệm tử th",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 147 BLTTHS 2015 (quy đổi tương ứng Điều 164 BLTTHS 2026).",
+      "excerpt": "Câu 06. Trường hợp Điều tra viên chủ trì khám nghiệm hiện trường, khám nghiệm tử thi trước khi CQĐT ra quyết định phân công Điều tra viên giải quyết nguồn tin về tội phạm thì thời hạn giải quyết nguồn tin tội phạm được tính từ khi nào?\nTrả lời: Căn cứ vào khoản 1 Điều 147 BLTTHS và Điều 9 TTLT số 01/2017 thì thời hạn giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố được tính 'kể từ ngày nhận được tố giác, tin báo về tội phạm, kiến nghị khởi tố\"_ không phụ thuộc vào thời điểm ra quyết định phân công Điều tra viên của CQĐT. Vì vậy để bảo đảm logic về mặt thời gian, bảo đảm tính khách quan; liền mạch của các hoạt động tố tụng thì đối với tố giác, tin báo mà Cơ quan điều tra phải tiến hành các hoạt động cấp bách (khám nghiệm hiện trường; khám nghiệm tử thi..) khi chưa ra văn bản quyết định phân công Điều tra viên thực hiện thì thời hạn giải quyết nguồn tin về tội phạm tính từ ngày Điều tra viên đó chủ trì khám nghiệm hiện trường, khám nghiệm tử thi.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "93",
+      "citedEdition": "2015",
+      "citedArticleNum": "88",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 7",
+      "sourceRef": "Câu 7 — Trong giai đoạn giải quyết nguồn tin tội phạm, Cơ quan điều tra chuyển hồ s",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 88 BLTTHS 2015 (quy đổi tương ứng Điều 93 BLTTHS 2026).",
+      "excerpt": "Câu 07. Trong giai đoạn giải quyết nguồn tin tội phạm, Cơ quan điều tra chuyển hồ sơ đề nghị phê chuẩn bắt người bị giữ trong trường hợp khẩn cấp thì Kiểm sát viên có đóng dấu bút lục hay không?\nTrả lời: Khoản 5 Điều 88 BLTTHS, Điều 35 TTLT số 04/2018 không quy định VKS đóng dấu bút lục đối với tài liệu Cơ quan điều tra chuyển đến đề nghị phê chuẩn bắt người bị giữ trong trường hợp khẩn cấp. Tuy nhiên, để kiểm sát chặt chẽ các tài liệu chứng cứ xét phê chuẩn lệnh bắt người của Cơ quan điều tra thì Kiểm sát viên nên đóng dấu bút lục vào các tài liệu này để có cơ sở đối chiếu; bảo đảm việc xét phê chuẩn của Viện kiểm sát có căn cứ, đúng pháp luật. Đến nay nhiều địa phương liên ngành đã ban hành Quy chế phối hợp trong đó có quy định nội dung Viện kiểm sát đóng dấu bút lục khi kiểm sát việc tiếp nhận, xác minh tin báo tố giác; tội phạm và kiến nghị khởi tố.",
+      "citedClause": "Khoản 5",
+      "clause2026": "Khoản 5",
+      "clauseMatchNums": [
+        "5"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "165",
+      "citedEdition": "2015",
+      "citedArticleNum": "148",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 8",
+      "sourceRef": "Câu 8 — Trường hợp khách du lịch đến trình báo bị chiếm đoạt tài sản, Cơ quan điều",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 148 BLTTHS 2015 (quy đổi tương ứng Điều 165 BLTTHS 2026).",
+      "excerpt": "Câu 08. Trường hợp khách du lịch đến trình báo bị chiếm đoạt tài sản, Cơ quan điều tra đã xác minh phát hiện đối tượng gây án và thu giữ vật chứng: Nhưng chưa lấy được lời khai người trình báo do đã đi khỏi địa phương thì khi hết thời hạn kiểm tra, xác minh giải quyết thế nào?\nTrả lời: Thông thường khi cá nhân đến trình báo thì CQĐT đã phải thu thập những thông tin cơ bản (tên, tuổi, số điện thoại,) Trong trường hợp vì lý do nào đó mà chưa lấy được lời khai của người trình báo nhưng đã phát hiện đối tượng gây án và thu giữ vật chứng thì cơ quan tiến hành tố tụng phải sử dụng các biện pháp kiểm tra, xác minh khác để giải quyết vụ án. Cơ quan điều tra khởi tố vụ án, khởi tố bị can nếu đủ căn cứ của pháp luật mà không nhất thiết phải chờ lấy được lời khai của người trình báo. Chỉ tạm đình chỉ giải quyết tố giác nếu việc không liên lạc được với người tố giác dẫn đến một trong những căn cứ tạm đình chỉ tại khoản 1 Điều 148 BLTTHS.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "166",
+      "citedEdition": "2015",
+      "citedArticleNum": "149",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 9",
+      "sourceRef": "Câu 9 — Viện kiểm sát trực tiếp giải quyết tin báo, tố giác, sau đó tạm đình chỉ kh",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 149 BLTTHS 2015 (quy đổi tương ứng Điều 166 BLTTHS 2026).",
+      "excerpt": "Câu 09. Viện kiểm sát trực tiếp giải quyết tin báo, tố giác, sau đó tạm đình chỉ khi lý do tạm đình chỉ không còn thì Viện kiểm sát có được ra quyết định phục hồi không?\nTrả lời: Điều 149 BLTTHS quy định khi lý do tạm đình chỉ không còn thì phải ra quyết định phục hồi để giải quyết. Nếu nguồn tin tội phạm do Viện kiểm sát trực tiếp giải quyết đã ra quyết định tạm đình chỉ thì Viện kiểm sát phải ra quyết định phục hồi để tiếp tục giải quyết. Đây là nội dung thiếu sót của BLTTHS, các cơ quan có thẩm quyền đã ghi nhận để đề xuất bổ sung quy định về nội dung này."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "180",
+      "citedEdition": "2015",
+      "citedArticleNum": "163",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 10",
+      "sourceRef": "Câu 10 — Bị hại cư trú ở tỉnh A đi làm thuê tại tỉnh B, bị đối tượng cư trú ở tỉnh C",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 163 BLTTHS 2015 (quy đổi tương ứng Điều 180 BLTTHS 2026).",
+      "excerpt": "Câu 10. Bị hại cư trú ở tỉnh A đi làm thuê tại tỉnh B, bị đối tượng cư trú ở tỉnh C cùng đồng phạm từ nước ngoài gọi điện thoai rủ rê, lừa bán sang Trung Quốc. Sau khi trốn thoát bị hại đã đến Đồn Biên phòng tỉnh A tố cáo. Vậy, thẩm quyền giải quyết tố giác thuộc cơ quan tố tụng nào?\nTrả lời: Trường hợp này, do đối tượng dùng điện thoại rủ rê, lừa bán sang Trung quốc nên không xác định được cụ thể nơi đối tượng thực hiện hành vi phạm tội. Do vậy, căn cứ khoản 4 Điều 163 BLTTHS; Bộ đội Biên Phòng tỉnh A là nơi tiếp nhận tố giác thì tỉnh A được xác định là nơi phát hiện tội phạm. Mặt khác do có người phạm tội đang ở nước ngoài nên thẩm quyền điều tra thuộc Cơ quan Cảnh sát điều tra Công an tỉnh",
+      "citedClause": "khoản 4",
+      "clause2026": "khoản 4",
+      "clauseMatchNums": [
+        "4"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "285",
+      "citedEdition": "2015",
+      "citedArticleNum": "268",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 11",
+      "sourceRef": "Câu 11 — Có phải các vụ án, vụ việc có yếu tố nước ngoài đều thuộc thẩm quyền điều t",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 268 BLTTHS 2015 (quy đổi tương ứng Điều 285 BLTTHS 2026).",
+      "excerpt": "Câu 11: Có phải các vụ án, vụ việc có yếu tố nước ngoài đều thuộc thẩm quyền điều tra của Cơ quan điều tra cấp tỉnh hay không?\nTrả lời: Căn cứ điểm b khoản 2 Điều 268, điểm b khoản 5 Điều 163 BLTTHS thì khái niệm \"có yếu tố nước ngoài? không đồng nhất với khái niệm \"ở nước ngoài\". Căn cứ theo vị trí địa lý, nếu bị cáo, bị hại, đương sự hoặc tài sản có liên quan đến vụ án đang \"ở nước ngoài\" tại thời điểm giải quyết vụ án thì mới thuộc thẩm quyền điều tra của CQĐT cấp tỉnh. Cơ quan tiến hành tố tụng nghiên cứu vận dụng việc xác định yếu tố \"ở nước ngoài? theo điểm 9 Phần I Công văn số 196/TANDTC ngày 03/8/2023 của Tòa án nhân dân tối cao.",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "180",
+      "citedEdition": "2015",
+      "citedArticleNum": "163",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 11",
+      "sourceRef": "Câu 11 — Có phải các vụ án, vụ việc có yếu tố nước ngoài đều thuộc thẩm quyền điều t",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 163 BLTTHS 2015 (quy đổi tương ứng Điều 180 BLTTHS 2026).",
+      "excerpt": "Câu 11: Có phải các vụ án, vụ việc có yếu tố nước ngoài đều thuộc thẩm quyền điều tra của Cơ quan điều tra cấp tỉnh hay không?\nTrả lời: Căn cứ điểm b khoản 2 Điều 268, điểm b khoản 5 Điều 163 BLTTHS thì khái niệm \"có yếu tố nước ngoài? không đồng nhất với khái niệm \"ở nước ngoài\". Căn cứ theo vị trí địa lý, nếu bị cáo, bị hại, đương sự hoặc tài sản có liên quan đến vụ án đang \"ở nước ngoài\" tại thời điểm giải quyết vụ án thì mới thuộc thẩm quyền điều tra của CQĐT cấp tỉnh. Cơ quan tiến hành tố tụng nghiên cứu vận dụng việc xác định yếu tố \"ở nước ngoài? theo điểm 9 Phần I Công văn số 196/TANDTC ngày 03/8/2023 của Tòa án nhân dân tối cao.",
+      "citedClause": "điểm b khoản 5",
+      "clause2026": "điểm a, c khoản 4 (2015: điểm b khoản 5)",
+      "clauseMatchNums": [
+        "4"
+      ],
+      "clauseMatchPoints": [
+        "a",
+        "c"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "187",
+      "citedEdition": "2015",
+      "citedArticleNum": "170",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 13",
+      "sourceRef": "Câu 13 — Quá trình giải quyết tố giác, tin báo về tội phạm CQĐT tiếp nhận, thụ lý nh",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 170 BLTTHS 2015 (quy đổi tương ứng Điều 187 BLTTHS 2026).",
+      "excerpt": "Câu 13: Quá trình giải quyết tố giác, tin báo về tội phạm CQĐT tiếp nhận, thụ lý nhiều nguồn tin liên quan đến tội phạm công nghệ cao có cùng phương thức thủ đoạn để lừa đảo chiếm đoạt tài sản của bị hại. Vì vậy có thể khởi tố 01 vụ án hình sự và nhập toàn bộ các nguồn tin tội phạm vào trong vụ án đã khởi tố hay không?\nTrả lời: Đối với các nguồn tin liên quan đến tội phạm công nghệ cao có cùng phương thức, thủ đoạn để lừa đảo chiếm đoạt tài sản nhưng không thuộc một trong các căn cứ nhập vụ án quy định tại Điều 170 Bộ luật Tố tụng hình sự và Điều 9 TTLT số 04/2018 để khởi tố trong cùng 01 vụ án hình sự (ví dụ: không cùng một đối tượng thực hiện...) thì CQĐT khởi tố riêng từng vụ án để tiến hành điều tra."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "93",
+      "citedEdition": "2015",
+      "citedArticleNum": "88",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 15",
+      "sourceRef": "Câu 15 — Khoản 5 Điều 88 BLTTHS chỉ quy định việc đóng dấu kiểm sát đối với các tài",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 88 BLTTHS 2015 (quy đổi tương ứng Điều 93 BLTTHS 2026).",
+      "excerpt": "Câu 15. Khoản 5 Điều 88 BLTTHS chỉ quy định việc đóng dấu kiểm sát đối với các tài liệu, chứng cứ sau khi khởi tố vụ án hình sự. Vậy làm thế nào để kiểm sát đối với các tài liệu, chứng cứ thu thập được trong giai đoạn tố giác, tin báo?\nTrả lời: Bộ luật TTHS không quy định việc phải đóng dấu kiểm sát đối với các tài liệu khi chưa khởi tố vụ án. Do đó, để kiểm sát đối với việc kiểm tra, xác minh nguồn tin; thu thập tài liệu, chứng cứ trong hoạt động giải quyết tố giác, tin báo về tội phạm; kiến nghị khởi tố của CQĐT, VKS phải tăng cường trực tiếp kiểm sát; bảo đảm kiểm sát chặt chẽ hoạt động kiểm tra, xác minh, thu thập tài liệu; chứng cứ theo quy định tại TTLT số 01/2017, TTLT số 04/2018 và Quy chế 111. Ngoài ra cần tăng cường ký quy chế phối hợp liên ngành để thực hiện việc đóng đấu bút lục của Viện kiểm sát trong giai đoạn này.",
+      "citedClause": "Khoản 5",
+      "clause2026": "Khoản 5",
+      "clauseMatchNums": [
+        "5"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "223",
+      "citedEdition": "2015",
+      "citedArticleNum": "206",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Trường hợp bị hại chết, người đại diện bị hại không hợp tác trong việc giải",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 206 BLTTHS 2015 (quy đổi tương ứng Điều 223 BLTTHS 2026).",
+      "excerpt": "Câu 16. Trường hợp bị hại chết, người đại diện bị hại không hợp tác trong việc giải phẫu tử thi nên không xác định được nguyên nhân chết thì giải quyết như thế nào?\nTrả lời: Vụ việc có dấu hiệu tội phạm thì phải xác định nguyên nhân chết theo khoản 3 Điều 206 BLTTHS. Trường hợp chỉ cần khám ngoài hoặc giám định qua hồ sơ xác định được nguyên nhân chết thì phải tiến hành khám ngoài, chụp ảnh dấu vết, thu thập chứng cứ khác hoặc hồ sơ để phục vụ giám định, ghi rõ lý do không giải phẫu tử thi vào biên bản khám nghiệm Trường hợp khám ngoài hoặc giám định qua hồ sơ không bảo đảm xác định được nguyên nhân chết thì phải giải phẫu tử thi để không bỏ lọt tội phạm. Người đại diện của bị hại được quyền yêu cầu giải quyết phần dân sự theo quy định pháp luật. Trường hợp gia đình nạn nhân không đồng ý thì vận động giải thích, thuyết phục, nếu tiếp tục cản trở, chống đối thì tuỳ mức độ xem xét xử lý theo quy định tại Điều 13 Pháp lệnh Xử phạt vi phạm hành chính năm 2022 hoặc khoản 10 Điều 466 BLTTHS.",
+      "citedClause": "khoản 3",
+      "clause2026": "khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "481",
+      "citedEdition": "2015",
+      "citedArticleNum": "466",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Trường hợp bị hại chết, người đại diện bị hại không hợp tác trong việc giải",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 466 BLTTHS 2015 (quy đổi tương ứng Điều 481 BLTTHS 2026).",
+      "excerpt": "Câu 16. Trường hợp bị hại chết, người đại diện bị hại không hợp tác trong việc giải phẫu tử thi nên không xác định được nguyên nhân chết thì giải quyết như thế nào?\nTrả lời: Vụ việc có dấu hiệu tội phạm thì phải xác định nguyên nhân chết theo khoản 3 Điều 206 BLTTHS. Trường hợp chỉ cần khám ngoài hoặc giám định qua hồ sơ xác định được nguyên nhân chết thì phải tiến hành khám ngoài, chụp ảnh dấu vết, thu thập chứng cứ khác hoặc hồ sơ để phục vụ giám định, ghi rõ lý do không giải phẫu tử thi vào biên bản khám nghiệm Trường hợp khám ngoài hoặc giám định qua hồ sơ không bảo đảm xác định được nguyên nhân chết thì phải giải phẫu tử thi để không bỏ lọt tội phạm. Người đại diện của bị hại được quyền yêu cầu giải quyết phần dân sự theo quy định pháp luật. Trường hợp gia đình nạn nhân không đồng ý thì vận động giải thích, thuyết phục, nếu tiếp tục cản trở, chống đối thì tuỳ mức độ xem xét xử lý theo quy định tại Điều 13 Pháp lệnh Xử phạt vi phạm hành chính năm 2022 hoặc khoản 10 Điều 466 BLTTHS.",
+      "citedClause": "khoản 10",
+      "clause2026": "khoản 10",
+      "clauseMatchNums": [
+        "10"
+      ]
+    },
+    {
+      "targetCode": "xlvphc",
+      "articleId": "51",
+      "citedEdition": "2012_2025",
+      "citedArticleNum": "62",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 20",
+      "sourceRef": "Câu 20 — Quá trình giải quyết vụ việc theo thủ tục hành chính, Công an xã đã ra Quyế",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 62 Luật XLVPHC 2012/2025 (quy đổi tương ứng Điều 51 Luật XLVPHC 2026).",
+      "excerpt": "Câu 20. Quá trình giải quyết vụ việc theo thủ tục hành chính, Công an xã đã ra Quyết định phạt hành chính đối tượng vi phạm. Nhưng sau đó phát hiện có dấu hiệu tội phạm thì giải quyết như thế nào?\nTrả lời: Trường hợp Công an xã đã ra quyết định xử phạt vi phạm hành chính nhưng sau đó phát hiện vụ việc có dấu hiệu tội phạm thì thực hiện thủ tục báo cáo và ra quyết định chuyển hồ sơ vụ việc cho cơ quan có thẩm quyền điều tra theo quy định tại TTLT số 01/2021 và quy định tại Điều 62 Luật Xử lý vi phạm hành chính"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "54",
+      "citedEdition": "2015",
+      "citedArticleNum": "51",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 21",
+      "sourceRef": "Câu 21 — Xác định tình tiết giảm nhẹ trách nhiệm hình sự theo quy định tại điểm khoả",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 51 BLHS 2015 (quy đổi tương ứng Điều 54 BLHS 2026).",
+      "excerpt": "Câu 21. Xác định tình tiết giảm nhẹ trách nhiệm hình sự theo quy định tại điểm khoản 1 Điều 51 BLHS: 'Phạm tội trong trường hợp bị hạn chế khả năng nhận thức mà không phải do lỗi của mình gây ra? như thế nào?\nTrả lời: Phạm tội trong trường hợp bị hạn chế khả năng nhận thức mà không phải do lỗi của mình gây ra\" được hiểu là trường hợp thực hiện hành vi phạm tội trong tình trạng bị hạn chế khả năng nhận thức, tuy nhiên, nguyên nhân dẫn đến tình trang bị hạn chế khả năng nhận thức là do yếu tố khách quan tác động, không phải do bản thân người phạm tội gây ra.\nVí dụ: người phạm tội bị cưỡng ép, lừa gạt để sử dụng chất kích thích mạnh dẫn đến bị hạn chế khả năng nhận thức..",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "66",
+      "citedEdition": "2015",
+      "citedArticleNum": "62",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 22",
+      "sourceRef": "Câu 22 — Trong vụ án \"Giết người\" áp dụng tình tiết định khung tăng nặng <Bằng phươn",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 62 BLTTHS 2015 (quy đổi tương ứng Điều 66 BLTTHS 2026).",
+      "excerpt": "Câu 22. Trong vụ án \"Giết người\" áp dụng tình tiết định khung tăng nặng <Bằng phương pháp có khả năng làm chết nhiều người\" nhưng chưa có hậu quả chết người xảy ra thì xác định bị hại như thế nào.\nTrả lời: Căn cứ khoản 1 Điều 62 BLTTHS 'Bị hại là cá nhân trực tiếp bị thiệt hại về thể chất, tinh thần, tài sản do tội phạm gây ra hoặc đe dọa gây ra\" Vì vậy nếu hậu quả chết người chua xảy ra thì bị hại là tất cả những người đã bị hành vi phạm tội gây thiệt hại thực tế về sức khỏe; tinh thần, tài sản, những người mà người phạm tội mong muốn xâm hại mà hành vi xâm hại có khả năng thực tế gây ra thiệt hại cho người đó. Nếu chưa xảy ra hậu quả chết người thì thuộc trường hợp 'phạm tội chưa đạt\" theo quy định tại Điều 15 BLHS.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "15",
+      "citedEdition": "2015",
+      "citedArticleNum": "15",
+      "mappedFromOld": false,
+      "sectionAnchor": "Câu 22",
+      "sourceRef": "Câu 22 — Trong vụ án \"Giết người\" áp dụng tình tiết định khung tăng nặng <Bằng phươn",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 15 BLHS 2015 (giữ nguyên số Điều 15 BLHS 2026).",
+      "excerpt": "Câu 22. Trong vụ án \"Giết người\" áp dụng tình tiết định khung tăng nặng <Bằng phương pháp có khả năng làm chết nhiều người\" nhưng chưa có hậu quả chết người xảy ra thì xác định bị hại như thế nào.\nTrả lời: Căn cứ khoản 1 Điều 62 BLTTHS 'Bị hại là cá nhân trực tiếp bị thiệt hại về thể chất, tinh thần, tài sản do tội phạm gây ra hoặc đe dọa gây ra\" Vì vậy nếu hậu quả chết người chua xảy ra thì bị hại là tất cả những người đã bị hành vi phạm tội gây thiệt hại thực tế về sức khỏe; tinh thần, tài sản, những người mà người phạm tội mong muốn xâm hại mà hành vi xâm hại có khả năng thực tế gây ra thiệt hại cho người đó. Nếu chưa xảy ra hậu quả chết người thì thuộc trường hợp 'phạm tội chưa đạt\" theo quy định tại Điều 15 BLHS."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "107",
+      "citedEdition": "2015",
+      "citedArticleNum": "125",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 23",
+      "sourceRef": "Câu 23 — Hỏi: Đối với tội \"Giết người trong trạng thái tinh thần bị kích động mạnh\"",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 125 BLHS 2015 (quy đổi tương ứng Điều 107 BLHS 2026).",
+      "excerpt": "Câu 23. Hỏi: Đối với tội \"Giết người trong trạng thái tinh thần bị kích động mạnh\" quy định tại Điều 125 BLHS có bắt buộc hậu quả chết người xảy ra không?\nTrả lời: Hậu quả trong cấu thành tội Giết người trong trạng thái tinh thần bị kích động mạnh quy định tại Điều 125 BLHS là hậu quả chết người; tội Giết người trong trạng thái tinh thần bị kích động mạnh chỉ hoàn thành khi có hậu quả chết người xảy ra. Tuy nhiên; nếu người phạm tội cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng (hậu quả chết người không xảy ra) vì những nguyên nhân ngoài ý muốn của người phạm tội (như được cứu chữa hoặc người khác phát hiện, ngăn chặn kịp thời,.) thì người phạm tội vẫn phải chịu trách nhiệm hình sự về tội Giết người trong trang thái tinh thần bị kích động mạnh trong trường hợp phạm tội chua đạt (Điều 15 BLHS)."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "15",
+      "citedEdition": "2015",
+      "citedArticleNum": "15",
+      "mappedFromOld": false,
+      "sectionAnchor": "Câu 23",
+      "sourceRef": "Câu 23 — Hỏi: Đối với tội \"Giết người trong trạng thái tinh thần bị kích động mạnh\"",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 15 BLHS 2015 (giữ nguyên số Điều 15 BLHS 2026).",
+      "excerpt": "Câu 23. Hỏi: Đối với tội \"Giết người trong trạng thái tinh thần bị kích động mạnh\" quy định tại Điều 125 BLHS có bắt buộc hậu quả chết người xảy ra không?\nTrả lời: Hậu quả trong cấu thành tội Giết người trong trạng thái tinh thần bị kích động mạnh quy định tại Điều 125 BLHS là hậu quả chết người; tội Giết người trong trạng thái tinh thần bị kích động mạnh chỉ hoàn thành khi có hậu quả chết người xảy ra. Tuy nhiên; nếu người phạm tội cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng (hậu quả chết người không xảy ra) vì những nguyên nhân ngoài ý muốn của người phạm tội (như được cứu chữa hoặc người khác phát hiện, ngăn chặn kịp thời,.) thì người phạm tội vẫn phải chịu trách nhiệm hình sự về tội Giết người trong trang thái tinh thần bị kích động mạnh trong trường hợp phạm tội chua đạt (Điều 15 BLHS)."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "247",
+      "citedEdition": "2015",
+      "citedArticleNum": "260",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 25",
+      "sourceRef": "Câu 25 — Việc xem xét quyết định truy cứu trách nhiệm hình sự người thực hiện hành v",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 260 BLHS 2015 (quy đổi tương ứng Điều 247 BLHS 2026).",
+      "excerpt": "Câu 25. Việc xem xét quyết định truy cứu trách nhiệm hình sự người thực hiện hành vi phạm tội <Trong tình trạng có sử dụng rượu bia mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định.. 39 theo Điểm b Khoản 2 Điều 260 BLHS chưa có hướng dẫn cụ thể.\nTrả lời: Luật Giao thông đường bộ, Luật Phòng, chống tác hại của rượu, bia, nghiêm cấm hành vi điều khiển phương tiện tham gia giao thông khi trong máu, khí thở có nồng độ cồn. Do vậy; người thực hiện hành vi vi phạm quy định về an toàn giao thông đường bộ gây hậu quả được quy định tại khoản 1 Điều 260 BLHS mà trong máu hoặc hơi thở có nồng độ cồn do sử dụng rượu, bia sẽ phải chịu TNHS theo quy định tại điểm b khoản 2 Điều 260 BLHS.",
+      "citedClause": "Điểm b Khoản 2",
+      "clause2026": "Điểm b Khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "247",
+      "citedEdition": "2015",
+      "citedArticleNum": "260",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 25",
+      "sourceRef": "Câu 25 — Việc xem xét quyết định truy cứu trách nhiệm hình sự người thực hiện hành v",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 260 BLHS 2015 (quy đổi tương ứng Điều 247 BLHS 2026).",
+      "excerpt": "Câu 25. Việc xem xét quyết định truy cứu trách nhiệm hình sự người thực hiện hành vi phạm tội <Trong tình trạng có sử dụng rượu bia mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định.. 39 theo Điểm b Khoản 2 Điều 260 BLHS chưa có hướng dẫn cụ thể.\nTrả lời: Luật Giao thông đường bộ, Luật Phòng, chống tác hại của rượu, bia, nghiêm cấm hành vi điều khiển phương tiện tham gia giao thông khi trong máu, khí thở có nồng độ cồn. Do vậy; người thực hiện hành vi vi phạm quy định về an toàn giao thông đường bộ gây hậu quả được quy định tại khoản 1 Điều 260 BLHS mà trong máu hoặc hơi thở có nồng độ cồn do sử dụng rượu, bia sẽ phải chịu TNHS theo quy định tại điểm b khoản 2 Điều 260 BLHS.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "247",
+      "citedEdition": "2015",
+      "citedArticleNum": "260",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 25",
+      "sourceRef": "Câu 25 — Việc xem xét quyết định truy cứu trách nhiệm hình sự người thực hiện hành v",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 260 BLHS 2015 (quy đổi tương ứng Điều 247 BLHS 2026).",
+      "excerpt": "Câu 25. Việc xem xét quyết định truy cứu trách nhiệm hình sự người thực hiện hành vi phạm tội <Trong tình trạng có sử dụng rượu bia mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định.. 39 theo Điểm b Khoản 2 Điều 260 BLHS chưa có hướng dẫn cụ thể.\nTrả lời: Luật Giao thông đường bộ, Luật Phòng, chống tác hại của rượu, bia, nghiêm cấm hành vi điều khiển phương tiện tham gia giao thông khi trong máu, khí thở có nồng độ cồn. Do vậy; người thực hiện hành vi vi phạm quy định về an toàn giao thông đường bộ gây hậu quả được quy định tại khoản 1 Điều 260 BLHS mà trong máu hoặc hơi thở có nồng độ cồn do sử dụng rượu, bia sẽ phải chịu TNHS theo quy định tại điểm b khoản 2 Điều 260 BLHS.",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "313",
+      "citedEdition": "2015",
+      "citedArticleNum": "321",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 26",
+      "sourceRef": "Câu 26 — Trường hợp 01 người sử dụng giấy tờ có giá và quyền về tài sản (trái phiếu,",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 321 BLHS 2015 (quy đổi tương ứng Điều 313 BLHS 2026).",
+      "excerpt": "Câu 26. Trường hợp 01 người sử dụng giấy tờ có giá và quyền về tài sản (trái phiếu, cổ phiếu, giấy chứng nhận quyền sử dụng đất, giấy chứng nhận đăng ký ô tô, xe máy,--) để tham gia đánh bạc thì có truy cứu trách nhiệm hình sự được không?\nTrả lời: Điều 321 BLHS quy định: \"Người nào đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá. Do vậy, người sử dụng giấy tờ có giá và quyền về tài sản để đánh bạc thì có thể bị truy cứu trách nhiệm hình sự. Việc tính số tiền sử dụng đánh bạc phải căn cứ vào sự thỏa thuận giữa các con bạc về việc quy đổi hoặc xác định giá trị của các loại giấy tờ này. Trường hợp A sử dụng giấy chứng nhận quyền sử dụng đất đánh bạc bằng hình thức đánh xóc đĩa với\nB. Hai bên thỏa thuận nếu A thẳng thì B phải trả cho A số tiền 500.000.000 đồng: Nếu B thẳng thì A mất quyền sử dụng đất. Số tiền sử dụng đánh bạc được tính là 1 tỷ đồng:\nNội dung này, VKSND tối cao có văn bản số 3769/VKSTC-VI4 ngày 12/9/2023 gửi TAND tối cao; kiến nghị TAND tối cao hướng dẫn cách xác định số tiền, hiện vật dùng để đánh bạc trong trường hợp: Người tham gia đánh bạc sử dụng giấy tờ có giá, các quyền tài sản để tham gia đánh bạc."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "106",
+      "citedEdition": "2015",
+      "citedArticleNum": "101",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 27",
+      "sourceRef": "Câu 27 — Đối tượng A có hành vi trộm cắp chiếc xe mô tô mang đi bán được 70 triệu đồ",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 101 BLTTHS 2015 (quy đổi tương ứng Điều 106 BLTTHS 2026).",
+      "excerpt": "Câu 27. Đối tượng A có hành vi trộm cắp chiếc xe mô tô mang đi bán được 70 triệu đồng, không thu hồi được chiếc xe mô tô, Hội đồng định giá theo các lời khai nhân chứng và người liên quan kèm theo hoá đơn mua bán chiếc xe mô tô đã kết luận: Tài sản bị chiếm đoạt có giá trị 45 triệu đồng. Trường hợp này xác định tài sản bị chiếm đoạt là bao nhiêu để định khung và xác định trách nhiệm bồi thường như thế nào?.\nTrả lời: Theo quy định tại Điều 101 BLTTHS: \"Kết luận định giá tài sản là văn bản do Hội đồng định giá tài sản lập để kết luận về giá của tài sản được yêu cầu\". Vì vậy; phải căn cứ kết luận định giá xác định A đã chiếm đoạt tài sản trị giá 45 triệu để quy kết trách nhiệm hình sự, xác định khung hình phạt đối với\nA. Việc bồi thường cần xem xét toàn diện tài liệu liên quan đến yêu cầu của bị hại, giao dịch thực tế trên thị trường và các quy định khác của pháp luật dân sự để quyết định."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "5",
+      "citedEdition": "2015",
+      "citedArticleNum": "5",
+      "mappedFromOld": false,
+      "sectionAnchor": "Câu 30",
+      "sourceRef": "Câu 30 — Đề nghị có hướng dẫn về thời hạn trả lời các yêu cầu của các co quan tiến h",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 5 BLTTHS 2015 (giữ nguyên số Điều 5 BLTTHS 2026).",
+      "excerpt": "Câu 30. Đề nghị có hướng dẫn về thời hạn trả lời các yêu cầu của các co quan tiến hành tố tụng về định giá tài sản, yêu cầu cung cấp thông tin; trưng cầu giám định,.\nTrả lời: Theo quy định tại khoản 4 Điều 5, Điều 208, Điều 216 BLTTHS, Điều 26a Luật Giám định tư pháp và trong các mẫu mà Bộ công an, VKSND tối cao hướng dẫn thì tùy theo nội dung, tính chất; mức độ cần yêu cầu; trưng cầu; cơ quan tiến hành tố tụng xác định cụ thể thời hạn cung cấp, trả lời cho cơ quan; tổ chức được yêu cầu nhằm đảm bảo việc giải quyết vụ án đúng thời hạn luật định.",
+      "citedClause": "khoản 4",
+      "clause2026": "khoản 4",
+      "clauseMatchNums": [
+        "4"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "225",
+      "citedEdition": "2015",
+      "citedArticleNum": "208",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 30",
+      "sourceRef": "Câu 30 — Đề nghị có hướng dẫn về thời hạn trả lời các yêu cầu của các co quan tiến h",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 208 BLTTHS 2015 (quy đổi tương ứng Điều 225 BLTTHS 2026).",
+      "excerpt": "Câu 30. Đề nghị có hướng dẫn về thời hạn trả lời các yêu cầu của các co quan tiến hành tố tụng về định giá tài sản, yêu cầu cung cấp thông tin; trưng cầu giám định,.\nTrả lời: Theo quy định tại khoản 4 Điều 5, Điều 208, Điều 216 BLTTHS, Điều 26a Luật Giám định tư pháp và trong các mẫu mà Bộ công an, VKSND tối cao hướng dẫn thì tùy theo nội dung, tính chất; mức độ cần yêu cầu; trưng cầu; cơ quan tiến hành tố tụng xác định cụ thể thời hạn cung cấp, trả lời cho cơ quan; tổ chức được yêu cầu nhằm đảm bảo việc giải quyết vụ án đúng thời hạn luật định."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "233",
+      "citedEdition": "2015",
+      "citedArticleNum": "216",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 30",
+      "sourceRef": "Câu 30 — Đề nghị có hướng dẫn về thời hạn trả lời các yêu cầu của các co quan tiến h",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 216 BLTTHS 2015 (quy đổi tương ứng Điều 233 BLTTHS 2026).",
+      "excerpt": "Câu 30. Đề nghị có hướng dẫn về thời hạn trả lời các yêu cầu của các co quan tiến hành tố tụng về định giá tài sản, yêu cầu cung cấp thông tin; trưng cầu giám định,.\nTrả lời: Theo quy định tại khoản 4 Điều 5, Điều 208, Điều 216 BLTTHS, Điều 26a Luật Giám định tư pháp và trong các mẫu mà Bộ công an, VKSND tối cao hướng dẫn thì tùy theo nội dung, tính chất; mức độ cần yêu cầu; trưng cầu; cơ quan tiến hành tố tụng xác định cụ thể thời hạn cung cấp, trả lời cho cơ quan; tổ chức được yêu cầu nhằm đảm bảo việc giải quyết vụ án đúng thời hạn luật định."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "247",
+      "citedEdition": "2015",
+      "citedArticleNum": "260",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 32",
+      "sourceRef": "Câu 32 — Trong quá trình giải quyết các vụ án Vi phạm quy định về tham gia giao thôn",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 260 BLHS 2015 (quy đổi tương ứng Điều 247 BLHS 2026).",
+      "excerpt": "Câu 32. Trong quá trình giải quyết các vụ án Vi phạm quy định về tham gia giao thông đường bộ theo quy định tại Điều 260 BLHS thì tình tiết \"Thiệt hại về tài sản\" có bao gồm các chi phí: tiền thuê cẩu, kéo, trục vót phương tiện. - không?\nTrả lời: Quá trình điều tra vụ án, có các chi phí tiền thuê cẩu, kéo, trục vớt phương tiện; là những chi phí của hoạt động khắc phục hậu quả nên không tính là thiệt hại về tài sản trong vụ án mà chỉ xem xét trách nhiệm bồi thường dân sự."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "248",
+      "citedEdition": "2015",
+      "citedArticleNum": "231",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 33",
+      "sourceRef": "Câu 33 — Trong vụ án có nhiều bị can, Viện kiểm sát ban hành Cáo trạng truy tố nhưng",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 231 BLTTHS 2015 (quy đổi tương ứng Điều 248 BLTTHS 2026).",
+      "excerpt": "Câu 33. Trong vụ án có nhiều bị can, Viện kiểm sát ban hành Cáo trạng truy tố nhưng không tống đạt được Cáo trạng cho 01 bị can tại ngoại (do bị can bỏ trốn) Trường hợp này xử lý như thế nào?\nTrả lời: Trường hợp còn thời hạn quyết định việc truy tố: yêu cầu CQĐT xác minh, nếu đúng là bị can bỏ trốn mà không biết bị can ở đâu thì phải yêu cầu CQĐT ra quyết định truy nã bị can theo quy định tại Điều 231 BLTTHS. Trường hợp hết thời hạn quyết định việc truy tố: Phát hiện bị can bỏ trốn thì VKS yêu cầu CQĐT truy nã bị can trước khi tạm đình chỉ vụ án (việc truy nã bị can được thực hiện theo quy định tại Điều 231\nBLTTHS); xem xét việc ra Quyết định tạm đình chỉ và tách vụ án theo quy định tại Điều 247 và khoản 2 Điều 242 BLTTHS đối với các bị can bỏ trốn; ban hành Cáo trạng mới để truy tố đối với các bị can khác không bỏ trốn.\n+ Trường hợp trước đó bị can trốn và đã truy nã bị can nhưng việc truy nã không có kết quả thì VKS xem xét việc có thể tiếp tục truy tố bị can theo Cáo trạng ban đầu vì luật không bắt buộc phải tạm đình chỉ vụ án trong trường hợp này. Căn cứ điểm b khoản 2 Điều 290 BLTTHS thì Tòa án có thể xét xử vẳng mặt trong trường hợp bị cáo trốn và đã truy nã bị cáo nhưng việc truy nã không có kết quả. Quá trình thực hiện nếu phát sinh khó khăn, vướng mắc đề nghị các đơn vị tổng hợp gửi về Cơ quan CSĐT Bộ Công an (C01) và VKSND tối cao (Vụ 2) để báo cáo Lãnh đạo liên ngành hướng dẫn, chỉ đạo/.\nVĂN PHÒNG CƠ QUAN CSĐT\nTL. VIỆN TRƯỞNG\nBỘ CÔNG AN (C01) VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO\nCHÁNH VĂN PHÒNG\nVỤ TRƯỞNG VỤ 2\n~\nThiếu tướng Trần Minh Tiến\nLê Minh Long\nNơi nhận: Như k..."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "264",
+      "citedEdition": "2015",
+      "citedArticleNum": "247",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 33",
+      "sourceRef": "Câu 33 — Trong vụ án có nhiều bị can, Viện kiểm sát ban hành Cáo trạng truy tố nhưng",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 247 BLTTHS 2015 (quy đổi tương ứng Điều 264 BLTTHS 2026).",
+      "excerpt": "Câu 33. Trong vụ án có nhiều bị can, Viện kiểm sát ban hành Cáo trạng truy tố nhưng không tống đạt được Cáo trạng cho 01 bị can tại ngoại (do bị can bỏ trốn) Trường hợp này xử lý như thế nào?\nTrả lời: Trường hợp còn thời hạn quyết định việc truy tố: yêu cầu CQĐT xác minh, nếu đúng là bị can bỏ trốn mà không biết bị can ở đâu thì phải yêu cầu CQĐT ra quyết định truy nã bị can theo quy định tại Điều 231 BLTTHS. Trường hợp hết thời hạn quyết định việc truy tố: Phát hiện bị can bỏ trốn thì VKS yêu cầu CQĐT truy nã bị can trước khi tạm đình chỉ vụ án (việc truy nã bị can được thực hiện theo quy định tại Điều 231\nBLTTHS); xem xét việc ra Quyết định tạm đình chỉ và tách vụ án theo quy định tại Điều 247 và khoản 2 Điều 242 BLTTHS đối với các bị can bỏ trốn; ban hành Cáo trạng mới để truy tố đối với các bị can khác không bỏ trốn.\n+ Trường hợp trước đó bị can trốn và đã truy nã bị can nhưng việc truy nã không có kết quả thì VKS xem xét việc có thể tiếp tục truy tố bị can theo Cáo trạng ban đầu vì luật không bắt buộc phải tạm đình chỉ vụ án trong trường hợp này. Căn cứ điểm b khoản 2 Điều 290 BLTTHS thì Tòa án có thể xét xử vẳng mặt trong trường hợp bị cáo trốn và đã truy nã bị cáo nhưng việc truy nã không có kết quả. Quá trình thực hiện nếu phát sinh khó khăn, vướng mắc đề nghị các đơn vị tổng hợp gửi về Cơ quan CSĐT Bộ Công an (C01) và VKSND tối cao (Vụ 2) để báo cáo Lãnh đạo liên ngành hướng dẫn, chỉ đạo/.\nVĂN PHÒNG CƠ QUAN CSĐT\nTL. VIỆN TRƯỞNG\nBỘ CÔNG AN (C01) VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO\nCHÁNH VĂN PHÒNG\nVỤ TRƯỞNG VỤ 2\n~\nThiếu tướng Trần Minh Tiến\nLê Minh Long\nNơi nhận: Như k..."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "259",
+      "citedEdition": "2015",
+      "citedArticleNum": "242",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 33",
+      "sourceRef": "Câu 33 — Trong vụ án có nhiều bị can, Viện kiểm sát ban hành Cáo trạng truy tố nhưng",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 242 BLTTHS 2015 (quy đổi tương ứng Điều 259 BLTTHS 2026).",
+      "excerpt": "Câu 33. Trong vụ án có nhiều bị can, Viện kiểm sát ban hành Cáo trạng truy tố nhưng không tống đạt được Cáo trạng cho 01 bị can tại ngoại (do bị can bỏ trốn) Trường hợp này xử lý như thế nào?\nTrả lời: Trường hợp còn thời hạn quyết định việc truy tố: yêu cầu CQĐT xác minh, nếu đúng là bị can bỏ trốn mà không biết bị can ở đâu thì phải yêu cầu CQĐT ra quyết định truy nã bị can theo quy định tại Điều 231 BLTTHS. Trường hợp hết thời hạn quyết định việc truy tố: Phát hiện bị can bỏ trốn thì VKS yêu cầu CQĐT truy nã bị can trước khi tạm đình chỉ vụ án (việc truy nã bị can được thực hiện theo quy định tại Điều 231\nBLTTHS); xem xét việc ra Quyết định tạm đình chỉ và tách vụ án theo quy định tại Điều 247 và khoản 2 Điều 242 BLTTHS đối với các bị can bỏ trốn; ban hành Cáo trạng mới để truy tố đối với các bị can khác không bỏ trốn.\n+ Trường hợp trước đó bị can trốn và đã truy nã bị can nhưng việc truy nã không có kết quả thì VKS xem xét việc có thể tiếp tục truy tố bị can theo Cáo trạng ban đầu vì luật không bắt buộc phải tạm đình chỉ vụ án trong trường hợp này. Căn cứ điểm b khoản 2 Điều 290 BLTTHS thì Tòa án có thể xét xử vẳng mặt trong trường hợp bị cáo trốn và đã truy nã bị cáo nhưng việc truy nã không có kết quả. Quá trình thực hiện nếu phát sinh khó khăn, vướng mắc đề nghị các đơn vị tổng hợp gửi về Cơ quan CSĐT Bộ Công an (C01) và VKSND tối cao (Vụ 2) để báo cáo Lãnh đạo liên ngành hướng dẫn, chỉ đạo/.\nVĂN PHÒNG CƠ QUAN CSĐT\nTL. VIỆN TRƯỞNG\nBỘ CÔNG AN (C01) VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO\nCHÁNH VĂN PHÒNG\nVỤ TRƯỞNG VỤ 2\n~\nThiếu tướng Trần Minh Tiến\nLê Minh Long\nNơi nhận: Như k...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "307",
+      "citedEdition": "2015",
+      "citedArticleNum": "290",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 33",
+      "sourceRef": "Câu 33 — Trong vụ án có nhiều bị can, Viện kiểm sát ban hành Cáo trạng truy tố nhưng",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 290 BLTTHS 2015 (quy đổi tương ứng Điều 307 BLTTHS 2026).",
+      "excerpt": "Câu 33. Trong vụ án có nhiều bị can, Viện kiểm sát ban hành Cáo trạng truy tố nhưng không tống đạt được Cáo trạng cho 01 bị can tại ngoại (do bị can bỏ trốn) Trường hợp này xử lý như thế nào?\nTrả lời: Trường hợp còn thời hạn quyết định việc truy tố: yêu cầu CQĐT xác minh, nếu đúng là bị can bỏ trốn mà không biết bị can ở đâu thì phải yêu cầu CQĐT ra quyết định truy nã bị can theo quy định tại Điều 231 BLTTHS. Trường hợp hết thời hạn quyết định việc truy tố: Phát hiện bị can bỏ trốn thì VKS yêu cầu CQĐT truy nã bị can trước khi tạm đình chỉ vụ án (việc truy nã bị can được thực hiện theo quy định tại Điều 231\nBLTTHS); xem xét việc ra Quyết định tạm đình chỉ và tách vụ án theo quy định tại Điều 247 và khoản 2 Điều 242 BLTTHS đối với các bị can bỏ trốn; ban hành Cáo trạng mới để truy tố đối với các bị can khác không bỏ trốn.\n+ Trường hợp trước đó bị can trốn và đã truy nã bị can nhưng việc truy nã không có kết quả thì VKS xem xét việc có thể tiếp tục truy tố bị can theo Cáo trạng ban đầu vì luật không bắt buộc phải tạm đình chỉ vụ án trong trường hợp này. Căn cứ điểm b khoản 2 Điều 290 BLTTHS thì Tòa án có thể xét xử vẳng mặt trong trường hợp bị cáo trốn và đã truy nã bị cáo nhưng việc truy nã không có kết quả. Quá trình thực hiện nếu phát sinh khó khăn, vướng mắc đề nghị các đơn vị tổng hợp gửi về Cơ quan CSĐT Bộ Công an (C01) và VKSND tối cao (Vụ 2) để báo cáo Lãnh đạo liên ngành hướng dẫn, chỉ đạo/.\nVĂN PHÒNG CƠ QUAN CSĐT\nTL. VIỆN TRƯỞNG\nBỘ CÔNG AN (C01) VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO\nCHÁNH VĂN PHÒNG\nVỤ TRƯỞNG VỤ 2\n~\nThiếu tướng Trần Minh Tiến\nLê Minh Long\nNơi nhận: Như k...",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "bltths",
+      "num": "162",
+      "citedNum": "145",
+      "citedEdition": "2015",
+      "label": "Đ.145 (2015) → Đ.162 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "163",
+      "citedNum": "146",
+      "citedEdition": "2015",
+      "label": "Đ.146 (2015) → Đ.163 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "164",
+      "citedNum": "147",
+      "citedEdition": "2015",
+      "label": "Đ.147 (2015) → Đ.164 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "93",
+      "citedNum": "88",
+      "citedEdition": "2015",
+      "label": "Đ.88 (2015) → Đ.93 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "165",
+      "citedNum": "148",
+      "citedEdition": "2015",
+      "label": "Đ.148 (2015) → Đ.165 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "166",
+      "citedNum": "149",
+      "citedEdition": "2015",
+      "label": "Đ.149 (2015) → Đ.166 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "180",
+      "citedNum": "163",
+      "citedEdition": "2015",
+      "label": "Đ.163 (2015) → Đ.180 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "285",
+      "citedNum": "268",
+      "citedEdition": "2015",
+      "label": "Đ.268 (2015) → Đ.285 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "187",
+      "citedNum": "170",
+      "citedEdition": "2015",
+      "label": "Đ.170 (2015) → Đ.187 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "223",
+      "citedNum": "206",
+      "citedEdition": "2015",
+      "label": "Đ.206 (2015) → Đ.223 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "481",
+      "citedNum": "466",
+      "citedEdition": "2015",
+      "label": "Đ.466 (2015) → Đ.481 (BLTTHS 2026)"
+    },
+    {
+      "code": "xlvphc",
+      "num": "51",
+      "citedNum": "62",
+      "citedEdition": "2012_2025",
+      "label": "Đ.62 (2012_2025) → Đ.51 (XLVPHC 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "54",
+      "citedNum": "51",
+      "citedEdition": "2015",
+      "label": "Đ.51 (2015) → Đ.54 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "VIỆN KSND TỐI CAO BỘ CÔNG AN CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "VU THQCT, KSĐT ÁN TTXH - Độc lập Tự do Hạnh phúc VĂN PHÒNG CƠ QUAN CSĐT Số: 218/HDLN-VKSTC-BCA",
+    "Hà Nội; ngày 24 tháng 04 năm 2024",
+    "HƯỚNG DẪN",
+    "Áp dụng quy định Bộ luật tố tụng hình sự, Bộ luật hình sự trong quá trình phối hợp tiếp nhận, thụ lý xác minh nguồn tin tội phạm, kiến nghị khởi tố và giải quyết các vụ án về trật tự xã hội",
+    "Để nâng cao chất lượng công tác giải quyết tố giác, tin báo về tội phạm; kiến nghị khởi tố và giải quyết các vụ án về trật tự xã hội, trên cơ sở quy định của pháp luật về hình sự và kết quả tổng kết thực tiễn, Liên ngành Văn phòng ẳ Cơ quan CSĐT Bộ Công an (C01) và Viện KSND tối cao (Vụ 2) thống nhất giải đáp vướng mắc và hướng dẫn Cơ quan điều tra và Viện kiểm sát các cấp áp dụng quy định BLTTHS, BLHS trong quá trình phối hợp tiếp nhận; thụ lý xác minh nguồn tin tội phạm; kiến nghị khởi tố và quá trình điều tra các vụ án về trật tự xã hội, cụ thể như sau:",
+    "Câu 01. Kết quả khám nghiệm hiện trường, tài liệu, đồ vật và nội dung các biên bản ghi lời khai đã thu thập theo thủ tục hành chính, khi chuyển Cơ quan điều tra giải quyết theo trình tự tố tụng hình sự có được sử dụng là chứng cứ hay không?",
+    "Trả lời: Biên bản khám nghiệm hiện trường, biên bản ghi lời khai và tài liệu; đồ vật được thu thập; thu giữ trong quá trình giải quyết vụ việc hành chính do người có thẩm quyền lập theo đúng quy định của pháp luật được coi là nguồn chứng cứ khi người có thẩm quyền xử lý vi phạm hành chính ra quyết định chuyển hồ sơ vụ việc vi phạm hành chính đến cơ quan điều tra để xác minh, giải quyết theo thủ tục hình sự. Khi xác minh, giải quyết nguồn tin hoặc điều tra vụ án hình sự, Cơ quan tiến hành tố tụng cần kiểm tra, xác minh, củng cố nguồn chứng cứ này theo trình tự thủ tục BLTTHS quy định.",
+    "Câu 02. Đối với tin báo về tội phạm được nêu trên các phương tiện thông tin đại chúng thì cơ quan nào có trách nhiệm, thẩm quyền tiếp nhận, giải quyết và Viện kiểm sát nào có thẩm quyền thụ lý kiểm sát việc giải quyết?",
+    "'Trả lời: Iheo quy định tại khoản 1 Điều 145 BLTTHS, khoản 7 Điều 8 TTLT số 01/2017: Đối với nguồn tin tội phạm trên các phương tiện thông tin đại chúng chưa xác định được nơi xảy ra sự việc hoặc liên quan đến nhiều địa bàn thì",
+    "Cơ quan điều tra Công an cấp huyện nơi có trụ sở chính của phương tiện thông tin đại chúng có trách nhiệm tiếp nhận, xử lý ban đầu: Viện kiểm sát cùng cấp có thẩm quyền kiểm sát việc giải quyết.",
+    "Câu 03. Trường hợp công dân gửi đơn tố giác đến cả CQĐT và Viện kiểm sát cùng cấp, nếu CQĐT đã thụ lý giải quyết tố giác đó thì Viện kiểm sát chuyển nguồn tin đến CQĐT hay lưu đơn vào vụ việc đang kiểm sátgiải quyết?",
+    "Trả lời: Căn cứ khoản 2 Điều 146 BLTTHS và khoản 3 Điều 8 TTLT số 01/2017 nếu vụ việc đã được CQĐT cùng cấp thụ lý giải quyết thì Viện kiểm sát vẫn phải làm thủ tục chuyển nguồn tin đó đến CQĐT để nhập vào hồ sơ vụ việc đang giải quyết; không ra quyết định phân công, không thống kê thụ lý, giải quyết thêm.",
+    "Câu 04. Cơ quan có thẩm quyền tố tụng sau khi tiếp nhận, nghiên cứu kiểm tra nguồn tin tội phạm thấy chỉ là quan hệ vay mượn, tranh chấp dân sự thì có thể từ chối tiếp nhận, thụ lý không?",
+    "Trả lời: Cơ quan có thẩm quyền điều tra sau khi tiếp nhận, trong thời hạn phân loại đơn theo Điều 8 TTLT số 01/2017 nếu có căn cứ rõ ràng chỉ là quan hệ vay mượn, tranh chấp dân sự không có dấu hiệu tội phạm. thì Cơ quan có thẩm quyền điều tra không làm thủ tục thụ lý giải quyết tố giác tội phạm mà hướng dẫn người tố giác, báo tin hoặc chuyển đơn tới cơ quan có thẩm quyền để giải quyết.",
+    "Câu 05. Theo quy định tại khoản 1 Điều 7 TTLT số 01/2017 thì các biện pháp thực hiện và quy trình tiếp nhận tố giác, tin báo về tội phạm trên các phương tiện thông tin đại chúng (báo chí, trang tin điện tử, Đài phát thanh, Đài truyền hình..) của Viện kiểm sát các cấp được thực hiện như thế nào?",
+    "Trả lời: Khi tiếp nhận, Kiểm sát viên được phân công nhiệm vụ phải ghi chép vào Sổ tiếp nhận nguồn tin về tội phạm; ghi rõ nguồn, thời gian đăng tải thông tin và các nội dung khác. phải tuân thủ theo quy định tại khoản 1 Điều 146 BLTTHS, khoản 2 Điều 7 TTLT số 01/2017 và Quy chế",
+    "111. Trường hợp tố giác; tin báo thuộc thẩm quyền của Cơ quan điều tra VKSND tối cao thì thực hiện theo cả khoản 2 Điều 5 Quyết định số 565/QĐ-VKSTC ngày 29/12/2017 của Viện trưởng VKSND tối cao.",
+    "Câu 06. Trường hợp Điều tra viên chủ trì khám nghiệm hiện trường, khám nghiệm tử thi trước khi CQĐT ra quyết định phân công Điều tra viên giải quyết nguồn tin về tội phạm thì thời hạn giải quyết nguồn tin tội phạm được tính từ khi nào?",
+    "Trả lời: Căn cứ vào khoản 1 Điều 147 BLTTHS và Điều 9 TTLT số 01/2017 thì thời hạn giải quyết tố giác, tin báo về tội phạm, kiến nghị khởi tố được tính 'kể từ ngày nhận được tố giác, tin báo về tội phạm, kiến nghị khởi tố\"_ không phụ thuộc vào thời điểm ra quyết định phân công Điều tra viên của CQĐT. Vì vậy để bảo đảm logic về mặt thời gian, bảo đảm tính khách quan; liền mạch của các hoạt động tố tụng thì đối với tố giác, tin báo mà Cơ quan điều tra phải tiến hành các hoạt động cấp bách (khám nghiệm hiện trường; khám nghiệm tử thi..) khi chưa ra văn bản quyết định phân công Điều tra viên thực hiện thì thời hạn giải quyết nguồn tin về tội phạm tính từ ngày Điều tra viên đó chủ trì khám nghiệm hiện trường, khám nghiệm tử thi.",
+    "Câu 07. Trong giai đoạn giải quyết nguồn tin tội phạm, Cơ quan điều tra chuyển hồ sơ đề nghị phê chuẩn bắt người bị giữ trong trường hợp khẩn cấp thì Kiểm sát viên có đóng dấu bút lục hay không?",
+    "Trả lời: Khoản 5 Điều 88 BLTTHS, Điều 35 TTLT số 04/2018 không quy định VKS đóng dấu bút lục đối với tài liệu Cơ quan điều tra chuyển đến đề nghị phê chuẩn bắt người bị giữ trong trường hợp khẩn cấp. Tuy nhiên, để kiểm sát chặt chẽ các tài liệu chứng cứ xét phê chuẩn lệnh bắt người của Cơ quan điều tra thì Kiểm sát viên nên đóng dấu bút lục vào các tài liệu này để có cơ sở đối chiếu; bảo đảm việc xét phê chuẩn của Viện kiểm sát có căn cứ, đúng pháp luật. Đến nay nhiều địa phương liên ngành đã ban hành Quy chế phối hợp trong đó có quy định nội dung Viện kiểm sát đóng dấu bút lục khi kiểm sát việc tiếp nhận, xác minh tin báo tố giác; tội phạm và kiến nghị khởi tố.",
+    "Câu 08. Trường hợp khách du lịch đến trình báo bị chiếm đoạt tài sản, Cơ quan điều tra đã xác minh phát hiện đối tượng gây án và thu giữ vật chứng: Nhưng chưa lấy được lời khai người trình báo do đã đi khỏi địa phương thì khi hết thời hạn kiểm tra, xác minh giải quyết thế nào?",
+    "Trả lời: Thông thường khi cá nhân đến trình báo thì CQĐT đã phải thu thập những thông tin cơ bản (tên, tuổi, số điện thoại,) Trong trường hợp vì lý do nào đó mà chưa lấy được lời khai của người trình báo nhưng đã phát hiện đối tượng gây án và thu giữ vật chứng thì cơ quan tiến hành tố tụng phải sử dụng các biện pháp kiểm tra, xác minh khác để giải quyết vụ án. Cơ quan điều tra khởi tố vụ án, khởi tố bị can nếu đủ căn cứ của pháp luật mà không nhất thiết phải chờ lấy được lời khai của người trình báo. Chỉ tạm đình chỉ giải quyết tố giác nếu việc không liên lạc được với người tố giác dẫn đến một trong những căn cứ tạm đình chỉ tại khoản 1 Điều 148 BLTTHS.",
+    "Câu 09. Viện kiểm sát trực tiếp giải quyết tin báo, tố giác, sau đó tạm đình chỉ khi lý do tạm đình chỉ không còn thì Viện kiểm sát có được ra quyết định phục hồi không?",
+    "Trả lời: Điều 149 BLTTHS quy định khi lý do tạm đình chỉ không còn thì phải ra quyết định phục hồi để giải quyết. Nếu nguồn tin tội phạm do Viện kiểm sát trực tiếp giải quyết đã ra quyết định tạm đình chỉ thì Viện kiểm sát phải ra quyết định phục hồi để tiếp tục giải quyết. Đây là nội dung thiếu sót của BLTTHS, các cơ quan có thẩm quyền đã ghi nhận để đề xuất bổ sung quy định về nội dung này.",
+    "Câu 10. Bị hại cư trú ở tỉnh A đi làm thuê tại tỉnh B, bị đối tượng cư trú ở tỉnh C cùng đồng phạm từ nước ngoài gọi điện thoai rủ rê, lừa bán sang Trung Quốc. Sau khi trốn thoát bị hại đã đến Đồn Biên phòng tỉnh A tố cáo. Vậy, thẩm quyền giải quyết tố giác thuộc cơ quan tố tụng nào?",
+    "Trả lời: Trường hợp này, do đối tượng dùng điện thoại rủ rê, lừa bán sang Trung quốc nên không xác định được cụ thể nơi đối tượng thực hiện hành vi phạm tội. Do vậy, căn cứ khoản 4 Điều 163 BLTTHS; Bộ đội Biên Phòng tỉnh A là nơi tiếp nhận tố giác thì tỉnh A được xác định là nơi phát hiện tội phạm. Mặt khác do có người phạm tội đang ở nước ngoài nên thẩm quyền điều tra thuộc Cơ quan Cảnh sát điều tra Công an tỉnh",
+    "Câu 11: Có phải các vụ án, vụ việc có yếu tố nước ngoài đều thuộc thẩm quyền điều tra của Cơ quan điều tra cấp tỉnh hay không?",
+    "Trả lời: Căn cứ điểm b khoản 2 Điều 268, điểm b khoản 5 Điều 163 BLTTHS thì khái niệm \"có yếu tố nước ngoài? không đồng nhất với khái niệm \"ở nước ngoài\". Căn cứ theo vị trí địa lý, nếu bị cáo, bị hại, đương sự hoặc tài sản có liên quan đến vụ án đang \"ở nước ngoài\" tại thời điểm giải quyết vụ án thì mới thuộc thẩm quyền điều tra của CQĐT cấp tỉnh. Cơ quan tiến hành tố tụng nghiên cứu vận dụng việc xác định yếu tố \"ở nước ngoài? theo điểm 9 Phần I Công văn số 196/TANDTC ngày 03/8/2023 của Tòa án nhân dân tối cao.",
+    "Câu 12: Trong quá trình giải quyết tố giác tin báo về tội phạm và kiến nghị khởi tố, khi tiến hành thu giữ và niêm phong đồ vật; tài liệu, dữ liệu điện tử của người liên quan đến vụ việc, những người này đã chứng kiến và ký vào biên bản niêm phong: Vậy khi mở niêm phong đối với vật chứng đó có cần họ có mặt không?",
+    "Trả lời: Để giải quyết trường hợp này, Cơ quan tiến hành tố tụng cần vận dụng thực hiện theo Điều 7 và Điều 11 Nghị định số 127/2017/NĐ-CP ngày 16/11/2017 của Chính phủ quy định chi tiết việc niêm phong, mở niêm phong các loại vật chứng trong hoạt động điều tra, truy tố, xét xử và thi hành án.",
+    "Câu 13: Quá trình giải quyết tố giác, tin báo về tội phạm CQĐT tiếp nhận, thụ lý nhiều nguồn tin liên quan đến tội phạm công nghệ cao có cùng phương thức thủ đoạn để lừa đảo chiếm đoạt tài sản của bị hại. Vì vậy có thể khởi tố 01 vụ án hình sự và nhập toàn bộ các nguồn tin tội phạm vào trong vụ án đã khởi tố hay không?",
+    "Trả lời: Đối với các nguồn tin liên quan đến tội phạm công nghệ cao có cùng phương thức, thủ đoạn để lừa đảo chiếm đoạt tài sản nhưng không thuộc một trong các căn cứ nhập vụ án quy định tại Điều 170 Bộ luật Tố tụng hình sự và Điều 9 TTLT số 04/2018 để khởi tố trong cùng 01 vụ án hình sự (ví dụ: không cùng một đối tượng thực hiện...) thì CQĐT khởi tố riêng từng vụ án để tiến hành điều tra.",
+    "Câu 14. Trong thời gian tạm đình chỉ giải quyết tố giác, tin báo về tội phạm Cơ quan điều tra đã ra quyết định tạm đình chỉ có được thực hiện các hoạt động điều tra, xác minh hay không?",
+    "Trả lời: Sau khi ra quyết định tạm đình chỉ, CQĐT chỉ thực hiện các biện pháp như: Ban hành văn bản đôn đốc cơ quan, tổ chức giám định, Hội đồng định giá tài sản sớm có kết luận; đề nghị VKSND tối cao có Công hàm đôn đốc cơ quan chức năng của nước ngoài trả lời yêu cầu tương trợ tư pháp về hình sự của Việt Nam. Trường hợp phát sinh các tình huống mà chưa kịp phục hồi giải quyết tố giác; tin báo về tội phạm như: nhân chứng, bị hại, người bị tố giác, người liên quan chủ động đến CQĐT cung cấp thông tin, giao nộp tài liệu; đồ vật mà xét thấy cần phải ghi lời khai, thu giữ ngay; thu thập tài liệu; đồ vật khi có căn cứ xác định nếu không thực hiện ngay việc thu giữ sẽ bị tẩu tán, tiêu hủy; thu thập các tài liệu bổ sung theo yêu cầu của tổ chức giám định v.v. thì vẫn tiến hành các hoạt động trên để có căn cứ giải quyết tiếp theo. Sau khi phục hồi giải quyết nguồn tin về tội phạm; CQĐT phải tố chức xác minh để đánh giá giá trị chứng minh của những đồ vật; tài liệu, thông tin đã thu thập được theo đúng quy định của pháp luật.",
+    "Câu 15. Khoản 5 Điều 88 BLTTHS chỉ quy định việc đóng dấu kiểm sát đối với các tài liệu, chứng cứ sau khi khởi tố vụ án hình sự. Vậy làm thế nào để kiểm sát đối với các tài liệu, chứng cứ thu thập được trong giai đoạn tố giác, tin báo?",
+    "Trả lời: Bộ luật TTHS không quy định việc phải đóng dấu kiểm sát đối với các tài liệu khi chưa khởi tố vụ án. Do đó, để kiểm sát đối với việc kiểm tra, xác minh nguồn tin; thu thập tài liệu, chứng cứ trong hoạt động giải quyết tố giác, tin báo về tội phạm; kiến nghị khởi tố của CQĐT, VKS phải tăng cường trực tiếp kiểm sát; bảo đảm kiểm sát chặt chẽ hoạt động kiểm tra, xác minh, thu thập tài liệu; chứng cứ theo quy định tại TTLT số 01/2017, TTLT số 04/2018 và Quy chế 111. Ngoài ra cần tăng cường ký quy chế phối hợp liên ngành để thực hiện việc đóng đấu bút lục của Viện kiểm sát trong giai đoạn này.",
+    "Câu 16. Trường hợp bị hại chết, người đại diện bị hại không hợp tác trong việc giải phẫu tử thi nên không xác định được nguyên nhân chết thì giải quyết như thế nào?",
+    "Trả lời: Vụ việc có dấu hiệu tội phạm thì phải xác định nguyên nhân chết theo khoản 3 Điều 206 BLTTHS. Trường hợp chỉ cần khám ngoài hoặc giám định qua hồ sơ xác định được nguyên nhân chết thì phải tiến hành khám ngoài, chụp ảnh dấu vết, thu thập chứng cứ khác hoặc hồ sơ để phục vụ giám định, ghi rõ lý do không giải phẫu tử thi vào biên bản khám nghiệm Trường hợp khám ngoài hoặc giám định qua hồ sơ không bảo đảm xác định được nguyên nhân chết thì phải giải phẫu tử thi để không bỏ lọt tội phạm. Người đại diện của bị hại được quyền yêu cầu giải quyết phần dân sự theo quy định pháp luật. Trường hợp gia đình nạn nhân không đồng ý thì vận động giải thích, thuyết phục, nếu tiếp tục cản trở, chống đối thì tuỳ mức độ xem xét xử lý theo quy định tại Điều 13 Pháp lệnh Xử phạt vi phạm hành chính năm 2022 hoặc khoản 10 Điều 466 BLTTHS.",
+    "Câu 17. Trường hợp bị hại từ chối giám định thương tích thì giải quyết như thế nào?",
+    "Trả lời: Nếu bị hại từ chối giám định thương tích mà không có lý do bất khả kháng hoặc không do trở ngại khách quan thì thực hiện dẫn giải bị hại đi giám định theo quy định của pháp luật:. Để chủ động giải quyết trong các trường hợp này, CQĐT cần phối hợp với tố chức giám định thực hiện giám định thương tích của bị hại trong thời gian sớm nhất đồng thời tích cực ký quy chế phối hợp với cơ sở ytế_ để giám định qua hồ sơ trong những trường hợp việc yêu cầu bị hại trực tiếp đi giám định gặp khó khăn",
+    "Câu 18. Viện kiểm sát cấp huyện có quyền kiểm sát trực tiếp đối với Công an cấp xã về công tác tiếp nhận, thụ lý, giải quyết tố giác, tin báo về tội phạm không?",
+    "Trả lời: Hiện tại Công an cấp xã đã được bố trí Điều tra viên thuộc biên chế của Cơ quan CSĐT Công an cấp huyện, khi Điều tra viên đó được thủ trưởng Cơ quan CSĐT Công an huyện phân công tiếp nhận, giải quyết nguồn tin về tội phạm thì Viện kiểm sát nhân dân cấp huyện kiểm sát trực tiếp theo đúng quy định của BLTTHS hiện hành",
+    "Câu 19. Công an xã, phường, thị trấn, đồn công an, trạm công an có được khám nghiệm hiện trường khi tiếp nhận nguồn tin tội phạm không?",
+    "Trả lời: Theo quy định tại các điểm a, b, c, d khoản 5 Điều 8 TTLT số 01/2017, điểm d khoản 1 Điều 1 Thông tư số 129 thì Công an xã, phường, thị trấn, Đồn công an, Trạm công an không được khám nghiệm hiện trường. Trường hợp khẩn cấp, cấp bách, cần ngăn chặn ngay tội phạm hoặc cần tiến hành khám nghiệm hiện trường, khám xét hoặc trưng cầu giám định ngay thì phải báo ngay Cơ quan điều tra có thẩm quyền bằng hình thức liên lạc nhanh nhất và thực hiện các biện pháp xử lý kịp thời theo quy định của pháp luật.",
+    "Câu 20. Quá trình giải quyết vụ việc theo thủ tục hành chính, Công an xã đã ra Quyết định phạt hành chính đối tượng vi phạm. Nhưng sau đó phát hiện có dấu hiệu tội phạm thì giải quyết như thế nào?",
+    "Trả lời: Trường hợp Công an xã đã ra quyết định xử phạt vi phạm hành chính nhưng sau đó phát hiện vụ việc có dấu hiệu tội phạm thì thực hiện thủ tục báo cáo và ra quyết định chuyển hồ sơ vụ việc cho cơ quan có thẩm quyền điều tra theo quy định tại TTLT số 01/2021 và quy định tại Điều 62 Luật Xử lý vi phạm hành chính",
+    "Câu 21. Xác định tình tiết giảm nhẹ trách nhiệm hình sự theo quy định tại điểm khoản 1 Điều 51 BLHS: 'Phạm tội trong trường hợp bị hạn chế khả năng nhận thức mà không phải do lỗi của mình gây ra? như thế nào?",
+    "Trả lời: Phạm tội trong trường hợp bị hạn chế khả năng nhận thức mà không phải do lỗi của mình gây ra\" được hiểu là trường hợp thực hiện hành vi phạm tội trong tình trạng bị hạn chế khả năng nhận thức, tuy nhiên, nguyên nhân dẫn đến tình trang bị hạn chế khả năng nhận thức là do yếu tố khách quan tác động, không phải do bản thân người phạm tội gây ra.",
+    "Ví dụ: người phạm tội bị cưỡng ép, lừa gạt để sử dụng chất kích thích mạnh dẫn đến bị hạn chế khả năng nhận thức..",
+    "Câu 22. Trong vụ án \"Giết người\" áp dụng tình tiết định khung tăng nặng <Bằng phương pháp có khả năng làm chết nhiều người\" nhưng chưa có hậu quả chết người xảy ra thì xác định bị hại như thế nào.",
+    "Trả lời: Căn cứ khoản 1 Điều 62 BLTTHS 'Bị hại là cá nhân trực tiếp bị thiệt hại về thể chất, tinh thần, tài sản do tội phạm gây ra hoặc đe dọa gây ra\" Vì vậy nếu hậu quả chết người chua xảy ra thì bị hại là tất cả những người đã bị hành vi phạm tội gây thiệt hại thực tế về sức khỏe; tinh thần, tài sản, những người mà người phạm tội mong muốn xâm hại mà hành vi xâm hại có khả năng thực tế gây ra thiệt hại cho người đó. Nếu chưa xảy ra hậu quả chết người thì thuộc trường hợp 'phạm tội chưa đạt\" theo quy định tại Điều 15 BLHS.",
+    "Câu 23. Hỏi: Đối với tội \"Giết người trong trạng thái tinh thần bị kích động mạnh\" quy định tại Điều 125 BLHS có bắt buộc hậu quả chết người xảy ra không?",
+    "Trả lời: Hậu quả trong cấu thành tội Giết người trong trạng thái tinh thần bị kích động mạnh quy định tại Điều 125 BLHS là hậu quả chết người; tội Giết người trong trạng thái tinh thần bị kích động mạnh chỉ hoàn thành khi có hậu quả chết người xảy ra. Tuy nhiên; nếu người phạm tội cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng (hậu quả chết người không xảy ra) vì những nguyên nhân ngoài ý muốn của người phạm tội (như được cứu chữa hoặc người khác phát hiện, ngăn chặn kịp thời,.) thì người phạm tội vẫn phải chịu trách nhiệm hình sự về tội Giết người trong trang thái tinh thần bị kích động mạnh trong trường hợp phạm tội chua đạt (Điều 15 BLHS).",
+    "Câu 24. Trong vụ án cố ý gây thương tích với tình tiết định khung phạm tội <02 lần trở lên\" thì phải hiểu hai lần trở lên đối với cùng một bị hại hay là hai bị hại khác nhau.",
+    "Trả lời: Áp dụng tình tiết định khung 66 'phạm tội 02 lần trở lên\" trong vụ án \"Cố ý gây thương tích? khi người phạm tội có ít nhất 02 lần thực hiện hành vi gây thương tích ở hai thời điểm khác nhau mà mỗi lần đều có đủ các yếu tố cấu thành tội phạm và chưa bị truy cứu trách nhiệm hình sự. Các lần cấu thành tội phạm có thể đối với cùng 01 bị hại hoặc với các bị hại khác nhau.",
+    "Câu 25. Việc xem xét quyết định truy cứu trách nhiệm hình sự người thực hiện hành vi phạm tội <Trong tình trạng có sử dụng rượu bia mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định.. 39 theo Điểm b Khoản 2 Điều 260 BLHS chưa có hướng dẫn cụ thể.",
+    "Trả lời: Luật Giao thông đường bộ, Luật Phòng, chống tác hại của rượu, bia, nghiêm cấm hành vi điều khiển phương tiện tham gia giao thông khi trong máu, khí thở có nồng độ cồn. Do vậy; người thực hiện hành vi vi phạm quy định về an toàn giao thông đường bộ gây hậu quả được quy định tại khoản 1 Điều 260 BLHS mà trong máu hoặc hơi thở có nồng độ cồn do sử dụng rượu, bia sẽ phải chịu TNHS theo quy định tại điểm b khoản 2 Điều 260 BLHS.",
+    "Câu 26. Trường hợp 01 người sử dụng giấy tờ có giá và quyền về tài sản (trái phiếu, cổ phiếu, giấy chứng nhận quyền sử dụng đất, giấy chứng nhận đăng ký ô tô, xe máy,--) để tham gia đánh bạc thì có truy cứu trách nhiệm hình sự được không?",
+    "Trả lời: Điều 321 BLHS quy định: \"Người nào đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá. Do vậy, người sử dụng giấy tờ có giá và quyền về tài sản để đánh bạc thì có thể bị truy cứu trách nhiệm hình sự. Việc tính số tiền sử dụng đánh bạc phải căn cứ vào sự thỏa thuận giữa các con bạc về việc quy đổi hoặc xác định giá trị của các loại giấy tờ này. Trường hợp A sử dụng giấy chứng nhận quyền sử dụng đất đánh bạc bằng hình thức đánh xóc đĩa với",
+    "B. Hai bên thỏa thuận nếu A thẳng thì B phải trả cho A số tiền 500.000.000 đồng: Nếu B thẳng thì A mất quyền sử dụng đất. Số tiền sử dụng đánh bạc được tính là 1 tỷ đồng:",
+    "Nội dung này, VKSND tối cao có văn bản số 3769/VKSTC-VI4 ngày 12/9/2023 gửi TAND tối cao; kiến nghị TAND tối cao hướng dẫn cách xác định số tiền, hiện vật dùng để đánh bạc trong trường hợp: Người tham gia đánh bạc sử dụng giấy tờ có giá, các quyền tài sản để tham gia đánh bạc.",
+    "Câu 27. Đối tượng A có hành vi trộm cắp chiếc xe mô tô mang đi bán được 70 triệu đồng, không thu hồi được chiếc xe mô tô, Hội đồng định giá theo các lời khai nhân chứng và người liên quan kèm theo hoá đơn mua bán chiếc xe mô tô đã kết luận: Tài sản bị chiếm đoạt có giá trị 45 triệu đồng. Trường hợp này xác định tài sản bị chiếm đoạt là bao nhiêu để định khung và xác định trách nhiệm bồi thường như thế nào?.",
+    "Trả lời: Theo quy định tại Điều 101 BLTTHS: \"Kết luận định giá tài sản là văn bản do Hội đồng định giá tài sản lập để kết luận về giá của tài sản được yêu cầu\". Vì vậy; phải căn cứ kết luận định giá xác định A đã chiếm đoạt tài sản trị giá 45 triệu để quy kết trách nhiệm hình sự, xác định khung hình phạt đối với",
+    "A. Việc bồi thường cần xem xét toàn diện tài liệu liên quan đến yêu cầu của bị hại, giao dịch thực tế trên thị trường và các quy định khác của pháp luật dân sự để quyết định.",
+    "Câu 28. Đối tượng đánh bạc bằng hình thức cá độ bóng đá qua trang Web trên mạng, sử dụng 01 tên (tài khoản) đăng nhập trong một đêm liên tục đánh nhiều trận bóng nhưng mỗi trận dưới 05 triệu đồng, cộng tổng số 40 trận thì số tiền đánh bạc là 105 triệu đồng; Trường hợp này có phạm tội đánh bạc không?",
+    "Trả lời: Việc xác định một lần đánh bạc được hiểu là từ lúc đối tượng sử dụng 01 tên đăng nhập vào trang Web cá độ bóng đá và tham gia một hoặc nhiều phiên cá độ khác nhau cho đến khi đối tượng đăng xuất ra khỏi trang Web. Khoảng thời gian từ khi đăng nhập truy cập đến khi đăng xuất được xác định là một lần đánh bạc để xem xét, xử lý về tội 'Đánh bạc\" theo quy định của BLHS.",
+    "Câu 29. Trường hợP đối tượng làm giả tài liệu trên các phương tiện điện tử và Cơ quan điều tra chỉ thu giữ hình ảnh dữ liệu điện tử bị chỉnh sửa (chưa in ra) thì có bị coi là tài liệu giả không?",
+    "Trả lời: Nếu cơ quan tiến hành tố tụng chứng minh được hành vi khách quan của tội phạm như: chưa kịp in ra, chưa kịp gửi đi theo hình thức file ảnh._ để thực hiện hành vi theo động cơ; mục đích phạm tội; chứng minh được hình ảnh dữ liệu điện tử bị chỉnh sửa (chưa in ra) là tài liệu, giấy tờ hoặc con dấu của cơ quan tổ chức bị làm giả thì có cơ sở để xem xét truy cứu trách nhiệm hình sự.",
+    "Câu 30. Đề nghị có hướng dẫn về thời hạn trả lời các yêu cầu của các co quan tiến hành tố tụng về định giá tài sản, yêu cầu cung cấp thông tin; trưng cầu giám định,.",
+    "Trả lời: Theo quy định tại khoản 4 Điều 5, Điều 208, Điều 216 BLTTHS, Điều 26a Luật Giám định tư pháp và trong các mẫu mà Bộ công an, VKSND tối cao hướng dẫn thì tùy theo nội dung, tính chất; mức độ cần yêu cầu; trưng cầu; cơ quan tiến hành tố tụng xác định cụ thể thời hạn cung cấp, trả lời cho cơ quan; tổ chức được yêu cầu nhằm đảm bảo việc giải quyết vụ án đúng thời hạn luật định.",
+    "Câu 31. Đề nghị hướng dẫn về \"các trường hợp khác\" theo quy định của pháp luật trong trường hợp giám định trên hồ sơ theo quy định tại khoản 2 Điều 2 Thông tư 22/2019 ngày 28/8/2019 của Bộ Y tế.",
+    "Trả lời: Thông tư này do Bộ Y tế xây dựng, hiện Bộ Y tế chưa có văn bản chi tiết hướng dẫn chấp nhận giám định qua hồ sơ đối với \"các trường hợp khác\" là những trường hợp nào. Tuy nhiên để đảm bảo hiệù quả công tác đấu tranh phòng chống tội phạm, cơ quan tiến hành tố tụng có thể đề nghị giám định qua hồ sơ trong trường hợp người cần giám định không thể đi lại, do đang điều tr, bị hại từ chối giám định thương tích.",
+    "Câu 32. Trong quá trình giải quyết các vụ án Vi phạm quy định về tham gia giao thông đường bộ theo quy định tại Điều 260 BLHS thì tình tiết \"Thiệt hại về tài sản\" có bao gồm các chi phí: tiền thuê cẩu, kéo, trục vót phương tiện. - không?",
+    "Trả lời: Quá trình điều tra vụ án, có các chi phí tiền thuê cẩu, kéo, trục vớt phương tiện; là những chi phí của hoạt động khắc phục hậu quả nên không tính là thiệt hại về tài sản trong vụ án mà chỉ xem xét trách nhiệm bồi thường dân sự.",
+    "Câu 33. Trong vụ án có nhiều bị can, Viện kiểm sát ban hành Cáo trạng truy tố nhưng không tống đạt được Cáo trạng cho 01 bị can tại ngoại (do bị can bỏ trốn) Trường hợp này xử lý như thế nào?",
+    "Trả lời: Trường hợp còn thời hạn quyết định việc truy tố: yêu cầu CQĐT xác minh, nếu đúng là bị can bỏ trốn mà không biết bị can ở đâu thì phải yêu cầu CQĐT ra quyết định truy nã bị can theo quy định tại Điều 231 BLTTHS. Trường hợp hết thời hạn quyết định việc truy tố: Phát hiện bị can bỏ trốn thì VKS yêu cầu CQĐT truy nã bị can trước khi tạm đình chỉ vụ án (việc truy nã bị can được thực hiện theo quy định tại Điều 231",
+    "BLTTHS); xem xét việc ra Quyết định tạm đình chỉ và tách vụ án theo quy định tại Điều 247 và khoản 2 Điều 242 BLTTHS đối với các bị can bỏ trốn; ban hành Cáo trạng mới để truy tố đối với các bị can khác không bỏ trốn.",
+    "+ Trường hợp trước đó bị can trốn và đã truy nã bị can nhưng việc truy nã không có kết quả thì VKS xem xét việc có thể tiếp tục truy tố bị can theo Cáo trạng ban đầu vì luật không bắt buộc phải tạm đình chỉ vụ án trong trường hợp này. Căn cứ điểm b khoản 2 Điều 290 BLTTHS thì Tòa án có thể xét xử vẳng mặt trong trường hợp bị cáo trốn và đã truy nã bị cáo nhưng việc truy nã không có kết quả. Quá trình thực hiện nếu phát sinh khó khăn, vướng mắc đề nghị các đơn vị tổng hợp gửi về Cơ quan CSĐT Bộ Công an (C01) và VKSND tối cao (Vụ 2) để báo cáo Lãnh đạo liên ngành hướng dẫn, chỉ đạo/.",
+    "VĂN PHÒNG CƠ QUAN CSĐT",
+    "TL. VIỆN TRƯỞNG",
+    "BỘ CÔNG AN (C01) VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO",
+    "CHÁNH VĂN PHÒNG",
+    "VỤ TRƯỞNG VỤ 2",
+    "~",
+    "Thiếu tướng Trần Minh Tiến",
+    "Lê Minh Long",
+    "Nơi nhận: Như kính gửi; Đlc Lê Minh Trí Viện trưởng VKSND tối cao (để báo cáo) Đlc Nguyễn Duy Ngọc Thứ trưởng BCA (để báo cáo); Đlc Nguyễn Duy Giảng Phó Viện trưởng VKSND tối cao (để báo cáo); V03 Bộ Công an; Vụ 14 Viện KSND tối cao; Lưu: VP, V2."
+  ],
+  "searchKey": "hdln 218/hdln-vkstc-bca huong dan lien nganh 218/hdln-vkstc-bca ap dung quy dinh bltths, blhs trong phoi hop tiep nhan, thu ly xac minh nguon tin toi pham, kien nghi khoi to va dieu tra an ttxh vien kiem sat nhan dan toi cao – bo cong an · hieu luc tu 24/04/2024 · ap dung cho blhs 2015, bltths 2015, luat xlvphc 2012/2025 (doi chieu luat 2026) · lien ket 33 noi dung huong dan toi 26 dieu khoan",
+  "bodySearch": "hdln 218/hdln-vkstc-bca huong dan lien nganh 218/hdln-vkstc-bca ap dung quy dinh bltths, blhs trong phoi hop tiep nhan, thu ly xac minh nguon tin toi pham, kien nghi khoi to va dieu tra an ttxh vien kiem sat nhan dan toi cao – bo cong an · hieu luc tu 24/04/2024 · ap dung cho blhs 2015, bltths 2015, luat xlvphc 2012/2025 (doi chieu luat 2026) · lien ket 33 noi dung huong dan toi 26 dieu khoan cau 2 — doi voi tin bao ve toi pham duoc neu tren cac phuong tien thong tin dai chu ap dung cho dieu 145 bltths 2015 (quy doi tuong ung dieu 162 bltths 2026). khoan 1 cau 3 — truong hop cong dan gui don to giac den ca cqdt va vien kiem sat cung cap, ap dung cho dieu 146 bltths 2015 (quy doi tuong ung dieu 163 bltths 2026). khoan 2 cau 5 — theo quy dinh tai khoan 1 dieu 7 ttlt so 01/2017 thi cac bien phap thuc hie ap dung cho dieu 146 bltths 2015 (quy doi tuong ung dieu 163 bltths 2026). khoan 1 cau 6 — truong hop dieu tra vien chu tri kham nghiem hien truong, kham nghiem tu th ap dung cho dieu 147 bltths 2015 (quy doi tuong ung dieu 164 bltths 2026). khoan 1 cau 7 — trong giai doan giai quyet nguon tin toi pham, co quan dieu tra chuyen ho s ap dung cho dieu 88 bltths 2015 (quy doi tuong ung dieu 93 bltths 2026). khoan 5 cau 8 — truong hop khach du lich den trinh bao bi chiem doat tai san, co quan dieu ap dung cho dieu 148 bltths 2015 (quy doi tuong ung dieu 165 bltths 2026). khoan 1 cau 9 — vien kiem sat truc tiep giai quyet tin bao, to giac, sau do tam dinh chi kh ap dung cho dieu 149 bltths 2015 (quy doi tuong ung dieu 166 bltths 2026).  cau 10 — bi hai cu tru o tinh a di lam thue tai tinh b, bi doi tuong cu tru o tinh c ap dung cho dieu 163 bltths 2015 (quy doi tuong ung dieu 180 bltths 2026). khoan 4 cau 11 — co phai cac vu an, vu viec co yeu to nuoc ngoai deu thuoc tham quyen dieu t ap dung cho dieu 268 bltths 2015 (quy doi tuong ung dieu 285 bltths 2026). diem b khoan 2 cau 11 — co phai cac vu an, vu viec co yeu to nuoc ngoai deu thuoc tham quyen dieu t ap dung cho dieu 163 bltths 2015 (quy doi tuong ung dieu 180 bltths 2026). diem b khoan 5 cau 13 — qua trinh giai quyet to giac, tin bao ve toi pham cqdt tiep nhan, thu ly nh ap dung cho dieu 170 bltths 2015 (quy doi tuong ung dieu 187 bltths 2026).  cau 15 — khoan 5 dieu 88 bltths chi quy dinh viec dong dau kiem sat doi voi cac tai ap dung cho dieu 88 bltths 2015 (quy doi tuong ung dieu 93 bltths 2026). khoan 5 cau 16 — truong hop bi hai chet, nguoi dai dien bi hai khong hop tac trong viec giai ap dung cho dieu 206 bltths 2015 (quy doi tuong ung dieu 223 bltths 2026). khoan 3 cau 16 — truong hop bi hai chet, nguoi dai dien bi hai khong hop tac trong viec giai ap dung cho dieu 466 bltths 2015 (quy doi tuong ung dieu 481 bltths 2026). khoan 10 cau 20 — qua trinh giai quyet vu viec theo thu tuc hanh chinh, cong an xa da ra quye ap dung cho dieu 62 luat xlvphc 2012/2025 (quy doi tuong ung dieu 51 luat xlvphc 2026).  cau 21 — xac dinh tinh tiet giam nhe trach nhiem hinh su theo quy dinh tai diem khoa ap dung cho dieu 51 blhs 2015 (quy doi tuong ung dieu 54 blhs 2026). khoan 1 cau 22 — trong vu an \"giet nguoi\" ap dung tinh tiet dinh khung tang nang <bang phuon ap dung cho dieu 62 bltths 2015 (quy doi tuong ung dieu 66 bltths 2026). khoan 1 cau 22 — trong vu an \"giet nguoi\" ap dung tinh tiet dinh khung tang nang <bang phuon ap dung cho dieu 15 blhs 2015 (giu nguyen so dieu 15 blhs 2026).  cau 23 — hoi: doi voi toi \"giet nguoi trong trang thai tinh than bi kich dong manh\" ap dung cho dieu 125 blhs 2015 (quy doi tuong ung dieu 107 blhs 2026).  cau 23 — hoi: doi voi toi \"giet nguoi trong trang thai tinh than bi kich dong manh\" ap dung cho dieu 15 blhs 2015 (giu nguyen so dieu 15 blhs 2026).  cau 25 — viec xem xet quyet dinh truy cuu trach nhiem hinh su nguoi thuc hien hanh v ap dung cho dieu 260 blhs 2015 (quy doi tuong ung dieu 247 blhs 2026). diem b khoan 2 cau 25 — viec xem xet quyet dinh truy cuu trach nhiem hinh su nguoi thuc hien hanh v ap dung cho dieu 260 blhs 2015 (quy doi tuong ung dieu 247 blhs 2026). khoan 1 cau 25 — viec xem xet quyet dinh truy cuu trach nhiem hinh su nguoi thuc hien hanh v ap dung cho dieu 260 blhs 2015 (quy doi tuong ung dieu 247 blhs 2026). diem b khoan 2 cau 26 — truong hop 01 nguoi su dung giay to co gia va quyen ve tai san (trai phieu, ap dung cho dieu 321 blhs 2015 (quy doi tuong ung dieu 313 blhs 2026).  cau 27 — doi tuong a co hanh vi trom cap chiec xe mo to mang di ban duoc 70 trieu do ap dung cho dieu 101 bltths 2015 (quy doi tuong ung dieu 106 bltths 2026).  cau 30 — de nghi co huong dan ve thoi han tra loi cac yeu cau cua cac co quan tien h ap dung cho dieu 5 bltths 2015 (giu nguyen so dieu 5 bltths 2026). khoan 4 cau 30 — de nghi co huong dan ve thoi han tra loi cac yeu cau cua cac co quan tien h ap dung cho dieu 208 bltths 2015 (quy doi tuong ung dieu 225 bltths 2026).  cau 30 — de nghi co huong dan ve thoi han tra loi cac yeu cau cua cac co quan tien h ap dung cho dieu 216 bltths 2015 (quy doi tuong ung dieu 233 bltths 2026).  cau 32 — trong qua trinh giai quyet cac vu an vi pham quy dinh ve tham gia giao thon ap dung cho dieu 260 blhs 2015 (quy doi tuong ung dieu 247 blhs 2026).  cau 33 — trong vu an co nhieu bi can, vien kiem sat ban hanh cao trang truy to nhung ap dung cho dieu 231 bltths 2015 (quy doi tuong ung dieu 248 bltths 2026).  cau 33 — trong vu an co nhieu bi can, vien kiem sat ban hanh cao trang truy to nhung ap dung cho dieu 247 bltths 2015 (quy doi tuong ung dieu 264 bltths 2026).  cau 33 — trong vu an co nhieu bi can, vien kiem sat ban hanh cao trang truy to nhung ap dung cho dieu 242 bltths 2015 (quy doi tuong ung dieu 259 bltths 2026). khoan 2 cau 33 — trong vu an co nhieu bi can, vien kiem sat ban hanh cao trang truy to nhung ap dung cho dieu 290 bltths 2015 (quy doi tuong ung dieu 307 bltths 2026). diem b khoan 2 vien ksnd toi cao bo cong an cong hoa xa hoi chu nghia viet nam vu thqct, ksdt an ttxh - doc lap tu do hanh phuc van phong co quan csdt so: 218/hdln-vkstc-bca ha noi; ngay 24 thang 04 nam 2024 huong dan ap dung quy dinh bo luat to tung hinh su, bo luat hinh su trong qua trinh phoi hop tiep nhan, thu ly xac minh nguon tin toi pham, kien nghi khoi to va giai quyet cac vu an ve trat tu xa hoi de nang cao chat luong cong tac giai quyet to giac, tin bao ve toi pham; kien nghi khoi to va giai quyet cac vu an ve trat tu xa hoi, tren co so quy dinh cua phap luat ve hinh su va ket qua tong ket thuc tien, lien nganh van phong a co quan csdt bo cong an (c01) va vien ksnd toi cao (vu 2) thong nhat giai dap vuong mac va huong dan co quan dieu tra va vien kiem sat cac cap ap dung quy dinh bltths, blhs trong qua trinh phoi hop tiep nhan; thu ly xac minh nguon tin toi pham; kien nghi khoi to va qua trinh dieu tra cac vu an ve trat tu xa hoi, cu the nhu sau: cau 01. ket qua kham nghiem hien truong, tai lieu, do vat va noi dung cac bien ban ghi loi khai da thu thap theo thu tuc hanh chinh, khi chuyen co quan dieu tra giai quyet theo trinh tu to tung hinh su co duoc su dung la chung cu hay khong? tra loi: bien ban kham nghiem hien truong, bien ban ghi loi khai va tai lieu; do vat duoc thu thap; thu giu trong qua trinh giai quyet vu viec hanh chinh do nguoi co tham quyen lap theo dung quy dinh cua phap luat duoc coi la nguon chung cu khi nguoi co tham quyen xu ly vi pham hanh chinh ra quyet dinh chuyen ho so vu viec vi pham hanh chinh den co quan dieu tra de xac minh, giai quyet theo thu tuc hinh su. khi xac minh, giai quyet nguon tin hoac dieu tra vu an hinh su, co quan tien hanh to tung can kiem tra, xac minh, cung co nguon chung cu nay theo trinh tu thu tuc bltths quy dinh. cau 02. doi voi tin bao ve toi pham duoc neu tren cac phuong tien thong tin dai chung thi co quan nao co trach nhiem, tham quyen tiep nhan, giai quyet va vien kiem sat nao co tham quyen thu ly kiem sat viec giai quyet? 'tra loi: iheo quy dinh tai khoan 1 dieu 145 bltths, khoan 7 dieu 8 ttlt so 01/2017: doi voi nguon tin toi pham tren cac phuong tien thong tin dai chung chua xac dinh duoc noi xay ra su viec hoac lien quan den nhieu dia ban thi co quan dieu tra cong an cap huyen noi co tru so chinh cua phuong tien thong tin dai chung co trach nhiem tiep nhan, xu ly ban dau: vien kiem sat cung cap co tham quyen kiem sat viec giai quyet. cau 03. truong hop cong dan gui don to giac den ca cqdt va vien kiem sat cung cap, neu cqdt da thu ly giai quyet to giac do thi vien kiem sat chuyen nguon tin den cqdt hay luu don vao vu viec dang kiem satgiai quyet? tra loi: can cu khoan 2 dieu 146 bltths va khoan 3 dieu 8 ttlt so 01/2017 neu vu viec da duoc cqdt cung cap thu ly giai quyet thi vien kiem sat van phai lam thu tuc chuyen nguon tin do den cqdt de nhap vao ho so vu viec dang giai quyet; khong ra quyet dinh phan cong, khong thong ke thu ly, giai quyet them. cau 04. co quan co tham quyen to tung sau khi tiep nhan, nghien cuu kiem tra nguon tin toi pham thay chi la quan he vay muon, tranh chap dan su thi co the tu choi tiep nhan, thu ly khong? tra loi: co quan co tham quyen dieu tra sau khi tiep nhan, trong thoi han phan loai don theo dieu 8 ttlt so 01/2017 neu co can cu ro rang chi la quan he vay muon, tranh chap dan su khong co dau hieu toi pham. thi co quan co tham quyen dieu tra khong lam thu tuc thu ly giai quyet to giac toi pham ma huong dan nguoi to giac, bao tin hoac chuyen don toi co quan co tham quyen de giai quyet. cau 05. theo quy dinh tai khoan 1 dieu 7 ttlt so 01/2017 thi cac bien phap thuc hien va quy trinh tiep nhan to giac, tin bao ve toi pham tren cac phuong tien thong tin dai chung (bao chi, trang tin dien tu, dai phat thanh, dai truyen hinh..) cua vien kiem sat cac cap duoc thuc hien nhu the nao? tra loi: khi tiep nhan, kiem sat vien duoc phan cong nhiem vu phai ghi chep vao so tiep nhan nguon tin ve toi pham; ghi ro nguon, thoi gian dang tai thong tin va cac noi dung khac. phai tuan thu theo quy dinh tai khoan 1 dieu 146 bltths, khoan 2 dieu 7 ttlt so 01/2017 va quy che 111. truong hop to giac; tin bao thuoc tham quyen cua co quan dieu tra vksnd toi cao thi thuc hien theo ca khoan 2 dieu 5 quyet dinh so 565/qd-vkstc ngay 29/12/2017 cua vien truong vksnd toi cao. cau 06. truong hop dieu tra vien chu tri kham nghiem hien truong, kham nghiem tu thi truoc khi cqdt ra quyet dinh phan cong dieu tra vien giai quyet nguon tin ve toi pham thi thoi han giai quyet nguon tin toi pham duoc tinh tu khi nao? tra loi: can cu vao khoan 1 dieu 147 bltths va dieu 9 ttlt so 01/2017 thi thoi han giai quyet to giac, tin bao ve toi pham, kien nghi khoi to duoc tinh 'ke tu ngay nhan duoc to giac, tin bao ve toi pham, kien nghi khoi to\"_ khong phu thuoc vao thoi diem ra quyet dinh phan cong dieu tra vien cua cqdt. vi vay de bao dam logic ve mat thoi gian, bao dam tinh khach quan; lien mach cua cac hoat dong to tung thi doi voi to giac, tin bao ma co quan dieu tra phai tien hanh cac hoat dong cap bach (kham nghiem hien truong; kham nghiem tu thi..) khi chua ra van ban quyet dinh phan cong dieu tra vien thuc hien thi thoi han giai quyet nguon tin ve toi pham tinh tu ngay dieu tra vien do chu tri kham nghiem hien truong, kham nghiem tu thi. cau 07. trong giai doan giai quyet nguon tin toi pham, co quan dieu tra chuyen ho so de nghi phe chuan bat nguoi bi giu trong truong hop khan cap thi kiem sat vien co dong dau but luc hay khong? tra loi: khoan 5 dieu 88 bltths, dieu 35 ttlt so 04/2018 khong quy dinh vks dong dau but luc doi voi tai lieu co quan dieu tra chuyen den de nghi phe chuan bat nguoi bi giu trong truong hop khan cap. tuy nhien, de kiem sat chat che cac tai lieu chung cu xet phe chuan lenh bat nguoi cua co quan dieu tra thi kiem sat vien nen dong dau but luc vao cac tai lieu nay de co co so doi chieu; bao dam viec xet phe chuan cua vien kiem sat co can cu, dung phap luat. den nay nhieu dia phuong lien nganh da ban hanh quy che phoi hop trong do co quy dinh noi dung vien kiem sat dong dau but luc khi kiem sat viec tiep nhan, xac minh tin bao to giac; toi pham va kien nghi khoi to. cau 08. truong hop khach du lich den trinh bao bi chiem doat tai san, co quan dieu tra da xac minh phat hien doi tuong gay an va thu giu vat chung: nhung chua lay duoc loi khai nguoi trinh bao do da di khoi dia phuong thi khi het thoi han kiem tra, xac minh giai quyet the nao? tra loi: thong thuong khi ca nhan den trinh bao thi cqdt da phai thu thap nhung thong tin co ban (ten, tuoi, so dien thoai,) trong truong hop vi ly do nao do ma chua lay duoc loi khai cua nguoi trinh bao nhung da phat hien doi tuong gay an va thu giu vat chung thi co quan tien hanh to tung phai su dung cac bien phap kiem tra, xac minh khac de giai quyet vu an. co quan dieu tra khoi to vu an, khoi to bi can neu du can cu cua phap luat ma khong nhat thiet phai cho lay duoc loi khai cua nguoi trinh bao. chi tam dinh chi giai quyet to giac neu viec khong lien lac duoc voi nguoi to giac dan den mot trong nhung can cu tam dinh chi tai khoan 1 dieu 148 bltths. cau 09. vien kiem sat truc tiep giai quyet tin bao, to giac, sau do tam dinh chi khi ly do tam dinh chi khong con thi vien kiem sat co duoc ra quyet dinh phuc hoi khong? tra loi: dieu 149 bltths quy dinh khi ly do tam dinh chi khong con thi phai ra quyet dinh phuc hoi de giai quyet. neu nguon tin toi pham do vien kiem sat truc tiep giai quyet da ra quyet dinh tam dinh chi thi vien kiem sat phai ra quyet dinh phuc hoi de tiep tuc giai quyet. day la noi dung thieu sot cua bltths, cac co quan co tham quyen da ghi nhan de de xuat bo sung quy dinh ve noi dung nay. cau 10. bi hai cu tru o tinh a di lam thue tai tinh b, bi doi tuong cu tru o tinh c cung dong pham tu nuoc ngoai goi dien thoai ru re, lua ban sang trung quoc. sau khi tron thoat bi hai da den don bien phong tinh a to cao. vay, tham quyen giai quyet to giac thuoc co quan to tung nao? tra loi: truong hop nay, do doi tuong dung dien thoai ru re, lua ban sang trung quoc nen khong xac dinh duoc cu the noi doi tuong thuc hien hanh vi pham toi. do vay, can cu khoan 4 dieu 163 bltths; bo doi bien phong tinh a la noi tiep nhan to giac thi tinh a duoc xac dinh la noi phat hien toi pham. mat khac do co nguoi pham toi dang o nuoc ngoai nen tham quyen dieu tra thuoc co quan canh sat dieu tra cong an tinh cau 11: co phai cac vu an, vu viec co yeu to nuoc ngoai deu thuoc tham quyen dieu tra cua co quan dieu tra cap tinh hay khong? tra loi: can cu diem b khoan 2 dieu 268, diem b khoan 5 dieu 163 bltths thi khai niem \"co yeu to nuoc ngoai? khong dong nhat voi khai niem \"o nuoc ngoai\". can cu theo vi tri dia ly, neu bi cao, bi hai, duong su hoac tai san co lien quan den vu an dang \"o nuoc ngoai\" tai thoi diem giai quyet vu an thi moi thuoc tham quyen dieu tra cua cqdt cap tinh. co quan tien hanh to tung nghien cuu van dung viec xac dinh yeu to \"o nuoc ngoai? theo diem 9 phan i cong van so 196/tandtc ngay 03/8/2023 cua toa an nhan dan toi cao. cau 12: trong qua trinh giai quyet to giac tin bao ve toi pham va kien nghi khoi to, khi tien hanh thu giu va niem phong do vat; tai lieu, du lieu dien tu cua nguoi lien quan den vu viec, nhung nguoi nay da chung kien va ky vao bien ban niem phong: vay khi mo niem phong doi voi vat chung do co can ho co mat khong? tra loi: de giai quyet truong hop nay, co quan tien hanh to tung can van dung thuc hien theo dieu 7 va dieu 11 nghi dinh so 127/2017/nd-cp ngay 16/11/2017 cua chinh phu quy dinh chi tiet viec niem phong, mo niem phong cac loai vat chung trong hoat dong dieu tra, truy to, xet xu va thi hanh an. cau 13: qua trinh giai quyet to giac, tin bao ve toi pham cqdt tiep nhan, thu ly nhieu nguon tin lien quan den toi pham cong nghe cao co cung phuong thuc thu doan de lua dao chiem doat tai san cua bi hai. vi vay co the khoi to 01 vu an hinh su va nhap toan bo cac nguon tin toi pham vao trong vu an da khoi to hay khong? tra loi: doi voi cac nguon tin lien quan den toi pham cong nghe cao co cung phuong thuc, thu doan de lua dao chiem doat tai san nhung khong thuoc mot trong cac can cu nhap vu an quy dinh tai dieu 170 bo luat to tung hinh su va dieu 9 ttlt so 04/2018 de khoi to trong cung 01 vu an hinh su (vi du: khong cung mot doi tuong thuc hien...) thi cqdt khoi to rieng tung vu an de tien hanh dieu tra. cau 14. trong thoi gian tam dinh chi giai quyet to giac, tin bao ve toi pham co quan dieu tra da ra quyet dinh tam dinh chi co duoc thuc hien cac hoat dong dieu tra, xac minh hay khong? tra loi: sau khi ra quyet dinh tam dinh chi, cqdt chi thuc hien cac bien phap nhu: ban hanh van ban don doc co quan, to chuc giam dinh, hoi dong dinh gia tai san som co ket luan; de nghi vksnd toi cao co cong ham don doc co quan chuc nang cua nuoc ngoai tra loi yeu cau tuong tro tu phap ve hinh su cua viet nam. truong hop phat sinh cac tinh huong ma chua kip phuc hoi giai quyet to giac; tin bao ve toi pham nhu: nhan chung, bi hai, nguoi bi to giac, nguoi lien quan chu dong den cqdt cung cap thong tin, giao nop tai lieu; do vat ma xet thay can phai ghi loi khai, thu giu ngay; thu thap tai lieu; do vat khi co can cu xac dinh neu khong thuc hien ngay viec thu giu se bi tau tan, tieu huy; thu thap cac tai lieu bo sung theo yeu cau cua to chuc giam dinh v.v. thi van tien hanh cac hoat dong tren de co can cu giai quyet tiep theo. sau khi phuc hoi giai quyet nguon tin ve toi pham; cqdt phai to chuc xac minh de danh gia gia tri chung minh cua nhung do vat; tai lieu, thong tin da thu thap duoc theo dung quy dinh cua phap luat. cau 15. khoan 5 dieu 88 bltths chi quy dinh viec dong dau kiem sat doi voi cac tai lieu, chung cu sau khi khoi to vu an hinh su. vay lam the nao de kiem sat doi voi cac tai lieu, chung cu thu thap duoc trong giai doan to giac, tin bao? tra loi: bo luat tths khong quy dinh viec phai dong dau kiem sat doi voi cac tai lieu khi chua khoi to vu an. do do, de kiem sat doi voi viec kiem tra, xac minh nguon tin; thu thap tai lieu, chung cu trong hoat dong giai quyet to giac, tin bao ve toi pham; kien nghi khoi to cua cqdt, vks phai tang cuong truc tiep kiem sat; bao dam kiem sat chat che hoat dong kiem tra, xac minh, thu thap tai lieu; chung cu theo quy dinh tai ttlt so 01/2017, ttlt so 04/2018 va quy che 111. ngoai ra can tang cuong ky quy che phoi hop lien nganh de thuc hien viec dong dau but luc cua vien kiem sat trong giai doan nay. cau 16. truong hop bi hai chet, nguoi dai dien bi hai khong hop tac trong viec giai phau tu thi nen khong xac dinh duoc nguyen nhan chet thi giai quyet nhu the nao? tra loi: vu viec co dau hieu toi pham thi phai xac dinh nguyen nhan chet theo khoan 3 dieu 206 bltths. truong hop chi can kham ngoai hoac giam dinh qua ho so xac dinh duoc nguyen nhan chet thi phai tien hanh kham ngoai, chup anh dau vet, thu thap chung cu khac hoac ho so de phuc vu giam dinh, ghi ro ly do khong giai phau tu thi vao bien ban kham nghiem truong hop kham ngoai hoac giam dinh qua ho so khong bao dam xac dinh duoc nguyen nhan chet thi phai giai phau tu thi de khong bo lot toi pham. nguoi dai dien cua bi hai duoc quyen yeu cau giai quyet phan dan su theo quy dinh phap luat. truong hop gia dinh nan nhan khong dong y thi van dong giai thich, thuyet phuc, neu tiep tuc can tro, chong doi thi tuy muc do xem xet xu ly theo quy dinh tai dieu 13 phap lenh xu phat vi pham hanh chinh nam 2022 hoac khoan 10 dieu 466 bltths. cau 17. truong hop bi hai tu choi giam dinh thuong tich thi giai quyet nhu the nao? tra loi: neu bi hai tu choi giam dinh thuong tich ma khong co ly do bat kha khang hoac khong do tro ngai khach quan thi thuc hien dan giai bi hai di giam dinh theo quy dinh cua phap luat:. de chu dong giai quyet trong cac truong hop nay, cqdt can phoi hop voi to chuc giam dinh thuc hien giam dinh thuong tich cua bi hai trong thoi gian som nhat dong thoi tich cuc ky quy che phoi hop voi co so yte_ de giam dinh qua ho so trong nhung truong hop viec yeu cau bi hai truc tiep di giam dinh gap kho khan cau 18. vien kiem sat cap huyen co quyen kiem sat truc tiep doi voi cong an cap xa ve cong tac tiep nhan, thu ly, giai quyet to giac, tin bao ve toi pham khong? tra loi: hien tai cong an cap xa da duoc bo tri dieu tra vien thuoc bien che cua co quan csdt cong an cap huyen, khi dieu tra vien do duoc thu truong co quan csdt cong an huyen phan cong tiep nhan, giai quyet nguon tin ve toi pham thi vien kiem sat nhan dan cap huyen kiem sat truc tiep theo dung quy dinh cua bltths hien hanh cau 19. cong an xa, phuong, thi tran, don cong an, tram cong an co duoc kham nghiem hien truong khi tiep nhan nguon tin toi pham khong? tra loi: theo quy dinh tai cac diem a, b, c, d khoan 5 dieu 8 ttlt so 01/2017, diem d khoan 1 dieu 1 thong tu so 129 thi cong an xa, phuong, thi tran, don cong an, tram cong an khong duoc kham nghiem hien truong. truong hop khan cap, cap bach, can ngan chan ngay toi pham hoac can tien hanh kham nghiem hien truong, kham xet hoac trung cau giam dinh ngay thi phai bao ngay co quan dieu tra co tham quyen bang hinh thuc lien lac nhanh nhat va thuc hien cac bien phap xu ly kip thoi theo quy dinh cua phap luat. cau 20. qua trinh giai quyet vu viec theo thu tuc hanh chinh, cong an xa da ra quyet dinh phat hanh chinh doi tuong vi pham. nhung sau do phat hien co dau hieu toi pham thi giai quyet nhu the nao? tra loi: truong hop cong an xa da ra quyet dinh xu phat vi pham hanh chinh nhung sau do phat hien vu viec co dau hieu toi pham thi thuc hien thu tuc bao cao va ra quyet dinh chuyen ho so vu viec cho co quan co tham quyen dieu tra theo quy dinh tai ttlt so 01/2021 va quy dinh tai dieu 62 luat xu ly vi pham hanh chinh cau 21. xac dinh tinh tiet giam nhe trach nhiem hinh su theo quy dinh tai diem khoan 1 dieu 51 blhs: 'pham toi trong truong hop bi han che kha nang nhan thuc ma khong phai do loi cua minh gay ra? nhu the nao? tra loi: pham toi trong truong hop bi han che kha nang nhan thuc ma khong phai do loi cua minh gay ra\" duoc hieu la truong hop thuc hien hanh vi pham toi trong tinh trang bi han che kha nang nhan thuc, tuy nhien, nguyen nhan dan den tinh trang bi han che kha nang nhan thuc la do yeu to khach quan tac dong, khong phai do ban than nguoi pham toi gay ra. vi du: nguoi pham toi bi cuong ep, lua gat de su dung chat kich thich manh dan den bi han che kha nang nhan thuc.. cau 22. trong vu an \"giet nguoi\" ap dung tinh tiet dinh khung tang nang <bang phuong phap co kha nang lam chet nhieu nguoi\" nhung chua co hau qua chet nguoi xay ra thi xac dinh bi hai nhu the nao. tra loi: can cu khoan 1 dieu 62 bltths 'bi hai la ca nhan truc tiep bi thiet hai ve the chat, tinh than, tai san do toi pham gay ra hoac de doa gay ra\" vi vay neu hau qua chet nguoi chua xay ra thi bi hai la tat ca nhung nguoi da bi hanh vi pham toi gay thiet hai thuc te ve suc khoe; tinh than, tai san, nhung nguoi ma nguoi pham toi mong muon xam hai ma hanh vi xam hai co kha nang thuc te gay ra thiet hai cho nguoi do. neu chua xay ra hau qua chet nguoi thi thuoc truong hop 'pham toi chua dat\" theo quy dinh tai dieu 15 blhs. cau 23. hoi: doi voi toi \"giet nguoi trong trang thai tinh than bi kich dong manh\" quy dinh tai dieu 125 blhs co bat buoc hau qua chet nguoi xay ra khong? tra loi: hau qua trong cau thanh toi giet nguoi trong trang thai tinh than bi kich dong manh quy dinh tai dieu 125 blhs la hau qua chet nguoi; toi giet nguoi trong trang thai tinh than bi kich dong manh chi hoan thanh khi co hau qua chet nguoi xay ra. tuy nhien; neu nguoi pham toi co y thuc hien toi pham nhung khong thuc hien duoc den cung (hau qua chet nguoi khong xay ra) vi nhung nguyen nhan ngoai y muon cua nguoi pham toi (nhu duoc cuu chua hoac nguoi khac phat hien, ngan chan kip thoi,.) thi nguoi pham toi van phai chiu trach nhiem hinh su ve toi giet nguoi trong trang thai tinh than bi kich dong manh trong truong hop pham toi chua dat (dieu 15 blhs). cau 24. trong vu an co y gay thuong tich voi tinh tiet dinh khung pham toi <02 lan tro len\" thi phai hieu hai lan tro len doi voi cung mot bi hai hay la hai bi hai khac nhau. tra loi: ap dung tinh tiet dinh khung 66 'pham toi 02 lan tro len\" trong vu an \"co y gay thuong tich? khi nguoi pham toi co it nhat 02 lan thuc hien hanh vi gay thuong tich o hai thoi diem khac nhau ma moi lan deu co du cac yeu to cau thanh toi pham va chua bi truy cuu trach nhiem hinh su. cac lan cau thanh toi pham co the doi voi cung 01 bi hai hoac voi cac bi hai khac nhau. cau 25. viec xem xet quyet dinh truy cuu trach nhiem hinh su nguoi thuc hien hanh vi pham toi <trong tinh trang co su dung ruou bia ma trong mau hoac hoi tho co nong do con vuot qua muc quy dinh.. 39 theo diem b khoan 2 dieu 260 blhs chua co huong dan cu the. tra loi: luat giao thong duong bo, luat phong, chong tac hai cua ruou, bia, nghiem cam hanh vi dieu khien phuong tien tham gia giao thong khi trong mau, khi tho co nong do con. do vay; nguoi thuc hien hanh vi vi pham quy dinh ve an toan giao thong duong bo gay hau qua duoc quy dinh tai khoan 1 dieu 260 blhs ma trong mau hoac hoi tho co nong do con do su dung ruou, bia se phai chiu tnhs theo quy dinh tai diem b khoan 2 dieu 260 blhs. cau 26. truong hop 01 nguoi su dung giay to co gia va quyen ve tai san (trai phieu, co phieu, giay chung nhan quyen su dung dat, giay chung nhan dang ky o to, xe may,--) de tham gia danh bac thi co truy cuu trach nhiem hinh su duoc khong? tra loi: dieu 321 blhs quy dinh: \"nguoi nao danh bac trai phep duoi bat ky hinh thuc nao duoc thua bang tien hay hien vat tri gia. do vay, nguoi su dung giay to co gia va quyen ve tai san de danh bac thi co the bi truy cuu trach nhiem hinh su. viec tinh so tien su dung danh bac phai can cu vao su thoa thuan giua cac con bac ve viec quy doi hoac xac dinh gia tri cua cac loai giay to nay. truong hop a su dung giay chung nhan quyen su dung dat danh bac bang hinh thuc danh xoc dia voi b. hai ben thoa thuan neu a thang thi b phai tra cho a so tien 500.000.000 dong: neu b thang thi a mat quyen su dung dat. so tien su dung danh bac duoc tinh la 1 ty dong: noi dung nay, vksnd toi cao co van ban so 3769/vkstc-vi4 ngay 12/9/2023 gui tand toi cao; kien nghi tand toi cao huong dan cach xac dinh so tien, hien vat dung de danh bac trong truong hop: nguoi tham gia danh bac su dung giay to co gia, cac quyen tai san de tham gia danh bac. cau 27. doi tuong a co hanh vi trom cap chiec xe mo to mang di ban duoc 70 trieu dong, khong thu hoi duoc chiec xe mo to, hoi dong dinh gia theo cac loi khai nhan chung va nguoi lien quan kem theo hoa don mua ban chiec xe mo to da ket luan: tai san bi chiem doat co gia tri 45 trieu dong. truong hop nay xac dinh tai san bi chiem doat la bao nhieu de dinh khung va xac dinh trach nhiem boi thuong nhu the nao?. tra loi: theo quy dinh tai dieu 101 bltths: \"ket luan dinh gia tai san la van ban do hoi dong dinh gia tai san lap de ket luan ve gia cua tai san duoc yeu cau\". vi vay; phai can cu ket luan dinh gia xac dinh a da chiem doat tai san tri gia 45 trieu de quy ket trach nhiem hinh su, xac dinh khung hinh phat doi voi a. viec boi thuong can xem xet toan dien tai lieu lien quan den yeu cau cua bi hai, giao dich thuc te tren thi truong va cac quy dinh khac cua phap luat dan su de quyet dinh. cau 28. doi tuong danh bac bang hinh thuc ca do bong da qua trang web tren mang, su dung 01 ten (tai khoan) dang nhap trong mot dem lien tuc danh nhieu tran bong nhung moi tran duoi 05 trieu dong, cong tong so 40 tran thi so tien danh bac la 105 trieu dong; truong hop nay co pham toi danh bac khong? tra loi: viec xac dinh mot lan danh bac duoc hieu la tu luc doi tuong su dung 01 ten dang nhap vao trang web ca do bong da va tham gia mot hoac nhieu phien ca do khac nhau cho den khi doi tuong dang xuat ra khoi trang web. khoang thoi gian tu khi dang nhap truy cap den khi dang xuat duoc xac dinh la mot lan danh bac de xem xet, xu ly ve toi 'danh bac\" theo quy dinh cua blhs. cau 29. truong hop doi tuong lam gia tai lieu tren cac phuong tien dien tu va co quan dieu tra chi thu giu hinh anh du lieu dien tu bi chinh sua (chua in ra) thi co bi coi la tai lieu gia khong? tra loi: neu co quan tien hanh to tung chung minh duoc hanh vi khach quan cua toi pham nhu: chua kip in ra, chua kip gui di theo hinh thuc file anh._ de thuc hien hanh vi theo dong co; muc dich pham toi; chung minh duoc hinh anh du lieu dien tu bi chinh sua (chua in ra) la tai lieu, giay to hoac con dau cua co quan to chuc bi lam gia thi co co so de xem xet truy cuu trach nhiem hinh su. cau 30. de nghi co huong dan ve thoi han tra loi cac yeu cau cua cac co quan tien hanh to tung ve dinh gia tai san, yeu cau cung cap thong tin; trung cau giam dinh,. tra loi: theo quy dinh tai khoan 4 dieu 5, dieu 208, dieu 216 bltths, dieu 26a luat giam dinh tu phap va trong cac mau ma bo cong an, vksnd toi cao huong dan thi tuy theo noi dung, tinh chat; muc do can yeu cau; trung cau; co quan tien hanh to tung xac dinh cu the thoi han cung cap, tra loi cho co quan; to chuc duoc yeu cau nham dam bao viec giai quyet vu an dung thoi han luat dinh. cau 31. de nghi huong dan ve \"cac truong hop khac\" theo quy dinh cua phap luat trong truong hop giam dinh tren ho so theo quy dinh tai khoan 2 dieu 2 thong tu 22/2019 ngay 28/8/2019 cua bo y te. tra loi: thong tu nay do bo y te xay dung, hien bo y te chua co van ban chi tiet huong dan chap nhan giam dinh qua ho so doi voi \"cac truong hop khac\" la nhung truong hop nao. tuy nhien de dam bao hieu qua cong tac dau tranh phong chong toi pham, co quan tien hanh to tung co the de nghi giam dinh qua ho so trong truong hop nguoi can giam dinh khong the di lai, do dang dieu tr, bi hai tu choi giam dinh thuong tich. cau 32. trong qua trinh giai quyet cac vu an vi pham quy dinh ve tham gia giao thong duong bo theo quy dinh tai dieu 260 blhs thi tinh tiet \"thiet hai ve tai san\" co bao gom cac chi phi: tien thue cau, keo, truc vot phuong tien. - khong? tra loi: qua trinh dieu tra vu an, co cac chi phi tien thue cau, keo, truc vot phuong tien; la nhung chi phi cua hoat dong khac phuc hau qua nen khong tinh la thiet hai ve tai san trong vu an ma chi xem xet trach nhiem boi thuong dan su. cau 33. trong vu an co nhieu bi can, vien kiem sat ban hanh cao trang truy to nhung khong tong dat duoc cao trang cho 01 bi can tai ngoai (do bi can bo tron) truong hop nay xu ly nhu the nao? tra loi: truong hop con thoi han quyet dinh viec truy to: yeu cau cqdt xac minh, neu dung la bi can bo tron ma khong biet bi can o dau thi phai yeu cau cqdt ra quyet dinh truy na bi can theo quy dinh tai dieu 231 bltths. truong hop het thoi han quyet dinh viec truy to: phat hien bi can bo tron thi vks yeu cau cqdt truy na bi can truoc khi tam dinh chi vu an (viec truy na bi can duoc thuc hien theo quy dinh tai dieu 231 bltths); xem xet viec ra quyet dinh tam dinh chi va tach vu an theo quy dinh tai dieu 247 va khoan 2 dieu 242 bltths doi voi cac bi can bo tron; ban hanh cao trang moi de truy to doi voi cac bi can khac khong bo tron. + truong hop truoc do bi can tron va da truy na bi can nhung viec truy na khong co ket qua thi vks xem xet viec co the tiep tuc truy to bi can theo cao trang ban dau vi luat khong bat buoc phai tam dinh chi vu an trong truong hop nay. can cu diem b khoan 2 dieu 290 bltths thi toa an co the xet xu vang mat trong truong hop bi cao tron va da truy na bi cao nhung viec truy na khong co ket qua. qua trinh thuc hien neu phat sinh kho khan, vuong mac de nghi cac don vi tong hop gui ve co quan csdt bo cong an (c01) va vksnd toi cao (vu 2) de bao cao lanh dao lien nganh huong dan, chi dao/. van phong co quan csdt tl. vien truong bo cong an (c01) vien kiem sat nhan dan toi cao chanh van phong vu truong vu 2 ~ thieu tuong tran minh tien le minh long noi nhan: nhu kinh gui; dlc le minh tri vien truong vksnd toi cao (de bao cao) dlc nguyen duy ngoc thu truong bca (de bao cao); dlc nguyen duy giang pho vien truong vksnd toi cao (de bao cao); v03 bo cong an; vu 14 vien ksnd toi cao; luu: vp, v2.",
+  "contentSha256": "11aed45f9b02f12bcc5aacebf0939b1e52fea06beeb93dc0db95ca16bbe0a343"
+}

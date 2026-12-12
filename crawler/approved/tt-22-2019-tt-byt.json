@@ -1,0 +1,148 @@
+{
+  "id": "tt-22-2019-tt-byt",
+  "code": "TT 22/2019/TT-BYT",
+  "category": "nghi_quyet",
+  "docType": "thong_tu",
+  "docTypeLabel": "Thông tư Bộ Y tế",
+  "issuingBody": "Bộ Y tế",
+  "issuedDate": "2019-08-28",
+  "effectiveDate": "2019-11-01",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 01/11/2019",
+  "title": "Thông tư 22/2019/TT-BYT quy định tỷ lệ phần trăm tổn thương cơ thể sử dụng trong giám định pháp y, giám định pháp y tâm thần (Điều 1–7)",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015, BLTTHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015",
+    "bltths": "2015"
+  },
+  "subtitle": "Bộ Y tế · Hiệu lực từ 01/11/2019 · Áp dụng cho BLHS 2015, BLTTHS 2015 (đối chiếu Luật 2026) · Liên kết 4 nội dung hướng dẫn tới 4 điều khoản",
+  "sourceUrl": "local://Thông tư 22 Giám định TT.pdf",
+  "targetCodes": [
+    "blhs",
+    "bltths"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "116",
+      "citedEdition": "2015",
+      "citedArticleNum": "134",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 1",
+      "sourceRef": "Điều 1–4 — Căn cứ xác định tỷ lệ % TTCT đối với tội Cố ý gây thương tích",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng bảng tỷ lệ % tổn thương cơ thể và phương pháp cộng tại TT 22/2019/TT-BYT để định tội, định khung Điều 134 BLHS 2015 (nay là Điều 116 BLHS 2026).",
+      "excerpt": "Điều 1. Tỷ lệ phần trăm tổn thương cơ thể Ban hành kèm theo Thông tư này bảng tỷ lệ phần trăm tổn thương cơ thể hay tổn hại sức khỏe sau đây được gọi chung là tỷ lệ phần trăm tổn thương cơ thể (sau đây viết tắt là tỷ lệ % TTCT) sử dụng trong giám định pháp Y, giám định pháp y tâm thần, bao gồm: 1 Bảng 1: Tỷ lệ % TTCT do thương tích sử dụng trong giám định pháp y; 2 Bảng 2: Tỷ lệ % TTCT do bệnh, tật sử dụng trong giám định pháp y; 3 Bảng 3: Tỷ lệ % TTCT do di chứng rối loạn tâm thần và hành vi sau chấn thương, vết thương sọ não sử dụng trong giám định pháp y tâm thần; 4 Bảng 4: Tỷ lệ % TTCT do bệnh rối loạn tâm thần và hành vi sử dụng trong giám định pháp y."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "247",
+      "citedEdition": "2015",
+      "citedArticleNum": "260",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 1",
+      "sourceRef": "Điều 1–4 — Giám định tỷ lệ % TTCT trong tai nạn giao thông đường bộ",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng tỷ lệ % tổn thương cơ thể làm căn cứ xác định hậu quả Điều 260 BLHS 2015 (nay là Điều 247 BLHS 2026).",
+      "excerpt": "Điều 1. Tỷ lệ phần trăm tổn thương cơ thể Ban hành kèm theo Thông tư này bảng tỷ lệ phần trăm tổn thương cơ thể hay tổn hại sức khỏe sau đây được gọi chung là tỷ lệ phần trăm tổn thương cơ thể (sau đây viết tắt là tỷ lệ % TTCT) sử dụng trong giám định pháp Y, giám định pháp y tâm thần, bao gồm: 1 Bảng 1: Tỷ lệ % TTCT do thương tích sử dụng trong giám định pháp y; 2 Bảng 2: Tỷ lệ % TTCT do bệnh, tật sử dụng trong giám định pháp y; 3 Bảng 3: Tỷ lệ % TTCT do di chứng rối loạn tâm thần và hành vi sau chấn thương, vết thương sọ não sử dụng trong giám định pháp y tâm thần; 4 Bảng 4: Tỷ lệ % TTCT do bệnh rối loạn tâm thần và hành vi sử dụng trong giám định pháp y."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "222",
+      "citedEdition": "2015",
+      "citedArticleNum": "205",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2–3 — Nguyên tắc giám định tư pháp trên người hoặc hồ sơ",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Hướng dẫn chuyên môn phục vụ trưng cầu và thực hiện giám định tư pháp quy định tại Điều 205–206 BLTTHS 2015 (nay là Điều 222–223 BLTTHS 2026).",
+      "excerpt": "Điều 2. Nguyên tắc giám định 1. Giám định để xác định tỷ lệ % TTCT phải được thực hiện trên người cần giám định, trừ trường hợp được quy định tại Khoản 2 Điều này. 2 Giám định để xác định tỷ lệ % TTCT được thực hiện trên hồ sơ trong trường hợp người cần giám định đã bị chết hoặc bị mất tích hoặc các trường hợp khác theo quy định của pháp luật. Khi giám định trên hồ sơ, tỷ lệ % TTCT được xác định ở mức thấp nhất của khung tỷ lệ tương ứng với các tỷ lệ % TTCT. 3. Tỷ lệ % TTCT được xác định tại thời điểm giám định."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "223",
+      "citedEdition": "2015",
+      "citedArticleNum": "206",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2–3 — Giám định bắt buộc để xác định tỷ lệ tổn thương cơ thể",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Căn cứ nguyên tắc giám định tỷ lệ % TTCT phục vụ các trường hợp bắt buộc trưng cầu giám định tại Điều 206 BLTTHS 2015 (nay là Điều 223 BLTTHS 2026).",
+      "excerpt": "Điều 2. Nguyên tắc giám định 1. Giám định để xác định tỷ lệ % TTCT phải được thực hiện trên người cần giám định, trừ trường hợp được quy định tại Khoản 2 Điều này. 2 Giám định để xác định tỷ lệ % TTCT được thực hiện trên hồ sơ trong trường hợp người cần giám định đã bị chết hoặc bị mất tích hoặc các trường hợp khác theo quy định của pháp luật. Khi giám định trên hồ sơ, tỷ lệ % TTCT được xác định ở mức thấp nhất của khung tỷ lệ tương ứng với các tỷ lệ % TTCT. 3. Tỷ lệ % TTCT được xác định tại thời điểm giám định."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "116",
+      "citedNum": "134",
+      "citedEdition": "2015",
+      "label": "Đ.134 (2015) → Đ.116 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "247",
+      "citedNum": "260",
+      "citedEdition": "2015",
+      "label": "Đ.260 (2015) → Đ.247 (BLHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "222",
+      "citedNum": "205",
+      "citedEdition": "2015",
+      "label": "Đ.205 (2015) → Đ.222 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "223",
+      "citedNum": "206",
+      "citedEdition": "2015",
+      "label": "Đ.206 (2015) → Đ.223 (BLTTHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "BỘ Y TẾ",
+    "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập Tự do Hạnh phúc",
+    "Số: 22/2019/TT-BYT",
+    "Hà Nội, ngày 28 tháng 8 năm 2019",
+    "THÔNG TƯ Quy định tỷ lệ phần trăm tổn thương cơ thể sử dụng trong giám định pháp y, giám định pháp y tâm thần",
+    "Căn cứ Luật giám định tư pháp số 13/2012/QH13 ngày 20 tháng 6 năm 2012; Căn cứ Nghị định số 75/2017/NĐ-CP ngày 20 tháng 6 năm 2017 của Chính phủ quy định chức năng nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y tế; Theo đề nghị của Cục trưởng Cục Quản lý Khám; chữa bệnh; Bộ trưởng Bộ Y tế ban hành Thông tư quy định tỷ lệ phần trăm tổn thương cơ thể sử dụng trong giám định pháp y, giám định pháp y tâm thần:",
+    "Điều 1. Tỷ lệ phần trăm tổn thương cơ thể Ban hành kèm theo Thông tư này bảng tỷ lệ phần trăm tổn thương cơ thể hay tổn hại sức khỏe sau đây được gọi chung là tỷ lệ phần trăm tổn thương cơ thể (sau đây viết tắt là tỷ lệ % TTCT) sử dụng trong giám định pháp Y, giám định pháp y tâm thần, bao gồm: 1 Bảng 1: Tỷ lệ % TTCT do thương tích sử dụng trong giám định pháp y; 2 Bảng 2: Tỷ lệ % TTCT do bệnh, tật sử dụng trong giám định pháp y; 3 Bảng 3: Tỷ lệ % TTCT do di chứng rối loạn tâm thần và hành vi sau chấn thương, vết thương sọ não sử dụng trong giám định pháp y tâm thần; 4 Bảng 4: Tỷ lệ % TTCT do bệnh rối loạn tâm thần và hành vi sử dụng trong giám định pháp y.",
+    "Điều 2. Nguyên tắc giám định 1. Giám định để xác định tỷ lệ % TTCT phải được thực hiện trên người cần giám định, trừ trường hợp được quy định tại Khoản 2 Điều này. 2 Giám định để xác định tỷ lệ % TTCT được thực hiện trên hồ sơ trong trường hợp người cần giám định đã bị chết hoặc bị mất tích hoặc các trường hợp khác theo quy định của pháp luật. Khi giám định trên hồ sơ, tỷ lệ % TTCT được xác định ở mức thấp nhất của khung tỷ lệ tương ứng với các tỷ lệ % TTCT. 3. Tỷ lệ % TTCT được xác định tại thời điểm giám định.",
+    "Điều 3. Nguyên tắc xác định tỷ lệ phần trăm tổn thương cơ thể 1. Tổng tỷ lệ % TTCT của một người phải nhỏ hơn 100%. 2. Mỗi bộ phận cơ thể bị tổn thương chỉ được tính tỷ lệ % TTCT một lần: Trường hợp bộ phận này bị tổn thương nhưng gây biến chứng, di chứng sang bộ phận thứ hai đã được xác định thì tính thêm tỷ lệ % TTCT do biến chứng, di chứng tổn thương ở bộ phận thứ hai. 3. Nếu nhiều TTCT là triệu chứng thuộc một hội chứng hoặc thuộc một bệnh đã được ghi trong các Bảng tỷ lệ % TTCT thì tỷ lệ % TTCT được xác định theo hội chứng hoặc theo bệnh đó.",
+    "4. Khi tính tỷ lệ % TTCT chỉ lấy đến hai chữ số hàng thập phân. Ở kết quả cuối cùng thì làm tròn để có tổng tỷ lệ % TTCT là số nguyên (nếu số hàng thập phân bằng hoặc lớn hơn 0,5 thì làm tròn số thành 01 đơn vị)",
+    "5. Khi tính tỷ lệ % TTCT của một bộ phận cơ thể có tính chất đối xứng hiệp đồng chức nẳng mà một bên bị tổn thương hoặc bệnh lý có sẵn đã được xác định, thi tính cả tỷ lệ % TTCT đối với bộ phận bị tổn thương hoặc bệnh lý có sẵn đó.",
+    "Ví dụ: Một người đã bị cẳt thận phải trước đó, nếu lần này bị chấn thương phải cắt thận trái thì tỷ lệ % TTCT được tính là mất cả hai thận.",
+    "6. Khi giám định, căn cứ tổn thương thực tế và mức độ ảnh hưởng của tổn thương đến cuộc sống, nghề nghiệp của người cần giám định, giám định viên đánh giá, xác định tỷ lệ % TTCT trong khung tỷ lệ tương ứng với Bảng tỷ ệ % TTCT. 7.Đối với các bộ phận cơ thể đã bị mất chức năng, nay bị tổn thương thì tỷ lệ % TTCT được tính bằng 30% tỷ lệ % TTCT của bộ phận đó.",
+    "8. Trường hợp trên cùng một người cần giám định mà vừa phải giám định pháp y lại vừa phải giám định pháp y tâm thần (theo quyết định trung cầulyêu cầu), thì tổ chức giám định thực hiện giám định sau tổng hợp (cộng) tỷ lệ % TTCT của người cần giám định theo phương pháp xác định tỷ lệ % TTCT quy định tại Điều 4 Thông tư này.",
+    "Điều 4. Phương pháp xác định tỷ lệ phần trăm tổn thương cơ thể",
+    "1. Việc xác định tỷ lệ % TTCT được tính theo phương pháp cộng như sau: Tổng tỷ lệ % TTCT = T1 + T2 + T3 + Tn; trong đó:",
+    "a) T1: Được xác định là tỷ lệ % TTCT của TTCT thứ nhất (nằm trong khung tỷ lệ các TTCT được quy định tại Thông tư này).",
+    "b) T2: là tỷ lệ % của TTCT thứ hai: T2 = (100 - T1) x tỷ lệ % TTCT thứ 2/100;",
+    "c) T3: là tỷ lệ % của TTCT thứ ba:",
+    "T3 = (100-T1-T2) x tỷ lệ % TTCT thứ 3/100;",
+    "d) Tn: là tỷ lệ % của TTCT thứ n: Tn = {100-T1-T2-T3- T(n-1)} x tỷ lệ % TTCT thứ n/100.",
+    "đ) Tổng tỷ lệ % TTCT sau khi được làm tròn số là kết quả cuối cùng 2.",
+    "Ví dụ:",
+    "a) Một đối tượng có nhiều tổn thương: Ông Nguyễn Văn A được xác định có 03 tổn thương: Cụt 1/3 giữa cánh tay phải, khung tỷ lệ % TTCT từ 61 65%; Mù mắt trái chưa khoét bỏ nhãn cầu; tỷ lệ % TTCT là 41%; Nghe kèm trung bình hai tai mức độ I, tỷ lệ % TTCT từ 21 25%. Áp dụng phương pháp nêu trên, tổng tỷ lệ % TTCT của ông Nguyễn Văn A được tính như sau: T1 = 63% (tỷ lệ % TTCT quy định tại Thông tư này từ 61-65%, giám định viên có thể đánh giá, xác định tỷ lệ % TTCT là 61%, 62%, 63%, 64% hoặc 65%. Ví dụ trường hợp này giám định viên Iấy tỷ lệ TTCT là 63%). T2 = (100 63) x 41/100 % = 15,17 %. T3: Nghe kèm trung bình hai tai mức độ I, tỷ lệ % TTCT được quy định trong Thông tư này từ 21% 25%. Giám định viên có thể đánh giá, xác định tỷ lệ % TTCT trong khoảng từ 21% đến 25%. Ví dụ trường hợp này giám định viên lấy tỷ lệ % TTCT là 22%, thì tỷ lệ % TTCT của ông A được tính là: T3 = (100 63 15,17) x 22/100 % = 4,80% Tổng tỷ lệ % TTCT của ông Nguyễn Văn A là: 63% + 15,17 % + 4,80% = 82,97 %, làm tròn số là 83%. Kết luận: Tổng tỷ lệ % TTCT của ông Nguyễn Văn A là 83%.",
+    "b) Một người cần phải giám định tại hai tổ chức: (1) Giám định pháp y và (2) Giám định pháp y tâm thần: Ông Nguyễn Văn B (ông B) đã được tổ chức giám định pháp y giám định với kết luận tổng tỷ lệ % TTCT là 45% (T1) Sau đó ông B đến giám định tại tổ chức giám định pháp y tâm thần; tổ chức này kết luận tỷ lệ % TTCT là của ông B là 37%, tổ chức giám định pháp y tâm thần này tổng hợp tổng tỷ lệ % TTCT của ông B như sau: T1 đã được xác định là 45 %; T2 được xác định như sau: T2 = (100 ~ 45) x 37/100 = 20,35 % Tổng tỷ lệ % TTCT của ông B là = (T1+T2)",
+    "Tổng tỷ lệ % TTCT của ông Nguyễn Văn B là: 45 % + 20,35 % = 65,35 % Kết luận: Tổng tỷ lệ % TTCT của ông Nguyễn Văn B là 65 %",
+    "Điều 5. Hiệu lực thi hành Thông tư này có hiệu lực kể từ ngày 01 tháng 11 năm 2019. Thông tư số 20/2014/TT-BYT ngày 12 tháng 6 năm 2014 của Bộ trưởng Bộ Y tế quy định tỷ lệ tổn thương cơ thể sử dụng trong giám định pháp y, giám định pháp y tâm thần hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành.",
+    "Điều 6. Điều khoản chuyển tiếp Những trường hợp vụ việc xảy ra trước ngày Thông tư này có hiệu lực, kể cả yêu cầu, trưng cầu sau thời điểm Thông tư này có hiệu lực nhưng sự việc xảy ra trước ngày Thông tư có hiệu lực thì áp dụng theo quy định của Thông tư số 20/2014/TT-BYT ngày 12 tháng 6 năm 2014 của Bộ trưởng Bộ Y tế.",
+    "Điều 7. Tổ chức thực hiện",
+    "1. Cục Quản lý Khám, chữa bệnh Bộ Y tế chịu trách nhiệm tổ chức thực hiện Thông tu này.",
+    "2. Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, Các Vụ trưởng Cục trưởng; Tổng Cục trưởng thuộc Bộ Y tế, Giám đốc Sở Y tế tỉnh, thành phố trực thuộc Trung ương, các tổ chức giám định pháp y, pháp y tâm thần và các cơ quan; tổ chức, cá nhân có liên quan chịu trách nhiệm thực hiện Thông tư này. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị các cơ quan; tổ chức, cá nhân phản ánh kịp thời về Bộ Y tế (Cục Quản lý Khám, chữa bệnh) để xem xét; giải quyết./.",
+    "Nơi nhận:",
+    "KT. BỘ TRƯỞNG",
+    "Ủy ban về các vấn đề xã hội của Quốc hội; Ủy ban tư pháp (THỨ TRƯỞNG) (để giám sát); Văn phòng Chính phủ (Công báo, Cổng thông tin điện tử CP); Viện Kiểm sát nhân dân tối cao; Tòa án nhân dân tối cao; Bộ Tư pháp (Cục Kiểm tra văn bản QPPL; Cục Bổ trợ tư pháp); Các Bộ: Công an, Quốc phòng; Bộ trưởng (để báo cáo);",
+    "Nguyễn Viết Tiến",
+    "Viện PYQG, Viện PYTTTW, Viện PYTTTW Biên Hòa, Cổng TTĐT BYT; Viện Pháp y quân đội, Viện KHHS Bộ Công an; Sở Y tế tỉnh/thành phố trực thuộc TW; TTPY tỉnh/thành phố trực thuộc TW; TTPYTT khu vực trực thuộc BYT; Bộ Y tế: Các Vụ; Cục, Tổng cục, Văn phòng Bộ, Thanh tra Bộ (để thực hiện); Lưu: VT, KCB, PC.",
+    "[Ghi chú biên tập: Thông tư số 22/2019/TT-BYT ban hành kèm theo Bảng 1–4 quy định chi tiết tỷ lệ % tổn thương cơ thể do thương tích, bệnh, tật và rối loạn tâm thần; ứng dụng tích hợp đầy đủ phần quy phạm Điều 1–Điều 7 làm căn cứ áp dụng phương pháp giám định pháp y.]"
+  ],
+  "searchKey": "tt 22/2019/tt-byt thong tu 22/2019/tt-byt quy dinh ty le phan tram ton thuong co the su dung trong giam dinh phap y, giam dinh phap y tam than (dieu 1–7) bo y te · hieu luc tu 01/11/2019 · ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) · lien ket 4 noi dung huong dan toi 4 dieu khoan",
+  "bodySearch": "tt 22/2019/tt-byt thong tu 22/2019/tt-byt quy dinh ty le phan tram ton thuong co the su dung trong giam dinh phap y, giam dinh phap y tam than (dieu 1–7) bo y te · hieu luc tu 01/11/2019 · ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) · lien ket 4 noi dung huong dan toi 4 dieu khoan dieu 1–4 — can cu xac dinh ty le % ttct doi voi toi co y gay thuong tich ap dung bang ty le % ton thuong co the va phuong phap cong tai tt 22/2019/tt-byt de dinh toi, dinh khung dieu 134 blhs 2015 (nay la dieu 116 blhs 2026).  dieu 1–4 — giam dinh ty le % ttct trong tai nan giao thong duong bo ap dung ty le % ton thuong co the lam can cu xac dinh hau qua dieu 260 blhs 2015 (nay la dieu 247 blhs 2026).  dieu 2–3 — nguyen tac giam dinh tu phap tren nguoi hoac ho so huong dan chuyen mon phuc vu trung cau va thuc hien giam dinh tu phap quy dinh tai dieu 205–206 bltths 2015 (nay la dieu 222–223 bltths 2026).  dieu 2–3 — giam dinh bat buoc de xac dinh ty le ton thuong co the can cu nguyen tac giam dinh ty le % ttct phuc vu cac truong hop bat buoc trung cau giam dinh tai dieu 206 bltths 2015 (nay la dieu 223 bltths 2026).  bo y te cong hoa xa hoi chu nghia viet nam doc lap tu do hanh phuc so: 22/2019/tt-byt ha noi, ngay 28 thang 8 nam 2019 thong tu quy dinh ty le phan tram ton thuong co the su dung trong giam dinh phap y, giam dinh phap y tam than can cu luat giam dinh tu phap so 13/2012/qh13 ngay 20 thang 6 nam 2012; can cu nghi dinh so 75/2017/nd-cp ngay 20 thang 6 nam 2017 cua chinh phu quy dinh chuc nang nhiem vu, quyen han va co cau to chuc cua bo y te; theo de nghi cua cuc truong cuc quan ly kham; chua benh; bo truong bo y te ban hanh thong tu quy dinh ty le phan tram ton thuong co the su dung trong giam dinh phap y, giam dinh phap y tam than: dieu 1. ty le phan tram ton thuong co the ban hanh kem theo thong tu nay bang ty le phan tram ton thuong co the hay ton hai suc khoe sau day duoc goi chung la ty le phan tram ton thuong co the (sau day viet tat la ty le % ttct) su dung trong giam dinh phap y, giam dinh phap y tam than, bao gom: 1 bang 1: ty le % ttct do thuong tich su dung trong giam dinh phap y; 2 bang 2: ty le % ttct do benh, tat su dung trong giam dinh phap y; 3 bang 3: ty le % ttct do di chung roi loan tam than va hanh vi sau chan thuong, vet thuong so nao su dung trong giam dinh phap y tam than; 4 bang 4: ty le % ttct do benh roi loan tam than va hanh vi su dung trong giam dinh phap y. dieu 2. nguyen tac giam dinh 1. giam dinh de xac dinh ty le % ttct phai duoc thuc hien tren nguoi can giam dinh, tru truong hop duoc quy dinh tai khoan 2 dieu nay. 2 giam dinh de xac dinh ty le % ttct duoc thuc hien tren ho so trong truong hop nguoi can giam dinh da bi chet hoac bi mat tich hoac cac truong hop khac theo quy dinh cua phap luat. khi giam dinh tren ho so, ty le % ttct duoc xac dinh o muc thap nhat cua khung ty le tuong ung voi cac ty le % ttct. 3. ty le % ttct duoc xac dinh tai thoi diem giam dinh. dieu 3. nguyen tac xac dinh ty le phan tram ton thuong co the 1. tong ty le % ttct cua mot nguoi phai nho hon 100%. 2. moi bo phan co the bi ton thuong chi duoc tinh ty le % ttct mot lan: truong hop bo phan nay bi ton thuong nhung gay bien chung, di chung sang bo phan thu hai da duoc xac dinh thi tinh them ty le % ttct do bien chung, di chung ton thuong o bo phan thu hai. 3. neu nhieu ttct la trieu chung thuoc mot hoi chung hoac thuoc mot benh da duoc ghi trong cac bang ty le % ttct thi ty le % ttct duoc xac dinh theo hoi chung hoac theo benh do. 4. khi tinh ty le % ttct chi lay den hai chu so hang thap phan. o ket qua cuoi cung thi lam tron de co tong ty le % ttct la so nguyen (neu so hang thap phan bang hoac lon hon 0,5 thi lam tron so thanh 01 don vi) 5. khi tinh ty le % ttct cua mot bo phan co the co tinh chat doi xung hiep dong chuc nang ma mot ben bi ton thuong hoac benh ly co san da duoc xac dinh, thi tinh ca ty le % ttct doi voi bo phan bi ton thuong hoac benh ly co san do. vi du: mot nguoi da bi cat than phai truoc do, neu lan nay bi chan thuong phai cat than trai thi ty le % ttct duoc tinh la mat ca hai than. 6. khi giam dinh, can cu ton thuong thuc te va muc do anh huong cua ton thuong den cuoc song, nghe nghiep cua nguoi can giam dinh, giam dinh vien danh gia, xac dinh ty le % ttct trong khung ty le tuong ung voi bang ty e % ttct. 7.doi voi cac bo phan co the da bi mat chuc nang, nay bi ton thuong thi ty le % ttct duoc tinh bang 30% ty le % ttct cua bo phan do. 8. truong hop tren cung mot nguoi can giam dinh ma vua phai giam dinh phap y lai vua phai giam dinh phap y tam than (theo quyet dinh trung caulyeu cau), thi to chuc giam dinh thuc hien giam dinh sau tong hop (cong) ty le % ttct cua nguoi can giam dinh theo phuong phap xac dinh ty le % ttct quy dinh tai dieu 4 thong tu nay. dieu 4. phuong phap xac dinh ty le phan tram ton thuong co the 1. viec xac dinh ty le % ttct duoc tinh theo phuong phap cong nhu sau: tong ty le % ttct = t1 + t2 + t3 + tn; trong do: a) t1: duoc xac dinh la ty le % ttct cua ttct thu nhat (nam trong khung ty le cac ttct duoc quy dinh tai thong tu nay). b) t2: la ty le % cua ttct thu hai: t2 = (100 - t1) x ty le % ttct thu 2/100; c) t3: la ty le % cua ttct thu ba: t3 = (100-t1-t2) x ty le % ttct thu 3/100; d) tn: la ty le % cua ttct thu n: tn = {100-t1-t2-t3- t(n-1)} x ty le % ttct thu n/100. d) tong ty le % ttct sau khi duoc lam tron so la ket qua cuoi cung 2. vi du: a) mot doi tuong co nhieu ton thuong: ong nguyen van a duoc xac dinh co 03 ton thuong: cut 1/3 giua canh tay phai, khung ty le % ttct tu 61 65%; mu mat trai chua khoet bo nhan cau; ty le % ttct la 41%; nghe kem trung binh hai tai muc do i, ty le % ttct tu 21 25%. ap dung phuong phap neu tren, tong ty le % ttct cua ong nguyen van a duoc tinh nhu sau: t1 = 63% (ty le % ttct quy dinh tai thong tu nay tu 61-65%, giam dinh vien co the danh gia, xac dinh ty le % ttct la 61%, 62%, 63%, 64% hoac 65%. vi du truong hop nay giam dinh vien iay ty le ttct la 63%). t2 = (100 63) x 41/100 % = 15,17 %. t3: nghe kem trung binh hai tai muc do i, ty le % ttct duoc quy dinh trong thong tu nay tu 21% 25%. giam dinh vien co the danh gia, xac dinh ty le % ttct trong khoang tu 21% den 25%. vi du truong hop nay giam dinh vien lay ty le % ttct la 22%, thi ty le % ttct cua ong a duoc tinh la: t3 = (100 63 15,17) x 22/100 % = 4,80% tong ty le % ttct cua ong nguyen van a la: 63% + 15,17 % + 4,80% = 82,97 %, lam tron so la 83%. ket luan: tong ty le % ttct cua ong nguyen van a la 83%. b) mot nguoi can phai giam dinh tai hai to chuc: (1) giam dinh phap y va (2) giam dinh phap y tam than: ong nguyen van b (ong b) da duoc to chuc giam dinh phap y giam dinh voi ket luan tong ty le % ttct la 45% (t1) sau do ong b den giam dinh tai to chuc giam dinh phap y tam than; to chuc nay ket luan ty le % ttct la cua ong b la 37%, to chuc giam dinh phap y tam than nay tong hop tong ty le % ttct cua ong b nhu sau: t1 da duoc xac dinh la 45 %; t2 duoc xac dinh nhu sau: t2 = (100 ~ 45) x 37/100 = 20,35 % tong ty le % ttct cua ong b la = (t1+t2) tong ty le % ttct cua ong nguyen van b la: 45 % + 20,35 % = 65,35 % ket luan: tong ty le % ttct cua ong nguyen van b la 65 % dieu 5. hieu luc thi hanh thong tu nay co hieu luc ke tu ngay 01 thang 11 nam 2019. thong tu so 20/2014/tt-byt ngay 12 thang 6 nam 2014 cua bo truong bo y te quy dinh ty le ton thuong co the su dung trong giam dinh phap y, giam dinh phap y tam than het hieu luc ke tu ngay thong tu nay co hieu luc thi hanh. dieu 6. dieu khoan chuyen tiep nhung truong hop vu viec xay ra truoc ngay thong tu nay co hieu luc, ke ca yeu cau, trung cau sau thoi diem thong tu nay co hieu luc nhung su viec xay ra truoc ngay thong tu co hieu luc thi ap dung theo quy dinh cua thong tu so 20/2014/tt-byt ngay 12 thang 6 nam 2014 cua bo truong bo y te. dieu 7. to chuc thuc hien 1. cuc quan ly kham, chua benh bo y te chiu trach nhiem to chuc thuc hien thong tu nay. 2. chanh van phong bo, chanh thanh tra bo, cac vu truong cuc truong; tong cuc truong thuoc bo y te, giam doc so y te tinh, thanh pho truc thuoc trung uong, cac to chuc giam dinh phap y, phap y tam than va cac co quan; to chuc, ca nhan co lien quan chiu trach nhiem thuc hien thong tu nay. trong qua trinh thuc hien, neu co kho khan, vuong mac, de nghi cac co quan; to chuc, ca nhan phan anh kip thoi ve bo y te (cuc quan ly kham, chua benh) de xem xet; giai quyet./. noi nhan: kt. bo truong uy ban ve cac van de xa hoi cua quoc hoi; uy ban tu phap (thu truong) (de giam sat); van phong chinh phu (cong bao, cong thong tin dien tu cp); vien kiem sat nhan dan toi cao; toa an nhan dan toi cao; bo tu phap (cuc kiem tra van ban qppl; cuc bo tro tu phap); cac bo: cong an, quoc phong; bo truong (de bao cao); nguyen viet tien vien pyqg, vien pytttw, vien pytttw bien hoa, cong ttdt byt; vien phap y quan doi, vien khhs bo cong an; so y te tinh/thanh pho truc thuoc tw; ttpy tinh/thanh pho truc thuoc tw; ttpytt khu vuc truc thuoc byt; bo y te: cac vu; cuc, tong cuc, van phong bo, thanh tra bo (de thuc hien); luu: vt, kcb, pc. [ghi chu bien tap: thong tu so 22/2019/tt-byt ban hanh kem theo bang 1–4 quy dinh chi tiet ty le % ton thuong co the do thuong tich, benh, tat va roi loan tam than; ung dung tich hop day du phan quy pham dieu 1–dieu 7 lam can cu ap dung phuong phap giam dinh phap y.]",
+  "contentSha256": "56550464afefb5e7a85b7bebecbf1b775754318d69ba06a0732c09693c83dddd"
+}

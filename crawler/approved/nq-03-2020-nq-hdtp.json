@@ -1,0 +1,980 @@
+{
+  "id": "nq-03-2020-nq-hdtp",
+  "code": "NQ 03/2020/NQ-HĐTP",
+  "category": "nghi_quyet",
+  "docType": "nq_hdtp",
+  "docTypeLabel": "Nghị quyết HĐTP TANDTC",
+  "issuingBody": "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+  "issuedDate": "2020-12-30",
+  "effectiveDate": "2021-02-15",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 15/02/2021",
+  "title": "Nghị quyết 03/2020/NQ-HĐTP hướng dẫn áp dụng một số quy định của Bộ luật Hình sự trong xét xử tội phạm tham nhũng và tội phạm khác về chức vụ",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015"
+  },
+  "subtitle": "Hội đồng Thẩm phán Tòa án nhân dân tối cao · Hiệu lực từ 15/02/2021 · Áp dụng cho BLHS 2015 (đối chiếu Luật 2026) · Liên kết 50 nội dung hướng dẫn tới 17 điều khoản",
+  "sourceUrl": "local://NQ03_HDTP_1611052239261.pdf",
+  "targetCodes": [
+    "blhs"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "344",
+      "citedEdition": "2015",
+      "citedArticleNum": "352",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số từ ngữ 1. \"Cơ quan; tổ chức quy định tại khoản 1 Điều 352 củ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 352 BLHS 2015 (quy đổi tương ứng Điều 344 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số từ ngữ 1. \"Cơ quan; tổ chức quy định tại khoản 1 Điều 352 của Bộ luật Hình sự bao gồm cơ quan, tổ chức, đơn vị nhà nước và doanh nghiệp; tổ chức ngoài nhà nước. 2 \"Cơ quan; tổ chức, đơn vị nhà nước là cơ quan; tổ chức, đơn vị quy định tại khoản 9 Điều 3 của Luật Phòng, chống tham nhũng, bao gồm: cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị xã hội, đơn vị vũ trang nhân dân; đơn vị Sự nghiệp công Jập; doanh nghiệp nhà nước và tổ chức, đơn vị khác do Nhà nước thành lập; đầu tư cơ sở vật chất; cấp phát toàn bộ hoặc một phần kinh phí hoạt động do Nhà nước trực tiếp quản lý hoặc tham gia quản lý nhằm phục vụ nhu cầu phát triển chung thiết yếu của Nhà nước và xã hội. 3. 'Doanh nghiệp; tổ chức ngoài nhà nước quy định tại các điều 353, 354, 364 và 365 của Bộ Juật Hình sự là doanh nghiệp; tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này. 4. ''Người có chức vụ quy định tại khoản 2 Điều 352 của Bộ luật Hình sự là những người quy định tại khoản 2 Điều 3 của Luật Phòng; chống tham nhũng: 5 'Do một hình thức khác quy định tại khoản 2 Điều của 352 Bộ luật Hình sự là trường hợp không phải do bổ nhiệm; do bầu cử, do tuyển dụng; do hợp đồng nhưng được giao thực hiện nhiệm vụ và có quyền hạn trong khi thực hiện nhiệm vụ đó.\nVí dụ: Người được cơ quan nhà nước có thẩm quyền cử tham gia trực tại chốt kiểm soát phòng chống dịch bệnh Covid-19.\n6. \"Chủ động khai báo trước khi bị phát giác quy định tại khoản 7 Điều 364 và khoản 6 Điều 365 của Bộ luật Hình sự là trường hợp hành vi phạm tội đưa hối lộ, môi giới hối lộ chưa bị cơ quan có thẩm quyền phát hiện;...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "344",
+      "citedEdition": "2015",
+      "citedArticleNum": "352",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số từ ngữ 1. \"Cơ quan; tổ chức quy định tại khoản 1 Điều 352 củ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 352 BLHS 2015 (quy đổi tương ứng Điều 344 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số từ ngữ 1. \"Cơ quan; tổ chức quy định tại khoản 1 Điều 352 của Bộ luật Hình sự bao gồm cơ quan, tổ chức, đơn vị nhà nước và doanh nghiệp; tổ chức ngoài nhà nước. 2 \"Cơ quan; tổ chức, đơn vị nhà nước là cơ quan; tổ chức, đơn vị quy định tại khoản 9 Điều 3 của Luật Phòng, chống tham nhũng, bao gồm: cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị xã hội, đơn vị vũ trang nhân dân; đơn vị Sự nghiệp công Jập; doanh nghiệp nhà nước và tổ chức, đơn vị khác do Nhà nước thành lập; đầu tư cơ sở vật chất; cấp phát toàn bộ hoặc một phần kinh phí hoạt động do Nhà nước trực tiếp quản lý hoặc tham gia quản lý nhằm phục vụ nhu cầu phát triển chung thiết yếu của Nhà nước và xã hội. 3. 'Doanh nghiệp; tổ chức ngoài nhà nước quy định tại các điều 353, 354, 364 và 365 của Bộ Juật Hình sự là doanh nghiệp; tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này. 4. ''Người có chức vụ quy định tại khoản 2 Điều 352 của Bộ luật Hình sự là những người quy định tại khoản 2 Điều 3 của Luật Phòng; chống tham nhũng: 5 'Do một hình thức khác quy định tại khoản 2 Điều của 352 Bộ luật Hình sự là trường hợp không phải do bổ nhiệm; do bầu cử, do tuyển dụng; do hợp đồng nhưng được giao thực hiện nhiệm vụ và có quyền hạn trong khi thực hiện nhiệm vụ đó.\nVí dụ: Người được cơ quan nhà nước có thẩm quyền cử tham gia trực tại chốt kiểm soát phòng chống dịch bệnh Covid-19.\n6. \"Chủ động khai báo trước khi bị phát giác quy định tại khoản 7 Điều 364 và khoản 6 Điều 365 của Bộ luật Hình sự là trường hợp hành vi phạm tội đưa hối lộ, môi giới hối lộ chưa bị cơ quan có thẩm quyền phát hiện;...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "354",
+      "citedEdition": "2015",
+      "citedArticleNum": "364",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số từ ngữ 1. \"Cơ quan; tổ chức quy định tại khoản 1 Điều 352 củ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 364 BLHS 2015 (quy đổi tương ứng Điều 354 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số từ ngữ 1. \"Cơ quan; tổ chức quy định tại khoản 1 Điều 352 của Bộ luật Hình sự bao gồm cơ quan, tổ chức, đơn vị nhà nước và doanh nghiệp; tổ chức ngoài nhà nước. 2 \"Cơ quan; tổ chức, đơn vị nhà nước là cơ quan; tổ chức, đơn vị quy định tại khoản 9 Điều 3 của Luật Phòng, chống tham nhũng, bao gồm: cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị xã hội, đơn vị vũ trang nhân dân; đơn vị Sự nghiệp công Jập; doanh nghiệp nhà nước và tổ chức, đơn vị khác do Nhà nước thành lập; đầu tư cơ sở vật chất; cấp phát toàn bộ hoặc một phần kinh phí hoạt động do Nhà nước trực tiếp quản lý hoặc tham gia quản lý nhằm phục vụ nhu cầu phát triển chung thiết yếu của Nhà nước và xã hội. 3. 'Doanh nghiệp; tổ chức ngoài nhà nước quy định tại các điều 353, 354, 364 và 365 của Bộ Juật Hình sự là doanh nghiệp; tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này. 4. ''Người có chức vụ quy định tại khoản 2 Điều 352 của Bộ luật Hình sự là những người quy định tại khoản 2 Điều 3 của Luật Phòng; chống tham nhũng: 5 'Do một hình thức khác quy định tại khoản 2 Điều của 352 Bộ luật Hình sự là trường hợp không phải do bổ nhiệm; do bầu cử, do tuyển dụng; do hợp đồng nhưng được giao thực hiện nhiệm vụ và có quyền hạn trong khi thực hiện nhiệm vụ đó.\nVí dụ: Người được cơ quan nhà nước có thẩm quyền cử tham gia trực tại chốt kiểm soát phòng chống dịch bệnh Covid-19.\n6. \"Chủ động khai báo trước khi bị phát giác quy định tại khoản 7 Điều 364 và khoản 6 Điều 365 của Bộ luật Hình sự là trường hợp hành vi phạm tội đưa hối lộ, môi giới hối lộ chưa bị cơ quan có thẩm quyền phát hiện;...",
+      "citedClause": "khoản 7",
+      "clause2026": "khoản 7",
+      "clauseMatchNums": [
+        "7"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "355",
+      "citedEdition": "2015",
+      "citedArticleNum": "365",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về một số từ ngữ 1. \"Cơ quan; tổ chức quy định tại khoản 1 Điều 352 củ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 365 BLHS 2015 (quy đổi tương ứng Điều 355 BLHS 2026).",
+      "excerpt": "Điều 2. Về một số từ ngữ 1. \"Cơ quan; tổ chức quy định tại khoản 1 Điều 352 của Bộ luật Hình sự bao gồm cơ quan, tổ chức, đơn vị nhà nước và doanh nghiệp; tổ chức ngoài nhà nước. 2 \"Cơ quan; tổ chức, đơn vị nhà nước là cơ quan; tổ chức, đơn vị quy định tại khoản 9 Điều 3 của Luật Phòng, chống tham nhũng, bao gồm: cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị xã hội, đơn vị vũ trang nhân dân; đơn vị Sự nghiệp công Jập; doanh nghiệp nhà nước và tổ chức, đơn vị khác do Nhà nước thành lập; đầu tư cơ sở vật chất; cấp phát toàn bộ hoặc một phần kinh phí hoạt động do Nhà nước trực tiếp quản lý hoặc tham gia quản lý nhằm phục vụ nhu cầu phát triển chung thiết yếu của Nhà nước và xã hội. 3. 'Doanh nghiệp; tổ chức ngoài nhà nước quy định tại các điều 353, 354, 364 và 365 của Bộ Juật Hình sự là doanh nghiệp; tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này. 4. ''Người có chức vụ quy định tại khoản 2 Điều 352 của Bộ luật Hình sự là những người quy định tại khoản 2 Điều 3 của Luật Phòng; chống tham nhũng: 5 'Do một hình thức khác quy định tại khoản 2 Điều của 352 Bộ luật Hình sự là trường hợp không phải do bổ nhiệm; do bầu cử, do tuyển dụng; do hợp đồng nhưng được giao thực hiện nhiệm vụ và có quyền hạn trong khi thực hiện nhiệm vụ đó.\nVí dụ: Người được cơ quan nhà nước có thẩm quyền cử tham gia trực tại chốt kiểm soát phòng chống dịch bệnh Covid-19.\n6. \"Chủ động khai báo trước khi bị phát giác quy định tại khoản 7 Điều 364 và khoản 6 Điều 365 của Bộ luật Hình sự là trường hợp hành vi phạm tội đưa hối lộ, môi giới hối lộ chưa bị cơ quan có thẩm quyền phát hiện;...",
+      "citedClause": "khoản 6",
+      "clause2026": "khoản 6",
+      "clauseMatchNums": [
+        "6"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "345",
+      "citedEdition": "2015",
+      "citedArticleNum": "353",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 353 BLHS 2015 (quy đổi tương ứng Điều 345 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "điểm a khoản 1",
+      "clause2026": "điểm a khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "346",
+      "citedEdition": "2015",
+      "citedArticleNum": "354",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 354 BLHS 2015 (quy đổi tương ứng Điều 346 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "điểm a khoản 1",
+      "clause2026": "điểm a khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "347",
+      "citedEdition": "2015",
+      "citedArticleNum": "355",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 355 BLHS 2015 (quy đổi tương ứng Điều 347 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "điểm a khoản 1",
+      "clause2026": "điểm a khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "350",
+      "citedEdition": "2015",
+      "citedArticleNum": "358",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 358 BLHS 2015 (quy đổi tương ứng Điều 350 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "điểm a khoản 1",
+      "clause2026": "điểm a khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "345",
+      "citedEdition": "2015",
+      "citedArticleNum": "353",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 353 BLHS 2015 (quy đổi tương ứng Điều 345 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "346",
+      "citedEdition": "2015",
+      "citedArticleNum": "354",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 354 BLHS 2015 (quy đổi tương ứng Điều 346 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "347",
+      "citedEdition": "2015",
+      "citedArticleNum": "355",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 355 BLHS 2015 (quy đổi tương ứng Điều 347 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "345",
+      "citedEdition": "2015",
+      "citedArticleNum": "353",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 353 BLHS 2015 (quy đổi tương ứng Điều 345 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "346",
+      "citedEdition": "2015",
+      "citedArticleNum": "354",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 354 BLHS 2015 (quy đổi tương ứng Điều 346 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "347",
+      "citedEdition": "2015",
+      "citedArticleNum": "355",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 355 BLHS 2015 (quy đổi tương ứng Điều 347 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "350",
+      "citedEdition": "2015",
+      "citedArticleNum": "358",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 358 BLHS 2015 (quy đổi tương ứng Điều 350 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "354",
+      "citedEdition": "2015",
+      "citedArticleNum": "364",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 364 BLHS 2015 (quy đổi tương ứng Điều 354 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "356",
+      "citedEdition": "2015",
+      "citedArticleNum": "366",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 366 BLHS 2015 (quy đổi tương ứng Điều 356 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "346",
+      "citedEdition": "2015",
+      "citedArticleNum": "354",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 354 BLHS 2015 (quy đổi tương ứng Điều 346 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "điểm b khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "350",
+      "citedEdition": "2015",
+      "citedArticleNum": "358",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 358 BLHS 2015 (quy đổi tương ứng Điều 350 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "điểm b khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "354",
+      "citedEdition": "2015",
+      "citedArticleNum": "364",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 364 BLHS 2015 (quy đổi tương ứng Điều 354 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "điểm b khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "355",
+      "citedEdition": "2015",
+      "citedArticleNum": "365",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 365 BLHS 2015 (quy đổi tương ứng Điều 355 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "điểm b khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "356",
+      "citedEdition": "2015",
+      "citedArticleNum": "366",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 366 BLHS 2015 (quy đổi tương ứng Điều 356 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "điểm b khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "348",
+      "citedEdition": "2015",
+      "citedArticleNum": "356",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 356 BLHS 2015 (quy đổi tương ứng Điều 348 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "349",
+      "citedEdition": "2015",
+      "citedArticleNum": "357",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 357 BLHS 2015 (quy đổi tương ứng Điều 349 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "351",
+      "citedEdition": "2015",
+      "citedArticleNum": "359",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 359 BLHS 2015 (quy đổi tương ứng Điều 351 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "old_361",
+      "citedEdition": "2015",
+      "citedArticleNum": "361",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 361 BLHS 2015 (điều đã bãi bỏ/chuyển hóa tại BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "old_362",
+      "citedEdition": "2015",
+      "citedArticleNum": "362",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 362 BLHS 2015 (điều đã bãi bỏ/chuyển hóa tại BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:\nVí dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".\nVí dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định t..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "345",
+      "citedEdition": "2015",
+      "citedArticleNum": "353",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 353 BLHS 2015 (quy đổi tương ứng Điều 345 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "346",
+      "citedEdition": "2015",
+      "citedArticleNum": "354",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 354 BLHS 2015 (quy đổi tương ứng Điều 346 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "347",
+      "citedEdition": "2015",
+      "citedArticleNum": "355",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 355 BLHS 2015 (quy đổi tương ứng Điều 347 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "354",
+      "citedEdition": "2015",
+      "citedArticleNum": "364",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 364 BLHS 2015 (quy đổi tương ứng Điều 354 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "355",
+      "citedEdition": "2015",
+      "citedArticleNum": "365",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 365 BLHS 2015 (quy đổi tương ứng Điều 355 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "348",
+      "citedEdition": "2015",
+      "citedArticleNum": "356",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 356 BLHS 2015 (quy đổi tương ứng Điều 348 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "349",
+      "citedEdition": "2015",
+      "citedArticleNum": "357",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 357 BLHS 2015 (quy đổi tương ứng Điều 349 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "350",
+      "citedEdition": "2015",
+      "citedArticleNum": "358",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 358 BLHS 2015 (quy đổi tương ứng Điều 350 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "old_361",
+      "citedEdition": "2015",
+      "citedArticleNum": "361",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 361 BLHS 2015 (điều đã bãi bỏ/chuyển hóa tại BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "356",
+      "citedEdition": "2015",
+      "citedArticleNum": "366",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 366 BLHS 2015 (quy đổi tương ứng Điều 356 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "345",
+      "citedEdition": "2015",
+      "citedArticleNum": "353",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 353 BLHS 2015 (quy đổi tương ứng Điều 345 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "điểm c khoản 2",
+      "clause2026": "điểm c khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "345",
+      "citedEdition": "2015",
+      "citedArticleNum": "353",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 353 BLHS 2015 (quy đổi tương ứng Điều 345 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "điểm g khoản 2",
+      "clause2026": "điểm g khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "g"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "345",
+      "citedEdition": "2015",
+      "citedArticleNum": "353",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 353 BLHS 2015 (quy đổi tương ứng Điều 345 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 3",
+      "clause2026": "khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "347",
+      "citedEdition": "2015",
+      "citedArticleNum": "355",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan x)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 355 BLHS 2015 (quy đổi tương ứng Điều 347 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:\na) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\nVí dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, vi...",
+      "citedClause": "khoản 3",
+      "clause2026": "khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "62",
+      "citedEdition": "2015",
+      "citedArticleNum": "59",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Nguyên tắc xử lý đối với tội phạm tham nhũng, tội phạm khác về chức vụ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 59 BLHS 2015 (quy đổi tương ứng Điều 62 BLHS 2026).",
+      "excerpt": "Điều 5. Nguyên tắc xử lý đối với tội phạm tham nhũng, tội phạm khác về chức vụ\n1. Việc xử lý tội phạm tham nhũng; tội phạm khác về chức vụ phải bảo đảm nghiêm khắc và tuân thủ triệt để các nguyên tắc của pháp luật hình sự, pháp luật tố tụng hình sự.\n2. Trong quá trình tố tụng; người phạm tội tham ô tài sản; tội nhận hối 1ộ đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ và đã hợp tác tích cực với cơ quan chức năng trong việc phát hiện; điều tra, xử lý tội phạm hoặc lập công lớn thì không áp dụng mức cao nhất của khung hình phạt mà người phạm tội bị truy tố, xét xử. 3. Xem xét áp dụng chính sách khoan hồng đặc biệt miễn hình phạt theo quy định tại Điều 59 của Bộ luật Hình sự đối với trường hợp người phạm tội có ít nhất 02 tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật Hình sự hoặc người phạm tội lần đầu là người giúp sức trong vụ án đồng phạm nhưng có vai trò không đáng kể nếu thuộc một trong các trường hợp sau:\na) Người phạm tội không vì động cơ vụ lợi hoặc động cơ cá nhân khác, mà chỉ vì muốn đổi mới, dám đột phá vì sự nghiệp phát triển kinh tế xã hội và bảo vệ Tổ quốc;\nb) Người phạm tội là người có quan hệ lệ thuộc (như cấp dưới đối với cấp trên, người làm công hưởng Lượng; chấp hành nhiệm vụ theo chỉ đạo của cấp trên) không ý thức được đầy đủ hành vi phạm tội của mình, không vì động cƠ vụ lợi hoặc động cơ cá nhân khác, không được hưởng lợi; đã chủ động khai báo trước khi bị phát giác, tích cực hợp tác với cơ quan có thẩm quyền; góp phần có hiệu quả vào việc điều tra, xử lý tội phạm; c Người phạm tội đã chủ động khai báo trước khi bị phá..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "54",
+      "citedEdition": "2015",
+      "citedArticleNum": "51",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Nguyên tắc xử lý đối với tội phạm tham nhũng, tội phạm khác về chức vụ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 51 BLHS 2015 (quy đổi tương ứng Điều 54 BLHS 2026).",
+      "excerpt": "Điều 5. Nguyên tắc xử lý đối với tội phạm tham nhũng, tội phạm khác về chức vụ\n1. Việc xử lý tội phạm tham nhũng; tội phạm khác về chức vụ phải bảo đảm nghiêm khắc và tuân thủ triệt để các nguyên tắc của pháp luật hình sự, pháp luật tố tụng hình sự.\n2. Trong quá trình tố tụng; người phạm tội tham ô tài sản; tội nhận hối 1ộ đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ và đã hợp tác tích cực với cơ quan chức năng trong việc phát hiện; điều tra, xử lý tội phạm hoặc lập công lớn thì không áp dụng mức cao nhất của khung hình phạt mà người phạm tội bị truy tố, xét xử. 3. Xem xét áp dụng chính sách khoan hồng đặc biệt miễn hình phạt theo quy định tại Điều 59 của Bộ luật Hình sự đối với trường hợp người phạm tội có ít nhất 02 tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật Hình sự hoặc người phạm tội lần đầu là người giúp sức trong vụ án đồng phạm nhưng có vai trò không đáng kể nếu thuộc một trong các trường hợp sau:\na) Người phạm tội không vì động cơ vụ lợi hoặc động cơ cá nhân khác, mà chỉ vì muốn đổi mới, dám đột phá vì sự nghiệp phát triển kinh tế xã hội và bảo vệ Tổ quốc;\nb) Người phạm tội là người có quan hệ lệ thuộc (như cấp dưới đối với cấp trên, người làm công hưởng Lượng; chấp hành nhiệm vụ theo chỉ đạo của cấp trên) không ý thức được đầy đủ hành vi phạm tội của mình, không vì động cƠ vụ lợi hoặc động cơ cá nhân khác, không được hưởng lợi; đã chủ động khai báo trước khi bị phát giác, tích cực hợp tác với cơ quan có thẩm quyền; góp phần có hiệu quả vào việc điều tra, xử lý tội phạm; c Người phạm tội đã chủ động khai báo trước khi bị phá...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "349",
+      "citedEdition": "2015",
+      "citedArticleNum": "357",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 6",
+      "sourceRef": "Điều 6 (Xem xét trách nhiệm hình sự và quyết định hình phạt trong trường hợp t)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 357 BLHS 2015 (quy đổi tương ứng Điều 349 BLHS 2026).",
+      "excerpt": "Điều 6. Xem xét trách nhiệm hình sự và quyết định hình phạt trong trường hợp tách vụ án Trường hợp vụ án được tách ra để giải quyết trong các giai đoạn khác nhau (tách thành nhiều vụ án) thì việc xem xét trách nhiệm hình sự và quyết định hình phạt được thực hiện như sau: 1. Không coi việc người phạm tội đã bị kết án trong vụ án trước đó là căn cứ xác định 'phạm tội 02 lần trở lên\" trừ trường hợp các hành vi phạm tội bị xem xét;, xử lý hình sự trong các giai đoạn là độc lập với nhau; 2 Không coi việc người phạm tội đã bị kết án trong vụ án trước đó là có nhân thân không tốt để không cho hưởng án treo, nếu họ có đủ các điều kiện khác để được hưởng án treo;\n3. Việc quyết định hình phạt trong từng bản án, quyết định phải bảo đảm khi tổng hợp hình phạt của các bản án không được vượt quá mức cao nhất của khung hình phạt tương ứng với tổng trị giá tài sản bị chiếm đoạt; của hối lộ hoặc thiệt hại do tội phạm gây ra.\nVí dụ: Nguyễn Văn A có hành vi lạm quyền trong thi hành công vụ. Do buộc đầu chỉ chứng minh được A gây thiệt hại tài sản trị giá 100.000.000 đồng nên cơ quan tiến hành tố tụng đã quyết định tách thành 02 vụ án, xử lý trước đối với A về hành vi gây thiệt hại số tiền 100.000.000 đồng. Tuy nhiên; sau đó ở giai đoạn 2 cơ quan tiến hành tố tụng lại chứng minh được hành vi của A còn gây thiệt hại tài sản trị giá 350.000.000 đồng. Tại giai đoạn 1, Tòa án áp dụng khoản 2 Điều 357 của Bộ luật Hình sự kết án A 05 năm tù về tội lạm quyền trong thi hành công vụ. Khi xét xử vụ án ở giai đoạn 2, A tiếp tục bị truy tố theo khoản 2 Điều của 357 của Bộ luật Hình sự, để bảo đảm khi tổ...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "316",
+      "citedEdition": "2015",
+      "citedArticleNum": "324",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 7",
+      "sourceRef": "Điều 7 (Truy cứu trách nhiệm hình sự trong trường hợp người sử dụng tài sản do)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 324 BLHS 2015 (quy đổi tương ứng Điều 316 BLHS 2026).",
+      "excerpt": "Điều 7. Truy cứu trách nhiệm hình sự trong trường hợp người sử dụng tài sản do tham nhũng mà có để thực hiện một trong các hành vi rửa tiền Trường hợp người sử dụng tài sản do tham nhũng mà có để thực hiện một trong các hành vi rửa tiền quy định tại Điều 324 của Bộ luật Hình sự thì ngoài việc bị truy cứu trách nhiệm hình sự đối với các tội phạm tương ứng quy định tại Chương XXIII của Bộ luật Hình sự, người phạm tội còn bị truy cứu trách nhiệm hình sự về tội rửa tiền theo quy định tại Điều 324 của Bộ luật Hình sự.\nVí dụ: Nguyễn Văn A có hành vi tham ô số tiền 5.000.000.000 đồng sau đó A dùng số tiền này đầu tư, kinh doanh bất động sản để che giấu nguồn gổc bất hợp pháp của số tiền đã tham ô. Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản quy định tại Điều 353 và tội rửa tiền quy định tại Điều 324 của Bộ luật Hình sự."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "345",
+      "citedEdition": "2015",
+      "citedArticleNum": "353",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 7",
+      "sourceRef": "Điều 7 (Truy cứu trách nhiệm hình sự trong trường hợp người sử dụng tài sản do)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 353 BLHS 2015 (quy đổi tương ứng Điều 345 BLHS 2026).",
+      "excerpt": "Điều 7. Truy cứu trách nhiệm hình sự trong trường hợp người sử dụng tài sản do tham nhũng mà có để thực hiện một trong các hành vi rửa tiền Trường hợp người sử dụng tài sản do tham nhũng mà có để thực hiện một trong các hành vi rửa tiền quy định tại Điều 324 của Bộ luật Hình sự thì ngoài việc bị truy cứu trách nhiệm hình sự đối với các tội phạm tương ứng quy định tại Chương XXIII của Bộ luật Hình sự, người phạm tội còn bị truy cứu trách nhiệm hình sự về tội rửa tiền theo quy định tại Điều 324 của Bộ luật Hình sự.\nVí dụ: Nguyễn Văn A có hành vi tham ô số tiền 5.000.000.000 đồng sau đó A dùng số tiền này đầu tư, kinh doanh bất động sản để che giấu nguồn gổc bất hợp pháp của số tiền đã tham ô. Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản quy định tại Điều 353 và tội rửa tiền quy định tại Điều 324 của Bộ luật Hình sự."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "346",
+      "citedEdition": "2015",
+      "citedArticleNum": "354",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 8",
+      "sourceRef": "Điều 8 (Truy cứu trách nhiệm hình sự trong trường hợp thực hiện nhiều lần cùng)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 354 BLHS 2015 (quy đổi tương ứng Điều 346 BLHS 2026).",
+      "excerpt": "Điều 8. Truy cứu trách nhiệm hình sự trong trường hợp thực hiện nhiều lần cùng một loai hành vi quy định tai Chương XXIII của Bộ luật Hình sự 1. Trường hợp một người thực hiện nhiều lần cùng một loai hành vi quy định tại Chương XXIII của Bộ luật Hình sự, nhưng mỗi lần trị giá tài sản chiếm đoạt; của hối lộ, gây thiệt hại về tài sản dưới mức tối thiểu quy định để truy cứu trách nhiệm hình sự và không thuộc một trong các trường hợp khác để truy cứu trách nhiệm hình sự, đồng thời trong các hành vi đó chưa có lần nào bị xử lý kỷ luật và chưa hết thời hiệu xử lý kỷ luật; nếu tổng trị giá tài sản chiếm đoạt, của hối lộ hoặc thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng Ioại hành vi vi phạm bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng trị giá tài sản chiếm đoạt tài sản; của hối lộ hoặc tài sản thiệt hại:\nVí dụ: Ngày 15-8-2019, Nguyễn Văn A có hành vi nhận hối lộ số tiền 1.500.000 đồng; ngày 15-9-2019, A tiếp tục nhận hối lộ số tiền 1.500.000 đồng; ngày 30-12-2019 A lại tiếp tục nhận hối lộ số tiền 1.500.000 đồng bị cơ quan có thẩm quyền phát hiện. Các hành vi này của A đều chưa bị xử lý kỷ luật và chưa hết thời hiệu xử lý kỷ luật. Trường hợp này, tổng số tiền nhận hối lộ của A được xác định là 4.500.000 đồng nên A bị truy cứu trách nhiệm hình sự theo quy định tại khoản 1 Điều 354 của Bộ luật Hình sự.\n2. Trường hợp một người thực hiện nhiều lần cùng một loai hành vi quy định tại Chương XXIII của Bộ luật Hình sự, mỗi lần đều đủ yếu tố cấu thành tội phạm và tổng trị gi...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "346",
+      "citedEdition": "2015",
+      "citedArticleNum": "354",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 8",
+      "sourceRef": "Điều 8 (Truy cứu trách nhiệm hình sự trong trường hợp thực hiện nhiều lần cùng)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 354 BLHS 2015 (quy đổi tương ứng Điều 346 BLHS 2026).",
+      "excerpt": "Điều 8. Truy cứu trách nhiệm hình sự trong trường hợp thực hiện nhiều lần cùng một loai hành vi quy định tai Chương XXIII của Bộ luật Hình sự 1. Trường hợp một người thực hiện nhiều lần cùng một loai hành vi quy định tại Chương XXIII của Bộ luật Hình sự, nhưng mỗi lần trị giá tài sản chiếm đoạt; của hối lộ, gây thiệt hại về tài sản dưới mức tối thiểu quy định để truy cứu trách nhiệm hình sự và không thuộc một trong các trường hợp khác để truy cứu trách nhiệm hình sự, đồng thời trong các hành vi đó chưa có lần nào bị xử lý kỷ luật và chưa hết thời hiệu xử lý kỷ luật; nếu tổng trị giá tài sản chiếm đoạt, của hối lộ hoặc thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng Ioại hành vi vi phạm bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng trị giá tài sản chiếm đoạt tài sản; của hối lộ hoặc tài sản thiệt hại:\nVí dụ: Ngày 15-8-2019, Nguyễn Văn A có hành vi nhận hối lộ số tiền 1.500.000 đồng; ngày 15-9-2019, A tiếp tục nhận hối lộ số tiền 1.500.000 đồng; ngày 30-12-2019 A lại tiếp tục nhận hối lộ số tiền 1.500.000 đồng bị cơ quan có thẩm quyền phát hiện. Các hành vi này của A đều chưa bị xử lý kỷ luật và chưa hết thời hiệu xử lý kỷ luật. Trường hợp này, tổng số tiền nhận hối lộ của A được xác định là 4.500.000 đồng nên A bị truy cứu trách nhiệm hình sự theo quy định tại khoản 1 Điều 354 của Bộ luật Hình sự.\n2. Trường hợp một người thực hiện nhiều lần cùng một loai hành vi quy định tại Chương XXIII của Bộ luật Hình sự, mỗi lần đều đủ yếu tố cấu thành tội phạm và tổng trị gi...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "346",
+      "citedEdition": "2015",
+      "citedArticleNum": "354",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 8",
+      "sourceRef": "Điều 8 (Truy cứu trách nhiệm hình sự trong trường hợp thực hiện nhiều lần cùng)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 354 BLHS 2015 (quy đổi tương ứng Điều 346 BLHS 2026).",
+      "excerpt": "Điều 8. Truy cứu trách nhiệm hình sự trong trường hợp thực hiện nhiều lần cùng một loai hành vi quy định tai Chương XXIII của Bộ luật Hình sự 1. Trường hợp một người thực hiện nhiều lần cùng một loai hành vi quy định tại Chương XXIII của Bộ luật Hình sự, nhưng mỗi lần trị giá tài sản chiếm đoạt; của hối lộ, gây thiệt hại về tài sản dưới mức tối thiểu quy định để truy cứu trách nhiệm hình sự và không thuộc một trong các trường hợp khác để truy cứu trách nhiệm hình sự, đồng thời trong các hành vi đó chưa có lần nào bị xử lý kỷ luật và chưa hết thời hiệu xử lý kỷ luật; nếu tổng trị giá tài sản chiếm đoạt, của hối lộ hoặc thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng Ioại hành vi vi phạm bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng trị giá tài sản chiếm đoạt tài sản; của hối lộ hoặc tài sản thiệt hại:\nVí dụ: Ngày 15-8-2019, Nguyễn Văn A có hành vi nhận hối lộ số tiền 1.500.000 đồng; ngày 15-9-2019, A tiếp tục nhận hối lộ số tiền 1.500.000 đồng; ngày 30-12-2019 A lại tiếp tục nhận hối lộ số tiền 1.500.000 đồng bị cơ quan có thẩm quyền phát hiện. Các hành vi này của A đều chưa bị xử lý kỷ luật và chưa hết thời hiệu xử lý kỷ luật. Trường hợp này, tổng số tiền nhận hối lộ của A được xác định là 4.500.000 đồng nên A bị truy cứu trách nhiệm hình sự theo quy định tại khoản 1 Điều 354 của Bộ luật Hình sự.\n2. Trường hợp một người thực hiện nhiều lần cùng một loai hành vi quy định tại Chương XXIII của Bộ luật Hình sự, mỗi lần đều đủ yếu tố cấu thành tội phạm và tổng trị gi...",
+      "citedClause": "điểm a khoản 3",
+      "clause2026": "điểm a khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "55",
+      "citedEdition": "2015",
+      "citedArticleNum": "52",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 8",
+      "sourceRef": "Điều 8 (Truy cứu trách nhiệm hình sự trong trường hợp thực hiện nhiều lần cùng)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 52 BLHS 2015 (quy đổi tương ứng Điều 55 BLHS 2026).",
+      "excerpt": "Điều 8. Truy cứu trách nhiệm hình sự trong trường hợp thực hiện nhiều lần cùng một loai hành vi quy định tai Chương XXIII của Bộ luật Hình sự 1. Trường hợp một người thực hiện nhiều lần cùng một loai hành vi quy định tại Chương XXIII của Bộ luật Hình sự, nhưng mỗi lần trị giá tài sản chiếm đoạt; của hối lộ, gây thiệt hại về tài sản dưới mức tối thiểu quy định để truy cứu trách nhiệm hình sự và không thuộc một trong các trường hợp khác để truy cứu trách nhiệm hình sự, đồng thời trong các hành vi đó chưa có lần nào bị xử lý kỷ luật và chưa hết thời hiệu xử lý kỷ luật; nếu tổng trị giá tài sản chiếm đoạt, của hối lộ hoặc thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng Ioại hành vi vi phạm bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng trị giá tài sản chiếm đoạt tài sản; của hối lộ hoặc tài sản thiệt hại:\nVí dụ: Ngày 15-8-2019, Nguyễn Văn A có hành vi nhận hối lộ số tiền 1.500.000 đồng; ngày 15-9-2019, A tiếp tục nhận hối lộ số tiền 1.500.000 đồng; ngày 30-12-2019 A lại tiếp tục nhận hối lộ số tiền 1.500.000 đồng bị cơ quan có thẩm quyền phát hiện. Các hành vi này của A đều chưa bị xử lý kỷ luật và chưa hết thời hiệu xử lý kỷ luật. Trường hợp này, tổng số tiền nhận hối lộ của A được xác định là 4.500.000 đồng nên A bị truy cứu trách nhiệm hình sự theo quy định tại khoản 1 Điều 354 của Bộ luật Hình sự.\n2. Trường hợp một người thực hiện nhiều lần cùng một loai hành vi quy định tại Chương XXIII của Bộ luật Hình sự, mỗi lần đều đủ yếu tố cấu thành tội phạm và tổng trị gi...",
+      "citedClause": "điểm g khoản 1",
+      "clause2026": "điểm h khoản 1 (2015: điểm g khoản 1)",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "h"
+      ]
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "344",
+      "citedNum": "352",
+      "citedEdition": "2015",
+      "label": "Đ.352 (2015) → Đ.344 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "354",
+      "citedNum": "364",
+      "citedEdition": "2015",
+      "label": "Đ.364 (2015) → Đ.354 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "355",
+      "citedNum": "365",
+      "citedEdition": "2015",
+      "label": "Đ.365 (2015) → Đ.355 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "345",
+      "citedNum": "353",
+      "citedEdition": "2015",
+      "label": "Đ.353 (2015) → Đ.345 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "346",
+      "citedNum": "354",
+      "citedEdition": "2015",
+      "label": "Đ.354 (2015) → Đ.346 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "347",
+      "citedNum": "355",
+      "citedEdition": "2015",
+      "label": "Đ.355 (2015) → Đ.347 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "350",
+      "citedNum": "358",
+      "citedEdition": "2015",
+      "label": "Đ.358 (2015) → Đ.350 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "HỘI ĐỒNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc",
+    "Số: 03/2020/NQ-HĐTP",
+    "Hà Nội, ngày 30 tháng 12 năm 2020",
+    "NGHỊ QUYẾT",
+    "Hướng dẫn áp dụng một số quy định của Bộ luật Hình sự trong xét xử tội phạm tham nhũng và tội phạm khác về chức vụ",
+    "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO Căn cứ Luật Tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dụng đúng và thống nhất một số quy định của Bộ luật Hình sự số 100/2015/QH13 ẳược sửa đổi, bổ sung một số điều theo Luật số 12/2017/QH14 trong xét xử tội phạm tham nhũng và tội phạm khác về chức vụ; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp. QUYẾT NGHỊ:",
+    "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định của Bộ luật Hình sự số 100/2015/QH13 được sửa đổi, bổ sung một số điều theo Luật số 12/2017/QH14 (sau đây viết tắt là Bộ luật Hình sự) về các tội phạm tham nhũng và các tội phạm khác vế chức vụ; xác định trị giá tài sản bị chiếm đoạt, thiệt hại do tội phạm tham nhũng; tội phạm khác về chức vụ gây ra; xử lý vật; tiền liên quan trực tiếp đến tội phạm.",
+    "Điều 2. Về một số từ ngữ 1. \"Cơ quan; tổ chức quy định tại khoản 1 Điều 352 của Bộ luật Hình sự bao gồm cơ quan, tổ chức, đơn vị nhà nước và doanh nghiệp; tổ chức ngoài nhà nước. 2 \"Cơ quan; tổ chức, đơn vị nhà nước là cơ quan; tổ chức, đơn vị quy định tại khoản 9 Điều 3 của Luật Phòng, chống tham nhũng, bao gồm: cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị xã hội, đơn vị vũ trang nhân dân; đơn vị Sự nghiệp công Jập; doanh nghiệp nhà nước và tổ chức, đơn vị khác do Nhà nước thành lập; đầu tư cơ sở vật chất; cấp phát toàn bộ hoặc một phần kinh phí hoạt động do Nhà nước trực tiếp quản lý hoặc tham gia quản lý nhằm phục vụ nhu cầu phát triển chung thiết yếu của Nhà nước và xã hội. 3. 'Doanh nghiệp; tổ chức ngoài nhà nước quy định tại các điều 353, 354, 364 và 365 của Bộ Juật Hình sự là doanh nghiệp; tổ chức không thuộc trường hợp hướng dẫn tại khoản 2 Điều này. 4. ''Người có chức vụ quy định tại khoản 2 Điều 352 của Bộ luật Hình sự là những người quy định tại khoản 2 Điều 3 của Luật Phòng; chống tham nhũng: 5 'Do một hình thức khác quy định tại khoản 2 Điều của 352 Bộ luật Hình sự là trường hợp không phải do bổ nhiệm; do bầu cử, do tuyển dụng; do hợp đồng nhưng được giao thực hiện nhiệm vụ và có quyền hạn trong khi thực hiện nhiệm vụ đó.",
+    "Ví dụ: Người được cơ quan nhà nước có thẩm quyền cử tham gia trực tại chốt kiểm soát phòng chống dịch bệnh Covid-19.",
+    "6. \"Chủ động khai báo trước khi bị phát giác quy định tại khoản 7 Điều 364 và khoản 6 Điều 365 của Bộ luật Hình sự là trường hợp hành vi phạm tội đưa hối lộ, môi giới hối lộ chưa bị cơ quan có thẩm quyền phát hiện; chưa bị ai tố giác nhưng người đưa hối lộ, người môi giới hối lộ đã tự khai báo toàn bộ sự việc đưa hối lộ, môi giới hối lộ mà mình thực hiện. 7. \"Chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ\" là trường hợp người phạm tội đã tự mình nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ sau khi phạm tội. Cũng được coi là chủ động nộp lại ít nhất ba phần tu tài sản tham ô, nhận hối lộ đối với trường hợp người phạm tội sau khi phạm tội đã tác động để cha, mẹ, vợ, chồng, con; anh, chị; em, những người thân khác nộp lại hoặc không phản đối việc cha, mẹ, VỢ, chồng, con, anh, chị, em; những người thân khác nộp lại ít nhất ba phần tư tài sản mà mình tham ô, nhận hối lộ. Đối với trường hợp trong cùng Vụ án, người bị truy cứu trách nhiệm hình sự về nhiều tội, trong đó có tội tham ô tài sản, tội nhận hối lộ và tội khác, nhưng đã chủ động nộp lại số tài sản bằng ít nhất ba phần tư tài sản tham ô, nhận hối lộ thì cũng được coi là chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ, trừ trường hợp có căn cứ rõ ràng xác định tài sản có nguồn gốc từ tội phạm khác.",
+    "Ví dụ: Nguyễn Văn A có hành vi tham ô số tiền 4.000.000.000 đồng và lam dụng chức vụ; quyền hạn chiếm đoạt số tiền 2.000.000.000 đồng. Sau khi A bị khởi tố, vợ của A đã chuyển nhượng nhà đất là tài sản riêng của mình để thay A nộp lại số tiền 3.000.000.000 đồng thì được coi là chủ động nộp lại ít nhất ba phần tư tài sản tham ô. 8 Hợp tác tích cực với cơ quan chức năng trong việc phát hiện, điều tra, xử lý tội phạm là sau khi phạm tội tham nhũng hoặc các tội phạm khác về chức Vụ, người phạm tội đã chủ động cung cấp những tin tức; tài liệu; chứng cứ có ý nghĩa cho việc phát hiện, điều tra, xử lý tội phạm liên quan đến tội phạm mà họ bị buộc tội (như: chỉ đúng nơi cất giấu vật chứng quan trọng giúp cơ quan chức năng thu hồi được vật chứng đó; khai báo và chỉ đúng nơi đồng phạm khác đang bỏ trốn; khai báo về tội phạm và người phạm tội mới liên quan đến tội phạm mà họ bị buộc tội..). Ngoài những trường hợp nêu trên; có thể xác định những trường hợp khác là \"hợp tác tích cực với cơ quan chức năng trong việc phát hiện, điều tra, xử lý tội phạm\" nhưng Tòa án phải nhận định rõ trong bản án. 9 \"Lập công lón là trường hợp người phạm tội đã giúp cơ quan tiến hành tố tụng phát hiện; truy bắt; điều tra, xử lý tội phạm không liên quan đến tội phạm mà họ bị buộc tội; cứu được người khác trong tình thế hiểm nghèo hoặc cứu được tài sản có giá trị từ 100.000.000 đồng trở lên của Nhà nước, của tập thể, của cá nhân trong thiên tai, dịch bệnh, hỏa hoan hoặc sự kiện bất khả kháng khác; có phát minh, sáng chế hoặc sáng kiến có giá trị lớn được các cơ quan nhà nước có thẩm quyền xác nhận. Ngoài những trường hợp nêu trên; có thể xác định những trường hợp khác là \"lập công lớn' nhưng Tòa án phải nhận định rõ trong bản án.",
+    "Điều 3. Về một số tình tiết là dấu hiệu định tội 1 'Đã bị xử lý kỷ luật về hành vi này mà còn vi phạm quy định tại điểm a khoản 1 các điều 353,354, 355 và 358 của Bộ luật Hình sự là trường hợp trước đó người phạm tội đã bị xử lý kỷ luật về hành vi tương ứng nhưng chưa hết thời hạn được coi là chưa bị xử lý kỷ luật theo quy định của pháp luật:",
+    "Ví dụ: Nguyễn Văn A đã kỷ luật bằng hình thức cảnh cáo về hành vi tham ô số tiền 500.000 đồng nhưng 06 tháng sau, A lại thực hiện hành vi tham ô số tiền 1.500.000 đồng. Trường hợp người có hành vi vi phạm đã bị cơ quan, tổ chức có thẩm quyền xử lý kỷ luật; sau đó Jại bị cơ quan tiến hành tố tụng truy cứu trách nhiệm hình sự về chính hành vi này thì việc bị xử lý kỷ luật trước đó không bị coi là \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm\".",
+    "Ví dụ: Nguyễn Văn A đã bị cơ quan có thẩm quyền xử lý kỷ luật về hành vi tham ô tài sản, sau đó A lại bị xem xét khởi tố về chính hành vi tham ô này thì không được áp dụng tình tiết \"đã bị xử lý kỷ luật về hành vi này mà còn vi phạm' đối với A 2 'Đã bị kết án về một trong các tội quy định tại Mục 1 Chương này chưa được xóa án tích mà còn vi phạm quy định tại khoản 1 các điều 353,354 và 355 của Bộ luật Hình sự là trước đó người phạm tội đã bị kết án trong 01 lần về một hoặc nhiều tội quy định tại Mục 1 Chương XXIII của Bộ luật Hình sự; chưa được xóa án tích mà lại thực hiện một trong những hành vi được liệt kê tại khoản 1 của một trong các điều 353, 354 và 355 của Bộ luật Hình sự. Trường hợp ngoài tiền án nêu trên; người phạm tội còn có tiền án khác thì tiền án này được sử dụng để xác định tái phạm; tái phạm nguy hiểm, trừ trường hợp các tiền án đều đã được sử dụng để xác định dấu hiệu định tội trong các lần kết án trước đó.",
+    "Ví dụ: Trước khi thực hiện hành vi phạm tội nhận hối lộ số tiền là 1.500.000 đồng, A đã có 02 tiền án, trong đó tiền án thứ nhất, A bị kết án về tội tham ô tài sản với số tiền chiếm đoạt là 5.000.000 đồng; tiền án thứ hai, A bị kết án về tội lạm dụng chức vụ; quyền hạn chiếm đoạt tài sản với số tiền chiếm đoạt là 1.000.000 đồng: Trường hợp này; tiền án thứ hai được sử dụng để xác định dấu hiệu định tội đối với tội tham ô tài sản. Đối với tiền án thứ nhất, do trước đó đã được sử dụng để xác định dấu hiệu định tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản (với số tiền chiếm đoạt là 1.000.000 đồng) nên không được tiếp tục sử dụng để xác định tái phạm: 3 \"Lợi ích vật chất khác quy định tại các điều 354,358, 364 và 366 của Bộ luật Hình sự là lợi ích vật chất không phải là tài sản quy định tại Điều 105 của Bộ luật Dân sự.",
+    "Ví dụ: Hối lộ bằng cách tài trợ kinh phí đi du học, đi du Lịch,",
+    "4. \"Lợi ích phi vật chất quy định tại điểm b khoản 1 các điều 354,358,364, 365 và 366 của Bộ luật Hình sự là những lợi ích không phải lợi ích vật chất.",
+    "Ví dụ: Hối lộ bằng cách tặng thưởng, đề xuất tặng thưởng các danh hiệu; giải thưởng; bầu, cử, bổ nhiệm chức vụ; nâng điểm thi; hứa hẹn cho tốt nghiệp; cho đi học, đi thi đấul, đi biểu diễn ở nước ngoài; hối lộ tình dục;",
+    "5. \"Lam dụng chức vụ, quyên hạn quy định tại khoản 1 Điều 355 của Bộ luật Hình sự là sử dụng vượt quá quyền hạn, chức trách, nhiệm vụ được giao hoặc tuy không được giao; không được phân công nhiệm vụ, quyền hạn trong lĩnh vực đó nhưng vẫn thực hiện.",
+    "Ví dụ: Nguyễn Văn A là Phó Chủ tịch Ủy ban nhân dân tỉnh. A chỉ được phân công phụ trách lĩnh vực văn hóa xã hội, không được phân công phụ trách lĩnh vực quản lý đất đai nhưng A vẫn ra quyết định thu hồi đất của Công ty X để giao cho Công ty Y (là Công ty của gia đình A). Trường hợp này hành vi của A đã vượt quá chức trách, nhiệm vụ được giao. 6 \"Lợi dụng chức vụ, quyên hạn quy định tại khoản 1 Điều 356 của Bộ luật Hình sự là dựa vào chức vụ; quyền hạn được giao để làm trái, không làm hoặc làm không đúng quy định của pháp luật.",
+    "Ví dụ: Nguyễn Văn A là Trưởng phòng Tài nguyên và Môi trường huyện B đã thực hiện hành vi trái công vụ, trình lãnh đạo Ủy ban nhân dân huyện B ký quyết định cấp giấy chứng nhận quyền sử dụng đối với thửa đất không đủ điều kiện cấp giấy chứng nhận quyền sử dụng đất theo quy định của pháp luật đất đai: 7 Vụ lợi quy định tại khoản 1 các điều 356, 357 và 359 của Bộ luật Hình sự là trường hợp người phạm tội đã lợi dụng chức vụ; quyền hạn hoặc lạm quyền nhằm đạt được Iợi ích vật chất hoặc lợi ích phi vật chất không chính đáng cho mình hoặc cho cơ quan; tổ chức, cá nhân khác. 8 Động cơ cá nhân khác\" quy định tại khoản 1 các điều 356, 357 và 359 của Bộ luật Hình sự là trường hợp người phạm tội đã lợi dụng chức vụ; quyền hạn hoặc lạm quyền nhằm khẳng định, củng cố, nâng cao địa vị, uy tín, quyên lực của mình một cách không chính dáng 9 Thiệt hại do hành vi phạm tội gây ra quy định tại các điều 353, 354, 355 và 358 của Bộ luật Hình sự là thiệt hại thực tế xảy ra và có mối quan hệ nhân quả với hành vi phạm tội, không bao gồm tiền, tài sản, lợi ích vật chất khác mà người phạm tội đã hoặc sẽ chiếm đoạt.",
+    "Ví dụ: Nguyễn Văn A là Thủ kho của Công ty B có hành vi tham ô số tiền thuốc phòng dịch trị giá 200.000.000 đồng. Do không có thuốc phòng dịch nên dẫn đến hậu quả là toàn bộ số gia cầm trị giá 10.000.000.000 đồng của Công ty B bị chết. Trong trường hợp này, phải xác định số tiền A chiếm đoạt là 200.000.000 đồng và thiệt hại thực tế do hành vi phạm tội của A là 10.000.000.000 đồng. 10 'Bí mật công tác quy định tại Điều 361 và Điều 362 của Bộ luật Hình sự là thông tin công tác được thể hiện dưới bất kỳ hình thức nào (ví dụ:",
+    "văn bản, dự thảo văn bản; bài phát biểu, hình ảnh.) mà cơ quan; tổ chức quy định không được để lộ cho người khác biết và các thông tin này không thuộc danh mục bí mật nhà nước.",
+    "Điều 4. Về một số tình tiết định khung hình phạt 1. Tình tiết \"dùng thủ đoan xảo quyệt hoặc 'dùng thủ đoạn nguy hiểm quy định tại khoản 2 các điều 353,354,355,364 và 365 của Bộ luật Hình sự:",
+    "a) Dùng thủ đoạn xảo quyệt là trường hợp người phạm tội sử dụng thủ đoạn dối trá một cách tinh vi, sử dụng công nghệ cao để thực hiện hành vi phạm tội, che giấu tội phạm, đổ tội cho người khác hoặc người phạm tội có hành vi tiêu hủy chứng cứ, gây khó khăn cho việc phát hiện; điều tra; xử lý tội phạm: b) \"Dùng thủ đoan nguy hiểm là trường hợp người phạm tội sử dụng thủ đoạn có thể gây nguy hiểm đến tính mạng; sức khỏc của người khác hoặc có thể gây hậu quả nghiêm trọng khác để chiếm đoạt tài sản hoặc che giấu tội phạm. 2. Tình tiết \"pham tội 02 lần trở lên quy định tại khoản 2 các điều 353, 354, 355,356, 357,358, 361, 364, 365 và 366 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện một trong các hành vi quy định tại các điều này từ 02 lần trở lên và mỗi hành vi đều cấu thành tội phạm; nhưng đều chua bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.",
+    "Ví dụ: Ngày 15-8-2018, Nguyễn Văn A có hành vi tham số tiền 10.000.000 đồng. Ngày 25-9-2019, A lại có hành vi tham ô số tiền 20.000.000 đồng. Các hành vi phạm tội của A đều chưa bị xử lý hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự: Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản và bị áp dụng tình tiết 'phạm tội 02 lần trở lên 66 theo quy định tại điểm c khoản 2 Điều 353 của Bộ luật Hình sự. 3 Tình tiết 'ảnh hưởng xấu đến đời sổng của cán bộ, công chức, viên chức và người lao động trong cơ quan; tổ chức quy định tại điểm g khoản 2 Điều 353 của Bộ luật Hình sự là một trong các trường hợp sau:",
+    "a) Làm mất hoặc giảm sút thu nhập thường xuyên, thu nhập tăng thêm hợp pháp của cán bộ, công chức, viên chức, người lao động;",
+    "b) Gây khiếu nại, tố cáo bức xúc, làm mất đoàn kết; mất niềm tin trong nội bộ cơ quan, tổ chức ảnh hưởng đến tinh thần của cán bộ, công chức, viên chức và người lao động 4. Tình tiết 'gây ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội quy định tại khoản 3 các điều 353,355 của Bộ luật Hình sự là một trong các trường hợp sau:",
+    "a) Gây khiếu kiện đông người, biểu tình, gây rối để các thế lực thù địch lợi dụng, lôi kéo; kích động chông phá chính quyền, xuyên tạc đường lối của Đảng; chính sách, pháp luật của nhà nước;",
+    "b) Gây hoang mang, lo sợ hoặc phẫn nộ trong nhân dân; Gây khó khăn trong việc thực hiện đường lối của Đảng chính sách, pháp luật của Nhà nước.",
+    "Ví dụ: Nguyễn Văn A tham ô tiền hỗ trợ người nghèo phát triển kinh tế dẫn đến Uỷ ban nhân dân xã B gặp khó khăn trong việc triển khai chính sách xóa đói, giảm nghèo tại địa phương",
+    "Điều 5. Nguyên tắc xử lý đối với tội phạm tham nhũng, tội phạm khác về chức vụ",
+    "1. Việc xử lý tội phạm tham nhũng; tội phạm khác về chức vụ phải bảo đảm nghiêm khắc và tuân thủ triệt để các nguyên tắc của pháp luật hình sự, pháp luật tố tụng hình sự.",
+    "2. Trong quá trình tố tụng; người phạm tội tham ô tài sản; tội nhận hối 1ộ đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ và đã hợp tác tích cực với cơ quan chức năng trong việc phát hiện; điều tra, xử lý tội phạm hoặc lập công lớn thì không áp dụng mức cao nhất của khung hình phạt mà người phạm tội bị truy tố, xét xử. 3. Xem xét áp dụng chính sách khoan hồng đặc biệt miễn hình phạt theo quy định tại Điều 59 của Bộ luật Hình sự đối với trường hợp người phạm tội có ít nhất 02 tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật Hình sự hoặc người phạm tội lần đầu là người giúp sức trong vụ án đồng phạm nhưng có vai trò không đáng kể nếu thuộc một trong các trường hợp sau:",
+    "a) Người phạm tội không vì động cơ vụ lợi hoặc động cơ cá nhân khác, mà chỉ vì muốn đổi mới, dám đột phá vì sự nghiệp phát triển kinh tế xã hội và bảo vệ Tổ quốc;",
+    "b) Người phạm tội là người có quan hệ lệ thuộc (như cấp dưới đối với cấp trên, người làm công hưởng Lượng; chấp hành nhiệm vụ theo chỉ đạo của cấp trên) không ý thức được đầy đủ hành vi phạm tội của mình, không vì động cƠ vụ lợi hoặc động cơ cá nhân khác, không được hưởng lợi; đã chủ động khai báo trước khi bị phát giác, tích cực hợp tác với cơ quan có thẩm quyền; góp phần có hiệu quả vào việc điều tra, xử lý tội phạm; c Người phạm tội đã chủ động khai báo trước khi bị phát giác, tích cực hợp tác với cơ quan có thẩm quyền, góp phần hạn chế thiệt hại, chủ động nộp lại toàn bộ tài sản chiếm đoạt;, đã khắc phục toàn bộ hậu quả và đã bồi thường toàn bộ thiệt hại do mình gây ra;",
+    "d) Người phạm tội sau khi bị phát hiện đã thành khẩn khai báo, ăn năn hối cải, chủ động nộp lại toàn bộ tài sản chiếm đoạt;, đã khắc phục toàn bộ hậu quả và đã bồi thường toàn bộ thiệt hại do mình gây ra.",
+    "Điều 6. Xem xét trách nhiệm hình sự và quyết định hình phạt trong trường hợp tách vụ án Trường hợp vụ án được tách ra để giải quyết trong các giai đoạn khác nhau (tách thành nhiều vụ án) thì việc xem xét trách nhiệm hình sự và quyết định hình phạt được thực hiện như sau: 1. Không coi việc người phạm tội đã bị kết án trong vụ án trước đó là căn cứ xác định 'phạm tội 02 lần trở lên\" trừ trường hợp các hành vi phạm tội bị xem xét;, xử lý hình sự trong các giai đoạn là độc lập với nhau; 2 Không coi việc người phạm tội đã bị kết án trong vụ án trước đó là có nhân thân không tốt để không cho hưởng án treo, nếu họ có đủ các điều kiện khác để được hưởng án treo;",
+    "3. Việc quyết định hình phạt trong từng bản án, quyết định phải bảo đảm khi tổng hợp hình phạt của các bản án không được vượt quá mức cao nhất của khung hình phạt tương ứng với tổng trị giá tài sản bị chiếm đoạt; của hối lộ hoặc thiệt hại do tội phạm gây ra.",
+    "Ví dụ: Nguyễn Văn A có hành vi lạm quyền trong thi hành công vụ. Do buộc đầu chỉ chứng minh được A gây thiệt hại tài sản trị giá 100.000.000 đồng nên cơ quan tiến hành tố tụng đã quyết định tách thành 02 vụ án, xử lý trước đối với A về hành vi gây thiệt hại số tiền 100.000.000 đồng. Tuy nhiên; sau đó ở giai đoạn 2 cơ quan tiến hành tố tụng lại chứng minh được hành vi của A còn gây thiệt hại tài sản trị giá 350.000.000 đồng. Tại giai đoạn 1, Tòa án áp dụng khoản 2 Điều 357 của Bộ luật Hình sự kết án A 05 năm tù về tội lạm quyền trong thi hành công vụ. Khi xét xử vụ án ở giai đoạn 2, A tiếp tục bị truy tố theo khoản 2 Điều của 357 của Bộ luật Hình sự, để bảo đảm khi tổng hợp hình phạt của cả 02 bản án không vượt quá mức cao nhất của khoản này thì Tòa án chỉ được quyết định hình phạt không quá 05 năm tù đối với A",
+    "Điều 7. Truy cứu trách nhiệm hình sự trong trường hợp người sử dụng tài sản do tham nhũng mà có để thực hiện một trong các hành vi rửa tiền Trường hợp người sử dụng tài sản do tham nhũng mà có để thực hiện một trong các hành vi rửa tiền quy định tại Điều 324 của Bộ luật Hình sự thì ngoài việc bị truy cứu trách nhiệm hình sự đối với các tội phạm tương ứng quy định tại Chương XXIII của Bộ luật Hình sự, người phạm tội còn bị truy cứu trách nhiệm hình sự về tội rửa tiền theo quy định tại Điều 324 của Bộ luật Hình sự.",
+    "Ví dụ: Nguyễn Văn A có hành vi tham ô số tiền 5.000.000.000 đồng sau đó A dùng số tiền này đầu tư, kinh doanh bất động sản để che giấu nguồn gổc bất hợp pháp của số tiền đã tham ô. Trường hợp này, A bị truy cứu trách nhiệm hình sự về tội tham ô tài sản quy định tại Điều 353 và tội rửa tiền quy định tại Điều 324 của Bộ luật Hình sự.",
+    "Điều 8. Truy cứu trách nhiệm hình sự trong trường hợp thực hiện nhiều lần cùng một loai hành vi quy định tai Chương XXIII của Bộ luật Hình sự 1. Trường hợp một người thực hiện nhiều lần cùng một loai hành vi quy định tại Chương XXIII của Bộ luật Hình sự, nhưng mỗi lần trị giá tài sản chiếm đoạt; của hối lộ, gây thiệt hại về tài sản dưới mức tối thiểu quy định để truy cứu trách nhiệm hình sự và không thuộc một trong các trường hợp khác để truy cứu trách nhiệm hình sự, đồng thời trong các hành vi đó chưa có lần nào bị xử lý kỷ luật và chưa hết thời hiệu xử lý kỷ luật; nếu tổng trị giá tài sản chiếm đoạt, của hối lộ hoặc thiệt hại bằng hoặc trên mức tối thiểu để truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự, thì người thực hiện nhiều lần cùng Ioại hành vi vi phạm bị truy cứu trách nhiệm hình sự về tội phạm tương ứng theo tổng trị giá tài sản chiếm đoạt tài sản; của hối lộ hoặc tài sản thiệt hại:",
+    "Ví dụ: Ngày 15-8-2019, Nguyễn Văn A có hành vi nhận hối lộ số tiền 1.500.000 đồng; ngày 15-9-2019, A tiếp tục nhận hối lộ số tiền 1.500.000 đồng; ngày 30-12-2019 A lại tiếp tục nhận hối lộ số tiền 1.500.000 đồng bị cơ quan có thẩm quyền phát hiện. Các hành vi này của A đều chưa bị xử lý kỷ luật và chưa hết thời hiệu xử lý kỷ luật. Trường hợp này, tổng số tiền nhận hối lộ của A được xác định là 4.500.000 đồng nên A bị truy cứu trách nhiệm hình sự theo quy định tại khoản 1 Điều 354 của Bộ luật Hình sự.",
+    "2. Trường hợp một người thực hiện nhiều lần cùng một loai hành vi quy định tại Chương XXIII của Bộ luật Hình sự, mỗi lần đều đủ yếu tố cấu thành tội phạm và tổng trị giá tài sản chiếm đoạt, của hối lộ hoặc tài sản thiệt hại của các lần vi phạm thuộc khung hình phạt tăng nặng nếu các lần phạm tội đều chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự, thì ngoài việc bị áp dụng khung hình phạt tương ứng với tổng trị giá tài sản chiếm đoạt; của hối lộ hoặc tài sản thiệt hại, họ còn bị áp dụng tình tiết định khung tặng nặng hoặc tình tiết tăng nặng trách nhiệm hình sự như sau:",
+    "a) Nếu tổng trị giá tài sản chiếm đoạt; của hối lộ hoặc tài sản thiệt hại thuộc khoản 2 của điều luật tương ứng thì người phạm tội bị áp dụng thêm tình tiết định khung tăng nặng 'phạm tội 02 lần trở lên",
+    "Ví dụ: Ngày 15-8-2019, Nguyễn Văn A có hành vi nhận hối lộ số tiền 50.000.000 đồng; ngày 30-6-2020, A lại tiếp tục nhận hối lộ số tiền 100.000.000 đồng bị cơ quan có thẩm quyền phát hiện. Trường hợp này, A bị áp dụng 02 tình tiết tăng nặng định khung là: của hối lộ là tiền, tài sản hoặc lợi ích vật chất khác trị giá từ 100.000.000 đồng đến dưới 500.000.000 đồng và 'phạm tội 02 lần trở lên' thco quy định tại điểm c và điểmđ khoản 2 Điều 354 của Bộ luật Hình sự.",
+    "b) Nếu tổng trị giá tài sản chiếm đoạt hoặc của hối lộ nhận hoặc tài sản thiệt hại thuộc khung hình phạt tăng nặng khác thì người phạm tội bị áp dụng thêm tình tiết tăng nặng trách nhiệm hình sự 'phạm tội 02 lần trở lên",
+    "Ví dụ: Ngày 11-3-2019, Nguyễn Văn A có hành vi nhận hối lộ số tiền 400.000.000 đồng; ngày 30-7-2020, A lai tiếp tục nhận hối lộ số tiền 200.000.000 đồng bị cơ quan có thẩm quyền phát hiện. Trường hợp này, A bị áp dụng tình tiết tặng nặng định khung 'của hối lộ là tiền, tài sản hoặc lợi ích vật chất khác trị giá từ 500.000.000 đồng đến dưới 1.000.000.000 đồng\"' theo quy định tại điểm a khoản 3 Điều 354 và tình tiết tăng nặng trách nhiệm hình sự 'phạm tội 02 lần trở lên\" theo quy định tại điểm g khoản 1 Điều 52 của Bộ luật Hình sự.",
+    "Điều 9. Truy cứu trách nhiệm hình sự trong trường hợp người phạm tội vừa chiếm đoạt tài sản, nhận của hối lộ vừa gây thiệt hại về tài sản Trường hợp người phạm tội vừa chiếm đoạt tài sản, nhận của hối lộ, vừa gây thiệt hại về tài sản mà trị giá tài sản chiếm đoạt; của hối lộ và trị giá tài sản thiệt hại thuộc các điểm trong cùng một khung hình phạt thì truy cứu trách nhiệm hình Sự người phạm tội theo các điểm tương ứng của khung hình phạt đó. Trường hợp trị giá tài sản chiếm đoạt; của hối lộ và trị giá tài sản thiệt hại thuộc các khung hình phạt khác nhau thì truy cứu trách nhiệm hình sự người phạm tội theo khung hình phạt cao hơn.",
+    "Điều 10. Xác định trị giá tài sản bị chiếm đoạt, thiệt hại do tội phạm tham nhũng, tội phạm khác về chức vụ gây ra 1. Trị giá tài sản bị chiếm đoạt làm căn cứ xử lý hình sự được xác định tại thời điểm thực hiện hành vi phạm tội. Trường hợp tội phạm thực hiện liên tục, kéo dài thì trị giá tài sản bị chiếm đoạt được xác định tại thời điểm kết thúc hành vi phạm tội. Đối với trường hợp hành vi phạm tội đang diễn ra nhưng bị phát hiện;",
+    "ngăn chặn thì trị giá tài sản bị chiếm đoạt được xác định tại thời điểm hành vi phạm tội bị phát hiện, ngăn chặn",
+    "2. Thiệt hại tài sản làm căn cứ để xử lý hình sự tùy từng trường hợp cụ thể được xác định như sau:",
+    "a) Trường hợp thiệt hại xảy ra tại thời điểm tội phạm được thực hiện thì thiệt hại được xác định tại thời điểm này; đối với tội phạm liên tục, kéo dài thì thiệt hại được xác định tại thời điểm tội phạm được phát hiện ngăn chặn hoặc tội phạm kết thúc.",
+    "b) Trường hợp thiệt hại xảy ra hoặc kéo dài sau khi tội phạm được thực hiện hoặc sau khi tội phạm đã kết thúc thì thiệt hại được xác định tại thời điểm thiệt hại được ngăn chặn. Trường hợp không thể xác định được thiệt hại theo hướng dẫn tại điểm a, điểm b khoản 2 Điều này thì thiệt hại được xác định tại thời điểm khởi tố vụ án.",
+    "3. Việc xem xét trách nhiệm dân sự thực hiện theo quy định của pháp luật dân sự.",
+    "Điều 11. Xử lý vật; tiền liên quan trực tiếp đến tội phạm",
+    "1. Sau khi thụ lý vụ án, Tòa án phải xem xét áp dụng ngay biện pháp kê biên tài sản; phong toả tài khoản liên quan trực tiếp đến hành vi phạm tội nếu các tài sản này chưa bị áp dụng biện pháp cưỡng chế trong giai đoạn điều tra, truy tố. 2 Tòa án xem xét; quyết định tịch thu sung vào ngân sách nhà nước, tịch thu tiêu hủy hoặc buộc trả lại, bồi thường cho chủ sở hữu; người quản lý hợp pháp theo đúng quy định của pháp luật đối với tài sản liên quan trực tiếp đến tội phạm tham nhũng, tội phạm khác về chức vụ; bao gồm:",
+    "a) Công cụ; phương tiện dùng vào việc phạm tội;",
+    "b) Tiền, tài sản bị chiếm đoạt; Của hối lộ; Thiệt hại do hành vi phạm tội gây ra; Khoản thu lợi bất chính từ hành vi phạm tội; Lợi nhuận; hoa lợi, lợi tức phát sinh từ tài sản do phạm tội mà có;",
+    "g) Tài sản khác theo quy định của pháp luật. 3. Tài sản thuộc trường hợp bị tịch thu sung ngân sách nhà nước không còn tại thời điểm giải quyết vụ án thì Tòa án quyết định tịch thu trị giá tài sản theo kết luận định giá của cơ quan có thẩm quyên. 4 Trường hợp tài sản có nguồn gốc từ tội phạm tham nhũng; tội phạm khác về chức vụ đã được nhập vào khối tài sản thuộc sở hữu chung thì Tòa án chỉ tịch thu hoặc buộc trả lại cho chủ sở hữu; người quản lý hợp pháp đối với phần tài sản có nguồn gốc từ tội phạm: Lợi nhuận thu được từ khối tài sản chung này cũng được chia theo tỷ lệ để tịch thu hoặc trả lại cho chủ sở hữu, người quản lý hợp pháp theo đúng quy định của pháp luật.",
+    "Điều 12. Hiệu lực thi hành 1. Nghị quyết này đã được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 30 tháng 12 năm 2020 và có hiệu lực thi hành kể từ ngày 15 tháng 02 năm 2021",
+    "2. Trường hợp người phạm tội đã bị xét xử trước ngày Nghị quyết này có hiệu lực theo đúng các quy định, hướng dẫn trước đây và bản án đã có hiệu Jực pháp luật thì không căn cứ vào Nghị quyết này để kháng nghị theo thủ tục giám đốc thẩm; tái thẩm. @%qtc",
+    "Nơi nhận: TM HỘI ĐỒNG THẨM PHÁN Ủy ban Thường vu Quốc hội (đề giám sát); CHÁNH ÁN Ủy ban Pháp luật của Quốc hội (@ể giám sát); Ủy ban Tư pháp của Quốc hội (để giám sát); Á \" D Â N Ban Dân nguyện thuộc UBTVQH; 7 Ban Nội chính Trung ương (để báo cáo); z Iubow Văn phòng Trung ương Đảng (để báo cáo); Văn phòng Chủ tịch nước (để báo cáo); Văn phòng Chính phủ 02 bản (để đẳng Công báo); Viện kiểm sát nhân dân tối cao (để phối hợp); Bộ Tư pháp (để phối hợp); Bộ Công an (để phối hợp); Nguyễn Hòa Bình Các TAND và TAQS các cấp (để thực hiện); Các Thẩm phán và các đơn vị TANDTC (để thục hiện); Cổng_ thông tin điện tử TANDTC (để đăng tải); Lưu: VT, Vụ PC&QLKH TANDTC."
+  ],
+  "searchKey": "nq 03/2020/nq-hdtp nghi quyet 03/2020/nq-hdtp huong dan ap dung mot so quy dinh cua bo luat hinh su trong xet xu toi pham tham nhung va toi pham khac ve chuc vu hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 15/02/2021 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 50 noi dung huong dan toi 17 dieu khoan",
+  "bodySearch": "nq 03/2020/nq-hdtp nghi quyet 03/2020/nq-hdtp huong dan ap dung mot so quy dinh cua bo luat hinh su trong xet xu toi pham tham nhung va toi pham khac ve chuc vu hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 15/02/2021 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 50 noi dung huong dan toi 17 dieu khoan dieu 2 (ve mot so tu ngu 1. \"co quan; to chuc quy dinh tai khoan 1 dieu 352 cu) ap dung cho dieu 352 blhs 2015 (quy doi tuong ung dieu 344 blhs 2026). khoan 1 dieu 2 (ve mot so tu ngu 1. \"co quan; to chuc quy dinh tai khoan 1 dieu 352 cu) ap dung cho dieu 352 blhs 2015 (quy doi tuong ung dieu 344 blhs 2026). khoan 2 dieu 2 (ve mot so tu ngu 1. \"co quan; to chuc quy dinh tai khoan 1 dieu 352 cu) ap dung cho dieu 364 blhs 2015 (quy doi tuong ung dieu 354 blhs 2026). khoan 7 dieu 2 (ve mot so tu ngu 1. \"co quan; to chuc quy dinh tai khoan 1 dieu 352 cu) ap dung cho dieu 365 blhs 2015 (quy doi tuong ung dieu 355 blhs 2026). khoan 6 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 353 blhs 2015 (quy doi tuong ung dieu 345 blhs 2026). diem a khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 354 blhs 2015 (quy doi tuong ung dieu 346 blhs 2026). diem a khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 355 blhs 2015 (quy doi tuong ung dieu 347 blhs 2026). diem a khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 358 blhs 2015 (quy doi tuong ung dieu 350 blhs 2026). diem a khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 353 blhs 2015 (quy doi tuong ung dieu 345 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 354 blhs 2015 (quy doi tuong ung dieu 346 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 355 blhs 2015 (quy doi tuong ung dieu 347 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 353 blhs 2015 (quy doi tuong ung dieu 345 blhs 2026).  dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 354 blhs 2015 (quy doi tuong ung dieu 346 blhs 2026).  dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 355 blhs 2015 (quy doi tuong ung dieu 347 blhs 2026).  dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 358 blhs 2015 (quy doi tuong ung dieu 350 blhs 2026).  dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 364 blhs 2015 (quy doi tuong ung dieu 354 blhs 2026).  dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 366 blhs 2015 (quy doi tuong ung dieu 356 blhs 2026).  dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 354 blhs 2015 (quy doi tuong ung dieu 346 blhs 2026). diem b khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 358 blhs 2015 (quy doi tuong ung dieu 350 blhs 2026). diem b khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 364 blhs 2015 (quy doi tuong ung dieu 354 blhs 2026). diem b khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 365 blhs 2015 (quy doi tuong ung dieu 355 blhs 2026). diem b khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 366 blhs 2015 (quy doi tuong ung dieu 356 blhs 2026). diem b khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 356 blhs 2015 (quy doi tuong ung dieu 348 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 357 blhs 2015 (quy doi tuong ung dieu 349 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 359 blhs 2015 (quy doi tuong ung dieu 351 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 361 blhs 2015 (dieu da bai bo/chuyen hoa tai blhs 2026).  dieu 3 (ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve han) ap dung cho dieu 362 blhs 2015 (dieu da bai bo/chuyen hoa tai blhs 2026).  dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 353 blhs 2015 (quy doi tuong ung dieu 345 blhs 2026). khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 354 blhs 2015 (quy doi tuong ung dieu 346 blhs 2026). khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 355 blhs 2015 (quy doi tuong ung dieu 347 blhs 2026). khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 364 blhs 2015 (quy doi tuong ung dieu 354 blhs 2026). khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 365 blhs 2015 (quy doi tuong ung dieu 355 blhs 2026). khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 356 blhs 2015 (quy doi tuong ung dieu 348 blhs 2026). khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 357 blhs 2015 (quy doi tuong ung dieu 349 blhs 2026). khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 358 blhs 2015 (quy doi tuong ung dieu 350 blhs 2026). khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 361 blhs 2015 (dieu da bai bo/chuyen hoa tai blhs 2026). khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 366 blhs 2015 (quy doi tuong ung dieu 356 blhs 2026). khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 353 blhs 2015 (quy doi tuong ung dieu 345 blhs 2026). diem c khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 353 blhs 2015 (quy doi tuong ung dieu 345 blhs 2026). diem g khoan 2 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 353 blhs 2015 (quy doi tuong ung dieu 345 blhs 2026). khoan 3 dieu 4 (ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan x) ap dung cho dieu 355 blhs 2015 (quy doi tuong ung dieu 347 blhs 2026). khoan 3 dieu 5 (nguyen tac xu ly doi voi toi pham tham nhung, toi pham khac ve chuc vu) ap dung cho dieu 59 blhs 2015 (quy doi tuong ung dieu 62 blhs 2026).  dieu 5 (nguyen tac xu ly doi voi toi pham tham nhung, toi pham khac ve chuc vu) ap dung cho dieu 51 blhs 2015 (quy doi tuong ung dieu 54 blhs 2026). khoan 1 dieu 6 (xem xet trach nhiem hinh su va quyet dinh hinh phat trong truong hop t) ap dung cho dieu 357 blhs 2015 (quy doi tuong ung dieu 349 blhs 2026). khoan 2 dieu 7 (truy cuu trach nhiem hinh su trong truong hop nguoi su dung tai san do) ap dung cho dieu 324 blhs 2015 (quy doi tuong ung dieu 316 blhs 2026).  dieu 7 (truy cuu trach nhiem hinh su trong truong hop nguoi su dung tai san do) ap dung cho dieu 353 blhs 2015 (quy doi tuong ung dieu 345 blhs 2026).  dieu 8 (truy cuu trach nhiem hinh su trong truong hop thuc hien nhieu lan cung) ap dung cho dieu 354 blhs 2015 (quy doi tuong ung dieu 346 blhs 2026). khoan 1 dieu 8 (truy cuu trach nhiem hinh su trong truong hop thuc hien nhieu lan cung) ap dung cho dieu 354 blhs 2015 (quy doi tuong ung dieu 346 blhs 2026). khoan 2 dieu 8 (truy cuu trach nhiem hinh su trong truong hop thuc hien nhieu lan cung) ap dung cho dieu 354 blhs 2015 (quy doi tuong ung dieu 346 blhs 2026). diem a khoan 3 dieu 8 (truy cuu trach nhiem hinh su trong truong hop thuc hien nhieu lan cung) ap dung cho dieu 52 blhs 2015 (quy doi tuong ung dieu 55 blhs 2026). diem g khoan 1 hoi dong tham phan cong hoa xa hoi chu nghia viet nam toa an nhan dan toi cao doc lap tu do hanh phuc so: 03/2020/nq-hdtp ha noi, ngay 30 thang 12 nam 2020 nghi quyet huong dan ap dung mot so quy dinh cua bo luat hinh su trong xet xu toi pham tham nhung va toi pham khac ve chuc vu hoi dong tham phan toa an nhan dan toi cao can cu luat to chuc toa an nhan dan ngay 24 thang 11 nam 2014; de ap dung dung va thong nhat mot so quy dinh cua bo luat hinh su so 100/2015/qh13 auoc sua doi, bo sung mot so dieu theo luat so 12/2017/qh14 trong xet xu toi pham tham nhung va toi pham khac ve chuc vu; sau khi co y kien cua vien truong vien kiem sat nhan dan toi cao va bo truong bo tu phap. quyet nghi: dieu 1. pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh cua bo luat hinh su so 100/2015/qh13 duoc sua doi, bo sung mot so dieu theo luat so 12/2017/qh14 (sau day viet tat la bo luat hinh su) ve cac toi pham tham nhung va cac toi pham khac ve chuc vu; xac dinh tri gia tai san bi chiem doat, thiet hai do toi pham tham nhung; toi pham khac ve chuc vu gay ra; xu ly vat; tien lien quan truc tiep den toi pham. dieu 2. ve mot so tu ngu 1. \"co quan; to chuc quy dinh tai khoan 1 dieu 352 cua bo luat hinh su bao gom co quan, to chuc, don vi nha nuoc va doanh nghiep; to chuc ngoai nha nuoc. 2 \"co quan; to chuc, don vi nha nuoc la co quan; to chuc, don vi quy dinh tai khoan 9 dieu 3 cua luat phong, chong tham nhung, bao gom: co quan nha nuoc, to chuc chinh tri, to chuc chinh tri xa hoi, don vi vu trang nhan dan; don vi su nghiep cong jap; doanh nghiep nha nuoc va to chuc, don vi khac do nha nuoc thanh lap; dau tu co so vat chat; cap phat toan bo hoac mot phan kinh phi hoat dong do nha nuoc truc tiep quan ly hoac tham gia quan ly nham phuc vu nhu cau phat trien chung thiet yeu cua nha nuoc va xa hoi. 3. 'doanh nghiep; to chuc ngoai nha nuoc quy dinh tai cac dieu 353, 354, 364 va 365 cua bo juat hinh su la doanh nghiep; to chuc khong thuoc truong hop huong dan tai khoan 2 dieu nay. 4. ''nguoi co chuc vu quy dinh tai khoan 2 dieu 352 cua bo luat hinh su la nhung nguoi quy dinh tai khoan 2 dieu 3 cua luat phong; chong tham nhung: 5 'do mot hinh thuc khac quy dinh tai khoan 2 dieu cua 352 bo luat hinh su la truong hop khong phai do bo nhiem; do bau cu, do tuyen dung; do hop dong nhung duoc giao thuc hien nhiem vu va co quyen han trong khi thuc hien nhiem vu do. vi du: nguoi duoc co quan nha nuoc co tham quyen cu tham gia truc tai chot kiem soat phong chong dich benh covid-19. 6. \"chu dong khai bao truoc khi bi phat giac quy dinh tai khoan 7 dieu 364 va khoan 6 dieu 365 cua bo luat hinh su la truong hop hanh vi pham toi dua hoi lo, moi gioi hoi lo chua bi co quan co tham quyen phat hien; chua bi ai to giac nhung nguoi dua hoi lo, nguoi moi gioi hoi lo da tu khai bao toan bo su viec dua hoi lo, moi gioi hoi lo ma minh thuc hien. 7. \"chu dong nop lai it nhat ba phan tu tai san tham o, nhan hoi lo\" la truong hop nguoi pham toi da tu minh nop lai it nhat ba phan tu tai san tham o, nhan hoi lo sau khi pham toi. cung duoc coi la chu dong nop lai it nhat ba phan tu tai san tham o, nhan hoi lo doi voi truong hop nguoi pham toi sau khi pham toi da tac dong de cha, me, vo, chong, con; anh, chi; em, nhung nguoi than khac nop lai hoac khong phan doi viec cha, me, vo, chong, con, anh, chi, em; nhung nguoi than khac nop lai it nhat ba phan tu tai san ma minh tham o, nhan hoi lo. doi voi truong hop trong cung vu an, nguoi bi truy cuu trach nhiem hinh su ve nhieu toi, trong do co toi tham o tai san, toi nhan hoi lo va toi khac, nhung da chu dong nop lai so tai san bang it nhat ba phan tu tai san tham o, nhan hoi lo thi cung duoc coi la chu dong nop lai it nhat ba phan tu tai san tham o, nhan hoi lo, tru truong hop co can cu ro rang xac dinh tai san co nguon goc tu toi pham khac. vi du: nguyen van a co hanh vi tham o so tien 4.000.000.000 dong va lam dung chuc vu; quyen han chiem doat so tien 2.000.000.000 dong. sau khi a bi khoi to, vo cua a da chuyen nhuong nha dat la tai san rieng cua minh de thay a nop lai so tien 3.000.000.000 dong thi duoc coi la chu dong nop lai it nhat ba phan tu tai san tham o. 8 hop tac tich cuc voi co quan chuc nang trong viec phat hien, dieu tra, xu ly toi pham la sau khi pham toi tham nhung hoac cac toi pham khac ve chuc vu, nguoi pham toi da chu dong cung cap nhung tin tuc; tai lieu; chung cu co y nghia cho viec phat hien, dieu tra, xu ly toi pham lien quan den toi pham ma ho bi buoc toi (nhu: chi dung noi cat giau vat chung quan trong giup co quan chuc nang thu hoi duoc vat chung do; khai bao va chi dung noi dong pham khac dang bo tron; khai bao ve toi pham va nguoi pham toi moi lien quan den toi pham ma ho bi buoc toi..). ngoai nhung truong hop neu tren; co the xac dinh nhung truong hop khac la \"hop tac tich cuc voi co quan chuc nang trong viec phat hien, dieu tra, xu ly toi pham\" nhung toa an phai nhan dinh ro trong ban an. 9 \"lap cong lon la truong hop nguoi pham toi da giup co quan tien hanh to tung phat hien; truy bat; dieu tra, xu ly toi pham khong lien quan den toi pham ma ho bi buoc toi; cuu duoc nguoi khac trong tinh the hiem ngheo hoac cuu duoc tai san co gia tri tu 100.000.000 dong tro len cua nha nuoc, cua tap the, cua ca nhan trong thien tai, dich benh, hoa hoan hoac su kien bat kha khang khac; co phat minh, sang che hoac sang kien co gia tri lon duoc cac co quan nha nuoc co tham quyen xac nhan. ngoai nhung truong hop neu tren; co the xac dinh nhung truong hop khac la \"lap cong lon' nhung toa an phai nhan dinh ro trong ban an. dieu 3. ve mot so tinh tiet la dau hieu dinh toi 1 'da bi xu ly ky luat ve hanh vi nay ma con vi pham quy dinh tai diem a khoan 1 cac dieu 353,354, 355 va 358 cua bo luat hinh su la truong hop truoc do nguoi pham toi da bi xu ly ky luat ve hanh vi tuong ung nhung chua het thoi han duoc coi la chua bi xu ly ky luat theo quy dinh cua phap luat: vi du: nguyen van a da ky luat bang hinh thuc canh cao ve hanh vi tham o so tien 500.000 dong nhung 06 thang sau, a lai thuc hien hanh vi tham o so tien 1.500.000 dong. truong hop nguoi co hanh vi vi pham da bi co quan, to chuc co tham quyen xu ly ky luat; sau do jai bi co quan tien hanh to tung truy cuu trach nhiem hinh su ve chinh hanh vi nay thi viec bi xu ly ky luat truoc do khong bi coi la \"da bi xu ly ky luat ve hanh vi nay ma con vi pham\". vi du: nguyen van a da bi co quan co tham quyen xu ly ky luat ve hanh vi tham o tai san, sau do a lai bi xem xet khoi to ve chinh hanh vi tham o nay thi khong duoc ap dung tinh tiet \"da bi xu ly ky luat ve hanh vi nay ma con vi pham' doi voi a 2 'da bi ket an ve mot trong cac toi quy dinh tai muc 1 chuong nay chua duoc xoa an tich ma con vi pham quy dinh tai khoan 1 cac dieu 353,354 va 355 cua bo luat hinh su la truoc do nguoi pham toi da bi ket an trong 01 lan ve mot hoac nhieu toi quy dinh tai muc 1 chuong xxiii cua bo luat hinh su; chua duoc xoa an tich ma lai thuc hien mot trong nhung hanh vi duoc liet ke tai khoan 1 cua mot trong cac dieu 353, 354 va 355 cua bo luat hinh su. truong hop ngoai tien an neu tren; nguoi pham toi con co tien an khac thi tien an nay duoc su dung de xac dinh tai pham; tai pham nguy hiem, tru truong hop cac tien an deu da duoc su dung de xac dinh dau hieu dinh toi trong cac lan ket an truoc do. vi du: truoc khi thuc hien hanh vi pham toi nhan hoi lo so tien la 1.500.000 dong, a da co 02 tien an, trong do tien an thu nhat, a bi ket an ve toi tham o tai san voi so tien chiem doat la 5.000.000 dong; tien an thu hai, a bi ket an ve toi lam dung chuc vu; quyen han chiem doat tai san voi so tien chiem doat la 1.000.000 dong: truong hop nay; tien an thu hai duoc su dung de xac dinh dau hieu dinh toi doi voi toi tham o tai san. doi voi tien an thu nhat, do truoc do da duoc su dung de xac dinh dau hieu dinh toi lam dung chuc vu, quyen han chiem doat tai san (voi so tien chiem doat la 1.000.000 dong) nen khong duoc tiep tuc su dung de xac dinh tai pham: 3 \"loi ich vat chat khac quy dinh tai cac dieu 354,358, 364 va 366 cua bo luat hinh su la loi ich vat chat khong phai la tai san quy dinh tai dieu 105 cua bo luat dan su. vi du: hoi lo bang cach tai tro kinh phi di du hoc, di du lich, 4. \"loi ich phi vat chat quy dinh tai diem b khoan 1 cac dieu 354,358,364, 365 va 366 cua bo luat hinh su la nhung loi ich khong phai loi ich vat chat. vi du: hoi lo bang cach tang thuong, de xuat tang thuong cac danh hieu; giai thuong; bau, cu, bo nhiem chuc vu; nang diem thi; hua hen cho tot nghiep; cho di hoc, di thi daul, di bieu dien o nuoc ngoai; hoi lo tinh duc; 5. \"lam dung chuc vu, quyen han quy dinh tai khoan 1 dieu 355 cua bo luat hinh su la su dung vuot qua quyen han, chuc trach, nhiem vu duoc giao hoac tuy khong duoc giao; khong duoc phan cong nhiem vu, quyen han trong linh vuc do nhung van thuc hien. vi du: nguyen van a la pho chu tich uy ban nhan dan tinh. a chi duoc phan cong phu trach linh vuc van hoa xa hoi, khong duoc phan cong phu trach linh vuc quan ly dat dai nhung a van ra quyet dinh thu hoi dat cua cong ty x de giao cho cong ty y (la cong ty cua gia dinh a). truong hop nay hanh vi cua a da vuot qua chuc trach, nhiem vu duoc giao. 6 \"loi dung chuc vu, quyen han quy dinh tai khoan 1 dieu 356 cua bo luat hinh su la dua vao chuc vu; quyen han duoc giao de lam trai, khong lam hoac lam khong dung quy dinh cua phap luat. vi du: nguyen van a la truong phong tai nguyen va moi truong huyen b da thuc hien hanh vi trai cong vu, trinh lanh dao uy ban nhan dan huyen b ky quyet dinh cap giay chung nhan quyen su dung doi voi thua dat khong du dieu kien cap giay chung nhan quyen su dung dat theo quy dinh cua phap luat dat dai: 7 vu loi quy dinh tai khoan 1 cac dieu 356, 357 va 359 cua bo luat hinh su la truong hop nguoi pham toi da loi dung chuc vu; quyen han hoac lam quyen nham dat duoc ioi ich vat chat hoac loi ich phi vat chat khong chinh dang cho minh hoac cho co quan; to chuc, ca nhan khac. 8 dong co ca nhan khac\" quy dinh tai khoan 1 cac dieu 356, 357 va 359 cua bo luat hinh su la truong hop nguoi pham toi da loi dung chuc vu; quyen han hoac lam quyen nham khang dinh, cung co, nang cao dia vi, uy tin, quyen luc cua minh mot cach khong chinh dang 9 thiet hai do hanh vi pham toi gay ra quy dinh tai cac dieu 353, 354, 355 va 358 cua bo luat hinh su la thiet hai thuc te xay ra va co moi quan he nhan qua voi hanh vi pham toi, khong bao gom tien, tai san, loi ich vat chat khac ma nguoi pham toi da hoac se chiem doat. vi du: nguyen van a la thu kho cua cong ty b co hanh vi tham o so tien thuoc phong dich tri gia 200.000.000 dong. do khong co thuoc phong dich nen dan den hau qua la toan bo so gia cam tri gia 10.000.000.000 dong cua cong ty b bi chet. trong truong hop nay, phai xac dinh so tien a chiem doat la 200.000.000 dong va thiet hai thuc te do hanh vi pham toi cua a la 10.000.000.000 dong. 10 'bi mat cong tac quy dinh tai dieu 361 va dieu 362 cua bo luat hinh su la thong tin cong tac duoc the hien duoi bat ky hinh thuc nao (vi du: van ban, du thao van ban; bai phat bieu, hinh anh.) ma co quan; to chuc quy dinh khong duoc de lo cho nguoi khac biet va cac thong tin nay khong thuoc danh muc bi mat nha nuoc. dieu 4. ve mot so tinh tiet dinh khung hinh phat 1. tinh tiet \"dung thu doan xao quyet hoac 'dung thu doan nguy hiem quy dinh tai khoan 2 cac dieu 353,354,355,364 va 365 cua bo luat hinh su: a) dung thu doan xao quyet la truong hop nguoi pham toi su dung thu doan doi tra mot cach tinh vi, su dung cong nghe cao de thuc hien hanh vi pham toi, che giau toi pham, do toi cho nguoi khac hoac nguoi pham toi co hanh vi tieu huy chung cu, gay kho khan cho viec phat hien; dieu tra; xu ly toi pham: b) \"dung thu doan nguy hiem la truong hop nguoi pham toi su dung thu doan co the gay nguy hiem den tinh mang; suc khoc cua nguoi khac hoac co the gay hau qua nghiem trong khac de chiem doat tai san hoac che giau toi pham. 2. tinh tiet \"pham toi 02 lan tro len quy dinh tai khoan 2 cac dieu 353, 354, 355,356, 357,358, 361, 364, 365 va 366 cua bo luat hinh su la truong hop nguoi pham toi da thuc hien mot trong cac hanh vi quy dinh tai cac dieu nay tu 02 lan tro len va moi hanh vi deu cau thanh toi pham; nhung deu chua bi truy cuu trach nhiem hinh su va chua het thoi hieu truy cuu trach nhiem hinh su. vi du: ngay 15-8-2018, nguyen van a co hanh vi tham so tien 10.000.000 dong. ngay 25-9-2019, a lai co hanh vi tham o so tien 20.000.000 dong. cac hanh vi pham toi cua a deu chua bi xu ly hinh su va chua het thoi hieu truy cuu trach nhiem hinh su: truong hop nay, a bi truy cuu trach nhiem hinh su ve toi tham o tai san va bi ap dung tinh tiet 'pham toi 02 lan tro len 66 theo quy dinh tai diem c khoan 2 dieu 353 cua bo luat hinh su. 3 tinh tiet 'anh huong xau den doi song cua can bo, cong chuc, vien chuc va nguoi lao dong trong co quan; to chuc quy dinh tai diem g khoan 2 dieu 353 cua bo luat hinh su la mot trong cac truong hop sau: a) lam mat hoac giam sut thu nhap thuong xuyen, thu nhap tang them hop phap cua can bo, cong chuc, vien chuc, nguoi lao dong; b) gay khieu nai, to cao buc xuc, lam mat doan ket; mat niem tin trong noi bo co quan, to chuc anh huong den tinh than cua can bo, cong chuc, vien chuc va nguoi lao dong 4. tinh tiet 'gay anh huong xau den an ninh, trat tu, an toan xa hoi quy dinh tai khoan 3 cac dieu 353,355 cua bo luat hinh su la mot trong cac truong hop sau: a) gay khieu kien dong nguoi, bieu tinh, gay roi de cac the luc thu dich loi dung, loi keo; kich dong chong pha chinh quyen, xuyen tac duong loi cua dang; chinh sach, phap luat cua nha nuoc; b) gay hoang mang, lo so hoac phan no trong nhan dan; gay kho khan trong viec thuc hien duong loi cua dang chinh sach, phap luat cua nha nuoc. vi du: nguyen van a tham o tien ho tro nguoi ngheo phat trien kinh te dan den uy ban nhan dan xa b gap kho khan trong viec trien khai chinh sach xoa doi, giam ngheo tai dia phuong dieu 5. nguyen tac xu ly doi voi toi pham tham nhung, toi pham khac ve chuc vu 1. viec xu ly toi pham tham nhung; toi pham khac ve chuc vu phai bao dam nghiem khac va tuan thu triet de cac nguyen tac cua phap luat hinh su, phap luat to tung hinh su. 2. trong qua trinh to tung; nguoi pham toi tham o tai san; toi nhan hoi 1o da chu dong nop lai it nhat ba phan tu tai san tham o, nhan hoi lo va da hop tac tich cuc voi co quan chuc nang trong viec phat hien; dieu tra, xu ly toi pham hoac lap cong lon thi khong ap dung muc cao nhat cua khung hinh phat ma nguoi pham toi bi truy to, xet xu. 3. xem xet ap dung chinh sach khoan hong dac biet mien hinh phat theo quy dinh tai dieu 59 cua bo luat hinh su doi voi truong hop nguoi pham toi co it nhat 02 tinh tiet giam nhe quy dinh tai khoan 1 dieu 51 cua bo luat hinh su hoac nguoi pham toi lan dau la nguoi giup suc trong vu an dong pham nhung co vai tro khong dang ke neu thuoc mot trong cac truong hop sau: a) nguoi pham toi khong vi dong co vu loi hoac dong co ca nhan khac, ma chi vi muon doi moi, dam dot pha vi su nghiep phat trien kinh te xa hoi va bao ve to quoc; b) nguoi pham toi la nguoi co quan he le thuoc (nhu cap duoi doi voi cap tren, nguoi lam cong huong luong; chap hanh nhiem vu theo chi dao cua cap tren) khong y thuc duoc day du hanh vi pham toi cua minh, khong vi dong co vu loi hoac dong co ca nhan khac, khong duoc huong loi; da chu dong khai bao truoc khi bi phat giac, tich cuc hop tac voi co quan co tham quyen; gop phan co hieu qua vao viec dieu tra, xu ly toi pham; c nguoi pham toi da chu dong khai bao truoc khi bi phat giac, tich cuc hop tac voi co quan co tham quyen, gop phan han che thiet hai, chu dong nop lai toan bo tai san chiem doat;, da khac phuc toan bo hau qua va da boi thuong toan bo thiet hai do minh gay ra; d) nguoi pham toi sau khi bi phat hien da thanh khan khai bao, an nan hoi cai, chu dong nop lai toan bo tai san chiem doat;, da khac phuc toan bo hau qua va da boi thuong toan bo thiet hai do minh gay ra. dieu 6. xem xet trach nhiem hinh su va quyet dinh hinh phat trong truong hop tach vu an truong hop vu an duoc tach ra de giai quyet trong cac giai doan khac nhau (tach thanh nhieu vu an) thi viec xem xet trach nhiem hinh su va quyet dinh hinh phat duoc thuc hien nhu sau: 1. khong coi viec nguoi pham toi da bi ket an trong vu an truoc do la can cu xac dinh 'pham toi 02 lan tro len\" tru truong hop cac hanh vi pham toi bi xem xet;, xu ly hinh su trong cac giai doan la doc lap voi nhau; 2 khong coi viec nguoi pham toi da bi ket an trong vu an truoc do la co nhan than khong tot de khong cho huong an treo, neu ho co du cac dieu kien khac de duoc huong an treo; 3. viec quyet dinh hinh phat trong tung ban an, quyet dinh phai bao dam khi tong hop hinh phat cua cac ban an khong duoc vuot qua muc cao nhat cua khung hinh phat tuong ung voi tong tri gia tai san bi chiem doat; cua hoi lo hoac thiet hai do toi pham gay ra. vi du: nguyen van a co hanh vi lam quyen trong thi hanh cong vu. do buoc dau chi chung minh duoc a gay thiet hai tai san tri gia 100.000.000 dong nen co quan tien hanh to tung da quyet dinh tach thanh 02 vu an, xu ly truoc doi voi a ve hanh vi gay thiet hai so tien 100.000.000 dong. tuy nhien; sau do o giai doan 2 co quan tien hanh to tung lai chung minh duoc hanh vi cua a con gay thiet hai tai san tri gia 350.000.000 dong. tai giai doan 1, toa an ap dung khoan 2 dieu 357 cua bo luat hinh su ket an a 05 nam tu ve toi lam quyen trong thi hanh cong vu. khi xet xu vu an o giai doan 2, a tiep tuc bi truy to theo khoan 2 dieu cua 357 cua bo luat hinh su, de bao dam khi tong hop hinh phat cua ca 02 ban an khong vuot qua muc cao nhat cua khoan nay thi toa an chi duoc quyet dinh hinh phat khong qua 05 nam tu doi voi a dieu 7. truy cuu trach nhiem hinh su trong truong hop nguoi su dung tai san do tham nhung ma co de thuc hien mot trong cac hanh vi rua tien truong hop nguoi su dung tai san do tham nhung ma co de thuc hien mot trong cac hanh vi rua tien quy dinh tai dieu 324 cua bo luat hinh su thi ngoai viec bi truy cuu trach nhiem hinh su doi voi cac toi pham tuong ung quy dinh tai chuong xxiii cua bo luat hinh su, nguoi pham toi con bi truy cuu trach nhiem hinh su ve toi rua tien theo quy dinh tai dieu 324 cua bo luat hinh su. vi du: nguyen van a co hanh vi tham o so tien 5.000.000.000 dong sau do a dung so tien nay dau tu, kinh doanh bat dong san de che giau nguon goc bat hop phap cua so tien da tham o. truong hop nay, a bi truy cuu trach nhiem hinh su ve toi tham o tai san quy dinh tai dieu 353 va toi rua tien quy dinh tai dieu 324 cua bo luat hinh su. dieu 8. truy cuu trach nhiem hinh su trong truong hop thuc hien nhieu lan cung mot loai hanh vi quy dinh tai chuong xxiii cua bo luat hinh su 1. truong hop mot nguoi thuc hien nhieu lan cung mot loai hanh vi quy dinh tai chuong xxiii cua bo luat hinh su, nhung moi lan tri gia tai san chiem doat; cua hoi lo, gay thiet hai ve tai san duoi muc toi thieu quy dinh de truy cuu trach nhiem hinh su va khong thuoc mot trong cac truong hop khac de truy cuu trach nhiem hinh su, dong thoi trong cac hanh vi do chua co lan nao bi xu ly ky luat va chua het thoi hieu xu ly ky luat; neu tong tri gia tai san chiem doat, cua hoi lo hoac thiet hai bang hoac tren muc toi thieu de truy cuu trach nhiem hinh su theo quy dinh cua bo luat hinh su, thi nguoi thuc hien nhieu lan cung ioai hanh vi vi pham bi truy cuu trach nhiem hinh su ve toi pham tuong ung theo tong tri gia tai san chiem doat tai san; cua hoi lo hoac tai san thiet hai: vi du: ngay 15-8-2019, nguyen van a co hanh vi nhan hoi lo so tien 1.500.000 dong; ngay 15-9-2019, a tiep tuc nhan hoi lo so tien 1.500.000 dong; ngay 30-12-2019 a lai tiep tuc nhan hoi lo so tien 1.500.000 dong bi co quan co tham quyen phat hien. cac hanh vi nay cua a deu chua bi xu ly ky luat va chua het thoi hieu xu ly ky luat. truong hop nay, tong so tien nhan hoi lo cua a duoc xac dinh la 4.500.000 dong nen a bi truy cuu trach nhiem hinh su theo quy dinh tai khoan 1 dieu 354 cua bo luat hinh su. 2. truong hop mot nguoi thuc hien nhieu lan cung mot loai hanh vi quy dinh tai chuong xxiii cua bo luat hinh su, moi lan deu du yeu to cau thanh toi pham va tong tri gia tai san chiem doat, cua hoi lo hoac tai san thiet hai cua cac lan vi pham thuoc khung hinh phat tang nang neu cac lan pham toi deu chua bi truy cuu trach nhiem hinh su va chua het thoi hieu truy cuu trach nhiem hinh su, thi ngoai viec bi ap dung khung hinh phat tuong ung voi tong tri gia tai san chiem doat; cua hoi lo hoac tai san thiet hai, ho con bi ap dung tinh tiet dinh khung tang nang hoac tinh tiet tang nang trach nhiem hinh su nhu sau: a) neu tong tri gia tai san chiem doat; cua hoi lo hoac tai san thiet hai thuoc khoan 2 cua dieu luat tuong ung thi nguoi pham toi bi ap dung them tinh tiet dinh khung tang nang 'pham toi 02 lan tro len vi du: ngay 15-8-2019, nguyen van a co hanh vi nhan hoi lo so tien 50.000.000 dong; ngay 30-6-2020, a lai tiep tuc nhan hoi lo so tien 100.000.000 dong bi co quan co tham quyen phat hien. truong hop nay, a bi ap dung 02 tinh tiet tang nang dinh khung la: cua hoi lo la tien, tai san hoac loi ich vat chat khac tri gia tu 100.000.000 dong den duoi 500.000.000 dong va 'pham toi 02 lan tro len' thco quy dinh tai diem c va diemd khoan 2 dieu 354 cua bo luat hinh su. b) neu tong tri gia tai san chiem doat hoac cua hoi lo nhan hoac tai san thiet hai thuoc khung hinh phat tang nang khac thi nguoi pham toi bi ap dung them tinh tiet tang nang trach nhiem hinh su 'pham toi 02 lan tro len vi du: ngay 11-3-2019, nguyen van a co hanh vi nhan hoi lo so tien 400.000.000 dong; ngay 30-7-2020, a lai tiep tuc nhan hoi lo so tien 200.000.000 dong bi co quan co tham quyen phat hien. truong hop nay, a bi ap dung tinh tiet tang nang dinh khung 'cua hoi lo la tien, tai san hoac loi ich vat chat khac tri gia tu 500.000.000 dong den duoi 1.000.000.000 dong\"' theo quy dinh tai diem a khoan 3 dieu 354 va tinh tiet tang nang trach nhiem hinh su 'pham toi 02 lan tro len\" theo quy dinh tai diem g khoan 1 dieu 52 cua bo luat hinh su. dieu 9. truy cuu trach nhiem hinh su trong truong hop nguoi pham toi vua chiem doat tai san, nhan cua hoi lo vua gay thiet hai ve tai san truong hop nguoi pham toi vua chiem doat tai san, nhan cua hoi lo, vua gay thiet hai ve tai san ma tri gia tai san chiem doat; cua hoi lo va tri gia tai san thiet hai thuoc cac diem trong cung mot khung hinh phat thi truy cuu trach nhiem hinh su nguoi pham toi theo cac diem tuong ung cua khung hinh phat do. truong hop tri gia tai san chiem doat; cua hoi lo va tri gia tai san thiet hai thuoc cac khung hinh phat khac nhau thi truy cuu trach nhiem hinh su nguoi pham toi theo khung hinh phat cao hon. dieu 10. xac dinh tri gia tai san bi chiem doat, thiet hai do toi pham tham nhung, toi pham khac ve chuc vu gay ra 1. tri gia tai san bi chiem doat lam can cu xu ly hinh su duoc xac dinh tai thoi diem thuc hien hanh vi pham toi. truong hop toi pham thuc hien lien tuc, keo dai thi tri gia tai san bi chiem doat duoc xac dinh tai thoi diem ket thuc hanh vi pham toi. doi voi truong hop hanh vi pham toi dang dien ra nhung bi phat hien; ngan chan thi tri gia tai san bi chiem doat duoc xac dinh tai thoi diem hanh vi pham toi bi phat hien, ngan chan 2. thiet hai tai san lam can cu de xu ly hinh su tuy tung truong hop cu the duoc xac dinh nhu sau: a) truong hop thiet hai xay ra tai thoi diem toi pham duoc thuc hien thi thiet hai duoc xac dinh tai thoi diem nay; doi voi toi pham lien tuc, keo dai thi thiet hai duoc xac dinh tai thoi diem toi pham duoc phat hien ngan chan hoac toi pham ket thuc. b) truong hop thiet hai xay ra hoac keo dai sau khi toi pham duoc thuc hien hoac sau khi toi pham da ket thuc thi thiet hai duoc xac dinh tai thoi diem thiet hai duoc ngan chan. truong hop khong the xac dinh duoc thiet hai theo huong dan tai diem a, diem b khoan 2 dieu nay thi thiet hai duoc xac dinh tai thoi diem khoi to vu an. 3. viec xem xet trach nhiem dan su thuc hien theo quy dinh cua phap luat dan su. dieu 11. xu ly vat; tien lien quan truc tiep den toi pham 1. sau khi thu ly vu an, toa an phai xem xet ap dung ngay bien phap ke bien tai san; phong toa tai khoan lien quan truc tiep den hanh vi pham toi neu cac tai san nay chua bi ap dung bien phap cuong che trong giai doan dieu tra, truy to. 2 toa an xem xet; quyet dinh tich thu sung vao ngan sach nha nuoc, tich thu tieu huy hoac buoc tra lai, boi thuong cho chu so huu; nguoi quan ly hop phap theo dung quy dinh cua phap luat doi voi tai san lien quan truc tiep den toi pham tham nhung, toi pham khac ve chuc vu; bao gom: a) cong cu; phuong tien dung vao viec pham toi; b) tien, tai san bi chiem doat; cua hoi lo; thiet hai do hanh vi pham toi gay ra; khoan thu loi bat chinh tu hanh vi pham toi; loi nhuan; hoa loi, loi tuc phat sinh tu tai san do pham toi ma co; g) tai san khac theo quy dinh cua phap luat. 3. tai san thuoc truong hop bi tich thu sung ngan sach nha nuoc khong con tai thoi diem giai quyet vu an thi toa an quyet dinh tich thu tri gia tai san theo ket luan dinh gia cua co quan co tham quyen. 4 truong hop tai san co nguon goc tu toi pham tham nhung; toi pham khac ve chuc vu da duoc nhap vao khoi tai san thuoc so huu chung thi toa an chi tich thu hoac buoc tra lai cho chu so huu; nguoi quan ly hop phap doi voi phan tai san co nguon goc tu toi pham: loi nhuan thu duoc tu khoi tai san chung nay cung duoc chia theo ty le de tich thu hoac tra lai cho chu so huu, nguoi quan ly hop phap theo dung quy dinh cua phap luat. dieu 12. hieu luc thi hanh 1. nghi quyet nay da duoc hoi dong tham phan toa an nhan dan toi cao thong qua ngay 30 thang 12 nam 2020 va co hieu luc thi hanh ke tu ngay 15 thang 02 nam 2021 2. truong hop nguoi pham toi da bi xet xu truoc ngay nghi quyet nay co hieu luc theo dung cac quy dinh, huong dan truoc day va ban an da co hieu juc phap luat thi khong can cu vao nghi quyet nay de khang nghi theo thu tuc giam doc tham; tai tham. @%qtc noi nhan: tm hoi dong tham phan uy ban thuong vu quoc hoi (de giam sat); chanh an uy ban phap luat cua quoc hoi (@e giam sat); uy ban tu phap cua quoc hoi (de giam sat); a \" d a n ban dan nguyen thuoc ubtvqh; 7 ban noi chinh trung uong (de bao cao); z iubow van phong trung uong dang (de bao cao); van phong chu tich nuoc (de bao cao); van phong chinh phu 02 ban (de dang cong bao); vien kiem sat nhan dan toi cao (de phoi hop); bo tu phap (de phoi hop); bo cong an (de phoi hop); nguyen hoa binh cac tand va taqs cac cap (de thuc hien); cac tham phan va cac don vi tandtc (de thuc hien); cong_ thong tin dien tu tandtc (de dang tai); luu: vt, vu pc&qlkh tandtc.",
+  "contentSha256": "cad080b5db0748ba488a8ad04face899babad447550bdfb6d749b05457091e43"
+}

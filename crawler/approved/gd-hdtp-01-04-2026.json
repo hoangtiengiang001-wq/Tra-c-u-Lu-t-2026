@@ -1,0 +1,776 @@
+{
+  "id": "gd-hdtp-01-04-2026",
+  "code": "Giải đáp HĐTP 01/04/2026",
+  "category": "nghi_quyet",
+  "docType": "cong_van_hd",
+  "docTypeLabel": "Giải đáp nghiệp vụ TANDTC",
+  "issuingBody": "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+  "issuedDate": "2026-04-01",
+  "effectiveDate": "2026-04-01",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 01/04/2026",
+  "title": "Giải đáp trực tuyến của Hội đồng Thẩm phán TANDTC tại Hội nghị ngày 01/4/2026 (Hình sự, Tố tụng hình sự, Thi hành án hình sự, Tư pháp người chưa thành niên)",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015, BLTTHS 2015, Luật XLVPHC 2012/2025 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015",
+    "bltths": "2015",
+    "xlvphc": "2012_2025"
+  },
+  "subtitle": "Hội đồng Thẩm phán Tòa án nhân dân tối cao · Hiệu lực từ 01/04/2026 · Áp dụng cho BLHS 2015, BLTTHS 2015, Luật XLVPHC 2012/2025 (đối chiếu Luật 2026) · Liên kết 37 nội dung hướng dẫn tới 22 điều khoản",
+  "sourceUrl": "local://HĐ Thẩm phán giải đáp phần hình sự 30.03.2026.pdf",
+  "targetCodes": [
+    "blhs",
+    "bltths",
+    "xlvphc"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "237",
+      "citedEdition": "2015",
+      "citedArticleNum": "251",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 1",
+      "sourceRef": "Câu 1 — Người phạm tội bị tuyên hình phạt tử hình (trước ngày 01/7/2025) về Tội sản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 251 BLHS 2015 (quy đổi tương ứng Điều 237 BLHS 2026).",
+      "excerpt": "Câu 1. Người phạm tội bị tuyên hình phạt tử hình (trước ngày 01/7/2025) về Tội sản xuất trái phép chất ma túy (Điều 248) hoặc Tội mua bán trái phép chất ma túy (Điều 251) với khối lượng ma túy rất lớn nhưng họ không phải là chủ mưu, cầm đầu, chỉ huy hoặc không có hai tình tiết tăng nặng trở lên thì họ có được chuyển hình phạt tử hình thành tù chung thân không? (TAND thành phố Hồ Chí Minh) Trả lời:\nTheo quy định tại điểm b khoản 3 Điều 4 của Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự thì hình phạt tử hình đã tuyên trước ngày 01/7/2025 đối với người phạm tội về Tội sản xuất trái phép chất ma túy (Điều 248) hoặc Tội mua bán trái phép chất ma túy (Điều 251) mà chưa thi hành án thì được chuyển hình phạt tử hình thành tù chung thân nếu khối lượng, thể tích chất ma túy được xác định trong bản án để quyết định hình phạt lớn hơn khối lượng, thể tích chất ma túy thấp nhất quy định tại khoản 5 Điều 248 hoặc khoản 5 Điều 251 của Bộ luật Hình sự mà người phạm tội không phải là người chủ mưu, cầm đầu, chỉ huy hoặc không có 02 tình tiết tăng nặng trở lên.\nDo đó, trường hợp này, nếu bản án không nhận định người phạm tội là người chủ mưu, cầm đầu hoặc chỉ huy hoặc không nhận định họ có 02 tình tiết tăng nặng trách nhiệm hình sự trở lên theo hướng dẫn tại Điều 5 của Nghị quyết số 03/2025/NQ-HĐTP ngày 30/9/2025 hướng dẫn áp dụng một số quy định về chuyển hình phạt tử hình thành tù chung thân thì Tòa án xem xét, quyết định chuyển hình phạt tử hình thành tù chung thân đối với người phạm tội, không phụ thuộc vào khối lượng, thể tích chất ma túy được xác định trong bản án."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "234",
+      "citedEdition": "2015",
+      "citedArticleNum": "248",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 1",
+      "sourceRef": "Câu 1 — Người phạm tội bị tuyên hình phạt tử hình (trước ngày 01/7/2025) về Tội sản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 248 BLHS 2015 (quy đổi tương ứng Điều 234 BLHS 2026).",
+      "excerpt": "Câu 1. Người phạm tội bị tuyên hình phạt tử hình (trước ngày 01/7/2025) về Tội sản xuất trái phép chất ma túy (Điều 248) hoặc Tội mua bán trái phép chất ma túy (Điều 251) với khối lượng ma túy rất lớn nhưng họ không phải là chủ mưu, cầm đầu, chỉ huy hoặc không có hai tình tiết tăng nặng trở lên thì họ có được chuyển hình phạt tử hình thành tù chung thân không? (TAND thành phố Hồ Chí Minh) Trả lời:\nTheo quy định tại điểm b khoản 3 Điều 4 của Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự thì hình phạt tử hình đã tuyên trước ngày 01/7/2025 đối với người phạm tội về Tội sản xuất trái phép chất ma túy (Điều 248) hoặc Tội mua bán trái phép chất ma túy (Điều 251) mà chưa thi hành án thì được chuyển hình phạt tử hình thành tù chung thân nếu khối lượng, thể tích chất ma túy được xác định trong bản án để quyết định hình phạt lớn hơn khối lượng, thể tích chất ma túy thấp nhất quy định tại khoản 5 Điều 248 hoặc khoản 5 Điều 251 của Bộ luật Hình sự mà người phạm tội không phải là người chủ mưu, cầm đầu, chỉ huy hoặc không có 02 tình tiết tăng nặng trở lên.\nDo đó, trường hợp này, nếu bản án không nhận định người phạm tội là người chủ mưu, cầm đầu hoặc chỉ huy hoặc không nhận định họ có 02 tình tiết tăng nặng trách nhiệm hình sự trở lên theo hướng dẫn tại Điều 5 của Nghị quyết số 03/2025/NQ-HĐTP ngày 30/9/2025 hướng dẫn áp dụng một số quy định về chuyển hình phạt tử hình thành tù chung thân thì Tòa án xem xét, quyết định chuyển hình phạt tử hình thành tù chung thân đối với người phạm tội, không phụ thuộc vào khối lượng, thể tích chất ma túy được xác định trong bản án."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "234",
+      "citedEdition": "2015",
+      "citedArticleNum": "248",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 1",
+      "sourceRef": "Câu 1 — Người phạm tội bị tuyên hình phạt tử hình (trước ngày 01/7/2025) về Tội sản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 248 BLHS 2015 (quy đổi tương ứng Điều 234 BLHS 2026).",
+      "excerpt": "Câu 1. Người phạm tội bị tuyên hình phạt tử hình (trước ngày 01/7/2025) về Tội sản xuất trái phép chất ma túy (Điều 248) hoặc Tội mua bán trái phép chất ma túy (Điều 251) với khối lượng ma túy rất lớn nhưng họ không phải là chủ mưu, cầm đầu, chỉ huy hoặc không có hai tình tiết tăng nặng trở lên thì họ có được chuyển hình phạt tử hình thành tù chung thân không? (TAND thành phố Hồ Chí Minh) Trả lời:\nTheo quy định tại điểm b khoản 3 Điều 4 của Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự thì hình phạt tử hình đã tuyên trước ngày 01/7/2025 đối với người phạm tội về Tội sản xuất trái phép chất ma túy (Điều 248) hoặc Tội mua bán trái phép chất ma túy (Điều 251) mà chưa thi hành án thì được chuyển hình phạt tử hình thành tù chung thân nếu khối lượng, thể tích chất ma túy được xác định trong bản án để quyết định hình phạt lớn hơn khối lượng, thể tích chất ma túy thấp nhất quy định tại khoản 5 Điều 248 hoặc khoản 5 Điều 251 của Bộ luật Hình sự mà người phạm tội không phải là người chủ mưu, cầm đầu, chỉ huy hoặc không có 02 tình tiết tăng nặng trở lên.\nDo đó, trường hợp này, nếu bản án không nhận định người phạm tội là người chủ mưu, cầm đầu hoặc chỉ huy hoặc không nhận định họ có 02 tình tiết tăng nặng trách nhiệm hình sự trở lên theo hướng dẫn tại Điều 5 của Nghị quyết số 03/2025/NQ-HĐTP ngày 30/9/2025 hướng dẫn áp dụng một số quy định về chuyển hình phạt tử hình thành tù chung thân thì Tòa án xem xét, quyết định chuyển hình phạt tử hình thành tù chung thân đối với người phạm tội, không phụ thuộc vào khối lượng, thể tích chất ma túy được xác định trong bản án.",
+      "citedClause": "khoản 5",
+      "clause2026": "khoản 5",
+      "clauseMatchNums": [
+        "5"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "184",
+      "citedEdition": "2015",
+      "citedArticleNum": "201",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 2",
+      "sourceRef": "Câu 2 — Xác định số tiền thu lợi bất chính trong tội Cho vay lãi nặng",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 201 BLHS 2015 (quy đổi tương ứng Điều 184 BLHS 2026) về xác định số tiền thu lợi bất chính khi cho vay lãi nặng.",
+      "excerpt": "Câu 2. Khi xử lý vật, tiền có liên quan trong vụ án hình sự về Tội cho vay lãi nặng trong giao dịch dân sự, cơ quan có thẩm quyền căn cứ vào tổng số tiền cho vay qua nhiều lần giao dịch hay chỉ căn cứ vào số tiền gốc ban đầu? (TAND thành phố Hồ Chí Minh) Trả lời:\nTheo hướng dẫn tại điểm a khoản 1 Điều 5 của Nghị quyết số 01/2021/NQ- HĐTP ngày 20/12/2021 thì phải tịch thu, sung quỹ nhà nước đối với khoản tiền, tài sản khác mà người phạm tội dùng để cho vay. Theo đó, tùy từng trường hợp xử lý như sau:\n- Trường hợp cho vay nhiều lần nhưng mỗi lần giao dịch có số tiền gốc là độc lập, không liên quan đến nhau thì số tiền cho vay là tổng số tiền gốc của từng lần giao dịch.\nVí dụ: Lần 1, Nguyễn Văn A cho Nguyễn Văn B vay với số tiền gốc là 10.000.000 đồng trong thời hạn 07 ngày với số tiền lãi là 1.400.000 đồng (20.000 đồng/1.000.000 đồng/01 ngày). Lần 2, A lại tiếp tục cho B vay với số tiền 50.000.000 đồng trong thời hạn 7 ngày, với số tiền lãi là 7.000.000 đồng. Trường hợp này, tổng số tiền gốc ban đầu được xác định là 60.000.000 đồng.\n- Trường hợp cho vay nhiều lần nhưng lần giao dịch sau có số tiền cho vay là số tiền gốc ban đầu cộng với tiền lãi của lần trước mà chưa trả thì số tiền cho vay là số tiền gốc ban đầu.\nVí dụ: Nguyễn Văn A cho Nguyễn Văn B vay lần 1 với số tiền gốc là 10.000.000 đồng trong thời hạn 07 ngày với lãi suất là 1.400.000 đồng(20.000 đồng/1.000.000 đồng/01 ngày). Nhưng đến hạn B không trả được nợ cho A nên A tiếp tục lập giấy vay nợ lần 2 với tổng số tiền gốc là 11.400.000 đồng (cả tiền gốc và lãi lần 1) trong thời hạn 7 ngày với lãi suất 17.556.000 đồng."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "237",
+      "citedEdition": "2015",
+      "citedArticleNum": "251",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 1",
+      "sourceRef": "Câu 1 — Người phạm tội bị tuyên hình phạt tử hình (trước ngày 01/7/2025) về Tội sản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 251 BLHS 2015 (quy đổi tương ứng Điều 237 BLHS 2026).",
+      "excerpt": "Câu 1. Người phạm tội bị tuyên hình phạt tử hình (trước ngày 01/7/2025) về Tội sản xuất trái phép chất ma túy (Điều 248) hoặc Tội mua bán trái phép chất ma túy (Điều 251) với khối lượng ma túy rất lớn nhưng họ không phải là chủ mưu, cầm đầu, chỉ huy hoặc không có hai tình tiết tăng nặng trở lên thì họ có được chuyển hình phạt tử hình thành tù chung thân không? (TAND thành phố Hồ Chí Minh) Trả lời:\nTheo quy định tại điểm b khoản 3 Điều 4 của Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự thì hình phạt tử hình đã tuyên trước ngày 01/7/2025 đối với người phạm tội về Tội sản xuất trái phép chất ma túy (Điều 248) hoặc Tội mua bán trái phép chất ma túy (Điều 251) mà chưa thi hành án thì được chuyển hình phạt tử hình thành tù chung thân nếu khối lượng, thể tích chất ma túy được xác định trong bản án để quyết định hình phạt lớn hơn khối lượng, thể tích chất ma túy thấp nhất quy định tại khoản 5 Điều 248 hoặc khoản 5 Điều 251 của Bộ luật Hình sự mà người phạm tội không phải là người chủ mưu, cầm đầu, chỉ huy hoặc không có 02 tình tiết tăng nặng trở lên.\nDo đó, trường hợp này, nếu bản án không nhận định người phạm tội là người chủ mưu, cầm đầu hoặc chỉ huy hoặc không nhận định họ có 02 tình tiết tăng nặng trách nhiệm hình sự trở lên theo hướng dẫn tại Điều 5 của Nghị quyết số 03/2025/NQ-HĐTP ngày 30/9/2025 hướng dẫn áp dụng một số quy định về chuyển hình phạt tử hình thành tù chung thân thì Tòa án xem xét, quyết định chuyển hình phạt tử hình thành tù chung thân đối với người phạm tội, không phụ thuộc vào khối lượng, thể tích chất ma túy được xác định trong bản án.",
+      "citedClause": "khoản 5",
+      "clause2026": "khoản 4 (2015: khoản 5)",
+      "clauseMatchNums": [
+        "4"
+      ],
+      "clauseMatchPoints": []
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "247",
+      "citedEdition": "2015",
+      "citedArticleNum": "260",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 3",
+      "sourceRef": "Câu 3 — Bị cáo thực hiện hành vi vi phạm quy định về điều khiển phương tiện giao th",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 260 BLHS 2015 (quy đổi tương ứng Điều 247 BLHS 2026).",
+      "excerpt": "Câu 3. Bị cáo thực hiện hành vi vi phạm quy định về điều khiển phương tiện giao thông đường bộ, quá trình điều tra và tại phiên tòa bị cáo khai trước khi tham gia giao thông không uống rượu, bia. Kết quả giám định xác định nồng độ cồn trong máu của bị cáo là 0,282mg/100ml (không xác định nồng độ cồn do nguyên nhân nào). Trường hợp này có áp dụng tình tiết “trong tình trạng có sử dụng rượu, bia mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định” quy định tại điểm b khoản 2 Điều 260 của Bộ luật Hình sự đối với bị cáo không? (TAND thành phố Hồ Chí Minh) Trả lời:\nTheo quy định tại điểm b khoản 2 Điều 260 của Bộ luật Hình sự thì người phạm tội bị áp dụng tình tiết này phải trong tình trạng có sử dụng rượu, bia. Do đó, để áp dụng tình tiết này thì kết luận giám định phải xác định rõ nồng độ cồn trong máu hoặc hơi thở là do sử dụng rượu, bia (1).\nGhi chú (1): Mục 60 của Danh mục ban hành kèm theo Quyết định số 320/QĐ-BYT ngày 23/01/2014 của Bộ Y tế về việc ban hành “Hướng dẫn quy trình kỹ thuật chuyên ngành Hóa sinh” quy định trị số etanol (cồn) trong máu ở mức bình thường là <10.9 mmol/l. Quy đổi trị số này trong Quy định về đo nồng độ cồn (etanol) trong máu áp dụng trong các bệnh viện ban hành kèm theo Quyết định số 933/QĐ-BYT ngày 23/3/2010 của Bộ trưởng Bộ Y tế thì tương ứng là 0,5023 mg/mL. Như vậy, với số nồng độ cồn trong máu dưới 0,5023 mg/mL sẽ được coi là chỉ số bình thường.",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "55",
+      "citedEdition": "2015",
+      "citedArticleNum": "52",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 4",
+      "sourceRef": "Câu 4 — Nguyễn Văn A đưa bạn gái là Nguyễn Thị B (B 15 tuổi) về phòng trọ của A. Tạ",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 52 BLHS 2015 (quy đổi tương ứng Điều 55 BLHS 2026).",
+      "excerpt": "Câu 4. Nguyễn Văn A đưa bạn gái là Nguyễn Thị B (B 15 tuổi) về phòng trọ của A. Tại phòng trọ, trong 1 giờ đồng hồ, A đã thực hiện hành vi giao cấu với B 2 lần. Trường hợp này, A có bị áp dụng tình tiết phạm tội 02 lần trở lên không? (TAND thành phố Hồ Chí Minh) Trả lời:\nTheo hướng dẫn tại khoản 7 Điều 4 Nghị quyết số 04/2025/NQ-HĐTP ngày 30/09/2025 của Hội đồng Thẩm phán Tòa án nhân dân tối cao thì “Phạm tội 02 lần trở lên” quy định tại điểm g khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện từ 02 lần phạm tội trở lên đối với một tội phạm mà mỗi lần phạm tội đều có đủ yếu tố cấu thành tội phạm nhưng chưa có lần nào bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự. Do vậy, trường hợp này, nếu mỗi lần thực hiện hành vi giao cấu của A đã đủ yếu tố cấu thành tội phạm thì A bị áp dụng tình tiết phạm tội 02 lần trở lên.",
+      "citedClause": "điểm g khoản 1",
+      "clause2026": "điểm h khoản 1 (2015: điểm g khoản 1)",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "h"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "297",
+      "citedEdition": "2015",
+      "citedArticleNum": "306",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 5",
+      "sourceRef": "Câu 5 — Tình tiết “đã bị xử phạt vi phạm hành chính về một trong các hành vi quy đị",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 306 BLHS 2015 (quy đổi tương ứng Điều 297 BLHS 2026).",
+      "excerpt": "Câu 5: Tình tiết “đã bị xử phạt vi phạm hành chính về một trong các hành vi quy định tại Điều này” quy định tại khoản 1 Điều 306 của Bộ luật Hình sự chỉ được áp dụng cho khoản 1 Điều 306 của Bộ luật Hình sự hay được áp dụng cho tất cả các khoản khác tại Điều 306 của Bộ luật Hình sự? (TAND tỉnh Khánh Hòa) Trả lời:\nTrường hợp nêu trên, hậu quả, quy mô của hành vi chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao, vũ khí khác có tính năng, tác dụng tương tự như súng săn, vũ khí thể thao hoặc công cụ hỗ trợ được quy định là tình tiết định khung tăng nặng trách nhiệm hình sự tại khoản 2 Điều 306 của Bộ luật Hình sự. Trong khi đó, tình tiết này quy định tại khoản 1 không gắn với hậu quả, quy mô tội phạm để làm căn cứ truy cứu trách nhiệm hình sự định khung hình phạt tại khoản 2. Như vậy, các khoản định khung hình phạt quy định tại Điều 306 của Bộ luật Hình sự là độc lập, không bắt buộc phải đủ cấu thành tội ở khoản 1 Điều 306 mới được áp dụng tình tiết định khung tăng nặng trách nhiệm hình sự.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "297",
+      "citedEdition": "2015",
+      "citedArticleNum": "306",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 5",
+      "sourceRef": "Câu 5 — Tình tiết “đã bị xử phạt vi phạm hành chính về một trong các hành vi quy đị",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 306 BLHS 2015 (quy đổi tương ứng Điều 297 BLHS 2026).",
+      "excerpt": "Câu 5: Tình tiết “đã bị xử phạt vi phạm hành chính về một trong các hành vi quy định tại Điều này” quy định tại khoản 1 Điều 306 của Bộ luật Hình sự chỉ được áp dụng cho khoản 1 Điều 306 của Bộ luật Hình sự hay được áp dụng cho tất cả các khoản khác tại Điều 306 của Bộ luật Hình sự? (TAND tỉnh Khánh Hòa) Trả lời:\nTrường hợp nêu trên, hậu quả, quy mô của hành vi chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao, vũ khí khác có tính năng, tác dụng tương tự như súng săn, vũ khí thể thao hoặc công cụ hỗ trợ được quy định là tình tiết định khung tăng nặng trách nhiệm hình sự tại khoản 2 Điều 306 của Bộ luật Hình sự. Trong khi đó, tình tiết này quy định tại khoản 1 không gắn với hậu quả, quy mô tội phạm để làm căn cứ truy cứu trách nhiệm hình sự định khung hình phạt tại khoản 2. Như vậy, các khoản định khung hình phạt quy định tại Điều 306 của Bộ luật Hình sự là độc lập, không bắt buộc phải đủ cấu thành tội ở khoản 1 Điều 306 mới được áp dụng tình tiết định khung tăng nặng trách nhiệm hình sự."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "297",
+      "citedEdition": "2015",
+      "citedArticleNum": "306",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 5",
+      "sourceRef": "Câu 5 — Tình tiết “đã bị xử phạt vi phạm hành chính về một trong các hành vi quy đị",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 306 BLHS 2015 (quy đổi tương ứng Điều 297 BLHS 2026).",
+      "excerpt": "Câu 5: Tình tiết “đã bị xử phạt vi phạm hành chính về một trong các hành vi quy định tại Điều này” quy định tại khoản 1 Điều 306 của Bộ luật Hình sự chỉ được áp dụng cho khoản 1 Điều 306 của Bộ luật Hình sự hay được áp dụng cho tất cả các khoản khác tại Điều 306 của Bộ luật Hình sự? (TAND tỉnh Khánh Hòa) Trả lời:\nTrường hợp nêu trên, hậu quả, quy mô của hành vi chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao, vũ khí khác có tính năng, tác dụng tương tự như súng săn, vũ khí thể thao hoặc công cụ hỗ trợ được quy định là tình tiết định khung tăng nặng trách nhiệm hình sự tại khoản 2 Điều 306 của Bộ luật Hình sự. Trong khi đó, tình tiết này quy định tại khoản 1 không gắn với hậu quả, quy mô tội phạm để làm căn cứ truy cứu trách nhiệm hình sự định khung hình phạt tại khoản 2. Như vậy, các khoản định khung hình phạt quy định tại Điều 306 của Bộ luật Hình sự là độc lập, không bắt buộc phải đủ cấu thành tội ở khoản 1 Điều 306 mới được áp dụng tình tiết định khung tăng nặng trách nhiệm hình sự.",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "124",
+      "citedEdition": "2015",
+      "citedArticleNum": "142",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 6",
+      "sourceRef": "Câu 6 — Nguyễn Văn A đủ 18 tuổi, nhiều lần thực hiện hành vi quan hệ tình dục đều c",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 142 BLHS 2015 (quy đổi tương ứng Điều 124 BLHS 2026).",
+      "excerpt": "Câu 6: Nguyễn Văn A đủ 18 tuổi, nhiều lần thực hiện hành vi quan hệ tình dục đều có sự đồng ý của Nguyễn Thị B. Trong đó có lần quan hệ tình dục khi B chưa đủ 13 tuổi và có lần quan hệ tình dục khi B đã đủ 13 tuổi đến dưới 16 tuổi. Vậy A bị truy cứu trách nhiệm hình sự về Tội hiếp dâm người dưới 16 tuổi theo quy định tại Điều 142 của Bộ luật Hình sự hay Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi theo quy định tại Điều 145 của Bộ luật Hình sự hay bị truy cứu trách nhiệm hình sự về cả 02 tội trên? (TAND tỉnh Gia Lai) Trả lời:\nĐối với hành vi quan hệ tình dục khi B chưa đủ 13 tuổi thì cấu thành Tội hiếp dâm người dưới 16 tuổi theo quy định tại Điều 142 của Bộ luật Hình sự.\nĐối với hành vi quan hệ tình dục khi B từ đủ 13 tuổi đến dưới 16 tuổi thì cấu thành Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi theo quy định tại Điều 145 của Bộ luật Hình sự.\nNhư vậy, trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội hiếp dâm người dưới 16 tuổi theo quy định tại Điều 142 của Bộ luật Hình sự và Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi theo quy định Điều 145 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "127",
+      "citedEdition": "2015",
+      "citedArticleNum": "145",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 6",
+      "sourceRef": "Câu 6 — Nguyễn Văn A đủ 18 tuổi, nhiều lần thực hiện hành vi quan hệ tình dục đều c",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 145 BLHS 2015 (quy đổi tương ứng Điều 127 BLHS 2026).",
+      "excerpt": "Câu 6: Nguyễn Văn A đủ 18 tuổi, nhiều lần thực hiện hành vi quan hệ tình dục đều có sự đồng ý của Nguyễn Thị B. Trong đó có lần quan hệ tình dục khi B chưa đủ 13 tuổi và có lần quan hệ tình dục khi B đã đủ 13 tuổi đến dưới 16 tuổi. Vậy A bị truy cứu trách nhiệm hình sự về Tội hiếp dâm người dưới 16 tuổi theo quy định tại Điều 142 của Bộ luật Hình sự hay Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi theo quy định tại Điều 145 của Bộ luật Hình sự hay bị truy cứu trách nhiệm hình sự về cả 02 tội trên? (TAND tỉnh Gia Lai) Trả lời:\nĐối với hành vi quan hệ tình dục khi B chưa đủ 13 tuổi thì cấu thành Tội hiếp dâm người dưới 16 tuổi theo quy định tại Điều 142 của Bộ luật Hình sự.\nĐối với hành vi quan hệ tình dục khi B từ đủ 13 tuổi đến dưới 16 tuổi thì cấu thành Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi theo quy định tại Điều 145 của Bộ luật Hình sự.\nNhư vậy, trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội hiếp dâm người dưới 16 tuổi theo quy định tại Điều 142 của Bộ luật Hình sự và Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi theo quy định Điều 145 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "309",
+      "citedEdition": "2015",
+      "citedArticleNum": "318",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 7",
+      "sourceRef": "Câu 7 — Theo quy định tại điểm b khoản 4 Điều 2 của Luật Quản lý, sử dụng vũ khí, v",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 318 BLHS 2015 (quy đổi tương ứng Điều 309 BLHS 2026).",
+      "excerpt": "Câu 7: Theo quy định tại điểm b khoản 4 Điều 2 của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ thì dao có tính sát thương cao (theo danh mục quy định của Bộ Công an) sử dụng với mục đích để thực hiện hành vi phạm tội, gây rối, làm mất trật tự công cộng hoặc chống đối cơ quan, tổ chức thực hiện nhiệm vụ, người thi hành công vụ được xác định là vũ khí thô sơ.\nTrường hợp người có hành vi sử dụng dao có tính sát thương cao gây rối, làm mất trật tự công cộng thì bị truy cứu trách nhiệm hình sự về Tội gây rối trật tự công cộng theo quy định tại điểm b khoản 2 Điều 318 của Bộ luật Hình sự hay bị truy cứu trách nhiệm hình sự về Tội gây rối trật tự công cộng theo quy định tại điểm b khoản 2 Điều 318 của Bộ luật Hình sự và Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ theo quy định tại Điều 306 của Bộ luật Hình sự? (TAND tỉnh Gia Lai) Trả lời:\nTrường hợp người có hành vi sử dụng dao có tính sát thương cao (theo danh mục quy định của Bộ Công an) với mục đích để thực hiện hành vi phạm tội, gây rối, làm mất trật tự công cộng thì bị truy cứu trách nhiệm hình sự về Tội gây rối trật tự công cộng theo quy định tại điểm b khoản 2 Điều 318 của Bộ luật Hình sự mà không truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ theo quy định tại Điều 306 của Bộ luật Hình sự.",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "297",
+      "citedEdition": "2015",
+      "citedArticleNum": "306",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 7",
+      "sourceRef": "Câu 7 — Theo quy định tại điểm b khoản 4 Điều 2 của Luật Quản lý, sử dụng vũ khí, v",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 306 BLHS 2015 (quy đổi tương ứng Điều 297 BLHS 2026).",
+      "excerpt": "Câu 7: Theo quy định tại điểm b khoản 4 Điều 2 của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ thì dao có tính sát thương cao (theo danh mục quy định của Bộ Công an) sử dụng với mục đích để thực hiện hành vi phạm tội, gây rối, làm mất trật tự công cộng hoặc chống đối cơ quan, tổ chức thực hiện nhiệm vụ, người thi hành công vụ được xác định là vũ khí thô sơ.\nTrường hợp người có hành vi sử dụng dao có tính sát thương cao gây rối, làm mất trật tự công cộng thì bị truy cứu trách nhiệm hình sự về Tội gây rối trật tự công cộng theo quy định tại điểm b khoản 2 Điều 318 của Bộ luật Hình sự hay bị truy cứu trách nhiệm hình sự về Tội gây rối trật tự công cộng theo quy định tại điểm b khoản 2 Điều 318 của Bộ luật Hình sự và Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ theo quy định tại Điều 306 của Bộ luật Hình sự? (TAND tỉnh Gia Lai) Trả lời:\nTrường hợp người có hành vi sử dụng dao có tính sát thương cao (theo danh mục quy định của Bộ Công an) với mục đích để thực hiện hành vi phạm tội, gây rối, làm mất trật tự công cộng thì bị truy cứu trách nhiệm hình sự về Tội gây rối trật tự công cộng theo quy định tại điểm b khoản 2 Điều 318 của Bộ luật Hình sự mà không truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ theo quy định tại Điều 306 của Bộ luật Hình sự."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "333",
+      "citedEdition": "2015",
+      "citedArticleNum": "341",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 8",
+      "sourceRef": "Câu 8 — Về khó khăn vướng mắc đối với Tội làm giả con dấu, tài liệu của cơ quan, tổ",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 341 BLHS 2015 (quy đổi tương ứng Điều 333 BLHS 2026).",
+      "excerpt": "Câu 8: Về khó khăn vướng mắc đối với Tội làm giả con dấu, tài liệu của cơ quan, tổ chức; sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức quy định tại Điều 341 của Bộ luật Hình sự (TAND thành phố Hà Nội)\n- Trường hợp bị cáo không phải là người trực tiếp làm giả giấy đi đường mà nhờ hoặc thuê người khác làm giả giấy đi đường, sau đó sử dụng giấy đi đường để thực hiện hành vi trái pháp luật. Trường hợp này mặc dù đã được hướng dẫn tại Công văn số 196/TANDTC-PC ngày 03/10/2023 của Tòa án nhân dân tối cao, tuy nhiên vẫn còn quan điểm khác nhau về xử lý trách nhiệm hình sự đối với bị cáo về Tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức hay Tội làm giả con dấu, tài liệu của cơ quan, tổ chức theo quy định tại Điều 341 của Bộ luật Hình sự?\nTrả lời:\nVề vấn đề này, Công văn số 196/TANDTC-PC ngày 03/10/2023 của Tòa án nhân dân tối cao đã xác định bị cáo không phải là người trực tiếp làm giả giấy đi đường mà chỉ có hành vi nhờ hoặc thuê người khác làm giả giấy đi đường, sau đó sử dụng giấy đi đường để thực hiện hành vi trái pháp luật thì chỉ phạm Tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức, nếu có đủ yếu tố cấu thành tội phạm, mà không xử lý trách nhiệm hình sự về Tội làm giả con dấu, tài liệu của cơ quan, tổ chức. Đề nghị các Tòa án thực hiện thống nhất như nội dung đã hướng dẫn.\n- Trường hợp bị cáo làm giả 01 tài liệu sau đó đi công chứng, chứng thực thành nhiều bản sao thì xác định bị cáo làm hoặc sử dụng bao nhiêu tài liệu giả để làm cơ sở truy cứu trách nhiệm hình sự (tính theo bản gốc hay cả các bản sao). Bị cáo có hành vi làm giả giấy tờ, tài..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "333",
+      "citedEdition": "2015",
+      "citedArticleNum": "341",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 8",
+      "sourceRef": "Câu 8 — Về khó khăn vướng mắc đối với Tội làm giả con dấu, tài liệu của cơ quan, tổ",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 341 BLHS 2015 (quy đổi tương ứng Điều 333 BLHS 2026).",
+      "excerpt": "Câu 8: Về khó khăn vướng mắc đối với Tội làm giả con dấu, tài liệu của cơ quan, tổ chức; sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức quy định tại Điều 341 của Bộ luật Hình sự (TAND thành phố Hà Nội)\n- Trường hợp bị cáo không phải là người trực tiếp làm giả giấy đi đường mà nhờ hoặc thuê người khác làm giả giấy đi đường, sau đó sử dụng giấy đi đường để thực hiện hành vi trái pháp luật. Trường hợp này mặc dù đã được hướng dẫn tại Công văn số 196/TANDTC-PC ngày 03/10/2023 của Tòa án nhân dân tối cao, tuy nhiên vẫn còn quan điểm khác nhau về xử lý trách nhiệm hình sự đối với bị cáo về Tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức hay Tội làm giả con dấu, tài liệu của cơ quan, tổ chức theo quy định tại Điều 341 của Bộ luật Hình sự?\nTrả lời:\nVề vấn đề này, Công văn số 196/TANDTC-PC ngày 03/10/2023 của Tòa án nhân dân tối cao đã xác định bị cáo không phải là người trực tiếp làm giả giấy đi đường mà chỉ có hành vi nhờ hoặc thuê người khác làm giả giấy đi đường, sau đó sử dụng giấy đi đường để thực hiện hành vi trái pháp luật thì chỉ phạm Tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức, nếu có đủ yếu tố cấu thành tội phạm, mà không xử lý trách nhiệm hình sự về Tội làm giả con dấu, tài liệu của cơ quan, tổ chức. Đề nghị các Tòa án thực hiện thống nhất như nội dung đã hướng dẫn.\n- Trường hợp bị cáo làm giả 01 tài liệu sau đó đi công chứng, chứng thực thành nhiều bản sao thì xác định bị cáo làm hoặc sử dụng bao nhiêu tài liệu giả để làm cơ sở truy cứu trách nhiệm hình sự (tính theo bản gốc hay cả các bản sao). Bị cáo có hành vi làm giả giấy tờ, tài...",
+      "citedClause": "điểm a khoản 3",
+      "clause2026": "điểm a khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "243",
+      "citedEdition": "2015",
+      "citedArticleNum": "256a",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 9",
+      "sourceRef": "Câu 9 — Theo quy định tại khoản 1 Điều 256a của Bộ luật Hình sự thì người nào: (1)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 256a BLHS 2015 (quy đổi tương ứng Điều 243 BLHS 2026).",
+      "excerpt": "Câu 9. Theo quy định tại khoản 1 Điều 256a của Bộ luật Hình sự thì người nào: (1) đang trong thời hạn cai nghiện ma túy hoặc điều trị nghiện các chất ma túy bằng thuốc thay thế; (2) đang trong thời hạn quản lý sau cai nghiện ma túy; (3) đang trong thời hạn 02 năm kể từ ngày hết thời hạn quản lý sau cai nghiện ma túy và trong thời hạn quản lý người sử dụng trái phép chất ma túy;\n(4) đang trong thời hạn 02 năm kể từ khi tự ý chấm dứt cai nghiện ma túy tự nguyện hoặc điều trị nghiện các chất ma túy bằng thuốc thay thế mà sử dụng trái phép chất ma túy thì bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy.\nTrường hợp, người sử dụng trái phép chất ma túy sau ngày 01/7/2025 mà đang còn một trong 04 thời hạn nêu trên thì có bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy không? Thời điểm xác định các thời hạn nêu trên là trước ngày 01/7/2025 hay sau ngày 01/7/2025 (ngày Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự có hiệu lực thi hành)? (TAND tỉnh Nghệ An) Trả lời:\nTheo quy định tại Điều 256a của Bộ luật Hình sự thì người nào sử dụng trái phép chất ma túy mà đang còn một trong 04 thời hạn nêu trên thì bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy. Như vậy, điều luật không quy định cụ thể các thời hạn nêu trên được xác định từ thời điểm nào, tuy nhiên, nếu xác định 04 thời hạn này phải từ sau ngày 01/7/2025 thì chưa phù hợp, sẽ dẫn đến hiệu lực thi hành quy định tại Điều 256a của Bộ luật Hình sự lùi sau thời điểm có hiệu lực thi hành của Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự.\nDo vậy, nếu người...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "243",
+      "citedEdition": "2015",
+      "citedArticleNum": "256a",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 9",
+      "sourceRef": "Câu 9 — Theo quy định tại khoản 1 Điều 256a của Bộ luật Hình sự thì người nào: (1)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 256a BLHS 2015 (quy đổi tương ứng Điều 243 BLHS 2026).",
+      "excerpt": "Câu 9. Theo quy định tại khoản 1 Điều 256a của Bộ luật Hình sự thì người nào: (1) đang trong thời hạn cai nghiện ma túy hoặc điều trị nghiện các chất ma túy bằng thuốc thay thế; (2) đang trong thời hạn quản lý sau cai nghiện ma túy; (3) đang trong thời hạn 02 năm kể từ ngày hết thời hạn quản lý sau cai nghiện ma túy và trong thời hạn quản lý người sử dụng trái phép chất ma túy;\n(4) đang trong thời hạn 02 năm kể từ khi tự ý chấm dứt cai nghiện ma túy tự nguyện hoặc điều trị nghiện các chất ma túy bằng thuốc thay thế mà sử dụng trái phép chất ma túy thì bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy.\nTrường hợp, người sử dụng trái phép chất ma túy sau ngày 01/7/2025 mà đang còn một trong 04 thời hạn nêu trên thì có bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy không? Thời điểm xác định các thời hạn nêu trên là trước ngày 01/7/2025 hay sau ngày 01/7/2025 (ngày Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự có hiệu lực thi hành)? (TAND tỉnh Nghệ An) Trả lời:\nTheo quy định tại Điều 256a của Bộ luật Hình sự thì người nào sử dụng trái phép chất ma túy mà đang còn một trong 04 thời hạn nêu trên thì bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy. Như vậy, điều luật không quy định cụ thể các thời hạn nêu trên được xác định từ thời điểm nào, tuy nhiên, nếu xác định 04 thời hạn này phải từ sau ngày 01/7/2025 thì chưa phù hợp, sẽ dẫn đến hiệu lực thi hành quy định tại Điều 256a của Bộ luật Hình sự lùi sau thời điểm có hiệu lực thi hành của Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự.\nDo vậy, nếu người..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "243",
+      "citedEdition": "2015",
+      "citedArticleNum": "256a",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 10",
+      "sourceRef": "Câu 10 — Người nghiện ma túy đăng ký cai nghiện tự nguyện tại gia đình, cộng đồng ho",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 256a BLHS 2015 (quy đổi tương ứng Điều 243 BLHS 2026).",
+      "excerpt": "Câu 10. Người nghiện ma túy đăng ký cai nghiện tự nguyện tại gia đình, cộng đồng hoặc điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế nhưng không có quyết định cai nghiện ma túy tự nguyện của Chủ tịch Ủy ban nhân dân cấp xã thì họ có bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy theo quy định tại Điều 256a của Bộ luật Hình sự không?\n(TAND tỉnh Lào Cai)\nTrả lời:\nTheo quy định tại Điều 30 của Luật Phòng, chống ma túy năm 2021 và Điều 30 của Nghị định số 116/2021/NĐ-CP ngày 21/12/2021 quy định chi tiết một số điều của Luật Phòng, chống ma túy, Luật Xử lý vi phạm hành chính về cai nghiện ma túy và quản lý sau cai nghiện ma túy thì người nghiện ma túy đăng ký cai nghiện tự nguyện tại gia đình, cộng đồng hoặc điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế phải có quyết định cai nghiện ma túy tự nguyện của Chủ tịch Ủy ban nhân dân cấp xã. Quyết định này là căn cứ, cơ sở xác định người nghiện ma túy đã hoặc đang tự nguyện cai nghiện ma túy tại gia đình, cộng đồng. Do đó, nếu người sử dụng trái phép chất ma túy không có Quyết định cai nghiện ma túy tự nguyện tại gia đình, cộng đồng của Chủ tịch Ủy ban nhân dân xã thì không có cơ sở xem xét, truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy theo quy định tại Điều 256a của Bộ luật Hình sự."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "156",
+      "citedEdition": "2015",
+      "citedArticleNum": "173",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 11",
+      "sourceRef": "Câu 11 — Nguyễn Văn A đã có 01 tiền án về Tội trộm cắp tài sản chưa được xóa án tích",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 173 BLHS 2015 (quy đổi tương ứng Điều 156 BLHS 2026).",
+      "excerpt": "Câu 11. Nguyễn Văn A đã có 01 tiền án về Tội trộm cắp tài sản chưa được xóa án tích, sau đó A lại thực hiện 02 hành vi trộm cắp, trong đó: 01 hành vi đủ định lượng, 01 hành vi không đủ định lượng của Tội trộm cắp tài sản theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự. Trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản với tình tiết là tái phạm hay phạm tội 02 lần trở lên? (TAND tỉnh An Giang) Trả lời:\nĐối với hành vi trộm cắp tài sản đủ định lượng theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự thì A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản, nếu có đủ yếu tố cấu thành tội phạm (phạm tội lần 01).\nĐối với hành vi trộm cắp tài sản không đủ định lượng theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự nhưng do trước đó A đã bị kết án về Tội trộm cắp tài sản, chưa được xóa án tích. Do vậy, căn cứ quy định tại khoản 1 Điều 52 của Bộ luật Hình sự, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản, nếu có đủ yếu tố cấu thành tội phạm (phạm tội lần 02).\nDo vậy, trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản theo quy định tại Điều 173 của Bộ luật Hình sự với tình tiết tăng nặng “phạm tội 02 lần trở lên”.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "55",
+      "citedEdition": "2015",
+      "citedArticleNum": "52",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 11",
+      "sourceRef": "Câu 11 — Nguyễn Văn A đã có 01 tiền án về Tội trộm cắp tài sản chưa được xóa án tích",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 52 BLHS 2015 (quy đổi tương ứng Điều 55 BLHS 2026).",
+      "excerpt": "Câu 11. Nguyễn Văn A đã có 01 tiền án về Tội trộm cắp tài sản chưa được xóa án tích, sau đó A lại thực hiện 02 hành vi trộm cắp, trong đó: 01 hành vi đủ định lượng, 01 hành vi không đủ định lượng của Tội trộm cắp tài sản theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự. Trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản với tình tiết là tái phạm hay phạm tội 02 lần trở lên? (TAND tỉnh An Giang) Trả lời:\nĐối với hành vi trộm cắp tài sản đủ định lượng theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự thì A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản, nếu có đủ yếu tố cấu thành tội phạm (phạm tội lần 01).\nĐối với hành vi trộm cắp tài sản không đủ định lượng theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự nhưng do trước đó A đã bị kết án về Tội trộm cắp tài sản, chưa được xóa án tích. Do vậy, căn cứ quy định tại khoản 1 Điều 52 của Bộ luật Hình sự, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản, nếu có đủ yếu tố cấu thành tội phạm (phạm tội lần 02).\nDo vậy, trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản theo quy định tại Điều 173 của Bộ luật Hình sự với tình tiết tăng nặng “phạm tội 02 lần trở lên”.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "156",
+      "citedEdition": "2015",
+      "citedArticleNum": "173",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 11",
+      "sourceRef": "Câu 11 — Nguyễn Văn A đã có 01 tiền án về Tội trộm cắp tài sản chưa được xóa án tích",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 173 BLHS 2015 (quy đổi tương ứng Điều 156 BLHS 2026).",
+      "excerpt": "Câu 11. Nguyễn Văn A đã có 01 tiền án về Tội trộm cắp tài sản chưa được xóa án tích, sau đó A lại thực hiện 02 hành vi trộm cắp, trong đó: 01 hành vi đủ định lượng, 01 hành vi không đủ định lượng của Tội trộm cắp tài sản theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự. Trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản với tình tiết là tái phạm hay phạm tội 02 lần trở lên? (TAND tỉnh An Giang) Trả lời:\nĐối với hành vi trộm cắp tài sản đủ định lượng theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự thì A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản, nếu có đủ yếu tố cấu thành tội phạm (phạm tội lần 01).\nĐối với hành vi trộm cắp tài sản không đủ định lượng theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự nhưng do trước đó A đã bị kết án về Tội trộm cắp tài sản, chưa được xóa án tích. Do vậy, căn cứ quy định tại khoản 1 Điều 52 của Bộ luật Hình sự, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản, nếu có đủ yếu tố cấu thành tội phạm (phạm tội lần 02).\nDo vậy, trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản theo quy định tại Điều 173 của Bộ luật Hình sự với tình tiết tăng nặng “phạm tội 02 lần trở lên”."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "237",
+      "citedEdition": "2015",
+      "citedArticleNum": "251",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 12",
+      "sourceRef": "Câu 12 — Nguyễn Văn A hỏi mua ma túy của Nguyễn Văn B để sử dụng. B đồng ý bán ma tú",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 251 BLHS 2015 (quy đổi tương ứng Điều 237 BLHS 2026).",
+      "excerpt": "Câu 12. Nguyễn Văn A hỏi mua ma túy của Nguyễn Văn B để sử dụng. B đồng ý bán ma túy và đã nhận tiền của A. B mua ma túy của C theo số lượng mà A đã đặt. Trên đường mang ma túy về giao cho A thì B bị thu giữ số ma túy trên. Trường hợp này, A phạm Tội mua bán trái phép chất ma túy hay Tội tàng trữ trái phép chất ma túy (thuộc trường hợp phạm tội chưa đạt? (TAND tỉnh Quảng Ninh) Trả lời:\nTrường hợp này, Nguyễn Văn A đã chuyển tiền của mình để mua ma túy từ B và B đã mua ma túy của C theo số lượng mà A đã đặt. Do đó, hành vi của A đã đủ yếu tố cấu thành Tội mua bán trái phép chất ma túy quy định tại Điều 251 của Bộ luật Hình sự với vai trò đồng phạm."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "374",
+      "citedEdition": "2015",
+      "citedArticleNum": "357",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 13",
+      "sourceRef": "Câu 13 — Vụ án có nhiều bị cáo, sau khi xét xử sơ thẩm một số bị cáo không kháng cáo",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 357 BLTTHS 2015 (quy đổi tương ứng Điều 374 BLTTHS 2026).",
+      "excerpt": "Câu 13. Vụ án có nhiều bị cáo, sau khi xét xử sơ thẩm một số bị cáo không kháng cáo và bản án sơ thẩm có hiệu lực đối với bị cáo này. Một số bị cáo kháng cáo xin giảm hình phạt. Khi xét xử phúc thẩm, Tòa án cấp phúc thẩm có quyền hủy toàn bộ bản án sơ thẩm (bao gồm cả phần bản án có hiệu lực) để điều tra, xét xử lại theo hướng tăng nặng hay không? (Vụ Giám đốc, kiểm tra I) Trả lời:\nTheo quy định tại khoản 2 Điều 357 của Bộ luật Tố tụng hình sự thì khi có kháng nghị của Viện kiểm sát, kháng cáo của bị hại thì Hội đồng xét xử phúc thẩm có thể: (1) Tăng hình phạt, áp dụng điều, khoản của Bộ luật Hình sự về tội nặng hơn; áp dụng hình phạt bổ sung; áp dụng biện pháp tư pháp; (2) Tăng mức bồi thường thiệt hại; (3) Chuyển sang hình phạt khác thuộc loại nặng hơn; (4) Không cho bị cáo hưởng án treo.\nĐối với trường hợp này, vụ án chỉ có kháng cáo của bị cáo mà không có kháng cáo của bị hại, kháng nghị của Viện kiểm sát. Do vậy, Tòa án cấp phúc thẩm không có quyền hủy toàn bộ bản án sơ thẩm (bao gồm cả phần bản án có hiệu lực) để điều tra, xét xử lại theo hướng tăng nặng mà kiến nghị Tòa án có thẩm quyền kháng nghị theo thẩm quyền giám đốc thẩm.",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "63",
+      "citedEdition": "2015",
+      "citedArticleNum": "60",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 14",
+      "sourceRef": "Câu 14 — A bị xử phạt 05 năm tù về Tội giết người, chấp hành hình phạt tù trong trại",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 60 BLHS 2015 (quy đổi tương ứng Điều 63 BLHS 2026).",
+      "excerpt": "Câu 14. A bị xử phạt 05 năm tù về Tội giết người, chấp hành hình phạt tù trong trại giam được hơn 02 năm thì bỏ trốn khỏi nơi giam, cơ quan có thẩm quyền không ra lệnh truy nã ngay mà hơn 14 năm sau mới ra Lệnh truy nã;\nđến nay vẫn chưa bắt được. Trường hợp này A có được hưởng thời hiệu thi hành bản án hay không? (Vụ Giám đốc, kiểm tra I) Trả lời:\nTheo quy định tại khoản 1 Điều 60 của Bộ luật Hình sự thì: “Thời hiệu thi hành bản án hình sự là thời hạn do Bộ luật này quy định mà khi hết thời hạn đó người bị kết án, pháp nhân thương mại bị kết án không phải chấp hành bản án đã tuyên”.\nTrường hợp này, A đã thi hành bản án được hơn 02 năm thì bỏ trốn, nên phải xác định A là người đang chấp hành bản án, mà không phải là chưa chấp hành bản án (hoặc đã được hoãn, tạm đình chỉ chấp hành bản án) để xem xét có được hưởng thời hiệu thi hành án hay không. Hơn nữa, người phải chấp hành án phạt tù buộc phải biết việc chấp hành bản án của Tòa án. Do đó, trường hợp này A không được hưởng thời hiệu thi hành bản án.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "52",
+      "citedEdition": "2015",
+      "citedArticleNum": "49",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 15",
+      "sourceRef": "Câu 15 — Trường hợp người đang chấp hành hình phạt tù bị áp dụng biện pháp bắt buộc",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 49 BLHS 2015 (quy đổi tương ứng Điều 52 BLHS 2026).",
+      "excerpt": "Câu 15. Trường hợp người đang chấp hành hình phạt tù bị áp dụng biện pháp bắt buộc chữa bệnh theo quyết định của Tòa án nhưng đến thời điểm hết thời hạn chấp hành án phạt tù vẫn chưa khỏi bệnh thì Tòa án giải quyết như thế nào? (TAND thành phố Hải phòng) Trả lời:\nKhoản 3 Điều 49 của Bộ luật Hình sự quy định:\n“3. Đối với người đang chấp hành hình phạt tù mà bị bệnh tới mức mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình, thì căn cứ vào kết luận giám định pháp y, giám định pháp y tâm thần, Tòa án có thể quyết định đưa họ vào một cơ sở khám bệnh, chữa bệnh để bắt buộc chữa bệnh...\nThời gian bắt buộc chữa bệnh được trừ vào thời hạn chấp hành hình phạt tù.”\nNhư vậy, trường hợp người đang chấp hành hình phạt tù bị áp dụng biện pháp bắt buộc chữa bệnh theo quyết định của Tòa án thì thời gian bắt buộc chữa bệnh được trừ vào thời hạn chấp hành hình phạt tù. Nếu đến thời điểm hết thời hạn chấp hành án phạt tù người đó vẫn chưa khỏi bệnh thì Toà án căn cứ điểm b khoản 2 Điều 44 của Bộ luật Tố tụng hình sự ra quyết định đình chỉ biện pháp bắt buộc chữa bệnh.",
+      "citedClause": "Khoản 3",
+      "clause2026": "Khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "48",
+      "citedEdition": "2015",
+      "citedArticleNum": "44",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 15",
+      "sourceRef": "Câu 15 — Trường hợp người đang chấp hành hình phạt tù bị áp dụng biện pháp bắt buộc",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 44 BLTTHS 2015 (quy đổi tương ứng Điều 48 BLTTHS 2026).",
+      "excerpt": "Câu 15. Trường hợp người đang chấp hành hình phạt tù bị áp dụng biện pháp bắt buộc chữa bệnh theo quyết định của Tòa án nhưng đến thời điểm hết thời hạn chấp hành án phạt tù vẫn chưa khỏi bệnh thì Tòa án giải quyết như thế nào? (TAND thành phố Hải phòng) Trả lời:\nKhoản 3 Điều 49 của Bộ luật Hình sự quy định:\n“3. Đối với người đang chấp hành hình phạt tù mà bị bệnh tới mức mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình, thì căn cứ vào kết luận giám định pháp y, giám định pháp y tâm thần, Tòa án có thể quyết định đưa họ vào một cơ sở khám bệnh, chữa bệnh để bắt buộc chữa bệnh...\nThời gian bắt buộc chữa bệnh được trừ vào thời hạn chấp hành hình phạt tù.”\nNhư vậy, trường hợp người đang chấp hành hình phạt tù bị áp dụng biện pháp bắt buộc chữa bệnh theo quyết định của Tòa án thì thời gian bắt buộc chữa bệnh được trừ vào thời hạn chấp hành hình phạt tù. Nếu đến thời điểm hết thời hạn chấp hành án phạt tù người đó vẫn chưa khỏi bệnh thì Toà án căn cứ điểm b khoản 2 Điều 44 của Bộ luật Tố tụng hình sự ra quyết định đình chỉ biện pháp bắt buộc chữa bệnh.",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "55",
+      "citedEdition": "2015",
+      "citedArticleNum": "52",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Nguyễn Văn A dùng xe mô tô chở Nguyễn Thị B là người dưới 16 tuổi gây tai n",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 52 BLHS 2015 (quy đổi tương ứng Điều 55 BLHS 2026).",
+      "excerpt": "Câu 16. Nguyễn Văn A dùng xe mô tô chở Nguyễn Thị B là người dưới 16 tuổi gây tai nạn giao thông, hậu quả B chết. A bị truy cứu trách nhiệm hình sự về Tội vi phạm quy định về tham gia giao thông đường bộ. Trường hợp này, A có bị áp dụng tình tiết tăng nặng trách nhiệm hình sự “Phạm tội đối với người dưới 16 tuổi” theo quy định tại điểm i khoản 1 Điều 52 của Bộ luật Hình sự không? (TAND tỉnh Hậu Giang cũ - TAND TP. Cần Thơ mới) Trả lời:\nKhách thể bị xâm phạm của Tội vi phạm quy định về tham gia giao thông đường bộ (Điều 260 của Bộ luật Hình sự) là trật tự an toàn giao thông đường bộ.\nA không có mục đích xâm phạm đến tính mạng, sức khỏe của B. Do đó, A không bị áp dụng tình tiết tăng nặng trách nhiệm hình sự “Phạm tội đối với người dưới 16 tuổi” theo đểm i khoản 1 Điều 52 của Bộ luật Hình sự.",
+      "citedClause": "điểm i khoản 1",
+      "clause2026": "điểm k khoản 1 (2015: điểm i khoản 1)",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "k"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "247",
+      "citedEdition": "2015",
+      "citedArticleNum": "260",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Nguyễn Văn A dùng xe mô tô chở Nguyễn Thị B là người dưới 16 tuổi gây tai n",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 260 BLHS 2015 (quy đổi tương ứng Điều 247 BLHS 2026).",
+      "excerpt": "Câu 16. Nguyễn Văn A dùng xe mô tô chở Nguyễn Thị B là người dưới 16 tuổi gây tai nạn giao thông, hậu quả B chết. A bị truy cứu trách nhiệm hình sự về Tội vi phạm quy định về tham gia giao thông đường bộ. Trường hợp này, A có bị áp dụng tình tiết tăng nặng trách nhiệm hình sự “Phạm tội đối với người dưới 16 tuổi” theo quy định tại điểm i khoản 1 Điều 52 của Bộ luật Hình sự không? (TAND tỉnh Hậu Giang cũ - TAND TP. Cần Thơ mới) Trả lời:\nKhách thể bị xâm phạm của Tội vi phạm quy định về tham gia giao thông đường bộ (Điều 260 của Bộ luật Hình sự) là trật tự an toàn giao thông đường bộ.\nA không có mục đích xâm phạm đến tính mạng, sức khỏe của B. Do đó, A không bị áp dụng tình tiết tăng nặng trách nhiệm hình sự “Phạm tội đối với người dưới 16 tuổi” theo đểm i khoản 1 Điều 52 của Bộ luật Hình sự."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "55",
+      "citedEdition": "2015",
+      "citedArticleNum": "52",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 16",
+      "sourceRef": "Câu 16 — Nguyễn Văn A dùng xe mô tô chở Nguyễn Thị B là người dưới 16 tuổi gây tai n",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 52 BLHS 2015 (quy đổi tương ứng Điều 55 BLHS 2026).",
+      "excerpt": "Câu 16. Nguyễn Văn A dùng xe mô tô chở Nguyễn Thị B là người dưới 16 tuổi gây tai nạn giao thông, hậu quả B chết. A bị truy cứu trách nhiệm hình sự về Tội vi phạm quy định về tham gia giao thông đường bộ. Trường hợp này, A có bị áp dụng tình tiết tăng nặng trách nhiệm hình sự “Phạm tội đối với người dưới 16 tuổi” theo quy định tại điểm i khoản 1 Điều 52 của Bộ luật Hình sự không? (TAND tỉnh Hậu Giang cũ - TAND TP. Cần Thơ mới) Trả lời:\nKhách thể bị xâm phạm của Tội vi phạm quy định về tham gia giao thông đường bộ (Điều 260 của Bộ luật Hình sự) là trật tự an toàn giao thông đường bộ.\nA không có mục đích xâm phạm đến tính mạng, sức khỏe của B. Do đó, A không bị áp dụng tình tiết tăng nặng trách nhiệm hình sự “Phạm tội đối với người dưới 16 tuổi” theo đểm i khoản 1 Điều 52 của Bộ luật Hình sự.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "116",
+      "citedEdition": "2015",
+      "citedArticleNum": "134",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 17",
+      "sourceRef": "Câu 17 — Trường hợp nhóm thanh, thiếu niên tụ tập, điều khiển mô tô, xe máy di chuyể",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 134 BLHS 2015 (quy đổi tương ứng Điều 116 BLHS 2026).",
+      "excerpt": "Câu 17. Trường hợp nhóm thanh, thiếu niên tụ tập, điều khiển mô tô, xe máy di chuyển tốc độ cao, lạng lách, đánh võng, mang theo hung khí nguy hiểm tìm đánh nhau để giải quyết mâu thuẫn thì bị truy cứu trách nhiệm hình sự theo quy định tại khoản 6 Điều 134 hay điểm b khoản 2 Điều 318 của Bộ luật Hình sự?\n(TAND khu vực 11, TAND thành phố Đà Nẵng)\nTrả lời:\nTheo quy định tại khoản 6 Điều 134 của Bộ luật Hình sự thì “Người nào chuẩn bị vũ khí, vật liệu nổ, hung khí nguy hiểm, a-xít nguy hiểm, hóa chất nguy hiểm hoặc thành lập hoặc tham gia nhóm tội phạm nhằm gây thương tích hoặc gây tổn hại cho sức khỏe của người khác thì bị phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm” và hướng dẫn tại tiểu mục 9 mục I Công văn số 163/TANDTC-PC ngày 10/9/2024 thì trường hợp này, nhóm thanh thiếu niên đã chuẩn bị hung khí nguy hiểm và xác định rõ được đối tượng mình sẽ gây thương tích hoặc gây tổn hại cho sức khỏe của họ. Do vậy, các đối tượng này bị truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích theo quy định tại khoản 6 Điều 134 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm.\nNếu nhóm thanh, thiếu niên dùng hung khí nguy hiểm là vũ khí quân dụng thì các đối tượng này bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự theo quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm theo hướng dẫn tại điểm c tiểu mục 1.2 mục 1 Công văn số 01/TANDTC-PC ngày 05/01/2026 của Tòa án nhân dân tối cao.",
+      "citedClause": "khoản 6",
+      "clause2026": "khoản 6",
+      "clauseMatchNums": [
+        "6"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "309",
+      "citedEdition": "2015",
+      "citedArticleNum": "318",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 17",
+      "sourceRef": "Câu 17 — Trường hợp nhóm thanh, thiếu niên tụ tập, điều khiển mô tô, xe máy di chuyể",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 318 BLHS 2015 (quy đổi tương ứng Điều 309 BLHS 2026).",
+      "excerpt": "Câu 17. Trường hợp nhóm thanh, thiếu niên tụ tập, điều khiển mô tô, xe máy di chuyển tốc độ cao, lạng lách, đánh võng, mang theo hung khí nguy hiểm tìm đánh nhau để giải quyết mâu thuẫn thì bị truy cứu trách nhiệm hình sự theo quy định tại khoản 6 Điều 134 hay điểm b khoản 2 Điều 318 của Bộ luật Hình sự?\n(TAND khu vực 11, TAND thành phố Đà Nẵng)\nTrả lời:\nTheo quy định tại khoản 6 Điều 134 của Bộ luật Hình sự thì “Người nào chuẩn bị vũ khí, vật liệu nổ, hung khí nguy hiểm, a-xít nguy hiểm, hóa chất nguy hiểm hoặc thành lập hoặc tham gia nhóm tội phạm nhằm gây thương tích hoặc gây tổn hại cho sức khỏe của người khác thì bị phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm” và hướng dẫn tại tiểu mục 9 mục I Công văn số 163/TANDTC-PC ngày 10/9/2024 thì trường hợp này, nhóm thanh thiếu niên đã chuẩn bị hung khí nguy hiểm và xác định rõ được đối tượng mình sẽ gây thương tích hoặc gây tổn hại cho sức khỏe của họ. Do vậy, các đối tượng này bị truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích theo quy định tại khoản 6 Điều 134 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm.\nNếu nhóm thanh, thiếu niên dùng hung khí nguy hiểm là vũ khí quân dụng thì các đối tượng này bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự theo quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm theo hướng dẫn tại điểm c tiểu mục 1.2 mục 1 Công văn số 01/TANDTC-PC ngày 05/01/2026 của Tòa án nhân dân tối cao.",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "295",
+      "citedEdition": "2015",
+      "citedArticleNum": "304",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 17",
+      "sourceRef": "Câu 17 — Trường hợp nhóm thanh, thiếu niên tụ tập, điều khiển mô tô, xe máy di chuyể",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 304 BLHS 2015 (quy đổi tương ứng Điều 295 BLHS 2026).",
+      "excerpt": "Câu 17. Trường hợp nhóm thanh, thiếu niên tụ tập, điều khiển mô tô, xe máy di chuyển tốc độ cao, lạng lách, đánh võng, mang theo hung khí nguy hiểm tìm đánh nhau để giải quyết mâu thuẫn thì bị truy cứu trách nhiệm hình sự theo quy định tại khoản 6 Điều 134 hay điểm b khoản 2 Điều 318 của Bộ luật Hình sự?\n(TAND khu vực 11, TAND thành phố Đà Nẵng)\nTrả lời:\nTheo quy định tại khoản 6 Điều 134 của Bộ luật Hình sự thì “Người nào chuẩn bị vũ khí, vật liệu nổ, hung khí nguy hiểm, a-xít nguy hiểm, hóa chất nguy hiểm hoặc thành lập hoặc tham gia nhóm tội phạm nhằm gây thương tích hoặc gây tổn hại cho sức khỏe của người khác thì bị phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm” và hướng dẫn tại tiểu mục 9 mục I Công văn số 163/TANDTC-PC ngày 10/9/2024 thì trường hợp này, nhóm thanh thiếu niên đã chuẩn bị hung khí nguy hiểm và xác định rõ được đối tượng mình sẽ gây thương tích hoặc gây tổn hại cho sức khỏe của họ. Do vậy, các đối tượng này bị truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích theo quy định tại khoản 6 Điều 134 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm.\nNếu nhóm thanh, thiếu niên dùng hung khí nguy hiểm là vũ khí quân dụng thì các đối tượng này bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự theo quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm theo hướng dẫn tại điểm c tiểu mục 1.2 mục 1 Công văn số 01/TANDTC-PC ngày 05/01/2026 của Tòa án nhân dân tối cao."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "296",
+      "citedEdition": "2015",
+      "citedArticleNum": "305",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 18",
+      "sourceRef": "Câu 18 — Nguyễn Văn A có hành vi tàng trữ 01 khẩu súng kíp và 100 gam thuốc nổ. A kh",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 305 BLHS 2015 (quy đổi tương ứng Điều 296 BLHS 2026).",
+      "excerpt": "Câu 18. Nguyễn Văn A có hành vi tàng trữ 01 khẩu súng kíp và 100 gam thuốc nổ. A khai thuốc nổ dùng để làm mồi nổ của súng, súng kíp dùng để đi săn thú rừng. Hành vi tàng trữ 01 khẩu súng kíp của A bị xử phạt vi phạm hành chính theo quy định tại khoản 4 Điều 11 Nghị định số 144/2021/NĐ-CP.\nĐối với hành vi tàng trữ thuốc nổ của A có bị truy cứu trách nhiệm hình sự về Tội tàng trữ trái phép vật liệu nổ theo quy định tại Điều 305 của Bộ luật Hình sự không? (TAND tỉnh Điện Biên) Trả lời:\nTheo quy định tại điểm a khoản 7 Điều 3 của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ và hướng dẫn tại khoản 4 Điều 2 của Nghị quyết số 03/2022/NQ-HĐTP ngày 09/9/2022 thì thuốc nổ là vật liệu nổ. Do vậy, hành vi tàng trữ 100 gam thuốc nổ của Nguyễn Văn A bị truy cứu trách nhiệm hình sự về Tội tàng trữ trái phép vật liệu nổ theo quy định tại Điều 305 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "390",
+      "citedEdition": "2015",
+      "citedArticleNum": "373",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 19",
+      "sourceRef": "Câu 19 — Tòa án nhân dân khu vực xét xử sơ thẩm 03 bị cáo, sau khi xét xử sơ thẩm 01",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 373 BLTTHS 2015 (quy đổi tương ứng Điều 390 BLTTHS 2026).",
+      "excerpt": "Câu 19: Tòa án nhân dân khu vực xét xử sơ thẩm 03 bị cáo, sau khi xét xử sơ thẩm 01 bị cáo đầu vụ có kháng cáo xin giảm nhẹ hình phạt (02 bị cáo không có kháng cáo). Toà án nhân dân tỉnh xét xử phúc thẩm, nhận định: Vụ án không có kháng nghị của Viện kiểm sát, bị cáo chỉ kháng cáo xin giảm nhẹ hình phạt, do đó để không làm xấu đi tình trạng của bị cáo nên Hội đồng xét xử xét thấy cần giữ nguyên Bản án hình sự sơ thẩm. Vì vậy, không chấp nhận kháng cáo của bị cáo, giữ nguyên Bản án hình sự sơ thẩm. Trường hợp này, Chánh án Toà án nhân dân tỉnh có thẩm quyền kháng nghị giám đốc thẩm đối với Bản án hình sự sơ thẩm của Toà án nhân dân khu vực theo hướng tăng mức hình phạt đối với cả 03 bị cáo hay không? (TAND tỉnh Quảng Ngãi) Trả lời:\nTòa án nhân dân khu vực xét xử sơ thẩm, Tòa án nhân dân cấp tỉnh đã xét xử phúc thẩm. Căn cứ khoản 1 Điều 373 của Bộ luật Tố tụng hình sự, người có thẩm quyền kháng nghị giám đốc thẩm là Chánh án Tòa án nhân dân tối cao.\nTrường hợp này, Chánh án Toà án nhân dân tỉnh không có thẩm quyền kháng nghị giám đốc thẩm đối với Bản án hình sự sơ thẩm của Tòa án nhân dân khu vực.",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "68",
+      "citedEdition": "2015",
+      "citedArticleNum": "65",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 20",
+      "sourceRef": "Câu 20 — Điều 124 của Luật Tư pháp người chưa thành niên quy định Tòa án ấn định thờ",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 65 BLHS 2015 (quy đổi tương ứng Điều 68 BLHS 2026).",
+      "excerpt": "Câu 20. Điều 124 của Luật Tư pháp người chưa thành niên quy định Tòa án ấn định thời gian thử thách cho người chưa thành niên phạm tội được hưởng án treo từ 01 năm đến 03 năm. Tuy nhiên, Tòa án có được ấn định thời gian thử thách cho người phạm tội là người chưa thành niên được hưởng án treo bằng 02 lần mức hình phạt tù như người đã thành niên không? (TAND thành phố Hà Nội) Trả lời:\nTheo quy định tại Điều 124 của Luật Tư pháp người chưa thành niên thì thời gian thử thách đối với người chưa thành niên được hưởng án treo là từ 01 năm đến 03 năm, Luật cũng không quy định thời gian thử thách đó nhất thiết phải bằng 02 lần mức hình phạt tù. Do đó, trong trường hợp này, Tòa án không được ấn định thời gian thử thách bằng 02 lần mức hình phạt tù, Tòa án có thể ấn định thời gian thử thách bằng với mức hình phạt tù nhưng chỉ được từ 01 năm đến 03 năm.\nLiên quan đến vấn đề này, trước đây, cơ quan có thẩm quyền áp dụng theo Nghị quyết của Hội đồng Thẩm phán hướng dẫn áp dụng Điều 65 của Bộ luật hình sự về án treo. Tuy nhiên, sau khi Luật Tư pháp người chưa thành niên có hiệu lực thì thì áp dụng theo quy định của Luật Tư pháp người chưa thành niên. Theo đó, không được ấn định thời gian thử thách bằng 02 lần mức hình phạt tù đối với người chưa thành niên.\nGhi chú (2 — Câu 19): Vụ 1 có ý kiến: Đối với phần bản án, quyết định sơ thẩm có hiệu lực pháp luật thì thẩm quyền kháng nghị của Chánh án TAND cấp tỉnh. Đối với phần bản án, quyết định có kháng cáo, kháng nghị thì thuộc thẩm quyền kháng nghị của Chánh án TANDTC."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "54",
+      "citedEdition": "2015",
+      "citedArticleNum": "51",
+      "mappedFromOld": true,
+      "sectionAnchor": "Câu 24",
+      "sourceRef": "Câu 24 — Khoản 4 Điều 12 của Luật Tư pháp người chưa thành niên quy định Tòa án chỉ",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 51 BLHS 2015 (quy đổi tương ứng Điều 54 BLHS 2026).",
+      "excerpt": "Câu 24. Khoản 4 Điều 12 của Luật Tư pháp người chưa thành niên quy định Tòa án chỉ áp dụng hình phạt tù có thời hạn đối với người chưa thành niên phạm tội khi xét thấy hình phạt và các biện pháp khác không có tác dụng răn đe, phòng ngừa. Tuy nhiên, trường hợp người chưa thành niên phạm tội chỉ có 01 tình tiết giảm nhẹ “Thành khẩn khai báo, ăn năn hối cải” theo điểm s khoản 1 Điều 51 của Bộ luật Hình sự thì có bị áp dụng hình phạt và các biện pháp khác ngoài hình phạt tù hay không? (TAND tỉnh Thanh Hóa) Trả lời:\nTrước hết, cần phải nhận thức rõ mục đích của hình phạt tù áp dụng đối với người chưa thành niên đầu tiên là nhằm giáo dục họ, chỉ khi thấy việc áp dụng biện pháp xử lý chuyển hướng không hiệu quả thì Tòa án mới áp dụng hình phạt tù đối với họ. Mục đích này khác với mục đích của việc áp dụng hình phạt theo quy định của Bộ luật Hình sự - nhằm trừng trị người phạm tội, rồi mới đến giáo dục.\nDo vậy, khi xem xét, quyết định hình phạt đối với người chưa thành niên phạm tội, Tòa án cần phải xem xét, đánh giá tính chất, mức độ nguy hiểm của hành vi phạm tội, các tình tiết tăng nặng, giảm nhẹ trách nhiệm hình sự cũng như khả năng giáo dục, phục hồi của người chưa thành niên để quyết định hình phạt bảo đảm phù hợp với hoàn cảnh, độ tuổi, đặc điểm tâm sinh lý của người chưa thành niên mà không nhất thiết phải căn cứ bị cáo có một tình tiết giảm nhẹ (3).\nGhi chú (3): Vụ Giám đốc kiểm tra III đề nghị thêm nội dung này",
+      "citedClause": "điểm s khoản 1",
+      "clause2026": "điểm s khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "s"
+      ]
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "237",
+      "citedNum": "251",
+      "citedEdition": "2015",
+      "label": "Đ.251 (2015) → Đ.237 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "234",
+      "citedNum": "248",
+      "citedEdition": "2015",
+      "label": "Đ.248 (2015) → Đ.234 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "184",
+      "citedNum": "201",
+      "citedEdition": "2015",
+      "label": "Đ.201 (2015) → Đ.184 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "247",
+      "citedNum": "260",
+      "citedEdition": "2015",
+      "label": "Đ.260 (2015) → Đ.247 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "55",
+      "citedNum": "52",
+      "citedEdition": "2015",
+      "label": "Đ.52 (2015) → Đ.55 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "297",
+      "citedNum": "306",
+      "citedEdition": "2015",
+      "label": "Đ.306 (2015) → Đ.297 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "124",
+      "citedNum": "142",
+      "citedEdition": "2015",
+      "label": "Đ.142 (2015) → Đ.124 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "127",
+      "citedNum": "145",
+      "citedEdition": "2015",
+      "label": "Đ.145 (2015) → Đ.127 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "309",
+      "citedNum": "318",
+      "citedEdition": "2015",
+      "label": "Đ.318 (2015) → Đ.309 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "333",
+      "citedNum": "341",
+      "citedEdition": "2015",
+      "label": "Đ.341 (2015) → Đ.333 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "TỔNG HỢP",
+    "NỘI DUNG GIẢI ĐÁP HỘI ĐỒNG THẨM PHÁN GIẢI ĐÁP",
+    "TRỰC TUYẾN TẠI HỘI NGHỊ NGÀY 01/4/2026",
+    "(Đã tiếp thu ý kiến của các Tổ Thẩm phán, Thành viên Hội đồng Thẩm phán)",
+    "I. VỀ HÌNH SỰ, TỐ TỤNG HÌNH SỰ, THI HÀNH ÁN HÌNH SỰ VÀ",
+    "TƯ PHÁP NGƯỜI CHƯA THÀNH NIÊN (24 câu)",
+    "Câu 1. Người phạm tội bị tuyên hình phạt tử hình (trước ngày 01/7/2025) về Tội sản xuất trái phép chất ma túy (Điều 248) hoặc Tội mua bán trái phép chất ma túy (Điều 251) với khối lượng ma túy rất lớn nhưng họ không phải là chủ mưu, cầm đầu, chỉ huy hoặc không có hai tình tiết tăng nặng trở lên thì họ có được chuyển hình phạt tử hình thành tù chung thân không? (TAND thành phố Hồ Chí Minh) Trả lời:",
+    "Theo quy định tại điểm b khoản 3 Điều 4 của Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự thì hình phạt tử hình đã tuyên trước ngày 01/7/2025 đối với người phạm tội về Tội sản xuất trái phép chất ma túy (Điều 248) hoặc Tội mua bán trái phép chất ma túy (Điều 251) mà chưa thi hành án thì được chuyển hình phạt tử hình thành tù chung thân nếu khối lượng, thể tích chất ma túy được xác định trong bản án để quyết định hình phạt lớn hơn khối lượng, thể tích chất ma túy thấp nhất quy định tại khoản 5 Điều 248 hoặc khoản 5 Điều 251 của Bộ luật Hình sự mà người phạm tội không phải là người chủ mưu, cầm đầu, chỉ huy hoặc không có 02 tình tiết tăng nặng trở lên.",
+    "Do đó, trường hợp này, nếu bản án không nhận định người phạm tội là người chủ mưu, cầm đầu hoặc chỉ huy hoặc không nhận định họ có 02 tình tiết tăng nặng trách nhiệm hình sự trở lên theo hướng dẫn tại Điều 5 của Nghị quyết số 03/2025/NQ-HĐTP ngày 30/9/2025 hướng dẫn áp dụng một số quy định về chuyển hình phạt tử hình thành tù chung thân thì Tòa án xem xét, quyết định chuyển hình phạt tử hình thành tù chung thân đối với người phạm tội, không phụ thuộc vào khối lượng, thể tích chất ma túy được xác định trong bản án.",
+    "Câu 2. Khi xử lý vật, tiền có liên quan trong vụ án hình sự về Tội cho vay lãi nặng trong giao dịch dân sự, cơ quan có thẩm quyền căn cứ vào tổng số tiền cho vay qua nhiều lần giao dịch hay chỉ căn cứ vào số tiền gốc ban đầu? (TAND thành phố Hồ Chí Minh) Trả lời:",
+    "Theo hướng dẫn tại điểm a khoản 1 Điều 5 của Nghị quyết số 01/2021/NQ- HĐTP ngày 20/12/2021 thì phải tịch thu, sung quỹ nhà nước đối với khoản tiền, tài sản khác mà người phạm tội dùng để cho vay. Theo đó, tùy từng trường hợp xử lý như sau:",
+    "- Trường hợp cho vay nhiều lần nhưng mỗi lần giao dịch có số tiền gốc là độc lập, không liên quan đến nhau thì số tiền cho vay là tổng số tiền gốc của từng lần giao dịch.",
+    "Ví dụ: Lần 1, Nguyễn Văn A cho Nguyễn Văn B vay với số tiền gốc là 10.000.000 đồng trong thời hạn 07 ngày với số tiền lãi là 1.400.000 đồng (20.000 đồng/1.000.000 đồng/01 ngày). Lần 2, A lại tiếp tục cho B vay với số tiền 50.000.000 đồng trong thời hạn 7 ngày, với số tiền lãi là 7.000.000 đồng. Trường hợp này, tổng số tiền gốc ban đầu được xác định là 60.000.000 đồng.",
+    "- Trường hợp cho vay nhiều lần nhưng lần giao dịch sau có số tiền cho vay là số tiền gốc ban đầu cộng với tiền lãi của lần trước mà chưa trả thì số tiền cho vay là số tiền gốc ban đầu.",
+    "Ví dụ: Nguyễn Văn A cho Nguyễn Văn B vay lần 1 với số tiền gốc là 10.000.000 đồng trong thời hạn 07 ngày với lãi suất là 1.400.000 đồng(20.000 đồng/1.000.000 đồng/01 ngày). Nhưng đến hạn B không trả được nợ cho A nên A tiếp tục lập giấy vay nợ lần 2 với tổng số tiền gốc là 11.400.000 đồng (cả tiền gốc và lãi lần 1) trong thời hạn 7 ngày với lãi suất 17.556.000 đồng. Trường hợp này, tổng số tiền gốc ban đầu được xác định là 10.000.000 đồng.",
+    "Câu 3. Bị cáo thực hiện hành vi vi phạm quy định về điều khiển phương tiện giao thông đường bộ, quá trình điều tra và tại phiên tòa bị cáo khai trước khi tham gia giao thông không uống rượu, bia. Kết quả giám định xác định nồng độ cồn trong máu của bị cáo là 0,282mg/100ml (không xác định nồng độ cồn do nguyên nhân nào). Trường hợp này có áp dụng tình tiết “trong tình trạng có sử dụng rượu, bia mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định” quy định tại điểm b khoản 2 Điều 260 của Bộ luật Hình sự đối với bị cáo không? (TAND thành phố Hồ Chí Minh) Trả lời:",
+    "Theo quy định tại điểm b khoản 2 Điều 260 của Bộ luật Hình sự thì người phạm tội bị áp dụng tình tiết này phải trong tình trạng có sử dụng rượu, bia. Do đó, để áp dụng tình tiết này thì kết luận giám định phải xác định rõ nồng độ cồn trong máu hoặc hơi thở là do sử dụng rượu, bia (1).",
+    "Ghi chú (1): Mục 60 của Danh mục ban hành kèm theo Quyết định số 320/QĐ-BYT ngày 23/01/2014 của Bộ Y tế về việc ban hành “Hướng dẫn quy trình kỹ thuật chuyên ngành Hóa sinh” quy định trị số etanol (cồn) trong máu ở mức bình thường là <10.9 mmol/l. Quy đổi trị số này trong Quy định về đo nồng độ cồn (etanol) trong máu áp dụng trong các bệnh viện ban hành kèm theo Quyết định số 933/QĐ-BYT ngày 23/3/2010 của Bộ trưởng Bộ Y tế thì tương ứng là 0,5023 mg/mL. Như vậy, với số nồng độ cồn trong máu dưới 0,5023 mg/mL sẽ được coi là chỉ số bình thường.",
+    "Câu 4. Nguyễn Văn A đưa bạn gái là Nguyễn Thị B (B 15 tuổi) về phòng trọ của A. Tại phòng trọ, trong 1 giờ đồng hồ, A đã thực hiện hành vi giao cấu với B 2 lần. Trường hợp này, A có bị áp dụng tình tiết phạm tội 02 lần trở lên không? (TAND thành phố Hồ Chí Minh) Trả lời:",
+    "Theo hướng dẫn tại khoản 7 Điều 4 Nghị quyết số 04/2025/NQ-HĐTP ngày 30/09/2025 của Hội đồng Thẩm phán Tòa án nhân dân tối cao thì “Phạm tội 02 lần trở lên” quy định tại điểm g khoản 1 Điều 52 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện từ 02 lần phạm tội trở lên đối với một tội phạm mà mỗi lần phạm tội đều có đủ yếu tố cấu thành tội phạm nhưng chưa có lần nào bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự. Do vậy, trường hợp này, nếu mỗi lần thực hiện hành vi giao cấu của A đã đủ yếu tố cấu thành tội phạm thì A bị áp dụng tình tiết phạm tội 02 lần trở lên.",
+    "Câu 5: Tình tiết “đã bị xử phạt vi phạm hành chính về một trong các hành vi quy định tại Điều này” quy định tại khoản 1 Điều 306 của Bộ luật Hình sự chỉ được áp dụng cho khoản 1 Điều 306 của Bộ luật Hình sự hay được áp dụng cho tất cả các khoản khác tại Điều 306 của Bộ luật Hình sự? (TAND tỉnh Khánh Hòa) Trả lời:",
+    "Trường hợp nêu trên, hậu quả, quy mô của hành vi chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao, vũ khí khác có tính năng, tác dụng tương tự như súng săn, vũ khí thể thao hoặc công cụ hỗ trợ được quy định là tình tiết định khung tăng nặng trách nhiệm hình sự tại khoản 2 Điều 306 của Bộ luật Hình sự. Trong khi đó, tình tiết này quy định tại khoản 1 không gắn với hậu quả, quy mô tội phạm để làm căn cứ truy cứu trách nhiệm hình sự định khung hình phạt tại khoản 2. Như vậy, các khoản định khung hình phạt quy định tại Điều 306 của Bộ luật Hình sự là độc lập, không bắt buộc phải đủ cấu thành tội ở khoản 1 Điều 306 mới được áp dụng tình tiết định khung tăng nặng trách nhiệm hình sự.",
+    "Câu 6: Nguyễn Văn A đủ 18 tuổi, nhiều lần thực hiện hành vi quan hệ tình dục đều có sự đồng ý của Nguyễn Thị B. Trong đó có lần quan hệ tình dục khi B chưa đủ 13 tuổi và có lần quan hệ tình dục khi B đã đủ 13 tuổi đến dưới 16 tuổi. Vậy A bị truy cứu trách nhiệm hình sự về Tội hiếp dâm người dưới 16 tuổi theo quy định tại Điều 142 của Bộ luật Hình sự hay Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi theo quy định tại Điều 145 của Bộ luật Hình sự hay bị truy cứu trách nhiệm hình sự về cả 02 tội trên? (TAND tỉnh Gia Lai) Trả lời:",
+    "Đối với hành vi quan hệ tình dục khi B chưa đủ 13 tuổi thì cấu thành Tội hiếp dâm người dưới 16 tuổi theo quy định tại Điều 142 của Bộ luật Hình sự.",
+    "Đối với hành vi quan hệ tình dục khi B từ đủ 13 tuổi đến dưới 16 tuổi thì cấu thành Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi theo quy định tại Điều 145 của Bộ luật Hình sự.",
+    "Như vậy, trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội hiếp dâm người dưới 16 tuổi theo quy định tại Điều 142 của Bộ luật Hình sự và Tội giao cấu hoặc thực hiện hành vi quan hệ tình dục khác với người từ đủ 13 tuổi đến dưới 16 tuổi theo quy định Điều 145 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm.",
+    "Câu 7: Theo quy định tại điểm b khoản 4 Điều 2 của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ thì dao có tính sát thương cao (theo danh mục quy định của Bộ Công an) sử dụng với mục đích để thực hiện hành vi phạm tội, gây rối, làm mất trật tự công cộng hoặc chống đối cơ quan, tổ chức thực hiện nhiệm vụ, người thi hành công vụ được xác định là vũ khí thô sơ.",
+    "Trường hợp người có hành vi sử dụng dao có tính sát thương cao gây rối, làm mất trật tự công cộng thì bị truy cứu trách nhiệm hình sự về Tội gây rối trật tự công cộng theo quy định tại điểm b khoản 2 Điều 318 của Bộ luật Hình sự hay bị truy cứu trách nhiệm hình sự về Tội gây rối trật tự công cộng theo quy định tại điểm b khoản 2 Điều 318 của Bộ luật Hình sự và Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ theo quy định tại Điều 306 của Bộ luật Hình sự? (TAND tỉnh Gia Lai) Trả lời:",
+    "Trường hợp người có hành vi sử dụng dao có tính sát thương cao (theo danh mục quy định của Bộ Công an) với mục đích để thực hiện hành vi phạm tội, gây rối, làm mất trật tự công cộng thì bị truy cứu trách nhiệm hình sự về Tội gây rối trật tự công cộng theo quy định tại điểm b khoản 2 Điều 318 của Bộ luật Hình sự mà không truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt súng săn, vũ khí thô sơ, vũ khí thể thao hoặc công cụ hỗ trợ theo quy định tại Điều 306 của Bộ luật Hình sự.",
+    "Câu 8: Về khó khăn vướng mắc đối với Tội làm giả con dấu, tài liệu của cơ quan, tổ chức; sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức quy định tại Điều 341 của Bộ luật Hình sự (TAND thành phố Hà Nội)",
+    "- Trường hợp bị cáo không phải là người trực tiếp làm giả giấy đi đường mà nhờ hoặc thuê người khác làm giả giấy đi đường, sau đó sử dụng giấy đi đường để thực hiện hành vi trái pháp luật. Trường hợp này mặc dù đã được hướng dẫn tại Công văn số 196/TANDTC-PC ngày 03/10/2023 của Tòa án nhân dân tối cao, tuy nhiên vẫn còn quan điểm khác nhau về xử lý trách nhiệm hình sự đối với bị cáo về Tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức hay Tội làm giả con dấu, tài liệu của cơ quan, tổ chức theo quy định tại Điều 341 của Bộ luật Hình sự?",
+    "Trả lời:",
+    "Về vấn đề này, Công văn số 196/TANDTC-PC ngày 03/10/2023 của Tòa án nhân dân tối cao đã xác định bị cáo không phải là người trực tiếp làm giả giấy đi đường mà chỉ có hành vi nhờ hoặc thuê người khác làm giả giấy đi đường, sau đó sử dụng giấy đi đường để thực hiện hành vi trái pháp luật thì chỉ phạm Tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức, nếu có đủ yếu tố cấu thành tội phạm, mà không xử lý trách nhiệm hình sự về Tội làm giả con dấu, tài liệu của cơ quan, tổ chức. Đề nghị các Tòa án thực hiện thống nhất như nội dung đã hướng dẫn.",
+    "- Trường hợp bị cáo làm giả 01 tài liệu sau đó đi công chứng, chứng thực thành nhiều bản sao thì xác định bị cáo làm hoặc sử dụng bao nhiêu tài liệu giả để làm cơ sở truy cứu trách nhiệm hình sự (tính theo bản gốc hay cả các bản sao). Bị cáo có hành vi làm giả giấy tờ, tài liệu, sau đó sử dụng giấy tờ tài liệu đó vào giao dịch trái pháp luật. Vậy ngoài việc xử lý bị cáo về Tội làm giả con dấu, tài liệu của cơ quan, tổ chức, có cần thiết phải xử lý thêm bị cáo về Tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức hay không. Nếu xét xử bị cáo về 02 tội danh trên thì áp dụng 01 hình phạt chung cho cả 02 tội hay áp dụng hình phạt riêng cho mỗi tội danh sau đó tổng hợp hình phạt.",
+    "Trả lời:",
+    "Đối với trường hợp làm giả 01 tài liệu sau đó đi công chứng, chứng thực thành nhiều bản sao thì các bản sao được công chứng, chứng thực không được tính là số lượng tài liệu giả để truy cứu trách nhiệm hình sự về Tội làm giả con dấu, tài liệu của cơ quan, tổ chức theo quy định tại điểm c khoản 2 và điểm a khoản 3 Điều 341 của Bộ luật Hình sự. Trường hợp sử dụng các bản sao để thực hiện hành vi trái pháp luật thì bị truy cứu trách nhiệm hình sự về Tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức, nếu có đủ yếu tố cấu thành tội phạm.",
+    "Mục 2 phần I của Công văn số 196/TANDTC-PC ngày 03/10/2023 của Tòa án nhân dân tối cao đã xác định Điều 341 của Bộ luật Hình sự quy định về Tội làm giả con dấu, tài liệu của cơ quan, tổ chức; Tội sử dụng con dấu hoặc tài liệu giả của cơ quan, tổ chức là 02 tội danh độc lập trong cùng 01 điều luật. Do vậy, nếu các hành vi của bị cáo đủ yếu tố cấu thành 02 tội này thì bị cáo phải bị truy cứu trách nhiệm hình sự về 02 tội danh độc lập, sau đó tổng hợp hình phạt theo quy định.",
+    "Câu 9. Theo quy định tại khoản 1 Điều 256a của Bộ luật Hình sự thì người nào: (1) đang trong thời hạn cai nghiện ma túy hoặc điều trị nghiện các chất ma túy bằng thuốc thay thế; (2) đang trong thời hạn quản lý sau cai nghiện ma túy; (3) đang trong thời hạn 02 năm kể từ ngày hết thời hạn quản lý sau cai nghiện ma túy và trong thời hạn quản lý người sử dụng trái phép chất ma túy;",
+    "(4) đang trong thời hạn 02 năm kể từ khi tự ý chấm dứt cai nghiện ma túy tự nguyện hoặc điều trị nghiện các chất ma túy bằng thuốc thay thế mà sử dụng trái phép chất ma túy thì bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy.",
+    "Trường hợp, người sử dụng trái phép chất ma túy sau ngày 01/7/2025 mà đang còn một trong 04 thời hạn nêu trên thì có bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy không? Thời điểm xác định các thời hạn nêu trên là trước ngày 01/7/2025 hay sau ngày 01/7/2025 (ngày Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự có hiệu lực thi hành)? (TAND tỉnh Nghệ An) Trả lời:",
+    "Theo quy định tại Điều 256a của Bộ luật Hình sự thì người nào sử dụng trái phép chất ma túy mà đang còn một trong 04 thời hạn nêu trên thì bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy. Như vậy, điều luật không quy định cụ thể các thời hạn nêu trên được xác định từ thời điểm nào, tuy nhiên, nếu xác định 04 thời hạn này phải từ sau ngày 01/7/2025 thì chưa phù hợp, sẽ dẫn đến hiệu lực thi hành quy định tại Điều 256a của Bộ luật Hình sự lùi sau thời điểm có hiệu lực thi hành của Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự.",
+    "Do vậy, nếu người sử dụng trái phép chất ma túy và vẫn đang có một trong 04 thời hạn nêu trên thì bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy không phụ thuộc vào các thời hạn đó có trước hoặc sau ngày 01/7/2025.",
+    "Câu 10. Người nghiện ma túy đăng ký cai nghiện tự nguyện tại gia đình, cộng đồng hoặc điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế nhưng không có quyết định cai nghiện ma túy tự nguyện của Chủ tịch Ủy ban nhân dân cấp xã thì họ có bị truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy theo quy định tại Điều 256a của Bộ luật Hình sự không?",
+    "(TAND tỉnh Lào Cai)",
+    "Trả lời:",
+    "Theo quy định tại Điều 30 của Luật Phòng, chống ma túy năm 2021 và Điều 30 của Nghị định số 116/2021/NĐ-CP ngày 21/12/2021 quy định chi tiết một số điều của Luật Phòng, chống ma túy, Luật Xử lý vi phạm hành chính về cai nghiện ma túy và quản lý sau cai nghiện ma túy thì người nghiện ma túy đăng ký cai nghiện tự nguyện tại gia đình, cộng đồng hoặc điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế phải có quyết định cai nghiện ma túy tự nguyện của Chủ tịch Ủy ban nhân dân cấp xã. Quyết định này là căn cứ, cơ sở xác định người nghiện ma túy đã hoặc đang tự nguyện cai nghiện ma túy tại gia đình, cộng đồng. Do đó, nếu người sử dụng trái phép chất ma túy không có Quyết định cai nghiện ma túy tự nguyện tại gia đình, cộng đồng của Chủ tịch Ủy ban nhân dân xã thì không có cơ sở xem xét, truy cứu trách nhiệm hình sự về Tội sử dụng trái phép chất ma túy theo quy định tại Điều 256a của Bộ luật Hình sự.",
+    "Câu 11. Nguyễn Văn A đã có 01 tiền án về Tội trộm cắp tài sản chưa được xóa án tích, sau đó A lại thực hiện 02 hành vi trộm cắp, trong đó: 01 hành vi đủ định lượng, 01 hành vi không đủ định lượng của Tội trộm cắp tài sản theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự. Trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản với tình tiết là tái phạm hay phạm tội 02 lần trở lên? (TAND tỉnh An Giang) Trả lời:",
+    "Đối với hành vi trộm cắp tài sản đủ định lượng theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự thì A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản, nếu có đủ yếu tố cấu thành tội phạm (phạm tội lần 01).",
+    "Đối với hành vi trộm cắp tài sản không đủ định lượng theo quy định tại khoản 1 Điều 173 của Bộ luật Hình sự nhưng do trước đó A đã bị kết án về Tội trộm cắp tài sản, chưa được xóa án tích. Do vậy, căn cứ quy định tại khoản 1 Điều 52 của Bộ luật Hình sự, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản, nếu có đủ yếu tố cấu thành tội phạm (phạm tội lần 02).",
+    "Do vậy, trường hợp này, A bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản theo quy định tại Điều 173 của Bộ luật Hình sự với tình tiết tăng nặng “phạm tội 02 lần trở lên”.",
+    "Câu 12. Nguyễn Văn A hỏi mua ma túy của Nguyễn Văn B để sử dụng. B đồng ý bán ma túy và đã nhận tiền của A. B mua ma túy của C theo số lượng mà A đã đặt. Trên đường mang ma túy về giao cho A thì B bị thu giữ số ma túy trên. Trường hợp này, A phạm Tội mua bán trái phép chất ma túy hay Tội tàng trữ trái phép chất ma túy (thuộc trường hợp phạm tội chưa đạt? (TAND tỉnh Quảng Ninh) Trả lời:",
+    "Trường hợp này, Nguyễn Văn A đã chuyển tiền của mình để mua ma túy từ B và B đã mua ma túy của C theo số lượng mà A đã đặt. Do đó, hành vi của A đã đủ yếu tố cấu thành Tội mua bán trái phép chất ma túy quy định tại Điều 251 của Bộ luật Hình sự với vai trò đồng phạm.",
+    "Câu 13. Vụ án có nhiều bị cáo, sau khi xét xử sơ thẩm một số bị cáo không kháng cáo và bản án sơ thẩm có hiệu lực đối với bị cáo này. Một số bị cáo kháng cáo xin giảm hình phạt. Khi xét xử phúc thẩm, Tòa án cấp phúc thẩm có quyền hủy toàn bộ bản án sơ thẩm (bao gồm cả phần bản án có hiệu lực) để điều tra, xét xử lại theo hướng tăng nặng hay không? (Vụ Giám đốc, kiểm tra I) Trả lời:",
+    "Theo quy định tại khoản 2 Điều 357 của Bộ luật Tố tụng hình sự thì khi có kháng nghị của Viện kiểm sát, kháng cáo của bị hại thì Hội đồng xét xử phúc thẩm có thể: (1) Tăng hình phạt, áp dụng điều, khoản của Bộ luật Hình sự về tội nặng hơn; áp dụng hình phạt bổ sung; áp dụng biện pháp tư pháp; (2) Tăng mức bồi thường thiệt hại; (3) Chuyển sang hình phạt khác thuộc loại nặng hơn; (4) Không cho bị cáo hưởng án treo.",
+    "Đối với trường hợp này, vụ án chỉ có kháng cáo của bị cáo mà không có kháng cáo của bị hại, kháng nghị của Viện kiểm sát. Do vậy, Tòa án cấp phúc thẩm không có quyền hủy toàn bộ bản án sơ thẩm (bao gồm cả phần bản án có hiệu lực) để điều tra, xét xử lại theo hướng tăng nặng mà kiến nghị Tòa án có thẩm quyền kháng nghị theo thẩm quyền giám đốc thẩm.",
+    "Câu 14. A bị xử phạt 05 năm tù về Tội giết người, chấp hành hình phạt tù trong trại giam được hơn 02 năm thì bỏ trốn khỏi nơi giam, cơ quan có thẩm quyền không ra lệnh truy nã ngay mà hơn 14 năm sau mới ra Lệnh truy nã;",
+    "đến nay vẫn chưa bắt được. Trường hợp này A có được hưởng thời hiệu thi hành bản án hay không? (Vụ Giám đốc, kiểm tra I) Trả lời:",
+    "Theo quy định tại khoản 1 Điều 60 của Bộ luật Hình sự thì: “Thời hiệu thi hành bản án hình sự là thời hạn do Bộ luật này quy định mà khi hết thời hạn đó người bị kết án, pháp nhân thương mại bị kết án không phải chấp hành bản án đã tuyên”.",
+    "Trường hợp này, A đã thi hành bản án được hơn 02 năm thì bỏ trốn, nên phải xác định A là người đang chấp hành bản án, mà không phải là chưa chấp hành bản án (hoặc đã được hoãn, tạm đình chỉ chấp hành bản án) để xem xét có được hưởng thời hiệu thi hành án hay không. Hơn nữa, người phải chấp hành án phạt tù buộc phải biết việc chấp hành bản án của Tòa án. Do đó, trường hợp này A không được hưởng thời hiệu thi hành bản án.",
+    "Câu 15. Trường hợp người đang chấp hành hình phạt tù bị áp dụng biện pháp bắt buộc chữa bệnh theo quyết định của Tòa án nhưng đến thời điểm hết thời hạn chấp hành án phạt tù vẫn chưa khỏi bệnh thì Tòa án giải quyết như thế nào? (TAND thành phố Hải phòng) Trả lời:",
+    "Khoản 3 Điều 49 của Bộ luật Hình sự quy định:",
+    "“3. Đối với người đang chấp hành hình phạt tù mà bị bệnh tới mức mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình, thì căn cứ vào kết luận giám định pháp y, giám định pháp y tâm thần, Tòa án có thể quyết định đưa họ vào một cơ sở khám bệnh, chữa bệnh để bắt buộc chữa bệnh...",
+    "Thời gian bắt buộc chữa bệnh được trừ vào thời hạn chấp hành hình phạt tù.”",
+    "Như vậy, trường hợp người đang chấp hành hình phạt tù bị áp dụng biện pháp bắt buộc chữa bệnh theo quyết định của Tòa án thì thời gian bắt buộc chữa bệnh được trừ vào thời hạn chấp hành hình phạt tù. Nếu đến thời điểm hết thời hạn chấp hành án phạt tù người đó vẫn chưa khỏi bệnh thì Toà án căn cứ điểm b khoản 2 Điều 44 của Bộ luật Tố tụng hình sự ra quyết định đình chỉ biện pháp bắt buộc chữa bệnh.",
+    "Câu 16. Nguyễn Văn A dùng xe mô tô chở Nguyễn Thị B là người dưới 16 tuổi gây tai nạn giao thông, hậu quả B chết. A bị truy cứu trách nhiệm hình sự về Tội vi phạm quy định về tham gia giao thông đường bộ. Trường hợp này, A có bị áp dụng tình tiết tăng nặng trách nhiệm hình sự “Phạm tội đối với người dưới 16 tuổi” theo quy định tại điểm i khoản 1 Điều 52 của Bộ luật Hình sự không? (TAND tỉnh Hậu Giang cũ - TAND TP. Cần Thơ mới) Trả lời:",
+    "Khách thể bị xâm phạm của Tội vi phạm quy định về tham gia giao thông đường bộ (Điều 260 của Bộ luật Hình sự) là trật tự an toàn giao thông đường bộ.",
+    "A không có mục đích xâm phạm đến tính mạng, sức khỏe của B. Do đó, A không bị áp dụng tình tiết tăng nặng trách nhiệm hình sự “Phạm tội đối với người dưới 16 tuổi” theo đểm i khoản 1 Điều 52 của Bộ luật Hình sự.",
+    "Câu 17. Trường hợp nhóm thanh, thiếu niên tụ tập, điều khiển mô tô, xe máy di chuyển tốc độ cao, lạng lách, đánh võng, mang theo hung khí nguy hiểm tìm đánh nhau để giải quyết mâu thuẫn thì bị truy cứu trách nhiệm hình sự theo quy định tại khoản 6 Điều 134 hay điểm b khoản 2 Điều 318 của Bộ luật Hình sự?",
+    "(TAND khu vực 11, TAND thành phố Đà Nẵng)",
+    "Trả lời:",
+    "Theo quy định tại khoản 6 Điều 134 của Bộ luật Hình sự thì “Người nào chuẩn bị vũ khí, vật liệu nổ, hung khí nguy hiểm, a-xít nguy hiểm, hóa chất nguy hiểm hoặc thành lập hoặc tham gia nhóm tội phạm nhằm gây thương tích hoặc gây tổn hại cho sức khỏe của người khác thì bị phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm” và hướng dẫn tại tiểu mục 9 mục I Công văn số 163/TANDTC-PC ngày 10/9/2024 thì trường hợp này, nhóm thanh thiếu niên đã chuẩn bị hung khí nguy hiểm và xác định rõ được đối tượng mình sẽ gây thương tích hoặc gây tổn hại cho sức khỏe của họ. Do vậy, các đối tượng này bị truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích theo quy định tại khoản 6 Điều 134 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm.",
+    "Nếu nhóm thanh, thiếu niên dùng hung khí nguy hiểm là vũ khí quân dụng thì các đối tượng này bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển, sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự theo quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm theo hướng dẫn tại điểm c tiểu mục 1.2 mục 1 Công văn số 01/TANDTC-PC ngày 05/01/2026 của Tòa án nhân dân tối cao.",
+    "Câu 18. Nguyễn Văn A có hành vi tàng trữ 01 khẩu súng kíp và 100 gam thuốc nổ. A khai thuốc nổ dùng để làm mồi nổ của súng, súng kíp dùng để đi săn thú rừng. Hành vi tàng trữ 01 khẩu súng kíp của A bị xử phạt vi phạm hành chính theo quy định tại khoản 4 Điều 11 Nghị định số 144/2021/NĐ-CP.",
+    "Đối với hành vi tàng trữ thuốc nổ của A có bị truy cứu trách nhiệm hình sự về Tội tàng trữ trái phép vật liệu nổ theo quy định tại Điều 305 của Bộ luật Hình sự không? (TAND tỉnh Điện Biên) Trả lời:",
+    "Theo quy định tại điểm a khoản 7 Điều 3 của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ và hướng dẫn tại khoản 4 Điều 2 của Nghị quyết số 03/2022/NQ-HĐTP ngày 09/9/2022 thì thuốc nổ là vật liệu nổ. Do vậy, hành vi tàng trữ 100 gam thuốc nổ của Nguyễn Văn A bị truy cứu trách nhiệm hình sự về Tội tàng trữ trái phép vật liệu nổ theo quy định tại Điều 305 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm.",
+    "Câu 19: Tòa án nhân dân khu vực xét xử sơ thẩm 03 bị cáo, sau khi xét xử sơ thẩm 01 bị cáo đầu vụ có kháng cáo xin giảm nhẹ hình phạt (02 bị cáo không có kháng cáo). Toà án nhân dân tỉnh xét xử phúc thẩm, nhận định: Vụ án không có kháng nghị của Viện kiểm sát, bị cáo chỉ kháng cáo xin giảm nhẹ hình phạt, do đó để không làm xấu đi tình trạng của bị cáo nên Hội đồng xét xử xét thấy cần giữ nguyên Bản án hình sự sơ thẩm. Vì vậy, không chấp nhận kháng cáo của bị cáo, giữ nguyên Bản án hình sự sơ thẩm. Trường hợp này, Chánh án Toà án nhân dân tỉnh có thẩm quyền kháng nghị giám đốc thẩm đối với Bản án hình sự sơ thẩm của Toà án nhân dân khu vực theo hướng tăng mức hình phạt đối với cả 03 bị cáo hay không? (TAND tỉnh Quảng Ngãi) Trả lời:",
+    "Tòa án nhân dân khu vực xét xử sơ thẩm, Tòa án nhân dân cấp tỉnh đã xét xử phúc thẩm. Căn cứ khoản 1 Điều 373 của Bộ luật Tố tụng hình sự, người có thẩm quyền kháng nghị giám đốc thẩm là Chánh án Tòa án nhân dân tối cao.",
+    "Trường hợp này, Chánh án Toà án nhân dân tỉnh không có thẩm quyền kháng nghị giám đốc thẩm đối với Bản án hình sự sơ thẩm của Tòa án nhân dân khu vực.",
+    "Câu 20. Điều 124 của Luật Tư pháp người chưa thành niên quy định Tòa án ấn định thời gian thử thách cho người chưa thành niên phạm tội được hưởng án treo từ 01 năm đến 03 năm. Tuy nhiên, Tòa án có được ấn định thời gian thử thách cho người phạm tội là người chưa thành niên được hưởng án treo bằng 02 lần mức hình phạt tù như người đã thành niên không? (TAND thành phố Hà Nội) Trả lời:",
+    "Theo quy định tại Điều 124 của Luật Tư pháp người chưa thành niên thì thời gian thử thách đối với người chưa thành niên được hưởng án treo là từ 01 năm đến 03 năm, Luật cũng không quy định thời gian thử thách đó nhất thiết phải bằng 02 lần mức hình phạt tù. Do đó, trong trường hợp này, Tòa án không được ấn định thời gian thử thách bằng 02 lần mức hình phạt tù, Tòa án có thể ấn định thời gian thử thách bằng với mức hình phạt tù nhưng chỉ được từ 01 năm đến 03 năm.",
+    "Liên quan đến vấn đề này, trước đây, cơ quan có thẩm quyền áp dụng theo Nghị quyết của Hội đồng Thẩm phán hướng dẫn áp dụng Điều 65 của Bộ luật hình sự về án treo. Tuy nhiên, sau khi Luật Tư pháp người chưa thành niên có hiệu lực thì thì áp dụng theo quy định của Luật Tư pháp người chưa thành niên. Theo đó, không được ấn định thời gian thử thách bằng 02 lần mức hình phạt tù đối với người chưa thành niên.",
+    "Ghi chú (2 — Câu 19): Vụ 1 có ý kiến: Đối với phần bản án, quyết định sơ thẩm có hiệu lực pháp luật thì thẩm quyền kháng nghị của Chánh án TAND cấp tỉnh. Đối với phần bản án, quyết định có kháng cáo, kháng nghị thì thuộc thẩm quyền kháng nghị của Chánh án TANDTC.",
+    "Câu 21. Trường hợp Cơ quan điều tra, Viện kiểm sát chuyển hồ sơ đề nghị áp dụng biện pháp xử lý chuyển hướng cho Tòa án nhưng Tòa án không chấp nhận đề nghị và trả hồ sơ để giải quyết theo thủ tục tố tụng, sau đó Viện kiểm sát ra cáo trạng đề nghị Tòa án xét xử vụ án theo quy định. Vậy tại giai đoạn xét xử, Tòa án có xem xét, quyết định áp dụng biện pháp xử lý chuyển hướng đối với người chưa thành niên nữa hay không? (TAND Hải Dương cũ - TAND TP. Hải Phòng mới) Trả lời:",
+    "Theo quy định tại khoản 6 Điều 151 của Luật Tư pháp người chưa thành niên thì: “Khi xét xử, nếu thấy người chưa thành niên có đủ điều kiện áp dụng biện pháp xử lý chuyển hướng thì Hội đồng xét xử xem xét, ra quyết định áp dụng biện pháp xử lý chuyển hướng đối với bị cáo”. Như vậy, trong trường hợp này, nếu người chưa thành niên có đủ các điều kiện áp dụng biện pháp xử lý chuyển hướng theo quy định của Luật Tư pháp người chưa thành niên thì Tòa án vẫn xem xét áp dụng biện pháp xử lý chuyển hướng đối với họ.",
+    "Câu 22. Luật Tư pháp người chưa thành niên quy định việc xin lỗi bị hại được thi hành ngay tại phiên họp hoặc tại phiên tòa. Tuy nhiên, nếu bị hại không có mặt tại phiên họp hoặc phiên tòa thì Tòa án có xem xét, quyết định áp dụng và thi hành biện pháp xử lý chuyển hướng xin lỗi bị hại đối với người chưa thành niên không? (TAND Hải Dương cũ -TAND thành phố Hải Phòng mới) Trả lời:",
+    "Khoản 1 Điều 41 của Luật Tư pháp người chưa thành niên quy định việc xin lỗi bị hại được thi hành ngay tại phiên họp hoặc phiên tòa. Đây là biện pháp để người chưa thành niên nhận lỗi trước bị hại giúp họ thay đổi nhận thức và sửa chữa sai lầm mà mình đã gây ra, đồng thời, cũng tạo ra bầu không khí hòa thuận, giải quyết triệt để mâu thuẫn dẫn đến xung đột giữa hai bên. Với ý nghĩa quan trọng như vậy, nếu tại phiên họp, phiên tòa mà bị hại vắng mặt thì Tòa án có thể hoãn phiên họp, phiên tòa.",
+    "Trường hợp bị hại có đơn đề nghị giải quyết vắng mặt hoặc đã được triệu tập hợp lệ lần thứ hai mà vẫn vắng mặt thì Tòa án vẫn xem xét, quyết định áp dụng và thi hành biện pháp xử lý chuyển hướng xin lỗi bị hại.",
+    "Câu 23. Luật Tư pháp người chưa thành niên có hiệu lực thi hành từ ngày 01/01/2026. Đối với những vụ án hình sự có bị cáo là người chưa thành niên đang trong giai đoạn xét xử sơ thẩm mà đến ngày 01/01/2026 chưa giải quyết xong thì việc xử lý, áp dụng biện pháp xử lý chuyển hướng đối với người chưa thành niên được thực hiện như thế nào? (TAND tỉnh Thanh Hóa) Trả lời:",
+    "Trường hợp này, Tòa án áp dụng quy định tại điểm a khoản 1 Điều 179 của Luật Tư pháp người chưa thành niên để giải quyết. Theo đó, đối với những vụ việc, vụ án đang trong quá trình xét xử sơ thẩm mà đến ngày 01/01/2026 chưa kết thúc thì áp dụng quy định của Luật Tư pháp người chưa thành niên để giải quyết, trừ thời hạn điều tra, thời hạn quyết định việc truy tố hoặc thời hạn chuẩn bị xét xử sơ thẩm, thời hạn tạm giữ, thời hạn tạm giam và việc tách vụ án được thực hiện theo quy định của Bộ luật Tố tụng hình sự. Nếu trong giai đoạn xét xử chưa có sự tham gia của người làm công tác xã hội thì Tòa án yêu cầu người làm công tác xã hội tham gia tố tụng.",
+    "Trường hợp thời hạn xét xử sơ thẩm không đủ để áp dụng đầy đủ thủ tục xử lý chuyển hướng nhưng có căn cứ để áp dụng biện pháp xử lý chuyển hướng thì Tòa án sẽ xem xét, quyết định áp dụng biện pháp xử lý chuyển hướng đối với người chưa thành niên tại phiên họp xem xét, áp dụng biện pháp xử lý chuyển hướng hoặc tại phiên tòa.",
+    "Về vấn đề này, đề nghị các Tòa án nghiên cứu kỹ hơn Công văn số 92/TANDTC-PC ngày 12/02/2026 hướng dẫn áp dụng thống nhất một số quy định của Luật Tư pháp người chưa thành niên.",
+    "Câu 24. Khoản 4 Điều 12 của Luật Tư pháp người chưa thành niên quy định Tòa án chỉ áp dụng hình phạt tù có thời hạn đối với người chưa thành niên phạm tội khi xét thấy hình phạt và các biện pháp khác không có tác dụng răn đe, phòng ngừa. Tuy nhiên, trường hợp người chưa thành niên phạm tội chỉ có 01 tình tiết giảm nhẹ “Thành khẩn khai báo, ăn năn hối cải” theo điểm s khoản 1 Điều 51 của Bộ luật Hình sự thì có bị áp dụng hình phạt và các biện pháp khác ngoài hình phạt tù hay không? (TAND tỉnh Thanh Hóa) Trả lời:",
+    "Trước hết, cần phải nhận thức rõ mục đích của hình phạt tù áp dụng đối với người chưa thành niên đầu tiên là nhằm giáo dục họ, chỉ khi thấy việc áp dụng biện pháp xử lý chuyển hướng không hiệu quả thì Tòa án mới áp dụng hình phạt tù đối với họ. Mục đích này khác với mục đích của việc áp dụng hình phạt theo quy định của Bộ luật Hình sự - nhằm trừng trị người phạm tội, rồi mới đến giáo dục.",
+    "Do vậy, khi xem xét, quyết định hình phạt đối với người chưa thành niên phạm tội, Tòa án cần phải xem xét, đánh giá tính chất, mức độ nguy hiểm của hành vi phạm tội, các tình tiết tăng nặng, giảm nhẹ trách nhiệm hình sự cũng như khả năng giáo dục, phục hồi của người chưa thành niên để quyết định hình phạt bảo đảm phù hợp với hoàn cảnh, độ tuổi, đặc điểm tâm sinh lý của người chưa thành niên mà không nhất thiết phải căn cứ bị cáo có một tình tiết giảm nhẹ (3).",
+    "Ghi chú (3): Vụ Giám đốc kiểm tra III đề nghị thêm nội dung này"
+  ],
+  "searchKey": "giai dap hdtp 01/04/2026 giai dap truc tuyen cua hoi dong tham phan tandtc tai hoi nghi ngay 01/4/2026 (hinh su, to tung hinh su, thi hanh an hinh su, tu phap nguoi chua thanh nien) hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 01/04/2026 · ap dung cho blhs 2015, bltths 2015, luat xlvphc 2012/2025 (doi chieu luat 2026) · lien ket 37 noi dung huong dan toi 22 dieu khoan",
+  "bodySearch": "giai dap hdtp 01/04/2026 giai dap truc tuyen cua hoi dong tham phan tandtc tai hoi nghi ngay 01/4/2026 (hinh su, to tung hinh su, thi hanh an hinh su, tu phap nguoi chua thanh nien) hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 01/04/2026 · ap dung cho blhs 2015, bltths 2015, luat xlvphc 2012/2025 (doi chieu luat 2026) · lien ket 37 noi dung huong dan toi 22 dieu khoan cau 1 — nguoi pham toi bi tuyen hinh phat tu hinh (truoc ngay 01/7/2025) ve toi san ap dung cho dieu 251 blhs 2015 (quy doi tuong ung dieu 237 blhs 2026).  cau 1 — nguoi pham toi bi tuyen hinh phat tu hinh (truoc ngay 01/7/2025) ve toi san ap dung cho dieu 248 blhs 2015 (quy doi tuong ung dieu 234 blhs 2026).  cau 1 — nguoi pham toi bi tuyen hinh phat tu hinh (truoc ngay 01/7/2025) ve toi san ap dung cho dieu 248 blhs 2015 (quy doi tuong ung dieu 234 blhs 2026). khoan 5 cau 2 — xac dinh so tien thu loi bat chinh trong toi cho vay lai nang ap dung cho dieu 201 blhs 2015 (quy doi tuong ung dieu 184 blhs 2026) ve xac dinh so tien thu loi bat chinh khi cho vay lai nang.  cau 1 — nguoi pham toi bi tuyen hinh phat tu hinh (truoc ngay 01/7/2025) ve toi san ap dung cho dieu 251 blhs 2015 (quy doi tuong ung dieu 237 blhs 2026). khoan 5 cau 3 — bi cao thuc hien hanh vi vi pham quy dinh ve dieu khien phuong tien giao th ap dung cho dieu 260 blhs 2015 (quy doi tuong ung dieu 247 blhs 2026). diem b khoan 2 cau 4 — nguyen van a dua ban gai la nguyen thi b (b 15 tuoi) ve phong tro cua a. ta ap dung cho dieu 52 blhs 2015 (quy doi tuong ung dieu 55 blhs 2026). diem g khoan 1 cau 5 — tinh tiet “da bi xu phat vi pham hanh chinh ve mot trong cac hanh vi quy di ap dung cho dieu 306 blhs 2015 (quy doi tuong ung dieu 297 blhs 2026). khoan 1 cau 5 — tinh tiet “da bi xu phat vi pham hanh chinh ve mot trong cac hanh vi quy di ap dung cho dieu 306 blhs 2015 (quy doi tuong ung dieu 297 blhs 2026).  cau 5 — tinh tiet “da bi xu phat vi pham hanh chinh ve mot trong cac hanh vi quy di ap dung cho dieu 306 blhs 2015 (quy doi tuong ung dieu 297 blhs 2026). khoan 2 cau 6 — nguyen van a du 18 tuoi, nhieu lan thuc hien hanh vi quan he tinh duc deu c ap dung cho dieu 142 blhs 2015 (quy doi tuong ung dieu 124 blhs 2026).  cau 6 — nguyen van a du 18 tuoi, nhieu lan thuc hien hanh vi quan he tinh duc deu c ap dung cho dieu 145 blhs 2015 (quy doi tuong ung dieu 127 blhs 2026).  cau 7 — theo quy dinh tai diem b khoan 4 dieu 2 cua luat quan ly, su dung vu khi, v ap dung cho dieu 318 blhs 2015 (quy doi tuong ung dieu 309 blhs 2026). diem b khoan 2 cau 7 — theo quy dinh tai diem b khoan 4 dieu 2 cua luat quan ly, su dung vu khi, v ap dung cho dieu 306 blhs 2015 (quy doi tuong ung dieu 297 blhs 2026).  cau 8 — ve kho khan vuong mac doi voi toi lam gia con dau, tai lieu cua co quan, to ap dung cho dieu 341 blhs 2015 (quy doi tuong ung dieu 333 blhs 2026).  cau 8 — ve kho khan vuong mac doi voi toi lam gia con dau, tai lieu cua co quan, to ap dung cho dieu 341 blhs 2015 (quy doi tuong ung dieu 333 blhs 2026). diem a khoan 3 cau 9 — theo quy dinh tai khoan 1 dieu 256a cua bo luat hinh su thi nguoi nao: (1) ap dung cho dieu 256a blhs 2015 (quy doi tuong ung dieu 243 blhs 2026). khoan 1 cau 9 — theo quy dinh tai khoan 1 dieu 256a cua bo luat hinh su thi nguoi nao: (1) ap dung cho dieu 256a blhs 2015 (quy doi tuong ung dieu 243 blhs 2026).  cau 10 — nguoi nghien ma tuy dang ky cai nghien tu nguyen tai gia dinh, cong dong ho ap dung cho dieu 256a blhs 2015 (quy doi tuong ung dieu 243 blhs 2026).  cau 11 — nguyen van a da co 01 tien an ve toi trom cap tai san chua duoc xoa an tich ap dung cho dieu 173 blhs 2015 (quy doi tuong ung dieu 156 blhs 2026). khoan 1 cau 11 — nguyen van a da co 01 tien an ve toi trom cap tai san chua duoc xoa an tich ap dung cho dieu 52 blhs 2015 (quy doi tuong ung dieu 55 blhs 2026). khoan 1 cau 11 — nguyen van a da co 01 tien an ve toi trom cap tai san chua duoc xoa an tich ap dung cho dieu 173 blhs 2015 (quy doi tuong ung dieu 156 blhs 2026).  cau 12 — nguyen van a hoi mua ma tuy cua nguyen van b de su dung. b dong y ban ma tu ap dung cho dieu 251 blhs 2015 (quy doi tuong ung dieu 237 blhs 2026).  cau 13 — vu an co nhieu bi cao, sau khi xet xu so tham mot so bi cao khong khang cao ap dung cho dieu 357 bltths 2015 (quy doi tuong ung dieu 374 bltths 2026). khoan 2 cau 14 — a bi xu phat 05 nam tu ve toi giet nguoi, chap hanh hinh phat tu trong trai ap dung cho dieu 60 blhs 2015 (quy doi tuong ung dieu 63 blhs 2026). khoan 1 cau 15 — truong hop nguoi dang chap hanh hinh phat tu bi ap dung bien phap bat buoc ap dung cho dieu 49 blhs 2015 (quy doi tuong ung dieu 52 blhs 2026). khoan 3 cau 15 — truong hop nguoi dang chap hanh hinh phat tu bi ap dung bien phap bat buoc ap dung cho dieu 44 bltths 2015 (quy doi tuong ung dieu 48 bltths 2026). diem b khoan 2 cau 16 — nguyen van a dung xe mo to cho nguyen thi b la nguoi duoi 16 tuoi gay tai n ap dung cho dieu 52 blhs 2015 (quy doi tuong ung dieu 55 blhs 2026). diem i khoan 1 cau 16 — nguyen van a dung xe mo to cho nguyen thi b la nguoi duoi 16 tuoi gay tai n ap dung cho dieu 260 blhs 2015 (quy doi tuong ung dieu 247 blhs 2026).  cau 16 — nguyen van a dung xe mo to cho nguyen thi b la nguoi duoi 16 tuoi gay tai n ap dung cho dieu 52 blhs 2015 (quy doi tuong ung dieu 55 blhs 2026). khoan 1 cau 17 — truong hop nhom thanh, thieu nien tu tap, dieu khien mo to, xe may di chuye ap dung cho dieu 134 blhs 2015 (quy doi tuong ung dieu 116 blhs 2026). khoan 6 cau 17 — truong hop nhom thanh, thieu nien tu tap, dieu khien mo to, xe may di chuye ap dung cho dieu 318 blhs 2015 (quy doi tuong ung dieu 309 blhs 2026). diem b khoan 2 cau 17 — truong hop nhom thanh, thieu nien tu tap, dieu khien mo to, xe may di chuye ap dung cho dieu 304 blhs 2015 (quy doi tuong ung dieu 295 blhs 2026).  cau 18 — nguyen van a co hanh vi tang tru 01 khau sung kip va 100 gam thuoc no. a kh ap dung cho dieu 305 blhs 2015 (quy doi tuong ung dieu 296 blhs 2026).  cau 19 — toa an nhan dan khu vuc xet xu so tham 03 bi cao, sau khi xet xu so tham 01 ap dung cho dieu 373 bltths 2015 (quy doi tuong ung dieu 390 bltths 2026). khoan 1 cau 20 — dieu 124 cua luat tu phap nguoi chua thanh nien quy dinh toa an an dinh tho ap dung cho dieu 65 blhs 2015 (quy doi tuong ung dieu 68 blhs 2026).  cau 24 — khoan 4 dieu 12 cua luat tu phap nguoi chua thanh nien quy dinh toa an chi ap dung cho dieu 51 blhs 2015 (quy doi tuong ung dieu 54 blhs 2026). diem s khoan 1 tong hop noi dung giai dap hoi dong tham phan giai dap truc tuyen tai hoi nghi ngay 01/4/2026 (da tiep thu y kien cua cac to tham phan, thanh vien hoi dong tham phan) i. ve hinh su, to tung hinh su, thi hanh an hinh su va tu phap nguoi chua thanh nien (24 cau) cau 1. nguoi pham toi bi tuyen hinh phat tu hinh (truoc ngay 01/7/2025) ve toi san xuat trai phep chat ma tuy (dieu 248) hoac toi mua ban trai phep chat ma tuy (dieu 251) voi khoi luong ma tuy rat lon nhung ho khong phai la chu muu, cam dau, chi huy hoac khong co hai tinh tiet tang nang tro len thi ho co duoc chuyen hinh phat tu hinh thanh tu chung than khong? (tand thanh pho ho chi minh) tra loi: theo quy dinh tai diem b khoan 3 dieu 4 cua luat sua doi, bo sung mot so dieu cua bo luat hinh su thi hinh phat tu hinh da tuyen truoc ngay 01/7/2025 doi voi nguoi pham toi ve toi san xuat trai phep chat ma tuy (dieu 248) hoac toi mua ban trai phep chat ma tuy (dieu 251) ma chua thi hanh an thi duoc chuyen hinh phat tu hinh thanh tu chung than neu khoi luong, the tich chat ma tuy duoc xac dinh trong ban an de quyet dinh hinh phat lon hon khoi luong, the tich chat ma tuy thap nhat quy dinh tai khoan 5 dieu 248 hoac khoan 5 dieu 251 cua bo luat hinh su ma nguoi pham toi khong phai la nguoi chu muu, cam dau, chi huy hoac khong co 02 tinh tiet tang nang tro len. do do, truong hop nay, neu ban an khong nhan dinh nguoi pham toi la nguoi chu muu, cam dau hoac chi huy hoac khong nhan dinh ho co 02 tinh tiet tang nang trach nhiem hinh su tro len theo huong dan tai dieu 5 cua nghi quyet so 03/2025/nq-hdtp ngay 30/9/2025 huong dan ap dung mot so quy dinh ve chuyen hinh phat tu hinh thanh tu chung than thi toa an xem xet, quyet dinh chuyen hinh phat tu hinh thanh tu chung than doi voi nguoi pham toi, khong phu thuoc vao khoi luong, the tich chat ma tuy duoc xac dinh trong ban an. cau 2. khi xu ly vat, tien co lien quan trong vu an hinh su ve toi cho vay lai nang trong giao dich dan su, co quan co tham quyen can cu vao tong so tien cho vay qua nhieu lan giao dich hay chi can cu vao so tien goc ban dau? (tand thanh pho ho chi minh) tra loi: theo huong dan tai diem a khoan 1 dieu 5 cua nghi quyet so 01/2021/nq- hdtp ngay 20/12/2021 thi phai tich thu, sung quy nha nuoc doi voi khoan tien, tai san khac ma nguoi pham toi dung de cho vay. theo do, tuy tung truong hop xu ly nhu sau: - truong hop cho vay nhieu lan nhung moi lan giao dich co so tien goc la doc lap, khong lien quan den nhau thi so tien cho vay la tong so tien goc cua tung lan giao dich. vi du: lan 1, nguyen van a cho nguyen van b vay voi so tien goc la 10.000.000 dong trong thoi han 07 ngay voi so tien lai la 1.400.000 dong (20.000 dong/1.000.000 dong/01 ngay). lan 2, a lai tiep tuc cho b vay voi so tien 50.000.000 dong trong thoi han 7 ngay, voi so tien lai la 7.000.000 dong. truong hop nay, tong so tien goc ban dau duoc xac dinh la 60.000.000 dong. - truong hop cho vay nhieu lan nhung lan giao dich sau co so tien cho vay la so tien goc ban dau cong voi tien lai cua lan truoc ma chua tra thi so tien cho vay la so tien goc ban dau. vi du: nguyen van a cho nguyen van b vay lan 1 voi so tien goc la 10.000.000 dong trong thoi han 07 ngay voi lai suat la 1.400.000 dong(20.000 dong/1.000.000 dong/01 ngay). nhung den han b khong tra duoc no cho a nen a tiep tuc lap giay vay no lan 2 voi tong so tien goc la 11.400.000 dong (ca tien goc va lai lan 1) trong thoi han 7 ngay voi lai suat 17.556.000 dong. truong hop nay, tong so tien goc ban dau duoc xac dinh la 10.000.000 dong. cau 3. bi cao thuc hien hanh vi vi pham quy dinh ve dieu khien phuong tien giao thong duong bo, qua trinh dieu tra va tai phien toa bi cao khai truoc khi tham gia giao thong khong uong ruou, bia. ket qua giam dinh xac dinh nong do con trong mau cua bi cao la 0,282mg/100ml (khong xac dinh nong do con do nguyen nhan nao). truong hop nay co ap dung tinh tiet “trong tinh trang co su dung ruou, bia ma trong mau hoac hoi tho co nong do con vuot qua muc quy dinh” quy dinh tai diem b khoan 2 dieu 260 cua bo luat hinh su doi voi bi cao khong? (tand thanh pho ho chi minh) tra loi: theo quy dinh tai diem b khoan 2 dieu 260 cua bo luat hinh su thi nguoi pham toi bi ap dung tinh tiet nay phai trong tinh trang co su dung ruou, bia. do do, de ap dung tinh tiet nay thi ket luan giam dinh phai xac dinh ro nong do con trong mau hoac hoi tho la do su dung ruou, bia (1). ghi chu (1): muc 60 cua danh muc ban hanh kem theo quyet dinh so 320/qd-byt ngay 23/01/2014 cua bo y te ve viec ban hanh “huong dan quy trinh ky thuat chuyen nganh hoa sinh” quy dinh tri so etanol (con) trong mau o muc binh thuong la <10.9 mmol/l. quy doi tri so nay trong quy dinh ve do nong do con (etanol) trong mau ap dung trong cac benh vien ban hanh kem theo quyet dinh so 933/qd-byt ngay 23/3/2010 cua bo truong bo y te thi tuong ung la 0,5023 mg/ml. nhu vay, voi so nong do con trong mau duoi 0,5023 mg/ml se duoc coi la chi so binh thuong. cau 4. nguyen van a dua ban gai la nguyen thi b (b 15 tuoi) ve phong tro cua a. tai phong tro, trong 1 gio dong ho, a da thuc hien hanh vi giao cau voi b 2 lan. truong hop nay, a co bi ap dung tinh tiet pham toi 02 lan tro len khong? (tand thanh pho ho chi minh) tra loi: theo huong dan tai khoan 7 dieu 4 nghi quyet so 04/2025/nq-hdtp ngay 30/09/2025 cua hoi dong tham phan toa an nhan dan toi cao thi “pham toi 02 lan tro len” quy dinh tai diem g khoan 1 dieu 52 cua bo luat hinh su la truong hop nguoi pham toi da thuc hien tu 02 lan pham toi tro len doi voi mot toi pham ma moi lan pham toi deu co du yeu to cau thanh toi pham nhung chua co lan nao bi truy cuu trach nhiem hinh su va chua het thoi hieu truy cuu trach nhiem hinh su. do vay, truong hop nay, neu moi lan thuc hien hanh vi giao cau cua a da du yeu to cau thanh toi pham thi a bi ap dung tinh tiet pham toi 02 lan tro len. cau 5: tinh tiet “da bi xu phat vi pham hanh chinh ve mot trong cac hanh vi quy dinh tai dieu nay” quy dinh tai khoan 1 dieu 306 cua bo luat hinh su chi duoc ap dung cho khoan 1 dieu 306 cua bo luat hinh su hay duoc ap dung cho tat ca cac khoan khac tai dieu 306 cua bo luat hinh su? (tand tinh khanh hoa) tra loi: truong hop neu tren, hau qua, quy mo cua hanh vi che tao, tang tru, van chuyen, su dung, mua ban trai phep hoac chiem doat sung san, vu khi tho so, vu khi the thao, vu khi khac co tinh nang, tac dung tuong tu nhu sung san, vu khi the thao hoac cong cu ho tro duoc quy dinh la tinh tiet dinh khung tang nang trach nhiem hinh su tai khoan 2 dieu 306 cua bo luat hinh su. trong khi do, tinh tiet nay quy dinh tai khoan 1 khong gan voi hau qua, quy mo toi pham de lam can cu truy cuu trach nhiem hinh su dinh khung hinh phat tai khoan 2. nhu vay, cac khoan dinh khung hinh phat quy dinh tai dieu 306 cua bo luat hinh su la doc lap, khong bat buoc phai du cau thanh toi o khoan 1 dieu 306 moi duoc ap dung tinh tiet dinh khung tang nang trach nhiem hinh su. cau 6: nguyen van a du 18 tuoi, nhieu lan thuc hien hanh vi quan he tinh duc deu co su dong y cua nguyen thi b. trong do co lan quan he tinh duc khi b chua du 13 tuoi va co lan quan he tinh duc khi b da du 13 tuoi den duoi 16 tuoi. vay a bi truy cuu trach nhiem hinh su ve toi hiep dam nguoi duoi 16 tuoi theo quy dinh tai dieu 142 cua bo luat hinh su hay toi giao cau hoac thuc hien hanh vi quan he tinh duc khac voi nguoi tu du 13 tuoi den duoi 16 tuoi theo quy dinh tai dieu 145 cua bo luat hinh su hay bi truy cuu trach nhiem hinh su ve ca 02 toi tren? (tand tinh gia lai) tra loi: doi voi hanh vi quan he tinh duc khi b chua du 13 tuoi thi cau thanh toi hiep dam nguoi duoi 16 tuoi theo quy dinh tai dieu 142 cua bo luat hinh su. doi voi hanh vi quan he tinh duc khi b tu du 13 tuoi den duoi 16 tuoi thi cau thanh toi giao cau hoac thuc hien hanh vi quan he tinh duc khac voi nguoi tu du 13 tuoi den duoi 16 tuoi theo quy dinh tai dieu 145 cua bo luat hinh su. nhu vay, truong hop nay, a bi truy cuu trach nhiem hinh su ve toi hiep dam nguoi duoi 16 tuoi theo quy dinh tai dieu 142 cua bo luat hinh su va toi giao cau hoac thuc hien hanh vi quan he tinh duc khac voi nguoi tu du 13 tuoi den duoi 16 tuoi theo quy dinh dieu 145 cua bo luat hinh su, neu co du yeu to cau thanh toi pham. cau 7: theo quy dinh tai diem b khoan 4 dieu 2 cua luat quan ly, su dung vu khi, vat lieu no va cong cu ho tro thi dao co tinh sat thuong cao (theo danh muc quy dinh cua bo cong an) su dung voi muc dich de thuc hien hanh vi pham toi, gay roi, lam mat trat tu cong cong hoac chong doi co quan, to chuc thuc hien nhiem vu, nguoi thi hanh cong vu duoc xac dinh la vu khi tho so. truong hop nguoi co hanh vi su dung dao co tinh sat thuong cao gay roi, lam mat trat tu cong cong thi bi truy cuu trach nhiem hinh su ve toi gay roi trat tu cong cong theo quy dinh tai diem b khoan 2 dieu 318 cua bo luat hinh su hay bi truy cuu trach nhiem hinh su ve toi gay roi trat tu cong cong theo quy dinh tai diem b khoan 2 dieu 318 cua bo luat hinh su va toi che tao, tang tru, van chuyen, su dung, mua ban trai phep hoac chiem doat sung san, vu khi tho so, vu khi the thao hoac cong cu ho tro theo quy dinh tai dieu 306 cua bo luat hinh su? (tand tinh gia lai) tra loi: truong hop nguoi co hanh vi su dung dao co tinh sat thuong cao (theo danh muc quy dinh cua bo cong an) voi muc dich de thuc hien hanh vi pham toi, gay roi, lam mat trat tu cong cong thi bi truy cuu trach nhiem hinh su ve toi gay roi trat tu cong cong theo quy dinh tai diem b khoan 2 dieu 318 cua bo luat hinh su ma khong truy cuu trach nhiem hinh su ve toi che tao, tang tru, van chuyen, su dung, mua ban trai phep hoac chiem doat sung san, vu khi tho so, vu khi the thao hoac cong cu ho tro theo quy dinh tai dieu 306 cua bo luat hinh su. cau 8: ve kho khan vuong mac doi voi toi lam gia con dau, tai lieu cua co quan, to chuc; su dung con dau hoac tai lieu gia cua co quan, to chuc quy dinh tai dieu 341 cua bo luat hinh su (tand thanh pho ha noi) - truong hop bi cao khong phai la nguoi truc tiep lam gia giay di duong ma nho hoac thue nguoi khac lam gia giay di duong, sau do su dung giay di duong de thuc hien hanh vi trai phap luat. truong hop nay mac du da duoc huong dan tai cong van so 196/tandtc-pc ngay 03/10/2023 cua toa an nhan dan toi cao, tuy nhien van con quan diem khac nhau ve xu ly trach nhiem hinh su doi voi bi cao ve toi su dung con dau hoac tai lieu gia cua co quan, to chuc hay toi lam gia con dau, tai lieu cua co quan, to chuc theo quy dinh tai dieu 341 cua bo luat hinh su? tra loi: ve van de nay, cong van so 196/tandtc-pc ngay 03/10/2023 cua toa an nhan dan toi cao da xac dinh bi cao khong phai la nguoi truc tiep lam gia giay di duong ma chi co hanh vi nho hoac thue nguoi khac lam gia giay di duong, sau do su dung giay di duong de thuc hien hanh vi trai phap luat thi chi pham toi su dung con dau hoac tai lieu gia cua co quan, to chuc, neu co du yeu to cau thanh toi pham, ma khong xu ly trach nhiem hinh su ve toi lam gia con dau, tai lieu cua co quan, to chuc. de nghi cac toa an thuc hien thong nhat nhu noi dung da huong dan. - truong hop bi cao lam gia 01 tai lieu sau do di cong chung, chung thuc thanh nhieu ban sao thi xac dinh bi cao lam hoac su dung bao nhieu tai lieu gia de lam co so truy cuu trach nhiem hinh su (tinh theo ban goc hay ca cac ban sao). bi cao co hanh vi lam gia giay to, tai lieu, sau do su dung giay to tai lieu do vao giao dich trai phap luat. vay ngoai viec xu ly bi cao ve toi lam gia con dau, tai lieu cua co quan, to chuc, co can thiet phai xu ly them bi cao ve toi su dung con dau hoac tai lieu gia cua co quan, to chuc hay khong. neu xet xu bi cao ve 02 toi danh tren thi ap dung 01 hinh phat chung cho ca 02 toi hay ap dung hinh phat rieng cho moi toi danh sau do tong hop hinh phat. tra loi: doi voi truong hop lam gia 01 tai lieu sau do di cong chung, chung thuc thanh nhieu ban sao thi cac ban sao duoc cong chung, chung thuc khong duoc tinh la so luong tai lieu gia de truy cuu trach nhiem hinh su ve toi lam gia con dau, tai lieu cua co quan, to chuc theo quy dinh tai diem c khoan 2 va diem a khoan 3 dieu 341 cua bo luat hinh su. truong hop su dung cac ban sao de thuc hien hanh vi trai phap luat thi bi truy cuu trach nhiem hinh su ve toi su dung con dau hoac tai lieu gia cua co quan, to chuc, neu co du yeu to cau thanh toi pham. muc 2 phan i cua cong van so 196/tandtc-pc ngay 03/10/2023 cua toa an nhan dan toi cao da xac dinh dieu 341 cua bo luat hinh su quy dinh ve toi lam gia con dau, tai lieu cua co quan, to chuc; toi su dung con dau hoac tai lieu gia cua co quan, to chuc la 02 toi danh doc lap trong cung 01 dieu luat. do vay, neu cac hanh vi cua bi cao du yeu to cau thanh 02 toi nay thi bi cao phai bi truy cuu trach nhiem hinh su ve 02 toi danh doc lap, sau do tong hop hinh phat theo quy dinh. cau 9. theo quy dinh tai khoan 1 dieu 256a cua bo luat hinh su thi nguoi nao: (1) dang trong thoi han cai nghien ma tuy hoac dieu tri nghien cac chat ma tuy bang thuoc thay the; (2) dang trong thoi han quan ly sau cai nghien ma tuy; (3) dang trong thoi han 02 nam ke tu ngay het thoi han quan ly sau cai nghien ma tuy va trong thoi han quan ly nguoi su dung trai phep chat ma tuy; (4) dang trong thoi han 02 nam ke tu khi tu y cham dut cai nghien ma tuy tu nguyen hoac dieu tri nghien cac chat ma tuy bang thuoc thay the ma su dung trai phep chat ma tuy thi bi truy cuu trach nhiem hinh su ve toi su dung trai phep chat ma tuy. truong hop, nguoi su dung trai phep chat ma tuy sau ngay 01/7/2025 ma dang con mot trong 04 thoi han neu tren thi co bi truy cuu trach nhiem hinh su ve toi su dung trai phep chat ma tuy khong? thoi diem xac dinh cac thoi han neu tren la truoc ngay 01/7/2025 hay sau ngay 01/7/2025 (ngay luat sua doi, bo sung mot so dieu cua bo luat hinh su co hieu luc thi hanh)? (tand tinh nghe an) tra loi: theo quy dinh tai dieu 256a cua bo luat hinh su thi nguoi nao su dung trai phep chat ma tuy ma dang con mot trong 04 thoi han neu tren thi bi truy cuu trach nhiem hinh su ve toi su dung trai phep chat ma tuy. nhu vay, dieu luat khong quy dinh cu the cac thoi han neu tren duoc xac dinh tu thoi diem nao, tuy nhien, neu xac dinh 04 thoi han nay phai tu sau ngay 01/7/2025 thi chua phu hop, se dan den hieu luc thi hanh quy dinh tai dieu 256a cua bo luat hinh su lui sau thoi diem co hieu luc thi hanh cua luat sua doi, bo sung mot so dieu cua bo luat hinh su. do vay, neu nguoi su dung trai phep chat ma tuy va van dang co mot trong 04 thoi han neu tren thi bi truy cuu trach nhiem hinh su ve toi su dung trai phep chat ma tuy khong phu thuoc vao cac thoi han do co truoc hoac sau ngay 01/7/2025. cau 10. nguoi nghien ma tuy dang ky cai nghien tu nguyen tai gia dinh, cong dong hoac dieu tri nghien cac chat dang thuoc phien bang thuoc thay the nhung khong co quyet dinh cai nghien ma tuy tu nguyen cua chu tich uy ban nhan dan cap xa thi ho co bi truy cuu trach nhiem hinh su ve toi su dung trai phep chat ma tuy theo quy dinh tai dieu 256a cua bo luat hinh su khong? (tand tinh lao cai) tra loi: theo quy dinh tai dieu 30 cua luat phong, chong ma tuy nam 2021 va dieu 30 cua nghi dinh so 116/2021/nd-cp ngay 21/12/2021 quy dinh chi tiet mot so dieu cua luat phong, chong ma tuy, luat xu ly vi pham hanh chinh ve cai nghien ma tuy va quan ly sau cai nghien ma tuy thi nguoi nghien ma tuy dang ky cai nghien tu nguyen tai gia dinh, cong dong hoac dieu tri nghien cac chat dang thuoc phien bang thuoc thay the phai co quyet dinh cai nghien ma tuy tu nguyen cua chu tich uy ban nhan dan cap xa. quyet dinh nay la can cu, co so xac dinh nguoi nghien ma tuy da hoac dang tu nguyen cai nghien ma tuy tai gia dinh, cong dong. do do, neu nguoi su dung trai phep chat ma tuy khong co quyet dinh cai nghien ma tuy tu nguyen tai gia dinh, cong dong cua chu tich uy ban nhan dan xa thi khong co co so xem xet, truy cuu trach nhiem hinh su ve toi su dung trai phep chat ma tuy theo quy dinh tai dieu 256a cua bo luat hinh su. cau 11. nguyen van a da co 01 tien an ve toi trom cap tai san chua duoc xoa an tich, sau do a lai thuc hien 02 hanh vi trom cap, trong do: 01 hanh vi du dinh luong, 01 hanh vi khong du dinh luong cua toi trom cap tai san theo quy dinh tai khoan 1 dieu 173 cua bo luat hinh su. truong hop nay, a bi truy cuu trach nhiem hinh su ve toi trom cap tai san voi tinh tiet la tai pham hay pham toi 02 lan tro len? (tand tinh an giang) tra loi: doi voi hanh vi trom cap tai san du dinh luong theo quy dinh tai khoan 1 dieu 173 cua bo luat hinh su thi a bi truy cuu trach nhiem hinh su ve toi trom cap tai san, neu co du yeu to cau thanh toi pham (pham toi lan 01). doi voi hanh vi trom cap tai san khong du dinh luong theo quy dinh tai khoan 1 dieu 173 cua bo luat hinh su nhung do truoc do a da bi ket an ve toi trom cap tai san, chua duoc xoa an tich. do vay, can cu quy dinh tai khoan 1 dieu 52 cua bo luat hinh su, a bi truy cuu trach nhiem hinh su ve toi trom cap tai san, neu co du yeu to cau thanh toi pham (pham toi lan 02). do vay, truong hop nay, a bi truy cuu trach nhiem hinh su ve toi trom cap tai san theo quy dinh tai dieu 173 cua bo luat hinh su voi tinh tiet tang nang “pham toi 02 lan tro len”. cau 12. nguyen van a hoi mua ma tuy cua nguyen van b de su dung. b dong y ban ma tuy va da nhan tien cua a. b mua ma tuy cua c theo so luong ma a da dat. tren duong mang ma tuy ve giao cho a thi b bi thu giu so ma tuy tren. truong hop nay, a pham toi mua ban trai phep chat ma tuy hay toi tang tru trai phep chat ma tuy (thuoc truong hop pham toi chua dat? (tand tinh quang ninh) tra loi: truong hop nay, nguyen van a da chuyen tien cua minh de mua ma tuy tu b va b da mua ma tuy cua c theo so luong ma a da dat. do do, hanh vi cua a da du yeu to cau thanh toi mua ban trai phep chat ma tuy quy dinh tai dieu 251 cua bo luat hinh su voi vai tro dong pham. cau 13. vu an co nhieu bi cao, sau khi xet xu so tham mot so bi cao khong khang cao va ban an so tham co hieu luc doi voi bi cao nay. mot so bi cao khang cao xin giam hinh phat. khi xet xu phuc tham, toa an cap phuc tham co quyen huy toan bo ban an so tham (bao gom ca phan ban an co hieu luc) de dieu tra, xet xu lai theo huong tang nang hay khong? (vu giam doc, kiem tra i) tra loi: theo quy dinh tai khoan 2 dieu 357 cua bo luat to tung hinh su thi khi co khang nghi cua vien kiem sat, khang cao cua bi hai thi hoi dong xet xu phuc tham co the: (1) tang hinh phat, ap dung dieu, khoan cua bo luat hinh su ve toi nang hon; ap dung hinh phat bo sung; ap dung bien phap tu phap; (2) tang muc boi thuong thiet hai; (3) chuyen sang hinh phat khac thuoc loai nang hon; (4) khong cho bi cao huong an treo. doi voi truong hop nay, vu an chi co khang cao cua bi cao ma khong co khang cao cua bi hai, khang nghi cua vien kiem sat. do vay, toa an cap phuc tham khong co quyen huy toan bo ban an so tham (bao gom ca phan ban an co hieu luc) de dieu tra, xet xu lai theo huong tang nang ma kien nghi toa an co tham quyen khang nghi theo tham quyen giam doc tham. cau 14. a bi xu phat 05 nam tu ve toi giet nguoi, chap hanh hinh phat tu trong trai giam duoc hon 02 nam thi bo tron khoi noi giam, co quan co tham quyen khong ra lenh truy na ngay ma hon 14 nam sau moi ra lenh truy na; den nay van chua bat duoc. truong hop nay a co duoc huong thoi hieu thi hanh ban an hay khong? (vu giam doc, kiem tra i) tra loi: theo quy dinh tai khoan 1 dieu 60 cua bo luat hinh su thi: “thoi hieu thi hanh ban an hinh su la thoi han do bo luat nay quy dinh ma khi het thoi han do nguoi bi ket an, phap nhan thuong mai bi ket an khong phai chap hanh ban an da tuyen”. truong hop nay, a da thi hanh ban an duoc hon 02 nam thi bo tron, nen phai xac dinh a la nguoi dang chap hanh ban an, ma khong phai la chua chap hanh ban an (hoac da duoc hoan, tam dinh chi chap hanh ban an) de xem xet co duoc huong thoi hieu thi hanh an hay khong. hon nua, nguoi phai chap hanh an phat tu buoc phai biet viec chap hanh ban an cua toa an. do do, truong hop nay a khong duoc huong thoi hieu thi hanh ban an. cau 15. truong hop nguoi dang chap hanh hinh phat tu bi ap dung bien phap bat buoc chua benh theo quyet dinh cua toa an nhung den thoi diem het thoi han chap hanh an phat tu van chua khoi benh thi toa an giai quyet nhu the nao? (tand thanh pho hai phong) tra loi: khoan 3 dieu 49 cua bo luat hinh su quy dinh: “3. doi voi nguoi dang chap hanh hinh phat tu ma bi benh toi muc mat kha nang nhan thuc hoac kha nang dieu khien hanh vi cua minh, thi can cu vao ket luan giam dinh phap y, giam dinh phap y tam than, toa an co the quyet dinh dua ho vao mot co so kham benh, chua benh de bat buoc chua benh... thoi gian bat buoc chua benh duoc tru vao thoi han chap hanh hinh phat tu.” nhu vay, truong hop nguoi dang chap hanh hinh phat tu bi ap dung bien phap bat buoc chua benh theo quyet dinh cua toa an thi thoi gian bat buoc chua benh duoc tru vao thoi han chap hanh hinh phat tu. neu den thoi diem het thoi han chap hanh an phat tu nguoi do van chua khoi benh thi toa an can cu diem b khoan 2 dieu 44 cua bo luat to tung hinh su ra quyet dinh dinh chi bien phap bat buoc chua benh. cau 16. nguyen van a dung xe mo to cho nguyen thi b la nguoi duoi 16 tuoi gay tai nan giao thong, hau qua b chet. a bi truy cuu trach nhiem hinh su ve toi vi pham quy dinh ve tham gia giao thong duong bo. truong hop nay, a co bi ap dung tinh tiet tang nang trach nhiem hinh su “pham toi doi voi nguoi duoi 16 tuoi” theo quy dinh tai diem i khoan 1 dieu 52 cua bo luat hinh su khong? (tand tinh hau giang cu - tand tp. can tho moi) tra loi: khach the bi xam pham cua toi vi pham quy dinh ve tham gia giao thong duong bo (dieu 260 cua bo luat hinh su) la trat tu an toan giao thong duong bo. a khong co muc dich xam pham den tinh mang, suc khoe cua b. do do, a khong bi ap dung tinh tiet tang nang trach nhiem hinh su “pham toi doi voi nguoi duoi 16 tuoi” theo dem i khoan 1 dieu 52 cua bo luat hinh su. cau 17. truong hop nhom thanh, thieu nien tu tap, dieu khien mo to, xe may di chuyen toc do cao, lang lach, danh vong, mang theo hung khi nguy hiem tim danh nhau de giai quyet mau thuan thi bi truy cuu trach nhiem hinh su theo quy dinh tai khoan 6 dieu 134 hay diem b khoan 2 dieu 318 cua bo luat hinh su? (tand khu vuc 11, tand thanh pho da nang) tra loi: theo quy dinh tai khoan 6 dieu 134 cua bo luat hinh su thi “nguoi nao chuan bi vu khi, vat lieu no, hung khi nguy hiem, a-xit nguy hiem, hoa chat nguy hiem hoac thanh lap hoac tham gia nhom toi pham nham gay thuong tich hoac gay ton hai cho suc khoe cua nguoi khac thi bi phat cai tao khong giam giu den 02 nam hoac phat tu tu 03 thang den 02 nam” va huong dan tai tieu muc 9 muc i cong van so 163/tandtc-pc ngay 10/9/2024 thi truong hop nay, nhom thanh thieu nien da chuan bi hung khi nguy hiem va xac dinh ro duoc doi tuong minh se gay thuong tich hoac gay ton hai cho suc khoe cua ho. do vay, cac doi tuong nay bi truy cuu trach nhiem hinh su ve toi co y gay thuong tich theo quy dinh tai khoan 6 dieu 134 cua bo luat hinh su, neu co du yeu to cau thanh toi pham. neu nhom thanh, thieu nien dung hung khi nguy hiem la vu khi quan dung thi cac doi tuong nay bi truy cuu trach nhiem hinh su ve toi che tao, tang tru, van chuyen, su dung, mua ban trai phep hoac chiem doat vu khi quan dung, phuong tien ky thuat quan su theo quy dinh tai dieu 304 cua bo luat hinh su, neu co du yeu to cau thanh toi pham theo huong dan tai diem c tieu muc 1.2 muc 1 cong van so 01/tandtc-pc ngay 05/01/2026 cua toa an nhan dan toi cao. cau 18. nguyen van a co hanh vi tang tru 01 khau sung kip va 100 gam thuoc no. a khai thuoc no dung de lam moi no cua sung, sung kip dung de di san thu rung. hanh vi tang tru 01 khau sung kip cua a bi xu phat vi pham hanh chinh theo quy dinh tai khoan 4 dieu 11 nghi dinh so 144/2021/nd-cp. doi voi hanh vi tang tru thuoc no cua a co bi truy cuu trach nhiem hinh su ve toi tang tru trai phep vat lieu no theo quy dinh tai dieu 305 cua bo luat hinh su khong? (tand tinh dien bien) tra loi: theo quy dinh tai diem a khoan 7 dieu 3 cua luat quan ly, su dung vu khi, vat lieu no va cong cu ho tro va huong dan tai khoan 4 dieu 2 cua nghi quyet so 03/2022/nq-hdtp ngay 09/9/2022 thi thuoc no la vat lieu no. do vay, hanh vi tang tru 100 gam thuoc no cua nguyen van a bi truy cuu trach nhiem hinh su ve toi tang tru trai phep vat lieu no theo quy dinh tai dieu 305 cua bo luat hinh su, neu co du yeu to cau thanh toi pham. cau 19: toa an nhan dan khu vuc xet xu so tham 03 bi cao, sau khi xet xu so tham 01 bi cao dau vu co khang cao xin giam nhe hinh phat (02 bi cao khong co khang cao). toa an nhan dan tinh xet xu phuc tham, nhan dinh: vu an khong co khang nghi cua vien kiem sat, bi cao chi khang cao xin giam nhe hinh phat, do do de khong lam xau di tinh trang cua bi cao nen hoi dong xet xu xet thay can giu nguyen ban an hinh su so tham. vi vay, khong chap nhan khang cao cua bi cao, giu nguyen ban an hinh su so tham. truong hop nay, chanh an toa an nhan dan tinh co tham quyen khang nghi giam doc tham doi voi ban an hinh su so tham cua toa an nhan dan khu vuc theo huong tang muc hinh phat doi voi ca 03 bi cao hay khong? (tand tinh quang ngai) tra loi: toa an nhan dan khu vuc xet xu so tham, toa an nhan dan cap tinh da xet xu phuc tham. can cu khoan 1 dieu 373 cua bo luat to tung hinh su, nguoi co tham quyen khang nghi giam doc tham la chanh an toa an nhan dan toi cao. truong hop nay, chanh an toa an nhan dan tinh khong co tham quyen khang nghi giam doc tham doi voi ban an hinh su so tham cua toa an nhan dan khu vuc. cau 20. dieu 124 cua luat tu phap nguoi chua thanh nien quy dinh toa an an dinh thoi gian thu thach cho nguoi chua thanh nien pham toi duoc huong an treo tu 01 nam den 03 nam. tuy nhien, toa an co duoc an dinh thoi gian thu thach cho nguoi pham toi la nguoi chua thanh nien duoc huong an treo bang 02 lan muc hinh phat tu nhu nguoi da thanh nien khong? (tand thanh pho ha noi) tra loi: theo quy dinh tai dieu 124 cua luat tu phap nguoi chua thanh nien thi thoi gian thu thach doi voi nguoi chua thanh nien duoc huong an treo la tu 01 nam den 03 nam, luat cung khong quy dinh thoi gian thu thach do nhat thiet phai bang 02 lan muc hinh phat tu. do do, trong truong hop nay, toa an khong duoc an dinh thoi gian thu thach bang 02 lan muc hinh phat tu, toa an co the an dinh thoi gian thu thach bang voi muc hinh phat tu nhung chi duoc tu 01 nam den 03 nam. lien quan den van de nay, truoc day, co quan co tham quyen ap dung theo nghi quyet cua hoi dong tham phan huong dan ap dung dieu 65 cua bo luat hinh su ve an treo. tuy nhien, sau khi luat tu phap nguoi chua thanh nien co hieu luc thi thi ap dung theo quy dinh cua luat tu phap nguoi chua thanh nien. theo do, khong duoc an dinh thoi gian thu thach bang 02 lan muc hinh phat tu doi voi nguoi chua thanh nien. ghi chu (2 — cau 19): vu 1 co y kien: doi voi phan ban an, quyet dinh so tham co hieu luc phap luat thi tham quyen khang nghi cua chanh an tand cap tinh. doi voi phan ban an, quyet dinh co khang cao, khang nghi thi thuoc tham quyen khang nghi cua chanh an tandtc. cau 21. truong hop co quan dieu tra, vien kiem sat chuyen ho so de nghi ap dung bien phap xu ly chuyen huong cho toa an nhung toa an khong chap nhan de nghi va tra ho so de giai quyet theo thu tuc to tung, sau do vien kiem sat ra cao trang de nghi toa an xet xu vu an theo quy dinh. vay tai giai doan xet xu, toa an co xem xet, quyet dinh ap dung bien phap xu ly chuyen huong doi voi nguoi chua thanh nien nua hay khong? (tand hai duong cu - tand tp. hai phong moi) tra loi: theo quy dinh tai khoan 6 dieu 151 cua luat tu phap nguoi chua thanh nien thi: “khi xet xu, neu thay nguoi chua thanh nien co du dieu kien ap dung bien phap xu ly chuyen huong thi hoi dong xet xu xem xet, ra quyet dinh ap dung bien phap xu ly chuyen huong doi voi bi cao”. nhu vay, trong truong hop nay, neu nguoi chua thanh nien co du cac dieu kien ap dung bien phap xu ly chuyen huong theo quy dinh cua luat tu phap nguoi chua thanh nien thi toa an van xem xet ap dung bien phap xu ly chuyen huong doi voi ho. cau 22. luat tu phap nguoi chua thanh nien quy dinh viec xin loi bi hai duoc thi hanh ngay tai phien hop hoac tai phien toa. tuy nhien, neu bi hai khong co mat tai phien hop hoac phien toa thi toa an co xem xet, quyet dinh ap dung va thi hanh bien phap xu ly chuyen huong xin loi bi hai doi voi nguoi chua thanh nien khong? (tand hai duong cu -tand thanh pho hai phong moi) tra loi: khoan 1 dieu 41 cua luat tu phap nguoi chua thanh nien quy dinh viec xin loi bi hai duoc thi hanh ngay tai phien hop hoac phien toa. day la bien phap de nguoi chua thanh nien nhan loi truoc bi hai giup ho thay doi nhan thuc va sua chua sai lam ma minh da gay ra, dong thoi, cung tao ra bau khong khi hoa thuan, giai quyet triet de mau thuan dan den xung dot giua hai ben. voi y nghia quan trong nhu vay, neu tai phien hop, phien toa ma bi hai vang mat thi toa an co the hoan phien hop, phien toa. truong hop bi hai co don de nghi giai quyet vang mat hoac da duoc trieu tap hop le lan thu hai ma van vang mat thi toa an van xem xet, quyet dinh ap dung va thi hanh bien phap xu ly chuyen huong xin loi bi hai. cau 23. luat tu phap nguoi chua thanh nien co hieu luc thi hanh tu ngay 01/01/2026. doi voi nhung vu an hinh su co bi cao la nguoi chua thanh nien dang trong giai doan xet xu so tham ma den ngay 01/01/2026 chua giai quyet xong thi viec xu ly, ap dung bien phap xu ly chuyen huong doi voi nguoi chua thanh nien duoc thuc hien nhu the nao? (tand tinh thanh hoa) tra loi: truong hop nay, toa an ap dung quy dinh tai diem a khoan 1 dieu 179 cua luat tu phap nguoi chua thanh nien de giai quyet. theo do, doi voi nhung vu viec, vu an dang trong qua trinh xet xu so tham ma den ngay 01/01/2026 chua ket thuc thi ap dung quy dinh cua luat tu phap nguoi chua thanh nien de giai quyet, tru thoi han dieu tra, thoi han quyet dinh viec truy to hoac thoi han chuan bi xet xu so tham, thoi han tam giu, thoi han tam giam va viec tach vu an duoc thuc hien theo quy dinh cua bo luat to tung hinh su. neu trong giai doan xet xu chua co su tham gia cua nguoi lam cong tac xa hoi thi toa an yeu cau nguoi lam cong tac xa hoi tham gia to tung. truong hop thoi han xet xu so tham khong du de ap dung day du thu tuc xu ly chuyen huong nhung co can cu de ap dung bien phap xu ly chuyen huong thi toa an se xem xet, quyet dinh ap dung bien phap xu ly chuyen huong doi voi nguoi chua thanh nien tai phien hop xem xet, ap dung bien phap xu ly chuyen huong hoac tai phien toa. ve van de nay, de nghi cac toa an nghien cuu ky hon cong van so 92/tandtc-pc ngay 12/02/2026 huong dan ap dung thong nhat mot so quy dinh cua luat tu phap nguoi chua thanh nien. cau 24. khoan 4 dieu 12 cua luat tu phap nguoi chua thanh nien quy dinh toa an chi ap dung hinh phat tu co thoi han doi voi nguoi chua thanh nien pham toi khi xet thay hinh phat va cac bien phap khac khong co tac dung ran de, phong ngua. tuy nhien, truong hop nguoi chua thanh nien pham toi chi co 01 tinh tiet giam nhe “thanh khan khai bao, an nan hoi cai” theo diem s khoan 1 dieu 51 cua bo luat hinh su thi co bi ap dung hinh phat va cac bien phap khac ngoai hinh phat tu hay khong? (tand tinh thanh hoa) tra loi: truoc het, can phai nhan thuc ro muc dich cua hinh phat tu ap dung doi voi nguoi chua thanh nien dau tien la nham giao duc ho, chi khi thay viec ap dung bien phap xu ly chuyen huong khong hieu qua thi toa an moi ap dung hinh phat tu doi voi ho. muc dich nay khac voi muc dich cua viec ap dung hinh phat theo quy dinh cua bo luat hinh su - nham trung tri nguoi pham toi, roi moi den giao duc. do vay, khi xem xet, quyet dinh hinh phat doi voi nguoi chua thanh nien pham toi, toa an can phai xem xet, danh gia tinh chat, muc do nguy hiem cua hanh vi pham toi, cac tinh tiet tang nang, giam nhe trach nhiem hinh su cung nhu kha nang giao duc, phuc hoi cua nguoi chua thanh nien de quyet dinh hinh phat bao dam phu hop voi hoan canh, do tuoi, dac diem tam sinh ly cua nguoi chua thanh nien ma khong nhat thiet phai can cu bi cao co mot tinh tiet giam nhe (3). ghi chu (3): vu giam doc kiem tra iii de nghi them noi dung nay",
+  "contentSha256": "81441ef74bfb2ff51883081b547e9aa7309d547fba6803d2678149c60a29aada"
+}

@@ -1,0 +1,385 @@
+{
+  "id": "nq-01-2016-nq-hdtp",
+  "code": "NQ 01/2016/NQ-HĐTP",
+  "category": "nghi_quyet",
+  "docType": "nq_hdtp",
+  "docTypeLabel": "Nghị quyết HĐTP TANDTC",
+  "issuingBody": "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+  "issuedDate": "2016-06-30",
+  "effectiveDate": "2016-08-01",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 01/08/2016",
+  "title": "Nghị quyết 01/2016/NQ-HĐTP hướng dẫn áp dụng một số quy định tại khoản 3 Điều 7 Bộ luật Hình sự số 100/2015/QH13",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015, BLTTHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015",
+    "bltths": "2015"
+  },
+  "subtitle": "Hội đồng Thẩm phán Tòa án nhân dân tối cao · Hiệu lực từ 01/08/2016 · Áp dụng cho BLHS 2015, BLTTHS 2015 (đối chiếu Luật 2026) · Liên kết 13 nội dung hướng dẫn tới 11 điều khoản",
+  "sourceUrl": "local://Tổng hợp NQ HĐTP 1986-2019.pdf#nq-01-2016",
+  "targetCodes": [
+    "blhs",
+    "bltths"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "43",
+      "citedEdition": "2015",
+      "citedArticleNum": "40",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 2",
+      "sourceRef": "Điều 2 (Về việc chuyển hình phạt tử hình thành tù chung thân đối với người đã )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 40 BLHS 2015 (quy đổi tương ứng Điều 43 BLHS 2026).",
+      "excerpt": "Điều 2. Về việc chuyển hình phạt tử hình thành tù chung thân đối với người đã bị kết án tử hình nhưng chưa thi hành án mà có đủ các điều kiện quy định tại điểm c khoản 3 Điều 40 Bộ luật hình sự số 100/2015/QH13\n1. Kể từ ngày 09 tháng 12 năm 2015, người đã bị kết án tử hình về tội tham ô tài sản; tội nhận hối lộ và bản án đã có hiệu lực pháp luật nhưng chưa thi hành án tử hình mà thuộc một trong các trường hợp sau đây thì hình phạt tử hình được chuyển thành tù chung thân:\na) Sau khi bị kết án, người bị kết án tử hình đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ và hợp tác tích cực với cơ quan chức năng trong việc phát hiện; điều tra, xử lý tội phạm;\nb) Sau khi bị kết án, người bị kết án tử hình đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ và lập công lớn.\n2. <Chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ\"' là sau khi bị kết án tử hình về tội tham ô tài sản, tội nhận hối lộ; người bị kết án đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ hoặc người bị kết án đã tích cực tác động để cha, mẹ, vợ, chồng con; anh, chị, em và những người khác khắc phục hậu quả và những người này đã thực hiện việc nộp lại ít nhất ba phần tu giá trị tài sản mà người bị kết án đã tham ô, nhận hối lộ. 3. \"Hợp tác tích cực với cơ quan chức năng trong việc phát hiện; điều tra; xử lý tội phạm là sau khi bị kết án tử hình về tội tham ô tài sản, tội nhận hối lộ, người bị kết án chủ động cung cấp những tin tức, tài liệu, chứng cứ có ý nghĩa cho việc phát hiện, điều tra, xử lý tội phạm liên quan đến tội phạm mà họ bị kết án (...",
+      "citedClause": "điểm c khoản 3",
+      "clause2026": "điểm c khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "235",
+      "citedEdition": "2015",
+      "citedArticleNum": "249",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về việc không xử lý hình sự đối với người thực hiện hành vi mà Bộ luật)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 249 BLHS 2015 (quy đổi tương ứng Điều 235 BLHS 2026).",
+      "excerpt": "Điều 3. Về việc không xử lý hình sự đối với người thực hiện hành vi mà Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) quy định là tội phạm nhưng Bộ luật hình sự số 100/2015/QH13 không quy định là tội phạm 1.Kể từ ngày 09 tháng 12 năm 2015, không xử lý hình sự đối với các trường hợp quy định tại điểm d, điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 và những trường hợp sau đây:\na) Người thực hiện hành vi mà theo quy định của Bộ luật hình Sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) là tội phạm nhưng theo quy định của Bộ luật hình sự số 100/2015/QH13 thì hành vi đó chua cấu thành tội phạm do có bổ sung thay đổi các yếu tố cấu thành tội phạm đó.\nVí dụ 1: Một người chưa bị xử phạt vi phạm hành chính về hành vi tàng trữ trái phép chất ma túy, chưa bị kết án về tội tàng trữ trái phép chất ma túy hoặc đã bị kết án về tội tàng trữ trái phép chất ma túy nhưng đã được xóa án tích mà có hành vi tàng trữ trái phép chất ma túy có khối lượng hoặc thể tích dưới mức quy định tại một trong các điểm từ điểm b đến điểm i khoản 1 Điều 249 Bộ luật hình sự số 100/2015/QH13 thì không phải chịu trách nhiệm hình sự về tội tàng trữ trái phép chất ma túy.\nVí dụ 2: Một người chưa bị xử phạt vi phạm hành chính về hành vi đánh bạc hoặc hành vi tổ chức đánh bạc, chưa bị kết án về tội đánh bạc hoặc tội tổ chức đánh bạc hoặc đã bị kết án về tội đánh bạc hoặc tội tổ chức đánh bạc nhưng đã được xóa án tích mà có hành vi đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá dưới 5.000.000 đồng thì không phải chịu...",
+      "citedClause": "điểm i khoản 1",
+      "clause2026": "điểm i khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "i"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "14",
+      "citedEdition": "2015",
+      "citedArticleNum": "14",
+      "mappedFromOld": false,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về việc không xử lý hình sự đối với người thực hiện hành vi mà Bộ luật)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 14 BLHS 2015 (giữ nguyên số Điều 14 BLHS 2026).",
+      "excerpt": "Điều 3. Về việc không xử lý hình sự đối với người thực hiện hành vi mà Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) quy định là tội phạm nhưng Bộ luật hình sự số 100/2015/QH13 không quy định là tội phạm 1.Kể từ ngày 09 tháng 12 năm 2015, không xử lý hình sự đối với các trường hợp quy định tại điểm d, điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 và những trường hợp sau đây:\na) Người thực hiện hành vi mà theo quy định của Bộ luật hình Sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) là tội phạm nhưng theo quy định của Bộ luật hình sự số 100/2015/QH13 thì hành vi đó chua cấu thành tội phạm do có bổ sung thay đổi các yếu tố cấu thành tội phạm đó.\nVí dụ 1: Một người chưa bị xử phạt vi phạm hành chính về hành vi tàng trữ trái phép chất ma túy, chưa bị kết án về tội tàng trữ trái phép chất ma túy hoặc đã bị kết án về tội tàng trữ trái phép chất ma túy nhưng đã được xóa án tích mà có hành vi tàng trữ trái phép chất ma túy có khối lượng hoặc thể tích dưới mức quy định tại một trong các điểm từ điểm b đến điểm i khoản 1 Điều 249 Bộ luật hình sự số 100/2015/QH13 thì không phải chịu trách nhiệm hình sự về tội tàng trữ trái phép chất ma túy.\nVí dụ 2: Một người chưa bị xử phạt vi phạm hành chính về hành vi đánh bạc hoặc hành vi tổ chức đánh bạc, chưa bị kết án về tội đánh bạc hoặc tội tổ chức đánh bạc hoặc đã bị kết án về tội đánh bạc hoặc tội tổ chức đánh bạc nhưng đã được xóa án tích mà có hành vi đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá dưới 5.000.000 đồng thì không phải chịu...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "12",
+      "citedEdition": "2015",
+      "citedArticleNum": "12",
+      "mappedFromOld": false,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về việc xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 12 BLHS 2015 (giữ nguyên số Điều 12 BLHS 2026).",
+      "excerpt": "Điều 4. Về việc xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi\n1. Kể từ ngày 09 tháng 12 năm 2015 đến ngày Bộ luật hình Sự số 100/2015/QH13 có hiệu lực thi hành, chỉ áp dụng quy định của Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) để xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi về tội phạm thỏa mãn quy định tại khoản 2 Điều 12 Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bố sung theo Luật số 37/2009/QH12) và khoản 2 Điều 12 Bộ luật hình sự số 100/2015/QH13.\n2. Kể từ ngày Bộ luật hình sự số 100/2015/QH13 có hiệu lực thi hành, chỉ xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi về tội phạm quy định tai khoản 2 Điều 12 và điểm b, điểm C khoản 2 Điều 14 Bộ luật hình Sự số 100/2015/QH13.",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "14",
+      "citedEdition": "2015",
+      "citedArticleNum": "14",
+      "mappedFromOld": false,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về việc xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 14 BLHS 2015 (giữ nguyên số Điều 14 BLHS 2026).",
+      "excerpt": "Điều 4. Về việc xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi\n1. Kể từ ngày 09 tháng 12 năm 2015 đến ngày Bộ luật hình Sự số 100/2015/QH13 có hiệu lực thi hành, chỉ áp dụng quy định của Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) để xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi về tội phạm thỏa mãn quy định tại khoản 2 Điều 12 Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bố sung theo Luật số 37/2009/QH12) và khoản 2 Điều 12 Bộ luật hình sự số 100/2015/QH13.\n2. Kể từ ngày Bộ luật hình sự số 100/2015/QH13 có hiệu lực thi hành, chỉ xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi về tội phạm quy định tai khoản 2 Điều 12 và điểm b, điểm C khoản 2 Điều 14 Bộ luật hình Sự số 100/2015/QH13.",
+      "citedClause": "điểm C khoản 2",
+      "clause2026": "khoản 3 (2015 gốc: điểm b, c khoản 2)",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": []
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "294",
+      "citedEdition": "2015",
+      "citedArticleNum": "277",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 277 BLTTHS 2015 (quy đổi tương ứng Điều 294 BLTTHS 2026).",
+      "excerpt": "Điều 5. Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 Kể từ ngày 09 tháng 12 năm 2015, việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 trong giai đoạn xét xử sơ thẩm, xét xử phúc thẩm; xét xử giám đốc thẩm hoặc xét xử tái thẩm được thực hiện như sau:\n1. Trường hợp Viện kiểm sát có Công văn rút lại hồ sơ để điều tra bổ sung làm rõ trách nhiệm hình sự của bị can mà Tòa án cấp sơ thẩm xét thấy thuộc trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 thì Tòa án áp dụng điểm b khoản 2 Điều 176 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm b khoản 1 Điều 277 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định trả hồ sơ để điều tra bổ sung cho Viện kiểm sát.\n2. Trường hợp Viện kiểm sát có Công văn (hoặc Quyết định) rút quyết định truy tố và đề nghị Tòa án đình chỉ vụ án, thì Thẩm phán được phân công làm Chủ toạ phiên tòa áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết sô 109/2015/QH13, điểm c khoản 2 Điều 176, Điều 180 và Điều 181 Bộ luật tố tụng hình sự số 19/2003/QHl1 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm c khoản 1 Điều 277, Điều 282 và Điều 285 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định đình chỉ vụ án. 3. Trường hợp Viện kiểm sát vẫn giữ nguyên quyết định truy tố thì Thẩm phán được phân công làm Chủ tọa phiên tòa (nếu trong thời hạn chuẩn bị xét x...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "điểm b khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "294",
+      "citedEdition": "2015",
+      "citedArticleNum": "277",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 277 BLTTHS 2015 (quy đổi tương ứng Điều 294 BLTTHS 2026).",
+      "excerpt": "Điều 5. Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 Kể từ ngày 09 tháng 12 năm 2015, việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 trong giai đoạn xét xử sơ thẩm, xét xử phúc thẩm; xét xử giám đốc thẩm hoặc xét xử tái thẩm được thực hiện như sau:\n1. Trường hợp Viện kiểm sát có Công văn rút lại hồ sơ để điều tra bổ sung làm rõ trách nhiệm hình sự của bị can mà Tòa án cấp sơ thẩm xét thấy thuộc trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 thì Tòa án áp dụng điểm b khoản 2 Điều 176 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm b khoản 1 Điều 277 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định trả hồ sơ để điều tra bổ sung cho Viện kiểm sát.\n2. Trường hợp Viện kiểm sát có Công văn (hoặc Quyết định) rút quyết định truy tố và đề nghị Tòa án đình chỉ vụ án, thì Thẩm phán được phân công làm Chủ toạ phiên tòa áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết sô 109/2015/QH13, điểm c khoản 2 Điều 176, Điều 180 và Điều 181 Bộ luật tố tụng hình sự số 19/2003/QHl1 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm c khoản 1 Điều 277, Điều 282 và Điều 285 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định đình chỉ vụ án. 3. Trường hợp Viện kiểm sát vẫn giữ nguyên quyết định truy tố thì Thẩm phán được phân công làm Chủ tọa phiên tòa (nếu trong thời hạn chuẩn bị xét x...",
+      "citedClause": "điểm c khoản 1",
+      "clause2026": "điểm c khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "299",
+      "citedEdition": "2015",
+      "citedArticleNum": "282",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 282 BLTTHS 2015 (quy đổi tương ứng Điều 299 BLTTHS 2026).",
+      "excerpt": "Điều 5. Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 Kể từ ngày 09 tháng 12 năm 2015, việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 trong giai đoạn xét xử sơ thẩm, xét xử phúc thẩm; xét xử giám đốc thẩm hoặc xét xử tái thẩm được thực hiện như sau:\n1. Trường hợp Viện kiểm sát có Công văn rút lại hồ sơ để điều tra bổ sung làm rõ trách nhiệm hình sự của bị can mà Tòa án cấp sơ thẩm xét thấy thuộc trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 thì Tòa án áp dụng điểm b khoản 2 Điều 176 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm b khoản 1 Điều 277 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định trả hồ sơ để điều tra bổ sung cho Viện kiểm sát.\n2. Trường hợp Viện kiểm sát có Công văn (hoặc Quyết định) rút quyết định truy tố và đề nghị Tòa án đình chỉ vụ án, thì Thẩm phán được phân công làm Chủ toạ phiên tòa áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết sô 109/2015/QH13, điểm c khoản 2 Điều 176, Điều 180 và Điều 181 Bộ luật tố tụng hình sự số 19/2003/QHl1 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm c khoản 1 Điều 277, Điều 282 và Điều 285 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định đình chỉ vụ án. 3. Trường hợp Viện kiểm sát vẫn giữ nguyên quyết định truy tố thì Thẩm phán được phân công làm Chủ tọa phiên tòa (nếu trong thời hạn chuẩn bị xét x..."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "302",
+      "citedEdition": "2015",
+      "citedArticleNum": "285",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 285 BLTTHS 2015 (quy đổi tương ứng Điều 302 BLTTHS 2026).",
+      "excerpt": "Điều 5. Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 Kể từ ngày 09 tháng 12 năm 2015, việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 trong giai đoạn xét xử sơ thẩm, xét xử phúc thẩm; xét xử giám đốc thẩm hoặc xét xử tái thẩm được thực hiện như sau:\n1. Trường hợp Viện kiểm sát có Công văn rút lại hồ sơ để điều tra bổ sung làm rõ trách nhiệm hình sự của bị can mà Tòa án cấp sơ thẩm xét thấy thuộc trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 thì Tòa án áp dụng điểm b khoản 2 Điều 176 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm b khoản 1 Điều 277 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định trả hồ sơ để điều tra bổ sung cho Viện kiểm sát.\n2. Trường hợp Viện kiểm sát có Công văn (hoặc Quyết định) rút quyết định truy tố và đề nghị Tòa án đình chỉ vụ án, thì Thẩm phán được phân công làm Chủ toạ phiên tòa áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết sô 109/2015/QH13, điểm c khoản 2 Điều 176, Điều 180 và Điều 181 Bộ luật tố tụng hình sự số 19/2003/QHl1 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm c khoản 1 Điều 277, Điều 282 và Điều 285 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định đình chỉ vụ án. 3. Trường hợp Viện kiểm sát vẫn giữ nguyên quyết định truy tố thì Thẩm phán được phân công làm Chủ tọa phiên tòa (nếu trong thời hạn chuẩn bị xét x..."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "174",
+      "citedEdition": "2015",
+      "citedArticleNum": "157",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 157 BLTTHS 2015 (quy đổi tương ứng Điều 174 BLTTHS 2026).",
+      "excerpt": "Điều 5. Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 Kể từ ngày 09 tháng 12 năm 2015, việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 trong giai đoạn xét xử sơ thẩm, xét xử phúc thẩm; xét xử giám đốc thẩm hoặc xét xử tái thẩm được thực hiện như sau:\n1. Trường hợp Viện kiểm sát có Công văn rút lại hồ sơ để điều tra bổ sung làm rõ trách nhiệm hình sự của bị can mà Tòa án cấp sơ thẩm xét thấy thuộc trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 thì Tòa án áp dụng điểm b khoản 2 Điều 176 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm b khoản 1 Điều 277 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định trả hồ sơ để điều tra bổ sung cho Viện kiểm sát.\n2. Trường hợp Viện kiểm sát có Công văn (hoặc Quyết định) rút quyết định truy tố và đề nghị Tòa án đình chỉ vụ án, thì Thẩm phán được phân công làm Chủ toạ phiên tòa áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết sô 109/2015/QH13, điểm c khoản 2 Điều 176, Điều 180 và Điều 181 Bộ luật tố tụng hình sự số 19/2003/QHl1 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm c khoản 1 Điều 277, Điều 282 và Điều 285 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định đình chỉ vụ án. 3. Trường hợp Viện kiểm sát vẫn giữ nguyên quyết định truy tố thì Thẩm phán được phân công làm Chủ tọa phiên tòa (nếu trong thời hạn chuẩn bị xét x...",
+      "citedClause": "khoản 2",
+      "clause2026": "khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ]
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "376",
+      "citedEdition": "2015",
+      "citedArticleNum": "359",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 359 BLTTHS 2015 (quy đổi tương ứng Điều 376 BLTTHS 2026).",
+      "excerpt": "Điều 5. Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 Kể từ ngày 09 tháng 12 năm 2015, việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 trong giai đoạn xét xử sơ thẩm, xét xử phúc thẩm; xét xử giám đốc thẩm hoặc xét xử tái thẩm được thực hiện như sau:\n1. Trường hợp Viện kiểm sát có Công văn rút lại hồ sơ để điều tra bổ sung làm rõ trách nhiệm hình sự của bị can mà Tòa án cấp sơ thẩm xét thấy thuộc trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 thì Tòa án áp dụng điểm b khoản 2 Điều 176 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm b khoản 1 Điều 277 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định trả hồ sơ để điều tra bổ sung cho Viện kiểm sát.\n2. Trường hợp Viện kiểm sát có Công văn (hoặc Quyết định) rút quyết định truy tố và đề nghị Tòa án đình chỉ vụ án, thì Thẩm phán được phân công làm Chủ toạ phiên tòa áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết sô 109/2015/QH13, điểm c khoản 2 Điều 176, Điều 180 và Điều 181 Bộ luật tố tụng hình sự số 19/2003/QHl1 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm c khoản 1 Điều 277, Điều 282 và Điều 285 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định đình chỉ vụ án. 3. Trường hợp Viện kiểm sát vẫn giữ nguyên quyết định truy tố thì Thẩm phán được phân công làm Chủ tọa phiên tòa (nếu trong thời hạn chuẩn bị xét x..."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "409",
+      "citedEdition": "2015",
+      "citedArticleNum": "392",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 392 BLTTHS 2015 (quy đổi tương ứng Điều 409 BLTTHS 2026).",
+      "excerpt": "Điều 5. Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 Kể từ ngày 09 tháng 12 năm 2015, việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 trong giai đoạn xét xử sơ thẩm, xét xử phúc thẩm; xét xử giám đốc thẩm hoặc xét xử tái thẩm được thực hiện như sau:\n1. Trường hợp Viện kiểm sát có Công văn rút lại hồ sơ để điều tra bổ sung làm rõ trách nhiệm hình sự của bị can mà Tòa án cấp sơ thẩm xét thấy thuộc trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 thì Tòa án áp dụng điểm b khoản 2 Điều 176 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm b khoản 1 Điều 277 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định trả hồ sơ để điều tra bổ sung cho Viện kiểm sát.\n2. Trường hợp Viện kiểm sát có Công văn (hoặc Quyết định) rút quyết định truy tố và đề nghị Tòa án đình chỉ vụ án, thì Thẩm phán được phân công làm Chủ toạ phiên tòa áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết sô 109/2015/QH13, điểm c khoản 2 Điều 176, Điều 180 và Điều 181 Bộ luật tố tụng hình sự số 19/2003/QHl1 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm c khoản 1 Điều 277, Điều 282 và Điều 285 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định đình chỉ vụ án. 3. Trường hợp Viện kiểm sát vẫn giữ nguyên quyết định truy tố thì Thẩm phán được phân công làm Chủ tọa phiên tòa (nếu trong thời hạn chuẩn bị xét x..."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "419",
+      "citedEdition": "2015",
+      "citedArticleNum": "402",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và đ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 402 BLTTHS 2015 (quy đổi tương ứng Điều 419 BLTTHS 2026).",
+      "excerpt": "Điều 5. Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 Kể từ ngày 09 tháng 12 năm 2015, việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 trong giai đoạn xét xử sơ thẩm, xét xử phúc thẩm; xét xử giám đốc thẩm hoặc xét xử tái thẩm được thực hiện như sau:\n1. Trường hợp Viện kiểm sát có Công văn rút lại hồ sơ để điều tra bổ sung làm rõ trách nhiệm hình sự của bị can mà Tòa án cấp sơ thẩm xét thấy thuộc trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 thì Tòa án áp dụng điểm b khoản 2 Điều 176 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm b khoản 1 Điều 277 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định trả hồ sơ để điều tra bổ sung cho Viện kiểm sát.\n2. Trường hợp Viện kiểm sát có Công văn (hoặc Quyết định) rút quyết định truy tố và đề nghị Tòa án đình chỉ vụ án, thì Thẩm phán được phân công làm Chủ toạ phiên tòa áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết sô 109/2015/QH13, điểm c khoản 2 Điều 176, Điều 180 và Điều 181 Bộ luật tố tụng hình sự số 19/2003/QHl1 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm c khoản 1 Điều 277, Điều 282 và Điều 285 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định đình chỉ vụ án. 3. Trường hợp Viện kiểm sát vẫn giữ nguyên quyết định truy tố thì Thẩm phán được phân công làm Chủ tọa phiên tòa (nếu trong thời hạn chuẩn bị xét x...",
+      "citedClause": "khoản 3",
+      "clause2026": "khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ]
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "43",
+      "citedNum": "40",
+      "citedEdition": "2015",
+      "label": "Đ.40 (2015) → Đ.43 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "235",
+      "citedNum": "249",
+      "citedEdition": "2015",
+      "label": "Đ.249 (2015) → Đ.235 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "14",
+      "citedNum": "14",
+      "citedEdition": "2015",
+      "label": "Đ.14 (2015 · giữ số Đ.14)"
+    },
+    {
+      "code": "blhs",
+      "num": "12",
+      "citedNum": "12",
+      "citedEdition": "2015",
+      "label": "Đ.12 (2015 · giữ số Đ.12)"
+    },
+    {
+      "code": "bltths",
+      "num": "294",
+      "citedNum": "277",
+      "citedEdition": "2015",
+      "label": "Đ.277 (2015) → Đ.294 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "299",
+      "citedNum": "282",
+      "citedEdition": "2015",
+      "label": "Đ.282 (2015) → Đ.299 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "302",
+      "citedNum": "285",
+      "citedEdition": "2015",
+      "label": "Đ.285 (2015) → Đ.302 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "174",
+      "citedNum": "157",
+      "citedEdition": "2015",
+      "label": "Đ.157 (2015) → Đ.174 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "376",
+      "citedNum": "359",
+      "citedEdition": "2015",
+      "label": "Đ.359 (2015) → Đ.376 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "409",
+      "citedNum": "392",
+      "citedEdition": "2015",
+      "label": "Đ.392 (2015) → Đ.409 (BLTTHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "419",
+      "citedNum": "402",
+      "citedEdition": "2015",
+      "label": "Đ.402 (2015) → Đ.419 (BLTTHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "HỘI ĐỒNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "TÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc Số: 01/2016/NQ-HĐTP Hà Nội, ngày 30 tháng 6 năm 2016 NGHỊ QUYẾT",
+    "Hướng dẫn áp dụng một số quy định tại khoản 3 Điều 7",
+    "Bộ luật hình sự số 100/2015/QH13",
+    "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Căn cứ Luật tổ chức Tòa án nhân dân số 62/2014/QH13 ngày 24 tháng 11 năm 2014; Để áp dụng đúng và thống nhất một số quy định tại khoản 3 Điều 7 Bộ luật hình sự số 100/2015/QH13 ngày 27 tháng 11 năm 2015; Sau khi có ý kiến thống nhất của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp.",
+    "QUYẾT NGHỊ:",
+    "Điều 1. Về việc áp dụng hình phạt đối với người phạm tội mà Bộ luật hình sự số 100/2015/QH13 đã bỏ hình phạt tử hình",
+    "1. Kể từ ngày 09 tháng 12 năm 2015 (ngày công bố Bộ luật hình sự số 100/2015/QH13), khi xét xử sơ thẩm hoặc xét xử phúc thẩm không áp dụng hình phạt tử hình đối với người phạm tội cướp tài sản (Điều 133), tội sản xuất; buôn bán hàng giả là lương thực, thực phẩm (Điều 157), tội tàng trữ trái phép chất ma túy (Điều 194), tội chiếm đoạt chất ma túy (Điều 194), tội phá hủy công trình, phương tiện quan trọng về an ninh quốc gia (Điều 231), tội chống mệnh lệnh (Điều 316) và tội đầu hàng địch (Điều 322) Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) Trường hợp khi xét xử sơ thẩm hoặc xét xử phúc thẩm; nếu xét thấy hành vi phạm tội là đặc biệt nghiêm trong và theo quy định của Bộ luật hình Sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) phải xử phạt người phạm tội với mức hình phạt cao nhất là tử hình thì không xử phạt tử hình mà xử phạt người phạm tội hình phạt tù chung thân.",
+    "2. Trường hợp hình phạt tử hình đã tuyên trước ngày 09 tháng 12 năm 2015 đối với người phạm tội mà Bộ luật hình sự số 100/2015/QH13 đã bỏ hình phạt tử hình và bản án đã có hiệu lực pháp luật nhưng chưa thi hành án tử hình thì Chánh án Tòa án đã xét xử sơ thẩm báo cáo ngay Chánh án Tòa án nhân dân tối cao để Chánh án Tòa án nhân dân tối cao ra quyết định chuyển hình phạt tử hình thành tù chung thân.",
+    "Điều 2. Về việc chuyển hình phạt tử hình thành tù chung thân đối với người đã bị kết án tử hình nhưng chưa thi hành án mà có đủ các điều kiện quy định tại điểm c khoản 3 Điều 40 Bộ luật hình sự số 100/2015/QH13",
+    "1. Kể từ ngày 09 tháng 12 năm 2015, người đã bị kết án tử hình về tội tham ô tài sản; tội nhận hối lộ và bản án đã có hiệu lực pháp luật nhưng chưa thi hành án tử hình mà thuộc một trong các trường hợp sau đây thì hình phạt tử hình được chuyển thành tù chung thân:",
+    "a) Sau khi bị kết án, người bị kết án tử hình đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ và hợp tác tích cực với cơ quan chức năng trong việc phát hiện; điều tra, xử lý tội phạm;",
+    "b) Sau khi bị kết án, người bị kết án tử hình đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ và lập công lớn.",
+    "2. <Chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ\"' là sau khi bị kết án tử hình về tội tham ô tài sản, tội nhận hối lộ; người bị kết án đã chủ động nộp lại ít nhất ba phần tư tài sản tham ô, nhận hối lộ hoặc người bị kết án đã tích cực tác động để cha, mẹ, vợ, chồng con; anh, chị, em và những người khác khắc phục hậu quả và những người này đã thực hiện việc nộp lại ít nhất ba phần tu giá trị tài sản mà người bị kết án đã tham ô, nhận hối lộ. 3. \"Hợp tác tích cực với cơ quan chức năng trong việc phát hiện; điều tra; xử lý tội phạm là sau khi bị kết án tử hình về tội tham ô tài sản, tội nhận hối lộ, người bị kết án chủ động cung cấp những tin tức, tài liệu, chứng cứ có ý nghĩa cho việc phát hiện, điều tra, xử lý tội phạm liên quan đến tội phạm mà họ bị kết án (nhu: chỉ đúng nơi cất giấu vật chứng quan trọng giúp cơ quan chức năng thu hồi được vật chứng đó; khai báo và chỉ đúng nơi đồng phạm khác đang bỏ trỗn; khai báo về tội phạm và người phạm tội mới liên quan đến tội phạm mà họ bị kết án.) Ngoài những trường hợp nêu trên, có thể xác định những trường hợp khác là \"hợp tác tích Cực với cơ quan chức năng trong việc phát hiện; điều tra; xử lý tội phạm\" nhưng phải được các cơ quan tiến hành tố tụng thống nhất áp dụng:",
+    "4. \"Lập công lớn là sau khi bị kết án tử hình về tội tham ô tài sản, tội nhận hối lộ, người bị kết án đã giúp cơ quan tiến hành tố tụng phát hiện; truy bắt; đỉều tra; xử lý tội phạm không liên quan đến tội phạm mà họ bị kết án; cứu được người khác trong tình thế hiểm nghèo hoặc cứu được tài sản có giá trị từ 100 triệu đồng trở lên của Nhà nước, của tập thể, của công dân trong thiên tai, hỏa hoạn hoặc sự kiện bất khả kháng khác; có phát minh, sáng chế hoặc sáng kiến có giá trị lớn được các cơ quan nhà nước có thẩm quyền xác nhận. Ngoài những trường hợp nêu trên, có thể xác định những trường hợp khác là slập công lớn\" nhưng phải được các cơ quan tiến hành tố tụng thống nhất áp dụng.",
+    "5. Đối với người bị kết án tử hình thuộc trường hợp hướng dẫn tại điểm &, điểm b khoản 1 Điếu này; Chánh án Tòa án đã xét xử sơ thẩm chủ trì; phối hợp với Cơ quan Công an, Viện kiểm sát, Cơ quan thi hành án dân sự cùng cấp rà soát, báo cáo ngay Chánh án Tòa án nhân dân tối cao để Chánh án Tòa án nhân dân tối cao ra quyết định chuyển hình phạt tử hình thành tù chung thân:",
+    "Điều 3. Về việc không xử lý hình sự đối với người thực hiện hành vi mà Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) quy định là tội phạm nhưng Bộ luật hình sự số 100/2015/QH13 không quy định là tội phạm 1.Kể từ ngày 09 tháng 12 năm 2015, không xử lý hình sự đối với các trường hợp quy định tại điểm d, điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 và những trường hợp sau đây:",
+    "a) Người thực hiện hành vi mà theo quy định của Bộ luật hình Sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) là tội phạm nhưng theo quy định của Bộ luật hình sự số 100/2015/QH13 thì hành vi đó chua cấu thành tội phạm do có bổ sung thay đổi các yếu tố cấu thành tội phạm đó.",
+    "Ví dụ 1: Một người chưa bị xử phạt vi phạm hành chính về hành vi tàng trữ trái phép chất ma túy, chưa bị kết án về tội tàng trữ trái phép chất ma túy hoặc đã bị kết án về tội tàng trữ trái phép chất ma túy nhưng đã được xóa án tích mà có hành vi tàng trữ trái phép chất ma túy có khối lượng hoặc thể tích dưới mức quy định tại một trong các điểm từ điểm b đến điểm i khoản 1 Điều 249 Bộ luật hình sự số 100/2015/QH13 thì không phải chịu trách nhiệm hình sự về tội tàng trữ trái phép chất ma túy.",
+    "Ví dụ 2: Một người chưa bị xử phạt vi phạm hành chính về hành vi đánh bạc hoặc hành vi tổ chức đánh bạc, chưa bị kết án về tội đánh bạc hoặc tội tổ chức đánh bạc hoặc đã bị kết án về tội đánh bạc hoặc tội tổ chức đánh bạc nhưng đã được xóa án tích mà có hành vi đánh bạc trái phép dưới bất kỳ hình thức nào được thua bằng tiền hay hiện vật trị giá dưới 5.000.000 đồng thì không phải chịu trách nhiệm hình sự về tội đánh bac.",
+    "b) Người thực hiện hành vi chuẩn bị phạm các tội trừ các tội danh quy định tại khoản 2 Điều 14 Bộ luật hình sự số 100/2015/QH13. 2 Đối với các trường hợp hướng dẫn tại điểm a và điểm b khoản 1 Điều này; nếu vụ án đang trong giai đoạn xét xử thì Tòa án phải mở phiên tòa và căn cứ vào Điều 25 Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) miễn trách nhiệm hình sự đối với người phạm tội; trường hợp người bị kết án đang chấp hành hình phạt hoặc đang được tạm đình chỉ thi hành án thì được miễn chấp hành phần hình phạt còn lại; trường hợp người bị kết án chưa chấp hành hình phạt hoặc đang được hoãn thi hành án thì được miễn chấp hành toàn bộ hình phạt. Những người đã chấp hành xong hình phạt, được miễn chấp hành toàn bộ hình phạt hoặc hình phạt còn lại thì đương nhiên được xóa án tích.",
+    "Điều 4. Về việc xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi",
+    "1. Kể từ ngày 09 tháng 12 năm 2015 đến ngày Bộ luật hình Sự số 100/2015/QH13 có hiệu lực thi hành, chỉ áp dụng quy định của Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bổ sung theo Luật số 37/2009/QH12) để xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi về tội phạm thỏa mãn quy định tại khoản 2 Điều 12 Bộ luật hình sự số 15/1999/QH10 (được sửa đổi, bố sung theo Luật số 37/2009/QH12) và khoản 2 Điều 12 Bộ luật hình sự số 100/2015/QH13.",
+    "2. Kể từ ngày Bộ luật hình sự số 100/2015/QH13 có hiệu lực thi hành, chỉ xử lý hình sự đối với người từ đủ 14 tuổi đến dưới 16 tuổi về tội phạm quy định tai khoản 2 Điều 12 và điểm b, điểm C khoản 2 Điều 14 Bộ luật hình Sự số 100/2015/QH13.",
+    "Điều 5. Về việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 Kể từ ngày 09 tháng 12 năm 2015, việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 trong giai đoạn xét xử sơ thẩm, xét xử phúc thẩm; xét xử giám đốc thẩm hoặc xét xử tái thẩm được thực hiện như sau:",
+    "1. Trường hợp Viện kiểm sát có Công văn rút lại hồ sơ để điều tra bổ sung làm rõ trách nhiệm hình sự của bị can mà Tòa án cấp sơ thẩm xét thấy thuộc trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 thì Tòa án áp dụng điểm b khoản 2 Điều 176 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm b khoản 1 Điều 277 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định trả hồ sơ để điều tra bổ sung cho Viện kiểm sát.",
+    "2. Trường hợp Viện kiểm sát có Công văn (hoặc Quyết định) rút quyết định truy tố và đề nghị Tòa án đình chỉ vụ án, thì Thẩm phán được phân công làm Chủ toạ phiên tòa áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết sô 109/2015/QH13, điểm c khoản 2 Điều 176, Điều 180 và Điều 181 Bộ luật tố tụng hình sự số 19/2003/QHl1 (kể từ ngày Bộ luật tố tụng hình sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng điểm c khoản 1 Điều 277, Điều 282 và Điều 285 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định đình chỉ vụ án. 3. Trường hợp Viện kiểm sát vẫn giữ nguyên quyết định truy tố thì Thẩm phán được phân công làm Chủ tọa phiên tòa (nếu trong thời hạn chuẩn bị xét xử) hoặc Hội đồng xét xử (nếu tại phiên tòa sơ thẩm) áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13, khoản 2 Điễu 107 và Điếu 180 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình Sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng khoản 2 Điều 157 và Điều 282 Bộ luật tố tụng hình sự số 101/2015/QH13) ra quyết định đình chỉ vụ án. 4 Trường hợp vụ án đang trong giai đoạn xét xử phúc thẩm thì Tòa án cấp phúc thẩm phải mở phiên tòa và Hội đồng xét xử áp dụng điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13, khoản 2 Điều 107 và Điều 251 Bộ luật tố tụng hình sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình Sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng khoản 2 Điều 157 và Điều 359 Bộ luật tố tụng hình sự số 101/2015/QH13) quyết định huỷ bản án sơ thẩm, tuyên bị cáo không có tội và đình chỉ vụ án. 5. Trường hợp đã có kháng nghị theo thủ tục giám đốc thẩm hoặc tái thẩm và Vụ án đang trong giai đoạn xét xử giám đốc thẩm hoặc xét xử tái thẩm thì Hội đồng giám đốc thẩm; tái thẩm áp dung điểm d hoặc điểm đ khoản 2 Điều 1 Nghị quyết sỗ 109/2015/QH13, khoản 2 Điều 107 và Điều 286 hoặc khoản 3 Điều 298 Bộ luật tố tụng hình Sự số 19/2003/QH11 (kể từ ngày Bộ luật tố tụng hình Sự số 101/2015/QH13 có hiệu lực thi hành thì áp dụng khoản 2 Điều 157 và Điều 392 hoặc khoản 3 Điều 402 Bộ luật tố tụng hình sự số 101/2015/QH13) quyết định huỷ bản án đã có hiệu lực pháp luật, tuyên bị cáo không có tội và đình chỉ vụ án.",
+    "6. Việc đình chỉ vụ án đối với các trường hợp quy định tại điểm d và điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 là đình chỉ về trách nhiệm hình sự. Tòa án phải ghi rõ trong quyết định hoặc trong bản án lý do của việc đình chỉ là do chính sách hình sự mới nhân đạo của Nhà nước, người được đình chỉ không có quyền yêu cầu bồi thường thiệt hại theo quy định của Luật trách nhiệm bồi thường của Nhà nước. Tòa án phải chuyển quyết định hoặc bản án kèm theo hồ sơ vụ vi phạm để xử phạt hành chính theo quy định tại Điều 63 Luật xử lý viphạm hành chính: Việc xét xử về các tội phạm khác đối với người được đình chỉ, các bị cáo khác trong vụ án (nếu có) được giải quyết theo thủ tục chung:",
+    "Điều 6. Về việc miễn chấp hành hình phạt đối với các trường hợp quy định tại điểm d, điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 và hướng dẫn tại điểm a, điểm b khoản 1 Điều 3 Nghị quyết này Việc miễn chấp hành hình phạt đối với các trường hợp quy định tại điểm d, điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 và hướng dẫn tại điểm a, điểm b khoản 1 Điều 3 Nghị quyết này được thực hiện như sau:",
+    "1. Chánh án Tòa án nhân dân tỉnh, thành phố trực thuộc trung ương; Chánh án Tòa án quân Sự quân khu và tương đương nơi người bị kết án đang chấp hành hình phạt ra quyết định miễn chấp hành phần hình phạt còn lại đối với trường hợp người bị kết án đang chấp hành hình phạt tù hoặc đang thi hành án treo.",
+    "2. Chánh án Tòa án nhân dân tỉnh, thành phố trực thuộc trung ương Chánh án Tòa án quân Sự quân khu và tương đương nơi người bị kết án cu trú hoặc làm việc ra quyết định miễn chấp hành phần hình phạt còn lại hoặc miễn chấp hành toàn bộ hình phạt đối với trường hợp người bị kết án bị xử phạt tù đang được tam đình chỉ chấp hành hình phạt; đang được hoãn chấp hành hình phạt hoặc chưa chấp hành hình phạt. 3. Chánh án Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh và tương đương, Chánh án Tòa án quân sự khu vực nơi người bị kết án chấp hành hình phạt ra quyết định:",
+    "a) Miễn chấp hành phần hình phạt còn lại đối với trường hợp người bị kết án dang chấp hành hình phạt cải tạo không giam giữ;",
+    "b) Miễn chấp hành thời hạn cấm cư trú hoặc thời hạn quản chế còn lại đối với trường hợp người bị kết án đang chấp hành hình phạt cấm cư trú hoặc quản chế.",
+    "4. Chánh án Tòa án nhân dân huyện; quận, thị xã, thành phố thuộc tỉnh và tương đương, Chánh án Tòa án quân sự khu vực nơi người bị kết án cư trú hoặc làm việc ra quyết định:",
+    "a) Miễn chấp hành thời hạn cấm đảm nhiệm chức vụ; cấm hành nghề hoặc làm công việc nhất định, miễn chấp hành thời hạn tước một số quyền công dân còn lại đối với trường hợp người bị kết án đang chấp hành hình phạt cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định, tước một số quyền công dân;",
+    "b) Miễn chấp hành phần hình phạt còn lại hoặc miễn chấp hành toàn bộ hình phạt đối với trường hợp người bị kết án bị xử phạt bằng các hình phạt khác đang được tạm đình chỉ chấp hành hình phạt; đang được hoãn chấp hành hình phạt hoặc chưa chấp hành hình phạt.",
+    "5. Khi xem xét, quyết định việc miễn chấp hành hình phạt cần chú ý một số nội dung sau:",
+    "a) Chỉ miễn chấp hành hình phạt (hình phạt chính và hình phạt bổ sung) đối với các trường hợp quy định tại điểm d, điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 và hướng dẫn tại điểm a, điểm b khoản 1 Điều 3 Nghị quyết này; đối với các vấn đề khác, như: trách nhiệm bồi thường thiệt hại, trả lại tài sản; xử lý vật chứng, án phí hình sự, án phí dân sự. thì người được miễn chấp hành hình phạt vẫn phải thi hành;",
+    "b) Trường hợp một người bị kết án về nhiều tội (trong cùng một bản án hoặc trong nhiều bản án) trong đó có tội mà Bộ luật hình sự số 100/2015/QH13 không quy định là tội phạm (thuộc các trường hợp hướng dẫn tại khoản 1 Điều 3 Nghị quyết này) thì việc miễn chấp hành hình phạt đối với tội này được thực hiện như sau: Trường hợp người bị kết án chua chấp hành hình phạt thì được miễn chấp hành toàn bộ hình phạt đối với tội mà Bộ luật hình sự số 100/2015/QH13 không quy định là tội phạm (thuộc các trường hợp hướng dẫn tại khoản 1 Điều 3 Nghị quyết này). Trường hợp người bị kết án đã chấp hành một phần hình phạt chung hoặc đang chấp hành hình phạt mà thời gian đã chấp hành hình phạt chua vượt quá mức hình phạt mà Tòa án đã xử phạt đối với tội không được miễn chấp hành hình phạt, thì người bị kết án được miễn chấp hành toàn bộ hình phạt đối với tội mà Bộ luật hình sự số 100/2015/QH13 không quy định là tội phạm (thuộc các trường hợp hướng dẫn tại khoản 1 Điều 3 Nghị quyết này) Trường hợp người bị kết án đã chấp hành một phần hình phạt chung hoặc đang chấp hành hình phạt mà thời gian đã chấp hành hình phạt bằng hoặc vượt quá mức hình phạt mà Tòa án đã xử phạt đối với tội không được miễn chấp hành hình phạt thì người bị kết án được miễn chấp hành phần hình phạt còn lại. Khi miễn chấp hành hình phạt, Tòa án phải ghi rõ trong quyết định miễn chấp hành hình phạt lý do của việc miễn chấp hành hình phạt là do chính sách hình sự mới nhân đạo của Nhà nước, người được miễn chấp hành hình phạt không có quyền yêu cầu bồi thường thiệt hại theo quy định của Luật trách nhiệm bồi thường của Nhà nước; Việc miễn chấp hành hình phạt theo hướng dẫn tại Điều này chỉ được tiến hành đối với người bị kết án trước ngày 09 tháng 12 năm 2015. Đối với các đối tượng thuộc các trường hợp quy định tại điểm d, điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 và hướng dẫn tại điểm a điểm b khoản 1 Điều 3 Nghị quyết này mà bị kết án kể từ ngày 09 tháng 12 năm 2015 thì không thực hiện việc miễn chấp hành hình phạt đối với họ mà phải xét lại bản án, quyết định đã có hiệu lực pháp luật đối với họ theo thủ tục giám đốc thẩm.",
+    "Điều 7. Hiệu lực thi hành Nghị quyết này đã được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 16 tháng 6 năm 2016 và có hiệu lực thi hành kể từ ngày 01 tháng 8 năm 2016.",
+    "Điều 8. Tổ chức thực hiện",
+    "1. Chánh án Tòa án nhân dân và Tòa án quân sự các cấp; Thủ trưởng các đơn vị thuộc Tòa án nhân dân tối cao tổ chức triển khai, quán triệt Nghị quyết_ này trong cơ quan, đơn vị mình nhằm bảo đảm cho việc thi hành đúng và thống nhất.",
+    "2. Chánh án Tòa án nhân dân và Tòa án quân Sự các cấp chủ trì, phối hợp với Viện kiểm sát và Cơ quan thi hành án hình sự có thẩm quyền rà soát, lập danh sách người được miễn chấp hành hình phạt theo quy định tại điểm d, điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 và hướng dẫn tại khoản 2 Điều 3 Nghị quyết này để làm cơ sở xem xét; quyết định miễn chấp hành hình phạt:.",
+    "3. Đối với các đối tượng được đình chỉ vụ án hoặc miễn chấp hành hình phạt theo quy định tại điểm d, điểm đ khoản 2 Điều 1 Nghị quyết số 109/2015/QH13 và hướng dẫn tại khoản 2 Điều 3 Nghị quyết này mà đang bị truy nã thì Tòa án ra quyết định đình chỉ vụ án hoặc miễn chấp hành hình phạt; đồng thời gửi quyết định này cho cơ quan đã ra quyết định (lệnh) truy nã biết để ra ngay quyết định đình nã nếu họ không bị truy nã về hành vi phạm tội khác.",
+    "Nơi nhận: <",
+    "TM. HỘI ĐỒNG THẨM PHÁN",
+    "Uỷ ban thường vụ Quốc hội;",
+    "CHÁNH ÁN",
+    "Uỷ ban Tư pháp của Quốc hội; Uỷ ban Pháp luật của Quốc hội;",
+    "NHÂN DÁN",
+    "Ban Nội chính Trung ương;",
+    "lusmw",
+    "Ban Chỉ đạo CCTPTW;",
+    "Văn phòng Chủ tịch nước; Văn phòng Chính phủ (02 bản); Viện kiểm sát nhân dân tối cao; Bộ Công an;",
+    "Q 1",
+    "Bộ Tư pháp;",
+    "Nguyễn Hòa Bình",
+    "Các TAND và TAQS; Các Thẩm phán TANDTC và các đơn vị thuộc TANDTC; Lưu: VT, Vụ PC&QLKH."
+  ],
+  "searchKey": "nq 01/2016/nq-hdtp nghi quyet 01/2016/nq-hdtp huong dan ap dung mot so quy dinh tai khoan 3 dieu 7 bo luat hinh su so 100/2015/qh13 hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 01/08/2016 · ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) · lien ket 13 noi dung huong dan toi 11 dieu khoan",
+  "bodySearch": "nq 01/2016/nq-hdtp nghi quyet 01/2016/nq-hdtp huong dan ap dung mot so quy dinh tai khoan 3 dieu 7 bo luat hinh su so 100/2015/qh13 hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 01/08/2016 · ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) · lien ket 13 noi dung huong dan toi 11 dieu khoan dieu 2 (ve viec chuyen hinh phat tu hinh thanh tu chung than doi voi nguoi da ) ap dung cho dieu 40 blhs 2015 (quy doi tuong ung dieu 43 blhs 2026). diem c khoan 3 dieu 3 (ve viec khong xu ly hinh su doi voi nguoi thuc hien hanh vi ma bo luat) ap dung cho dieu 249 blhs 2015 (quy doi tuong ung dieu 235 blhs 2026). diem i khoan 1 dieu 3 (ve viec khong xu ly hinh su doi voi nguoi thuc hien hanh vi ma bo luat) ap dung cho dieu 14 blhs 2015 (giu nguyen so dieu 14 blhs 2026). khoan 2 dieu 4 (ve viec xu ly hinh su doi voi nguoi tu du 14 tuoi den duoi 16 tuoi) ap dung cho dieu 12 blhs 2015 (giu nguyen so dieu 12 blhs 2026). khoan 2 dieu 4 (ve viec xu ly hinh su doi voi nguoi tu du 14 tuoi den duoi 16 tuoi) ap dung cho dieu 14 blhs 2015 (giu nguyen so dieu 14 blhs 2026). diem c khoan 2 dieu 5 (ve viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va d) ap dung cho dieu 277 bltths 2015 (quy doi tuong ung dieu 294 bltths 2026). diem b khoan 1 dieu 5 (ve viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va d) ap dung cho dieu 277 bltths 2015 (quy doi tuong ung dieu 294 bltths 2026). diem c khoan 1 dieu 5 (ve viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va d) ap dung cho dieu 282 bltths 2015 (quy doi tuong ung dieu 299 bltths 2026).  dieu 5 (ve viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va d) ap dung cho dieu 285 bltths 2015 (quy doi tuong ung dieu 302 bltths 2026).  dieu 5 (ve viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va d) ap dung cho dieu 157 bltths 2015 (quy doi tuong ung dieu 174 bltths 2026). khoan 2 dieu 5 (ve viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va d) ap dung cho dieu 359 bltths 2015 (quy doi tuong ung dieu 376 bltths 2026).  dieu 5 (ve viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va d) ap dung cho dieu 392 bltths 2015 (quy doi tuong ung dieu 409 bltths 2026).  dieu 5 (ve viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va d) ap dung cho dieu 402 bltths 2015 (quy doi tuong ung dieu 419 bltths 2026). khoan 3 hoi dong tham phan cong hoa xa hoi chu nghia viet nam toa an nhan dan toi cao doc lap tu do hanh phuc so: 01/2016/nq-hdtp ha noi, ngay 30 thang 6 nam 2016 nghi quyet huong dan ap dung mot so quy dinh tai khoan 3 dieu 7 bo luat hinh su so 100/2015/qh13 hoi dong tham phan toa an nhan dan toi cao can cu luat to chuc toa an nhan dan so 62/2014/qh13 ngay 24 thang 11 nam 2014; de ap dung dung va thong nhat mot so quy dinh tai khoan 3 dieu 7 bo luat hinh su so 100/2015/qh13 ngay 27 thang 11 nam 2015; sau khi co y kien thong nhat cua vien truong vien kiem sat nhan dan toi cao va bo truong bo tu phap. quyet nghi: dieu 1. ve viec ap dung hinh phat doi voi nguoi pham toi ma bo luat hinh su so 100/2015/qh13 da bo hinh phat tu hinh 1. ke tu ngay 09 thang 12 nam 2015 (ngay cong bo bo luat hinh su so 100/2015/qh13), khi xet xu so tham hoac xet xu phuc tham khong ap dung hinh phat tu hinh doi voi nguoi pham toi cuop tai san (dieu 133), toi san xuat; buon ban hang gia la luong thuc, thuc pham (dieu 157), toi tang tru trai phep chat ma tuy (dieu 194), toi chiem doat chat ma tuy (dieu 194), toi pha huy cong trinh, phuong tien quan trong ve an ninh quoc gia (dieu 231), toi chong menh lenh (dieu 316) va toi dau hang dich (dieu 322) bo luat hinh su so 15/1999/qh10 (duoc sua doi, bo sung theo luat so 37/2009/qh12) truong hop khi xet xu so tham hoac xet xu phuc tham; neu xet thay hanh vi pham toi la dac biet nghiem trong va theo quy dinh cua bo luat hinh su so 15/1999/qh10 (duoc sua doi, bo sung theo luat so 37/2009/qh12) phai xu phat nguoi pham toi voi muc hinh phat cao nhat la tu hinh thi khong xu phat tu hinh ma xu phat nguoi pham toi hinh phat tu chung than. 2. truong hop hinh phat tu hinh da tuyen truoc ngay 09 thang 12 nam 2015 doi voi nguoi pham toi ma bo luat hinh su so 100/2015/qh13 da bo hinh phat tu hinh va ban an da co hieu luc phap luat nhung chua thi hanh an tu hinh thi chanh an toa an da xet xu so tham bao cao ngay chanh an toa an nhan dan toi cao de chanh an toa an nhan dan toi cao ra quyet dinh chuyen hinh phat tu hinh thanh tu chung than. dieu 2. ve viec chuyen hinh phat tu hinh thanh tu chung than doi voi nguoi da bi ket an tu hinh nhung chua thi hanh an ma co du cac dieu kien quy dinh tai diem c khoan 3 dieu 40 bo luat hinh su so 100/2015/qh13 1. ke tu ngay 09 thang 12 nam 2015, nguoi da bi ket an tu hinh ve toi tham o tai san; toi nhan hoi lo va ban an da co hieu luc phap luat nhung chua thi hanh an tu hinh ma thuoc mot trong cac truong hop sau day thi hinh phat tu hinh duoc chuyen thanh tu chung than: a) sau khi bi ket an, nguoi bi ket an tu hinh da chu dong nop lai it nhat ba phan tu tai san tham o, nhan hoi lo va hop tac tich cuc voi co quan chuc nang trong viec phat hien; dieu tra, xu ly toi pham; b) sau khi bi ket an, nguoi bi ket an tu hinh da chu dong nop lai it nhat ba phan tu tai san tham o, nhan hoi lo va lap cong lon. 2. <chu dong nop lai it nhat ba phan tu tai san tham o, nhan hoi lo\"' la sau khi bi ket an tu hinh ve toi tham o tai san, toi nhan hoi lo; nguoi bi ket an da chu dong nop lai it nhat ba phan tu tai san tham o, nhan hoi lo hoac nguoi bi ket an da tich cuc tac dong de cha, me, vo, chong con; anh, chi, em va nhung nguoi khac khac phuc hau qua va nhung nguoi nay da thuc hien viec nop lai it nhat ba phan tu gia tri tai san ma nguoi bi ket an da tham o, nhan hoi lo. 3. \"hop tac tich cuc voi co quan chuc nang trong viec phat hien; dieu tra; xu ly toi pham la sau khi bi ket an tu hinh ve toi tham o tai san, toi nhan hoi lo, nguoi bi ket an chu dong cung cap nhung tin tuc, tai lieu, chung cu co y nghia cho viec phat hien, dieu tra, xu ly toi pham lien quan den toi pham ma ho bi ket an (nhu: chi dung noi cat giau vat chung quan trong giup co quan chuc nang thu hoi duoc vat chung do; khai bao va chi dung noi dong pham khac dang bo tron; khai bao ve toi pham va nguoi pham toi moi lien quan den toi pham ma ho bi ket an.) ngoai nhung truong hop neu tren, co the xac dinh nhung truong hop khac la \"hop tac tich cuc voi co quan chuc nang trong viec phat hien; dieu tra; xu ly toi pham\" nhung phai duoc cac co quan tien hanh to tung thong nhat ap dung: 4. \"lap cong lon la sau khi bi ket an tu hinh ve toi tham o tai san, toi nhan hoi lo, nguoi bi ket an da giup co quan tien hanh to tung phat hien; truy bat; dieu tra; xu ly toi pham khong lien quan den toi pham ma ho bi ket an; cuu duoc nguoi khac trong tinh the hiem ngheo hoac cuu duoc tai san co gia tri tu 100 trieu dong tro len cua nha nuoc, cua tap the, cua cong dan trong thien tai, hoa hoan hoac su kien bat kha khang khac; co phat minh, sang che hoac sang kien co gia tri lon duoc cac co quan nha nuoc co tham quyen xac nhan. ngoai nhung truong hop neu tren, co the xac dinh nhung truong hop khac la slap cong lon\" nhung phai duoc cac co quan tien hanh to tung thong nhat ap dung. 5. doi voi nguoi bi ket an tu hinh thuoc truong hop huong dan tai diem &, diem b khoan 1 dieu nay; chanh an toa an da xet xu so tham chu tri; phoi hop voi co quan cong an, vien kiem sat, co quan thi hanh an dan su cung cap ra soat, bao cao ngay chanh an toa an nhan dan toi cao de chanh an toa an nhan dan toi cao ra quyet dinh chuyen hinh phat tu hinh thanh tu chung than: dieu 3. ve viec khong xu ly hinh su doi voi nguoi thuc hien hanh vi ma bo luat hinh su so 15/1999/qh10 (duoc sua doi, bo sung theo luat so 37/2009/qh12) quy dinh la toi pham nhung bo luat hinh su so 100/2015/qh13 khong quy dinh la toi pham 1.ke tu ngay 09 thang 12 nam 2015, khong xu ly hinh su doi voi cac truong hop quy dinh tai diem d, diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 va nhung truong hop sau day: a) nguoi thuc hien hanh vi ma theo quy dinh cua bo luat hinh su so 15/1999/qh10 (duoc sua doi, bo sung theo luat so 37/2009/qh12) la toi pham nhung theo quy dinh cua bo luat hinh su so 100/2015/qh13 thi hanh vi do chua cau thanh toi pham do co bo sung thay doi cac yeu to cau thanh toi pham do. vi du 1: mot nguoi chua bi xu phat vi pham hanh chinh ve hanh vi tang tru trai phep chat ma tuy, chua bi ket an ve toi tang tru trai phep chat ma tuy hoac da bi ket an ve toi tang tru trai phep chat ma tuy nhung da duoc xoa an tich ma co hanh vi tang tru trai phep chat ma tuy co khoi luong hoac the tich duoi muc quy dinh tai mot trong cac diem tu diem b den diem i khoan 1 dieu 249 bo luat hinh su so 100/2015/qh13 thi khong phai chiu trach nhiem hinh su ve toi tang tru trai phep chat ma tuy. vi du 2: mot nguoi chua bi xu phat vi pham hanh chinh ve hanh vi danh bac hoac hanh vi to chuc danh bac, chua bi ket an ve toi danh bac hoac toi to chuc danh bac hoac da bi ket an ve toi danh bac hoac toi to chuc danh bac nhung da duoc xoa an tich ma co hanh vi danh bac trai phep duoi bat ky hinh thuc nao duoc thua bang tien hay hien vat tri gia duoi 5.000.000 dong thi khong phai chiu trach nhiem hinh su ve toi danh bac. b) nguoi thuc hien hanh vi chuan bi pham cac toi tru cac toi danh quy dinh tai khoan 2 dieu 14 bo luat hinh su so 100/2015/qh13. 2 doi voi cac truong hop huong dan tai diem a va diem b khoan 1 dieu nay; neu vu an dang trong giai doan xet xu thi toa an phai mo phien toa va can cu vao dieu 25 bo luat hinh su so 15/1999/qh10 (duoc sua doi, bo sung theo luat so 37/2009/qh12) mien trach nhiem hinh su doi voi nguoi pham toi; truong hop nguoi bi ket an dang chap hanh hinh phat hoac dang duoc tam dinh chi thi hanh an thi duoc mien chap hanh phan hinh phat con lai; truong hop nguoi bi ket an chua chap hanh hinh phat hoac dang duoc hoan thi hanh an thi duoc mien chap hanh toan bo hinh phat. nhung nguoi da chap hanh xong hinh phat, duoc mien chap hanh toan bo hinh phat hoac hinh phat con lai thi duong nhien duoc xoa an tich. dieu 4. ve viec xu ly hinh su doi voi nguoi tu du 14 tuoi den duoi 16 tuoi 1. ke tu ngay 09 thang 12 nam 2015 den ngay bo luat hinh su so 100/2015/qh13 co hieu luc thi hanh, chi ap dung quy dinh cua bo luat hinh su so 15/1999/qh10 (duoc sua doi, bo sung theo luat so 37/2009/qh12) de xu ly hinh su doi voi nguoi tu du 14 tuoi den duoi 16 tuoi ve toi pham thoa man quy dinh tai khoan 2 dieu 12 bo luat hinh su so 15/1999/qh10 (duoc sua doi, bo sung theo luat so 37/2009/qh12) va khoan 2 dieu 12 bo luat hinh su so 100/2015/qh13. 2. ke tu ngay bo luat hinh su so 100/2015/qh13 co hieu luc thi hanh, chi xu ly hinh su doi voi nguoi tu du 14 tuoi den duoi 16 tuoi ve toi pham quy dinh tai khoan 2 dieu 12 va diem b, diem c khoan 2 dieu 14 bo luat hinh su so 100/2015/qh13. dieu 5. ve viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 ke tu ngay 09 thang 12 nam 2015, viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 trong giai doan xet xu so tham, xet xu phuc tham; xet xu giam doc tham hoac xet xu tai tham duoc thuc hien nhu sau: 1. truong hop vien kiem sat co cong van rut lai ho so de dieu tra bo sung lam ro trach nhiem hinh su cua bi can ma toa an cap so tham xet thay thuoc truong hop quy dinh tai diem d va diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 thi toa an ap dung diem b khoan 2 dieu 176 bo luat to tung hinh su so 19/2003/qh11 (ke tu ngay bo luat to tung hinh su so 101/2015/qh13 co hieu luc thi hanh thi ap dung diem b khoan 1 dieu 277 bo luat to tung hinh su so 101/2015/qh13) ra quyet dinh tra ho so de dieu tra bo sung cho vien kiem sat. 2. truong hop vien kiem sat co cong van (hoac quyet dinh) rut quyet dinh truy to va de nghi toa an dinh chi vu an, thi tham phan duoc phan cong lam chu toa phien toa ap dung diem d hoac diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13, diem c khoan 2 dieu 176, dieu 180 va dieu 181 bo luat to tung hinh su so 19/2003/qhl1 (ke tu ngay bo luat to tung hinh su so 101/2015/qh13 co hieu luc thi hanh thi ap dung diem c khoan 1 dieu 277, dieu 282 va dieu 285 bo luat to tung hinh su so 101/2015/qh13) ra quyet dinh dinh chi vu an. 3. truong hop vien kiem sat van giu nguyen quyet dinh truy to thi tham phan duoc phan cong lam chu toa phien toa (neu trong thoi han chuan bi xet xu) hoac hoi dong xet xu (neu tai phien toa so tham) ap dung diem d hoac diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13, khoan 2 dieu 107 va dieu 180 bo luat to tung hinh su so 19/2003/qh11 (ke tu ngay bo luat to tung hinh su so 101/2015/qh13 co hieu luc thi hanh thi ap dung khoan 2 dieu 157 va dieu 282 bo luat to tung hinh su so 101/2015/qh13) ra quyet dinh dinh chi vu an. 4 truong hop vu an dang trong giai doan xet xu phuc tham thi toa an cap phuc tham phai mo phien toa va hoi dong xet xu ap dung diem d hoac diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13, khoan 2 dieu 107 va dieu 251 bo luat to tung hinh su so 19/2003/qh11 (ke tu ngay bo luat to tung hinh su so 101/2015/qh13 co hieu luc thi hanh thi ap dung khoan 2 dieu 157 va dieu 359 bo luat to tung hinh su so 101/2015/qh13) quyet dinh huy ban an so tham, tuyen bi cao khong co toi va dinh chi vu an. 5. truong hop da co khang nghi theo thu tuc giam doc tham hoac tai tham va vu an dang trong giai doan xet xu giam doc tham hoac xet xu tai tham thi hoi dong giam doc tham; tai tham ap dung diem d hoac diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13, khoan 2 dieu 107 va dieu 286 hoac khoan 3 dieu 298 bo luat to tung hinh su so 19/2003/qh11 (ke tu ngay bo luat to tung hinh su so 101/2015/qh13 co hieu luc thi hanh thi ap dung khoan 2 dieu 157 va dieu 392 hoac khoan 3 dieu 402 bo luat to tung hinh su so 101/2015/qh13) quyet dinh huy ban an da co hieu luc phap luat, tuyen bi cao khong co toi va dinh chi vu an. 6. viec dinh chi vu an doi voi cac truong hop quy dinh tai diem d va diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 la dinh chi ve trach nhiem hinh su. toa an phai ghi ro trong quyet dinh hoac trong ban an ly do cua viec dinh chi la do chinh sach hinh su moi nhan dao cua nha nuoc, nguoi duoc dinh chi khong co quyen yeu cau boi thuong thiet hai theo quy dinh cua luat trach nhiem boi thuong cua nha nuoc. toa an phai chuyen quyet dinh hoac ban an kem theo ho so vu vi pham de xu phat hanh chinh theo quy dinh tai dieu 63 luat xu ly vipham hanh chinh: viec xet xu ve cac toi pham khac doi voi nguoi duoc dinh chi, cac bi cao khac trong vu an (neu co) duoc giai quyet theo thu tuc chung: dieu 6. ve viec mien chap hanh hinh phat doi voi cac truong hop quy dinh tai diem d, diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 va huong dan tai diem a, diem b khoan 1 dieu 3 nghi quyet nay viec mien chap hanh hinh phat doi voi cac truong hop quy dinh tai diem d, diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 va huong dan tai diem a, diem b khoan 1 dieu 3 nghi quyet nay duoc thuc hien nhu sau: 1. chanh an toa an nhan dan tinh, thanh pho truc thuoc trung uong; chanh an toa an quan su quan khu va tuong duong noi nguoi bi ket an dang chap hanh hinh phat ra quyet dinh mien chap hanh phan hinh phat con lai doi voi truong hop nguoi bi ket an dang chap hanh hinh phat tu hoac dang thi hanh an treo. 2. chanh an toa an nhan dan tinh, thanh pho truc thuoc trung uong chanh an toa an quan su quan khu va tuong duong noi nguoi bi ket an cu tru hoac lam viec ra quyet dinh mien chap hanh phan hinh phat con lai hoac mien chap hanh toan bo hinh phat doi voi truong hop nguoi bi ket an bi xu phat tu dang duoc tam dinh chi chap hanh hinh phat; dang duoc hoan chap hanh hinh phat hoac chua chap hanh hinh phat. 3. chanh an toa an nhan dan huyen, quan, thi xa, thanh pho thuoc tinh va tuong duong, chanh an toa an quan su khu vuc noi nguoi bi ket an chap hanh hinh phat ra quyet dinh: a) mien chap hanh phan hinh phat con lai doi voi truong hop nguoi bi ket an dang chap hanh hinh phat cai tao khong giam giu; b) mien chap hanh thoi han cam cu tru hoac thoi han quan che con lai doi voi truong hop nguoi bi ket an dang chap hanh hinh phat cam cu tru hoac quan che. 4. chanh an toa an nhan dan huyen; quan, thi xa, thanh pho thuoc tinh va tuong duong, chanh an toa an quan su khu vuc noi nguoi bi ket an cu tru hoac lam viec ra quyet dinh: a) mien chap hanh thoi han cam dam nhiem chuc vu; cam hanh nghe hoac lam cong viec nhat dinh, mien chap hanh thoi han tuoc mot so quyen cong dan con lai doi voi truong hop nguoi bi ket an dang chap hanh hinh phat cam dam nhiem chuc vu, cam hanh nghe hoac lam cong viec nhat dinh, tuoc mot so quyen cong dan; b) mien chap hanh phan hinh phat con lai hoac mien chap hanh toan bo hinh phat doi voi truong hop nguoi bi ket an bi xu phat bang cac hinh phat khac dang duoc tam dinh chi chap hanh hinh phat; dang duoc hoan chap hanh hinh phat hoac chua chap hanh hinh phat. 5. khi xem xet, quyet dinh viec mien chap hanh hinh phat can chu y mot so noi dung sau: a) chi mien chap hanh hinh phat (hinh phat chinh va hinh phat bo sung) doi voi cac truong hop quy dinh tai diem d, diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 va huong dan tai diem a, diem b khoan 1 dieu 3 nghi quyet nay; doi voi cac van de khac, nhu: trach nhiem boi thuong thiet hai, tra lai tai san; xu ly vat chung, an phi hinh su, an phi dan su. thi nguoi duoc mien chap hanh hinh phat van phai thi hanh; b) truong hop mot nguoi bi ket an ve nhieu toi (trong cung mot ban an hoac trong nhieu ban an) trong do co toi ma bo luat hinh su so 100/2015/qh13 khong quy dinh la toi pham (thuoc cac truong hop huong dan tai khoan 1 dieu 3 nghi quyet nay) thi viec mien chap hanh hinh phat doi voi toi nay duoc thuc hien nhu sau: truong hop nguoi bi ket an chua chap hanh hinh phat thi duoc mien chap hanh toan bo hinh phat doi voi toi ma bo luat hinh su so 100/2015/qh13 khong quy dinh la toi pham (thuoc cac truong hop huong dan tai khoan 1 dieu 3 nghi quyet nay). truong hop nguoi bi ket an da chap hanh mot phan hinh phat chung hoac dang chap hanh hinh phat ma thoi gian da chap hanh hinh phat chua vuot qua muc hinh phat ma toa an da xu phat doi voi toi khong duoc mien chap hanh hinh phat, thi nguoi bi ket an duoc mien chap hanh toan bo hinh phat doi voi toi ma bo luat hinh su so 100/2015/qh13 khong quy dinh la toi pham (thuoc cac truong hop huong dan tai khoan 1 dieu 3 nghi quyet nay) truong hop nguoi bi ket an da chap hanh mot phan hinh phat chung hoac dang chap hanh hinh phat ma thoi gian da chap hanh hinh phat bang hoac vuot qua muc hinh phat ma toa an da xu phat doi voi toi khong duoc mien chap hanh hinh phat thi nguoi bi ket an duoc mien chap hanh phan hinh phat con lai. khi mien chap hanh hinh phat, toa an phai ghi ro trong quyet dinh mien chap hanh hinh phat ly do cua viec mien chap hanh hinh phat la do chinh sach hinh su moi nhan dao cua nha nuoc, nguoi duoc mien chap hanh hinh phat khong co quyen yeu cau boi thuong thiet hai theo quy dinh cua luat trach nhiem boi thuong cua nha nuoc; viec mien chap hanh hinh phat theo huong dan tai dieu nay chi duoc tien hanh doi voi nguoi bi ket an truoc ngay 09 thang 12 nam 2015. doi voi cac doi tuong thuoc cac truong hop quy dinh tai diem d, diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 va huong dan tai diem a diem b khoan 1 dieu 3 nghi quyet nay ma bi ket an ke tu ngay 09 thang 12 nam 2015 thi khong thuc hien viec mien chap hanh hinh phat doi voi ho ma phai xet lai ban an, quyet dinh da co hieu luc phap luat doi voi ho theo thu tuc giam doc tham. dieu 7. hieu luc thi hanh nghi quyet nay da duoc hoi dong tham phan toa an nhan dan toi cao thong qua ngay 16 thang 6 nam 2016 va co hieu luc thi hanh ke tu ngay 01 thang 8 nam 2016. dieu 8. to chuc thuc hien 1. chanh an toa an nhan dan va toa an quan su cac cap; thu truong cac don vi thuoc toa an nhan dan toi cao to chuc trien khai, quan triet nghi quyet_ nay trong co quan, don vi minh nham bao dam cho viec thi hanh dung va thong nhat. 2. chanh an toa an nhan dan va toa an quan su cac cap chu tri, phoi hop voi vien kiem sat va co quan thi hanh an hinh su co tham quyen ra soat, lap danh sach nguoi duoc mien chap hanh hinh phat theo quy dinh tai diem d, diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 va huong dan tai khoan 2 dieu 3 nghi quyet nay de lam co so xem xet; quyet dinh mien chap hanh hinh phat:. 3. doi voi cac doi tuong duoc dinh chi vu an hoac mien chap hanh hinh phat theo quy dinh tai diem d, diem d khoan 2 dieu 1 nghi quyet so 109/2015/qh13 va huong dan tai khoan 2 dieu 3 nghi quyet nay ma dang bi truy na thi toa an ra quyet dinh dinh chi vu an hoac mien chap hanh hinh phat; dong thoi gui quyet dinh nay cho co quan da ra quyet dinh (lenh) truy na biet de ra ngay quyet dinh dinh na neu ho khong bi truy na ve hanh vi pham toi khac. noi nhan: < tm. hoi dong tham phan uy ban thuong vu quoc hoi; chanh an uy ban tu phap cua quoc hoi; uy ban phap luat cua quoc hoi; nhan dan ban noi chinh trung uong; lusmw ban chi dao cctptw; van phong chu tich nuoc; van phong chinh phu (02 ban); vien kiem sat nhan dan toi cao; bo cong an; q 1 bo tu phap; nguyen hoa binh cac tand va taqs; cac tham phan tandtc va cac don vi thuoc tandtc; luu: vt, vu pc&qlkh.",
+  "contentSha256": "7e4fe074bbad12a3c02b3deb8b2a39fff99dcb989c9cc0dc51a04cfe98482b53"
+}

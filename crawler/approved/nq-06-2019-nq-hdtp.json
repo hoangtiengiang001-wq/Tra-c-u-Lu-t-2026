@@ -1,0 +1,787 @@
+{
+  "id": "nq-06-2019-nq-hdtp",
+  "code": "NQ 06/2019/NQ-HĐTP",
+  "category": "nghi_quyet",
+  "docType": "nq_hdtp",
+  "docTypeLabel": "Nghị quyết HĐTP TANDTC",
+  "issuingBody": "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+  "issuedDate": "2019-10-01",
+  "effectiveDate": "2019-11-05",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 05/11/2019",
+  "title": "Nghị quyết 06/2019/NQ-HĐTP hướng dẫn áp dụng các điều 141, 142, 143, 144, 145, 146, 147 Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015, BLTTHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015",
+    "bltths": "2015"
+  },
+  "subtitle": "Hội đồng Thẩm phán Tòa án nhân dân tối cao · Hiệu lực từ 05/11/2019 · Áp dụng cho BLHS 2015, BLTTHS 2015 (đối chiếu Luật 2026) · Liên kết 39 nội dung hướng dẫn tới 8 điều khoản",
+  "sourceUrl": "local://Tổng hợp NQ HĐTP 1986-2019.pdf#nq-06-2019",
+  "targetCodes": [
+    "blhs",
+    "bltths"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "123",
+      "citedEdition": "2015",
+      "citedArticleNum": "141",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 141 BLHS 2015 (quy đổi tương ứng Điều 123 BLHS 2026).",
+      "excerpt": "HỘI ĐỎNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc Số: 06/2019/NQ-HĐTP\nHà Nội, ngày 01 tháng 10 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng một số quy định tại các điều 141,142, 143, 144, 145, 146,147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng, thống nhất một số quy định tại các điều 141, 142, 143, 144, 145, 146, 147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp;\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "124",
+      "citedEdition": "2015",
+      "citedArticleNum": "142",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 142 BLHS 2015 (quy đổi tương ứng Điều 124 BLHS 2026).",
+      "excerpt": "HỘI ĐỎNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc Số: 06/2019/NQ-HĐTP\nHà Nội, ngày 01 tháng 10 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng một số quy định tại các điều 141,142, 143, 144, 145, 146,147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng, thống nhất một số quy định tại các điều 141, 142, 143, 144, 145, 146, 147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp;\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "125",
+      "citedEdition": "2015",
+      "citedArticleNum": "143",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 143 BLHS 2015 (quy đổi tương ứng Điều 125 BLHS 2026).",
+      "excerpt": "HỘI ĐỎNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc Số: 06/2019/NQ-HĐTP\nHà Nội, ngày 01 tháng 10 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng một số quy định tại các điều 141,142, 143, 144, 145, 146,147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng, thống nhất một số quy định tại các điều 141, 142, 143, 144, 145, 146, 147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp;\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "126",
+      "citedEdition": "2015",
+      "citedArticleNum": "144",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 144 BLHS 2015 (quy đổi tương ứng Điều 126 BLHS 2026).",
+      "excerpt": "HỘI ĐỎNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc Số: 06/2019/NQ-HĐTP\nHà Nội, ngày 01 tháng 10 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng một số quy định tại các điều 141,142, 143, 144, 145, 146,147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng, thống nhất một số quy định tại các điều 141, 142, 143, 144, 145, 146, 147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp;\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "127",
+      "citedEdition": "2015",
+      "citedArticleNum": "145",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 145 BLHS 2015 (quy đổi tương ứng Điều 127 BLHS 2026).",
+      "excerpt": "HỘI ĐỎNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc Số: 06/2019/NQ-HĐTP\nHà Nội, ngày 01 tháng 10 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng một số quy định tại các điều 141,142, 143, 144, 145, 146,147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng, thống nhất một số quy định tại các điều 141, 142, 143, 144, 145, 146, 147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp;\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "128",
+      "citedEdition": "2015",
+      "citedArticleNum": "146",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 146 BLHS 2015 (quy đổi tương ứng Điều 128 BLHS 2026).",
+      "excerpt": "HỘI ĐỎNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc Số: 06/2019/NQ-HĐTP\nHà Nội, ngày 01 tháng 10 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng một số quy định tại các điều 141,142, 143, 144, 145, 146,147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng, thống nhất một số quy định tại các điều 141, 142, 143, 144, 145, 146, 147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp;\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "129",
+      "citedEdition": "2015",
+      "citedArticleNum": "147",
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Toàn văn văn bản",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 147 BLHS 2015 (quy đổi tương ứng Điều 129 BLHS 2026).",
+      "excerpt": "HỘI ĐỎNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nTÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc Số: 06/2019/NQ-HĐTP\nHà Nội, ngày 01 tháng 10 năm 2019\nNGHỊ QUYẾT\nHướng dẫn áp dụng một số quy định tại các điều 141,142, 143, 144, 145, 146,147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi\nHỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO\nCăn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng, thống nhất một số quy định tại các điều 141, 142, 143, 144, 145, 146, 147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp;\nQUYẾT NGHỊ:"
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "123",
+      "citedEdition": "2015",
+      "citedArticleNum": "141",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 1",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tạ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 141 BLHS 2015 (quy đổi tương ứng Điều 123 BLHS 2026).",
+      "excerpt": "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại các điều 141, 142, 143 144, 145, 146, 147 của Bộ luật Hình sự, hướng dẫn giải quyết các vướng mắc trong thực tiễn xét xử và việc tổ chức xét xử vụ án xâm hại tình dục người dưới 18 tuổi."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "124",
+      "citedEdition": "2015",
+      "citedArticleNum": "142",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 1",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tạ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 142 BLHS 2015 (quy đổi tương ứng Điều 124 BLHS 2026).",
+      "excerpt": "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại các điều 141, 142, 143 144, 145, 146, 147 của Bộ luật Hình sự, hướng dẫn giải quyết các vướng mắc trong thực tiễn xét xử và việc tổ chức xét xử vụ án xâm hại tình dục người dưới 18 tuổi."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "125",
+      "citedEdition": "2015",
+      "citedArticleNum": "143",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 1",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tạ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 143 BLHS 2015 (quy đổi tương ứng Điều 125 BLHS 2026).",
+      "excerpt": "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại các điều 141, 142, 143 144, 145, 146, 147 của Bộ luật Hình sự, hướng dẫn giải quyết các vướng mắc trong thực tiễn xét xử và việc tổ chức xét xử vụ án xâm hại tình dục người dưới 18 tuổi."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "126",
+      "citedEdition": "2015",
+      "citedArticleNum": "144",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 1",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tạ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 144 BLHS 2015 (quy đổi tương ứng Điều 126 BLHS 2026).",
+      "excerpt": "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại các điều 141, 142, 143 144, 145, 146, 147 của Bộ luật Hình sự, hướng dẫn giải quyết các vướng mắc trong thực tiễn xét xử và việc tổ chức xét xử vụ án xâm hại tình dục người dưới 18 tuổi."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "127",
+      "citedEdition": "2015",
+      "citedArticleNum": "145",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 1",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tạ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 145 BLHS 2015 (quy đổi tương ứng Điều 127 BLHS 2026).",
+      "excerpt": "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại các điều 141, 142, 143 144, 145, 146, 147 của Bộ luật Hình sự, hướng dẫn giải quyết các vướng mắc trong thực tiễn xét xử và việc tổ chức xét xử vụ án xâm hại tình dục người dưới 18 tuổi."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "128",
+      "citedEdition": "2015",
+      "citedArticleNum": "146",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 1",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tạ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 146 BLHS 2015 (quy đổi tương ứng Điều 128 BLHS 2026).",
+      "excerpt": "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại các điều 141, 142, 143 144, 145, 146, 147 của Bộ luật Hình sự, hướng dẫn giải quyết các vướng mắc trong thực tiễn xét xử và việc tổ chức xét xử vụ án xâm hại tình dục người dưới 18 tuổi."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "129",
+      "citedEdition": "2015",
+      "citedArticleNum": "147",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 1",
+      "sourceRef": "Điều 1 (Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tạ)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 147 BLHS 2015 (quy đổi tương ứng Điều 129 BLHS 2026).",
+      "excerpt": "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại các điều 141, 142, 143 144, 145, 146, 147 của Bộ luật Hình sự, hướng dẫn giải quyết các vướng mắc trong thực tiễn xét xử và việc tổ chức xét xử vụ án xâm hại tình dục người dưới 18 tuổi."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "123",
+      "citedEdition": "2015",
+      "citedArticleNum": "141",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 141 BLHS 2015 (quy đổi tương ứng Điều 123 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi xâm nhập của bộ phận sinh dục nam vào bộ phận sinh dục nữ; với bất kỳ mức độ xâm nhập nào. Giao cấu với người dưới 10 tuổi được xác định là đã thực hiện không phụ thuộc vào việc đã xâm nhập hay chưa xâm nhập.\n2. Hành vi quan hệ tình dục khác quy định tại khoản 1 Đỉều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi của những người cùng giới tính hay khác giới tính sử dụng bộ phận sinh dục nam, bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi_), dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, miệng, hậu môn của người khác với bất kỳ mức độ xâm nhập nào, bao gồm một trong các hành vi sau đây:\na) Đưa bộ phận sinh dục nam xâm nhập vào miệng, hậu môn của người khác;\nb) Dùng bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi.) dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, hậu môn của người khác.\n3. Dâm ô quy định tại khoản 1 Điều 146 của Bộ luật Hình sự là hành vi của những người cùng giới tính hoặc khác giới tính tiếp xúc về thể chất trực tiếp hoặc gián tiếp qua lớp quần á0 vào bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác trên cơ thể của người dưới 16 tuổi có tính chất tình dục nhưng không nhằm quan hệ tình dục, gồm một trong các hành vi sau đây:\na) Dùng bộ phận sinh dục, bộ phận nhạy cảm tiếp xúc (ví dụ: đụng cham; cọ xát, cha xát..) với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổ...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "124",
+      "citedEdition": "2015",
+      "citedArticleNum": "142",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 142 BLHS 2015 (quy đổi tương ứng Điều 124 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi xâm nhập của bộ phận sinh dục nam vào bộ phận sinh dục nữ; với bất kỳ mức độ xâm nhập nào. Giao cấu với người dưới 10 tuổi được xác định là đã thực hiện không phụ thuộc vào việc đã xâm nhập hay chưa xâm nhập.\n2. Hành vi quan hệ tình dục khác quy định tại khoản 1 Đỉều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi của những người cùng giới tính hay khác giới tính sử dụng bộ phận sinh dục nam, bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi_), dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, miệng, hậu môn của người khác với bất kỳ mức độ xâm nhập nào, bao gồm một trong các hành vi sau đây:\na) Đưa bộ phận sinh dục nam xâm nhập vào miệng, hậu môn của người khác;\nb) Dùng bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi.) dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, hậu môn của người khác.\n3. Dâm ô quy định tại khoản 1 Điều 146 của Bộ luật Hình sự là hành vi của những người cùng giới tính hoặc khác giới tính tiếp xúc về thể chất trực tiếp hoặc gián tiếp qua lớp quần á0 vào bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác trên cơ thể của người dưới 16 tuổi có tính chất tình dục nhưng không nhằm quan hệ tình dục, gồm một trong các hành vi sau đây:\na) Dùng bộ phận sinh dục, bộ phận nhạy cảm tiếp xúc (ví dụ: đụng cham; cọ xát, cha xát..) với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổ...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "125",
+      "citedEdition": "2015",
+      "citedArticleNum": "143",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 143 BLHS 2015 (quy đổi tương ứng Điều 125 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi xâm nhập của bộ phận sinh dục nam vào bộ phận sinh dục nữ; với bất kỳ mức độ xâm nhập nào. Giao cấu với người dưới 10 tuổi được xác định là đã thực hiện không phụ thuộc vào việc đã xâm nhập hay chưa xâm nhập.\n2. Hành vi quan hệ tình dục khác quy định tại khoản 1 Đỉều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi của những người cùng giới tính hay khác giới tính sử dụng bộ phận sinh dục nam, bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi_), dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, miệng, hậu môn của người khác với bất kỳ mức độ xâm nhập nào, bao gồm một trong các hành vi sau đây:\na) Đưa bộ phận sinh dục nam xâm nhập vào miệng, hậu môn của người khác;\nb) Dùng bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi.) dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, hậu môn của người khác.\n3. Dâm ô quy định tại khoản 1 Điều 146 của Bộ luật Hình sự là hành vi của những người cùng giới tính hoặc khác giới tính tiếp xúc về thể chất trực tiếp hoặc gián tiếp qua lớp quần á0 vào bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác trên cơ thể của người dưới 16 tuổi có tính chất tình dục nhưng không nhằm quan hệ tình dục, gồm một trong các hành vi sau đây:\na) Dùng bộ phận sinh dục, bộ phận nhạy cảm tiếp xúc (ví dụ: đụng cham; cọ xát, cha xát..) với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổ...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "126",
+      "citedEdition": "2015",
+      "citedArticleNum": "144",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 144 BLHS 2015 (quy đổi tương ứng Điều 126 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi xâm nhập của bộ phận sinh dục nam vào bộ phận sinh dục nữ; với bất kỳ mức độ xâm nhập nào. Giao cấu với người dưới 10 tuổi được xác định là đã thực hiện không phụ thuộc vào việc đã xâm nhập hay chưa xâm nhập.\n2. Hành vi quan hệ tình dục khác quy định tại khoản 1 Đỉều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi của những người cùng giới tính hay khác giới tính sử dụng bộ phận sinh dục nam, bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi_), dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, miệng, hậu môn của người khác với bất kỳ mức độ xâm nhập nào, bao gồm một trong các hành vi sau đây:\na) Đưa bộ phận sinh dục nam xâm nhập vào miệng, hậu môn của người khác;\nb) Dùng bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi.) dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, hậu môn của người khác.\n3. Dâm ô quy định tại khoản 1 Điều 146 của Bộ luật Hình sự là hành vi của những người cùng giới tính hoặc khác giới tính tiếp xúc về thể chất trực tiếp hoặc gián tiếp qua lớp quần á0 vào bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác trên cơ thể của người dưới 16 tuổi có tính chất tình dục nhưng không nhằm quan hệ tình dục, gồm một trong các hành vi sau đây:\na) Dùng bộ phận sinh dục, bộ phận nhạy cảm tiếp xúc (ví dụ: đụng cham; cọ xát, cha xát..) với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổ...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "127",
+      "citedEdition": "2015",
+      "citedArticleNum": "145",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 145 BLHS 2015 (quy đổi tương ứng Điều 127 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi xâm nhập của bộ phận sinh dục nam vào bộ phận sinh dục nữ; với bất kỳ mức độ xâm nhập nào. Giao cấu với người dưới 10 tuổi được xác định là đã thực hiện không phụ thuộc vào việc đã xâm nhập hay chưa xâm nhập.\n2. Hành vi quan hệ tình dục khác quy định tại khoản 1 Đỉều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi của những người cùng giới tính hay khác giới tính sử dụng bộ phận sinh dục nam, bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi_), dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, miệng, hậu môn của người khác với bất kỳ mức độ xâm nhập nào, bao gồm một trong các hành vi sau đây:\na) Đưa bộ phận sinh dục nam xâm nhập vào miệng, hậu môn của người khác;\nb) Dùng bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi.) dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, hậu môn của người khác.\n3. Dâm ô quy định tại khoản 1 Điều 146 của Bộ luật Hình sự là hành vi của những người cùng giới tính hoặc khác giới tính tiếp xúc về thể chất trực tiếp hoặc gián tiếp qua lớp quần á0 vào bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác trên cơ thể của người dưới 16 tuổi có tính chất tình dục nhưng không nhằm quan hệ tình dục, gồm một trong các hành vi sau đây:\na) Dùng bộ phận sinh dục, bộ phận nhạy cảm tiếp xúc (ví dụ: đụng cham; cọ xát, cha xát..) với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổ...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "128",
+      "citedEdition": "2015",
+      "citedArticleNum": "146",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 146 BLHS 2015 (quy đổi tương ứng Điều 128 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi xâm nhập của bộ phận sinh dục nam vào bộ phận sinh dục nữ; với bất kỳ mức độ xâm nhập nào. Giao cấu với người dưới 10 tuổi được xác định là đã thực hiện không phụ thuộc vào việc đã xâm nhập hay chưa xâm nhập.\n2. Hành vi quan hệ tình dục khác quy định tại khoản 1 Đỉều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi của những người cùng giới tính hay khác giới tính sử dụng bộ phận sinh dục nam, bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi_), dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, miệng, hậu môn của người khác với bất kỳ mức độ xâm nhập nào, bao gồm một trong các hành vi sau đây:\na) Đưa bộ phận sinh dục nam xâm nhập vào miệng, hậu môn của người khác;\nb) Dùng bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi.) dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, hậu môn của người khác.\n3. Dâm ô quy định tại khoản 1 Điều 146 của Bộ luật Hình sự là hành vi của những người cùng giới tính hoặc khác giới tính tiếp xúc về thể chất trực tiếp hoặc gián tiếp qua lớp quần á0 vào bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác trên cơ thể của người dưới 16 tuổi có tính chất tình dục nhưng không nhằm quan hệ tình dục, gồm một trong các hành vi sau đây:\na) Dùng bộ phận sinh dục, bộ phận nhạy cảm tiếp xúc (ví dụ: đụng cham; cọ xát, cha xát..) với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổ...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "129",
+      "citedEdition": "2015",
+      "citedArticleNum": "147",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 147 BLHS 2015 (quy đổi tương ứng Điều 129 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi xâm nhập của bộ phận sinh dục nam vào bộ phận sinh dục nữ; với bất kỳ mức độ xâm nhập nào. Giao cấu với người dưới 10 tuổi được xác định là đã thực hiện không phụ thuộc vào việc đã xâm nhập hay chưa xâm nhập.\n2. Hành vi quan hệ tình dục khác quy định tại khoản 1 Đỉều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi của những người cùng giới tính hay khác giới tính sử dụng bộ phận sinh dục nam, bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi_), dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, miệng, hậu môn của người khác với bất kỳ mức độ xâm nhập nào, bao gồm một trong các hành vi sau đây:\na) Đưa bộ phận sinh dục nam xâm nhập vào miệng, hậu môn của người khác;\nb) Dùng bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi.) dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, hậu môn của người khác.\n3. Dâm ô quy định tại khoản 1 Điều 146 của Bộ luật Hình sự là hành vi của những người cùng giới tính hoặc khác giới tính tiếp xúc về thể chất trực tiếp hoặc gián tiếp qua lớp quần á0 vào bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác trên cơ thể của người dưới 16 tuổi có tính chất tình dục nhưng không nhằm quan hệ tình dục, gồm một trong các hành vi sau đây:\na) Dùng bộ phận sinh dục, bộ phận nhạy cảm tiếp xúc (ví dụ: đụng cham; cọ xát, cha xát..) với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổ...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "124",
+      "citedEdition": "2015",
+      "citedArticleNum": "142",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 3",
+      "sourceRef": "Điều 3 (Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141,)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 142 BLHS 2015 (quy đổi tương ứng Điều 124 BLHS 2026).",
+      "excerpt": "Điều 3. Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi xâm nhập của bộ phận sinh dục nam vào bộ phận sinh dục nữ; với bất kỳ mức độ xâm nhập nào. Giao cấu với người dưới 10 tuổi được xác định là đã thực hiện không phụ thuộc vào việc đã xâm nhập hay chưa xâm nhập.\n2. Hành vi quan hệ tình dục khác quy định tại khoản 1 Đỉều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi của những người cùng giới tính hay khác giới tính sử dụng bộ phận sinh dục nam, bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi_), dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, miệng, hậu môn của người khác với bất kỳ mức độ xâm nhập nào, bao gồm một trong các hành vi sau đây:\na) Đưa bộ phận sinh dục nam xâm nhập vào miệng, hậu môn của người khác;\nb) Dùng bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi.) dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, hậu môn của người khác.\n3. Dâm ô quy định tại khoản 1 Điều 146 của Bộ luật Hình sự là hành vi của những người cùng giới tính hoặc khác giới tính tiếp xúc về thể chất trực tiếp hoặc gián tiếp qua lớp quần á0 vào bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác trên cơ thể của người dưới 16 tuổi có tính chất tình dục nhưng không nhằm quan hệ tình dục, gồm một trong các hành vi sau đây:\na) Dùng bộ phận sinh dục, bộ phận nhạy cảm tiếp xúc (ví dụ: đụng cham; cọ xát, cha xát..) với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổ...",
+      "citedClause": "điểm a khoản 1",
+      "clause2026": "điểm a khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "123",
+      "citedEdition": "2015",
+      "citedArticleNum": "141",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 141 BLHS 2015 (quy đổi tương ứng Điều 123 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm e khoản 2",
+      "clause2026": "điểm e khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "e"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "124",
+      "citedEdition": "2015",
+      "citedArticleNum": "142",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 142 BLHS 2015 (quy đổi tương ứng Điều 124 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm a khoản 2",
+      "clause2026": "điểm a khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "125",
+      "citedEdition": "2015",
+      "citedArticleNum": "143",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 143 BLHS 2015 (quy đổi tương ứng Điều 125 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm d khoản 2",
+      "clause2026": "điểm d khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "d"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "126",
+      "citedEdition": "2015",
+      "citedArticleNum": "144",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 144 BLHS 2015 (quy đổi tương ứng Điều 126 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm a khoản 2",
+      "clause2026": "điểm a khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "123",
+      "citedEdition": "2015",
+      "citedArticleNum": "141",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 141 BLHS 2015 (quy đổi tương ứng Điều 123 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm c khoản 2",
+      "clause2026": "điểm c khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "c"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "124",
+      "citedEdition": "2015",
+      "citedArticleNum": "142",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 142 BLHS 2015 (quy đổi tương ứng Điều 124 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm đ khoản 2",
+      "clause2026": "điểm đ khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "đ"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "125",
+      "citedEdition": "2015",
+      "citedArticleNum": "143",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 143 BLHS 2015 (quy đổi tương ứng Điều 125 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "126",
+      "citedEdition": "2015",
+      "citedArticleNum": "144",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 144 BLHS 2015 (quy đổi tương ứng Điều 126 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm d khoản 2",
+      "clause2026": "điểm d khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "d"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "127",
+      "citedEdition": "2015",
+      "citedArticleNum": "145",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 145 BLHS 2015 (quy đổi tương ứng Điều 127 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm a khoản 2",
+      "clause2026": "điểm a khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "128",
+      "citedEdition": "2015",
+      "citedArticleNum": "146",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 146 BLHS 2015 (quy đổi tương ứng Điều 128 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "129",
+      "citedEdition": "2015",
+      "citedArticleNum": "147",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 147 BLHS 2015 (quy đổi tương ứng Điều 129 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "124",
+      "citedEdition": "2015",
+      "citedArticleNum": "142",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 142 BLHS 2015 (quy đổi tương ứng Điều 124 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm b khoản 3",
+      "clause2026": "điểm b khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "125",
+      "citedEdition": "2015",
+      "citedArticleNum": "143",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 143 BLHS 2015 (quy đổi tương ứng Điều 125 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm a khoản 2",
+      "clause2026": "điểm a khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "126",
+      "citedEdition": "2015",
+      "citedArticleNum": "144",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 4",
+      "sourceRef": "Điều 4 (Về một số tình tiết định khung)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 144 BLHS 2015 (quy đổi tương ứng Điều 126 BLHS 2026).",
+      "excerpt": "Điều 4. Về một số tình tiết định khung\n1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:\na) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;\nb) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;\nd) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.\n2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.\n3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)\n4. Nhiều người cưỡng dâm một người quy định tại...",
+      "citedClause": "điểm a khoản 3",
+      "clause2026": "điểm a khoản 3",
+      "clauseMatchNums": [
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "a"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "128",
+      "citedEdition": "2015",
+      "citedArticleNum": "146",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Các trường hợp loại trừ xử lý hình sự 1. Không xử lý hình sự theo quy )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 146 BLHS 2015 (quy đổi tương ứng Điều 128 BLHS 2026).",
+      "excerpt": "Điều 5. Các trường hợp loại trừ xử lý hình sự 1. Không xử lý hình sự theo quy định tại Điều 146 của Bộ luật Hình sự nếu thuộc một trong các trường hợp sau đây:\na) Người trực tiếp chăm sóc, giáo dục người dưới 10 tuổi, người bệnh, người tàn tật, có hành vi tiếp xúc với bộ phận sinh dục, bộ phận nhạy cảm của họ nhưng không có tính chất tình duc (ví dụ: cha; mẹ tắm rửa, vệ sinh cho con dưới 10 tuổi; giáo viên mầm non tắm rửa, vệ sinh cho trẻ mầm non.);\nb) Người làm công việc khám; chữa bệnh, chăm sóc y tế; người cấp cứu; SƠ cứu người bị nạn có hành vi tiếp xúc với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổi nhưng không có tính chất tình dục (ví dụ: bác sĩ khám; chữa bệnh cho bệnh nhân; sơ cứu, cấp cứu người bị tai nan, người bị dưới nước). 2 Không xử lý hình sự theo quy định tại Điều 147 của Bộ luật Hình sự đối với trường hợp người làm công tác giáo dục, khám; chữa bệnh, chăm sóc y tế mô tả bộ phận sinh duc, bộ phận nhạy cảm của con người vì mục đích giáo dục, khám; chữa bệnh, chăm sóc y tế."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "129",
+      "citedEdition": "2015",
+      "citedArticleNum": "147",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 5",
+      "sourceRef": "Điều 5 (Các trường hợp loại trừ xử lý hình sự 1. Không xử lý hình sự theo quy )",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 147 BLHS 2015 (quy đổi tương ứng Điều 129 BLHS 2026).",
+      "excerpt": "Điều 5. Các trường hợp loại trừ xử lý hình sự 1. Không xử lý hình sự theo quy định tại Điều 146 của Bộ luật Hình sự nếu thuộc một trong các trường hợp sau đây:\na) Người trực tiếp chăm sóc, giáo dục người dưới 10 tuổi, người bệnh, người tàn tật, có hành vi tiếp xúc với bộ phận sinh dục, bộ phận nhạy cảm của họ nhưng không có tính chất tình duc (ví dụ: cha; mẹ tắm rửa, vệ sinh cho con dưới 10 tuổi; giáo viên mầm non tắm rửa, vệ sinh cho trẻ mầm non.);\nb) Người làm công việc khám; chữa bệnh, chăm sóc y tế; người cấp cứu; SƠ cứu người bị nạn có hành vi tiếp xúc với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổi nhưng không có tính chất tình dục (ví dụ: bác sĩ khám; chữa bệnh cho bệnh nhân; sơ cứu, cấp cứu người bị tai nan, người bị dưới nước). 2 Không xử lý hình sự theo quy định tại Điều 147 của Bộ luật Hình sự đối với trường hợp người làm công tác giáo dục, khám; chữa bệnh, chăm sóc y tế mô tả bộ phận sinh duc, bộ phận nhạy cảm của con người vì mục đích giáo dục, khám; chữa bệnh, chăm sóc y tế."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "344",
+      "citedEdition": "2015",
+      "citedArticleNum": "327",
+      "mappedFromOld": true,
+      "sectionAnchor": "Điều 7",
+      "sourceRef": "Điều 7 (Tổ chức xét xử vụ án xâm hại tình dục có bị hại là người dưới 18 tuổi)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 327 BLTTHS 2015 (quy đổi tương ứng Điều 344 BLTTHS 2026).",
+      "excerpt": "Điều 7. Tổ chức xét xử vụ án xâm hại tình dục có bị hại là người dưới 18 tuổi\n1. Thời hạn xét xử vụ án xâm hại tình dục có bị hại là người dưới 18 tuổi được thực hiện như sau:\na) Áp dụng thủ tục rút gọn đối với các trường hợp đủ điều kiện theo quy định của pháp luật tố tụng hình sự;\nb) Đưa các vụ án khác ra xét xử trong thời hạn không quá ' thời hạn pháp luật cho phép đối với các trường hợp tương ứng.\n2. Khi xét xử vụ án xâm hại tình dục người dưới 18 tuổi, Tòa án phải thực hiện:\na) Xét xử kín, tuyên án công khai theo đúng quy định tại Điều 327 của Bộ luật Tố tụng hình sự. Khi tuyên án, Hội đồng xét xử chỉ đọc phần quyết định trong bản án;\nb) Phân công Thẩm phán có kiến thức hoặc kinh nghiệm xét xử các vụ án liên quan đến người dưới 18 tuổi; C Khi tham gia xét xử, Thẩm phán mặc trang phục làm việc hành chính của Tòa án nhân dân, không mặc á0 choàng;\nd) Xử án tại Phòng xét xử thân thiện theo đúng quy định tại Thông tư số 01/2017/TT-TANDTC ngày 28 tháng 7 năm 2017 và Thông tư số 02/2018/TT- TANDTC ngày 21 tháng 9 năm 2018 của Chánh án Tòa án nhân dân tối cao; Có sự tham gia của người đại diện, người giám hộ, người bảo vệ quyền và lợi ích hợp pháp của người dưới 18 tuổi.\n3. Khi xét xử vụ án xâm hại tình dục người dưới 18 tuổi, căn cứ vào điều kiện và hoàn cảnh cụ thể, Tòa án cần thực hiện:\na) Hạn chế triệu tập bị hại là người dưới 18 tuổi đến phiên tòa nếu vẫn giải quyết được vụ án bằng việc áp dụng các biện pháp thay 7 thế khác (ví dụ: sử dụng lời khai của họ ở giai đoạn điều tra, truy tố; mời họ đến Tòa án hoặc địa điểm hợp pháp khác để lấy lời khai trước bằng văn bản; bằ..."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "123",
+      "citedNum": "141",
+      "citedEdition": "2015",
+      "label": "Đ.141 (2015) → Đ.123 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "124",
+      "citedNum": "142",
+      "citedEdition": "2015",
+      "label": "Đ.142 (2015) → Đ.124 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "125",
+      "citedNum": "143",
+      "citedEdition": "2015",
+      "label": "Đ.143 (2015) → Đ.125 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "126",
+      "citedNum": "144",
+      "citedEdition": "2015",
+      "label": "Đ.144 (2015) → Đ.126 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "127",
+      "citedNum": "145",
+      "citedEdition": "2015",
+      "label": "Đ.145 (2015) → Đ.127 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "128",
+      "citedNum": "146",
+      "citedEdition": "2015",
+      "label": "Đ.146 (2015) → Đ.128 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "129",
+      "citedNum": "147",
+      "citedEdition": "2015",
+      "label": "Đ.147 (2015) → Đ.129 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "HỘI ĐỎNG THẨM PHÁN CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "TÒA ÁN NHÂN DÂN TỐI CAO Độc lập Tự do Hạnh phúc Số: 06/2019/NQ-HĐTP",
+    "Hà Nội, ngày 01 tháng 10 năm 2019",
+    "NGHỊ QUYẾT",
+    "Hướng dẫn áp dụng một số quy định tại các điều 141,142, 143, 144, 145, 146,147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi",
+    "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Căn cứ Luật tổ chức Tòa án nhân dân ngày 24 tháng 11 năm 2014; Để áp dung đúng, thống nhất một số quy định tại các điều 141, 142, 143, 144, 145, 146, 147 của Bộ luật Hình sự và việc xét xử vụ án xâm hại tình dục người dưới 18 tuổi; Sau khi có ý kiến của Viện trưởng Viện kiểm sát nhân dân tối cao và Bộ trưởng Bộ Tư pháp;",
+    "QUYẾT NGHỊ:",
+    "Điều 1. Phạm vi điều chỉnh Nghị quyết này hướng dẫn áp dụng một số quy định tại các điều 141, 142, 143 144, 145, 146, 147 của Bộ luật Hình sự, hướng dẫn giải quyết các vướng mắc trong thực tiễn xét xử và việc tổ chức xét xử vụ án xâm hại tình dục người dưới 18 tuổi.",
+    "Điều 2. Giải thích từ ngữ 1 Xâm hại tình dục người dưới 16 tuổi là việc dùng vũ lực, đe dọa dùng vũ lực, ép buộc, lôi kéo, dụ dỗ người dưới 16 tuổi tham gia vào các hành vi liên quan đến tình dục, bao gồm hiếp dâm, cưỡng dâm, giao cấu;, dâm ô với người dưới 16 tuổi và sử dụng người dưới 16 tuổi vào mục đích mại dâm; khiêu dâm dưới mọi hình thức (ví dụ: hoạt động xâm hại tình dục được thực hiện do đồng thuận với người dưới 13 tuổi); do cưỡng bức, do hứa hẹn các lợi ích vật chất (tiền, tài sản) hay các lợi ích phi vật chất (ví dụ: cho điểm cao, đánh giá tốt, tạo cơ hội tiến bộ..)",
+    "2. Bộ phận sinh dục bao gồm bộ phận sinh dục nam và bộ phận sinh dục nữ. Bộ phận sinh dục nam là dương vật; bộ phận sinh dục nữ bao gồm âm hộ, âm đạo.",
+    "3. Bộ phận nhay cảm bao gồm bìu mu, hậu môn, hàng đùi, mông; vú.",
+    "4. Bộ phận khác trên cơ thể là bất kỳ bộ phận nào trên cơ thể không phải là bộ phận sinh dục và bộ phận nhạy cảm (ví dụ: tay, chân, miệng, lưỡi, mũi, gây, cổ, bụng.)",
+    "5. Dụng cụ tình dục là những dụng cụ được sản xuất chuyên dùng cho hoat động tình dục (ví dụ: dương vật giả, âm hộ giả, âm đạo giả...) hoặc những đồ vật khác nhưng được sử dụng cho hoạt động tình dục.",
+    "Điều 3. Về một số tình tiết định tội 1 Giao cấu quy định tại khoản 1 Điều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi xâm nhập của bộ phận sinh dục nam vào bộ phận sinh dục nữ; với bất kỳ mức độ xâm nhập nào. Giao cấu với người dưới 10 tuổi được xác định là đã thực hiện không phụ thuộc vào việc đã xâm nhập hay chưa xâm nhập.",
+    "2. Hành vi quan hệ tình dục khác quy định tại khoản 1 Đỉều 141, khoản 1 Điều 142, khoản 1 Điều 143, khoản 1 Điều 144 và khoản 1 Điều 145 của Bộ luật Hình sự là hành vi của những người cùng giới tính hay khác giới tính sử dụng bộ phận sinh dục nam, bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi_), dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, miệng, hậu môn của người khác với bất kỳ mức độ xâm nhập nào, bao gồm một trong các hành vi sau đây:",
+    "a) Đưa bộ phận sinh dục nam xâm nhập vào miệng, hậu môn của người khác;",
+    "b) Dùng bộ phận khác trên cơ thể (ví dụ: ngón tay, ngón chân, lưỡi.) dụng cụ tình dục xâm nhập vào bộ phận sinh dục nữ, hậu môn của người khác.",
+    "3. Dâm ô quy định tại khoản 1 Điều 146 của Bộ luật Hình sự là hành vi của những người cùng giới tính hoặc khác giới tính tiếp xúc về thể chất trực tiếp hoặc gián tiếp qua lớp quần á0 vào bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác trên cơ thể của người dưới 16 tuổi có tính chất tình dục nhưng không nhằm quan hệ tình dục, gồm một trong các hành vi sau đây:",
+    "a) Dùng bộ phận sinh dục, bộ phận nhạy cảm tiếp xúc (ví dụ: đụng cham; cọ xát, cha xát..) với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổi;",
+    "b) Dùng bộ phận khác trên cơ thể (ví dụ: tay, chân, miệng, lưỡi_) tiếp xúc (ví dụ: vượt ve; sờ, bóp, cấu véo, hôn; liếm) với bộ phận sinh dục, bộ phận nhạy cảm của người dưới 16 tuổi; Dùng dụng cụ tình dục tiếp xúc (ví dụ: đụng chạm cọ xát; cha xát.. với bộ phận sinh duc, bộ phận nhạy cảm của người dưới 16 tuổi;",
+    "d) Dụ dỗ, ép buộc người dưới 16 tuổi dùng bộ phận khác trên cơ thể của họ tiếp xúc (ví dụ: vượt ve, sờ, bóp, cấu véo, hôn, liếm) với bộ phận nhạy cảm của người phạm tội hoặc của người khác;",
+    "Các hành vi khác có tính chất tình dục nhưng không nhằm quan hệ tình dục (ví dụ: hôn vào miệng, cổ, tai; gây - của người dưới 16 tuổi).",
+    "4. Trình diễn khiêu dâm quy định tại khoản 1 Điều 147 của Bộ luật Hình sự là hành vi dùng cử chỉ, hành động, lời nói, chữ viết; ký hiệu; hình ảnh, âm thanh nhằm kích thích tình dục người dưới 16 tuổi; phô bày bộ phận sinh dục, bộ phận nhạy cảm; khỏa thân, thoát y hoặc thực hiện các động tác mô phỏng hoạt động tình dục (bao gồm giao cấu; thủ dâm và các hành vi tình dục khác) dưới mọi hình thức.",
+    "5. Trực tiếp chứng kiến việc trình diễn khiêu dâm quy định tại khoản 1 Điều 147 của Bộ luật Hình sự là trường hợp người dưới 16 tuổi trực tiếp chứng kiến người khác trình diễn khiêu dâm dưới mọi hình thức.",
+    "6. Các hình thức biểu hiện trình diễn khiêu dâm hoặc trực tiếp chứng kiến việc trình diễn khiêu dâm quy định tại khoản 1 Điều 147 của Bộ luật Hình sự:",
+    "a) Trực tiếp trình diễn khiêu dâm trước mặt người dưới 16 tuổi hoặc dụ dỗ người dưới 16 tuổi trực tiếp trình dỉễn khiêu dâm;",
+    "b) Chiếu trực tiếp cảnh trình diễn khiêu dâm có sự tham gia của người dưới 16 tuổi; Dụ dỗ, lôi kéo, ép buộc người dưới 16 tuổi tự chụp; quay lại cảnh trình diễn khiêu dâm của mình sau đó phát tán; Dụ dỗ, lôi kéo, ép buộc người dưới 16 tuổi khỏa thân và truyền tải trực tiếp âm thanh, hình ảnh qua internet (livestream);",
+    "đ) Trình chiếu các ấn phẩm đồi trụy có sử dụng người dưới 16 tuổi hoặc hình ảnh mô phỏng người dưới 16 tuổi (hoat hình, nhân vật được tao ra bằng công nghệ số); Mô tả bộ phận sinh dục, bộ phận nhạy cảm của con người, trừ trường hợp hướng dẫn tại khoản 2 Điều 5 của Nghị quyết này;",
+    "g) Các hình thức biểu hiện khác của trình diễn khiêu dâm hoặc trực tiếp chứng kiến việc trình diễn khiêu dâm. 7 Lợi dung tình trạng không thể tự vệ được của nạn nhân quy định tại khoản 1 Điều 141 và khoản 1 Điều 142 của Bộ luật Hình sự là việc người phạm tội lợi dụng tình trang người bị hại lâm vào một trong những hoàn cảnh sau đây để giao cấu hoặc thực hiện hành vi quan hệ tình dục khác:",
+    "a) Người bị hại không thể chống cự được (ví dụ: người bị hại bị tai nạn, bị ngất, bị trói, bị khuyết tật.. dẫn đến không thể chống cự được);",
+    "b) Người bị hại bị hạn chế hoặc bị mất khả năng nhận thức, khả năng điều khiển hành vi (ví dụ: người bị hại bị say rượu, bia, thuốc ngủ, thuốc gây mê, ma túy, thuốc an thần, thuổc kích thích; các chất kích thích khác, bị bệnh tâm thần hoặc bị bệnh khác.. dẫn đến hạn chế hoặc mất khả năng nhận thức, khả năng điều khiển hành vi).",
+    "8. Thủ đoan khác quy định tại khoản 1 Điều 141 và khoản 1 Điều 142 của Bộ luật Hình sự bao gồm các thủ đoạn như đầu độc nạn nhân; cho nạn nhân uống thuốc ngủ, thuốc gây mê, uống rượu; bia hoặc các chất kích thích mạnh khác làm nạn nhân lâm vào tình trạng mất khả năng nhận thức, khả năng điều khiển hành vi để giao cấu hoặc thực hiện hành vi quan hệ tình dục khác; hứa hẹn cho tốt nghiệp; cho đi học, đi thi đấu, đi biểu diễn ở nước ngoài để giao cấu hoặc thực hiện hành vi quan hệ tình dục khác.",
+    "9. Trái với ý muốn của nạn nhân quy định tại khoản 1 Điều 141 và điểm a khoản 1 Điều 142 của Bộ luật Hình sự là người bị hại không đồng ý, phó mặc hoặc không có khả năng biểu lộ ý chí của mình đối với hành vi quan hệ tình dục cố ý của người phạm tội.",
+    "10. Người lệ thuộc quy định tại khoản 1 Điều 143 và đang ở trong tình trạng lệ thuộc mình quy định tại khoản 1 Điều 144 của Bộ luật Hình sự là trường hợp người bị hại bị lệ thuộc vào người phạm tội về vật chất (ví dụ: người bị hại được người phạm tội nuôi dưỡng; chu cấp chi phí sinh hoạt hàng ngày. hoặc lệ thuộc về tinh thần; công việc, giáo dục, tín ngưỡng (ví dụ: người bị hại là người lao động làm thuê cho người phạm tội; người bị hại là học sinh trong lớp do người phạm tội là giáo viên chủ nhiệm hoặc giáo viên bộ môn.)",
+    "11. Người dang ở trong tình trạng quẫn bách quy định tại khoản 1 Điều 143, khoản 1 Điều 144 của Bộ luật Hình sự là trường hợp người bị hại đang lâm vào hoàn cảnh khó khăn, bức bách nhưng không tự mình khắc phục được mà cần có sự hỗ trợ, giúp đỡ của người khác (ví dụ: không có tiền chữa bệnh hiểm nghèo; không có tiền để chuộc con mình dang bị bắt cóc.)",
+    "Điều 4. Về một số tình tiết định khung",
+    "1. Có tính chất loan luân quy định tại điểm e khoản 2 Điều 141, điểm a khoản 2 Điều 142, điểm d khoản 2 Điều 143 và điểm a khoản 2 Điều 144 của Bộ luật Hình sự là một trong các trường hợp sau đây:",
+    "a) Phạm tội đối với người cùng dòng máu về trực hệ, với anh chị em cùng cha mẹ, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha;",
+    "b) Phạm tội đối với cô ruột; dì ruột; chú ruột, bác ruột; cậu ruột; cháu ruột; Phạm tội đối với con nuôi, bố nuôi; mẹ nuôi;",
+    "d) Phạm tội đối với con riêng của vợ, con riêng của chồng, bố dượng mẹ kế; Phạm tội đối với con dâu, bố chồng, mẹ vợ, con rể.",
+    "2. Phạm tội 02 lần trở lên quy định tại điểm c khoản 2 Điều 141, điểm đ khoản 2 Điều 142, điểm b khoản 2 Điều 143, điểm d khoản 2 Điều 144, điểm a khoản 2 Điều 145, điểm b khoản 2 Điều 146 và điểm b khoản 2 Điều 147 của Bộ luật Hình sự là trường hợp người phạm tội đã thực hiện hành vi phạm tội từ 02 1ần trở lên nhưng chưa bị truy cứu trách nhiệm hình sự và chưa hết thời hiệu truy cứu trách nhiệm hình sự.",
+    "3. Nhiều người hiếp một người quy định tại điểm c khoản 2 Điều 141 và điểm b khoản 3 Điều 142 của Bộ luật Hình sự là trường hợp 02 người trở lên hiếp dâm 01 người. Cũng được coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau hiếp dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi hiếp dâm. Không coi là 'nhiều người hiếp một người nếu có từ 02 người trở lên câu kết với nhau tổ chức, giúp sức cho 01 người hiếp dâm (trường hợp này là đồng phạm)",
+    "4. Nhiều người cưỡng dâm một người quy định tại điểm a khoản 2 Điều 143 và điểm a khoản 3 Điều 144 của Bộ luật Hình sự là trường hợp 02 người trở lên cưỡng dâm 01 người. Cũng được coi là \"nhiều người cưỡng dâm một người nếu có từ 02 người trở lên cùng bàn bạc, thống nhất sẽ thay nhau cưỡng dâm 01 người, nhưng vì lý do ngoài ý muốn mới có 01 người thực hiện được hành vi cưỡng dâm. Không coi là \"nhiều người cưỡng dâm một người nếu có từ 02 người trở lên câu kết với nhau tổ chức; giúp sức cho 01 người cưỡng dâm (trường hợp này là đồng phạm)",
+    "Điều 5. Các trường hợp loại trừ xử lý hình sự 1. Không xử lý hình sự theo quy định tại Điều 146 của Bộ luật Hình sự nếu thuộc một trong các trường hợp sau đây:",
+    "a) Người trực tiếp chăm sóc, giáo dục người dưới 10 tuổi, người bệnh, người tàn tật, có hành vi tiếp xúc với bộ phận sinh dục, bộ phận nhạy cảm của họ nhưng không có tính chất tình duc (ví dụ: cha; mẹ tắm rửa, vệ sinh cho con dưới 10 tuổi; giáo viên mầm non tắm rửa, vệ sinh cho trẻ mầm non.);",
+    "b) Người làm công việc khám; chữa bệnh, chăm sóc y tế; người cấp cứu; SƠ cứu người bị nạn có hành vi tiếp xúc với bộ phận sinh dục, bộ phận nhạy cảm, bộ phận khác của người dưới 16 tuổi nhưng không có tính chất tình dục (ví dụ: bác sĩ khám; chữa bệnh cho bệnh nhân; sơ cứu, cấp cứu người bị tai nan, người bị dưới nước). 2 Không xử lý hình sự theo quy định tại Điều 147 của Bộ luật Hình sự đối với trường hợp người làm công tác giáo dục, khám; chữa bệnh, chăm sóc y tế mô tả bộ phận sinh duc, bộ phận nhạy cảm của con người vì mục đích giáo dục, khám; chữa bệnh, chăm sóc y tế.",
+    "Điều 6. Nguyên tắc xử lý đối với người phạm tội xâm hại tình dục",
+    "1. Tuân thủ các nguyên tắc cơ bản của pháp luật hình sự và tố tụng hình sự.",
+    "2. Áp dụng hình phạt nghiêm khắc đối với các hành vi vi phạm luân thường, đao đức; lợi dụng chức vụ; quyền hạn; lợi dụng nghề nghiệps công việc; xâm hại người dưới 13 tuổi.",
+    "3 Áp dụng các hình phạt bổ sung cao nhất theo quy định của Bộ luật Hình sự và các đạo luật khác có liên quan. Trong trường hợp cần thiết có thể cấm đảm nhiệm chức vụ; hành nghề liên quan đến người dưới 16 tuổi.",
+    "Điều 7. Tổ chức xét xử vụ án xâm hại tình dục có bị hại là người dưới 18 tuổi",
+    "1. Thời hạn xét xử vụ án xâm hại tình dục có bị hại là người dưới 18 tuổi được thực hiện như sau:",
+    "a) Áp dụng thủ tục rút gọn đối với các trường hợp đủ điều kiện theo quy định của pháp luật tố tụng hình sự;",
+    "b) Đưa các vụ án khác ra xét xử trong thời hạn không quá ' thời hạn pháp luật cho phép đối với các trường hợp tương ứng.",
+    "2. Khi xét xử vụ án xâm hại tình dục người dưới 18 tuổi, Tòa án phải thực hiện:",
+    "a) Xét xử kín, tuyên án công khai theo đúng quy định tại Điều 327 của Bộ luật Tố tụng hình sự. Khi tuyên án, Hội đồng xét xử chỉ đọc phần quyết định trong bản án;",
+    "b) Phân công Thẩm phán có kiến thức hoặc kinh nghiệm xét xử các vụ án liên quan đến người dưới 18 tuổi; C Khi tham gia xét xử, Thẩm phán mặc trang phục làm việc hành chính của Tòa án nhân dân, không mặc á0 choàng;",
+    "d) Xử án tại Phòng xét xử thân thiện theo đúng quy định tại Thông tư số 01/2017/TT-TANDTC ngày 28 tháng 7 năm 2017 và Thông tư số 02/2018/TT- TANDTC ngày 21 tháng 9 năm 2018 của Chánh án Tòa án nhân dân tối cao; Có sự tham gia của người đại diện, người giám hộ, người bảo vệ quyền và lợi ích hợp pháp của người dưới 18 tuổi.",
+    "3. Khi xét xử vụ án xâm hại tình dục người dưới 18 tuổi, căn cứ vào điều kiện và hoàn cảnh cụ thể, Tòa án cần thực hiện:",
+    "a) Hạn chế triệu tập bị hại là người dưới 18 tuổi đến phiên tòa nếu vẫn giải quyết được vụ án bằng việc áp dụng các biện pháp thay 7 thế khác (ví dụ: sử dụng lời khai của họ ở giai đoạn điều tra, truy tố; mời họ đến Tòa án hoặc địa điểm hợp pháp khác để lấy lời khai trước bằng văn bản; bằng ghi âm, ghi hình có âm thanh.",
+    "b) Trường hợp phải triệu tập bị hại là người dưới 18 tuổi đến phiên tòa, Tòa án cần tạo điều kiện để họ làm quen, tiếp xúc với môi trường Tòa án, với quy trình và thủ tục xét xử; bố trí cho họ ngồi Ở phòng cách ly và sử dụng các thiết bị điện tử (ví dụ: micro; loa, ti vi, camera..) để không làm ảnh hưởng đến tâm lý của họ khi họ khai báo, tham gia tố tụng tại phiên tòa; trường hợp không bố trí được phòng cách ly thì để họ ngồi ở phòng xử án nhưng phải có màn che ngăn cách với khu vực của bị cáo và khoảng cách giữa Hội đồng xét xử với người bị hại là người dưới 18 tuổi không quá 03 mét.",
+    "Câu hỏi đối với bị hại là người dưới 18 tuổi phải phù hợp với Iứa tuổi, mức độ phát triển, trình độ văn hóa, hiểu biết của họ. Câu hỏi cần ngắn gọn; rõ ràng đơn giản; dễ hiểu; không hỏi nhiều vấn đề cùng một lúc; chỉ đặt câu hỏi làm rõ tình tiết vụ án; không đặt câu hỏi chỉ để tranh luận. Câu hỏi đối với bị hại dưới 10 tuổi không quá 10 từ và thời gian hỏi không liên tục quá 01 giờ. Sử dụng sơ đồ hoặc mô hình cơ thể có đánh số thứ tự các bộ phận để người bị hại là người dưới 18 tuổi xác định các bộ phận bị xâm hại. Khi bị cáo đề nghị được hỏi bị hại là người dưới 18 tuổi thì phải chuyển câu hỏi cho người bào chữa hoặc Hội đồng xét xử hỏi.",
+    "4. Khi xét xử vụ án xâm hại tình dục người dưới 18 tuổi, Tòa án không ~ được:",
+    "a) Yêu cầu bị hại là người dưới 18 tuổi tường thuật lại chi tiết quá trình pham tội;",
+    "b) Sử dụng câu hỏi có tính chất công kích; đe dọa, gây xấu hổ, xúc phạm bị hại; Đối chất giữa bị hại với người phạm tội tại phiên tòa;",
+    "d) Xác định bộ phận bị xâm hại bằng cách để bị hại là người dưới 18 tuổi chỉ trực tiếp vào bộ phận cơ thể của mình hoặc của người khác;",
+    "đ) Để bị cáo hỏi trực tiếp bị hại là người dưới 18 tuổi; Buộc bị hại là người dưới 18 tuối phải đứng khi tham gia tố tụng tại phiên tòa; g Công khai bản án, quyết định của Tòa án liên quan đến vụ án trên Cổng thông tin điện tử của Tòa án.",
+    "5. Tòa án phải xem xét và đề nghị cơ quan; người có thẩm quyền áp dụng các biện pháp bảo vệ phù hợp theo quy định tại Chương XXXIV của Bộ luật Tố tụng hình sự khi bị hại, người thân thích của bị hại yêu cầu hoặc cơ quan; tổ chức có thẩm quyền kiến nghị bảo vệ tính mạng, sức khỏe, danh dự, nhân phẩm; tài sản, quyền và lợi ích hợp pháp khác của bị hại, người thân thích của họ",
+    "6. Tuân thủ các quy định khác tại Chương XXVIII của Bộ luật Tố tụng hình sự; hướng dẫn tại Thông tư số 02/2018/TT-TANDTC ngày 21 tháng 9 năm 2018 của Chánh án Tòa án nhân dân tối cao; Thông tư liên tịch số 06/2018/TTLT- VKSNDTC-TANDTC-BCA-BTP-BLĐTBXH ngày 21 tháng 12 năm 2018 của Viện kiểm sát nhân dân tối cao; Tòa án nhân dân tối cao, Bộ Công an, Bộ Tư pháps Bộ Lao động Thương binh và Xã hội và các văn bản hướng dẫn thi hành khác có liên quan.",
+    "Điều 8. Hiệu lực thi hành",
+    "1. Nghị quyết này đã được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 20 tháng 9 năm 2019 và có hiệu lực thi hành kể từ ngày 05 tháng 11 năm 2019.",
+    "2. Trường hợp người phạm tội đã bị xét xử trước ngày Nghị quyết này có hiệu lực theo đúng các quy định, hướng dẫn trước đây và bản án đã có hiệu lực pháp luật thì không căn cứ vào Nghị quyết này để kháng nghị theo thủ tục giám đốc thẩm; tái thẩm",
+    "Nơi nhận:8",
+    "TM. HỘI ĐỎNG THẨM PHÁN",
+    "Ủy ban Thửờng vụ Quốc hội (để giám sát);",
+    "D CHÁNH ÁN",
+    "Ủy ban Pháp luật của Quốc hội (để giám sát); HÂv N Ủy ban Tư pháp của Quốc hội (để giám sát); Ủy ban về các vấn đề xã hội của Quốc hội (để giám sát);",
+    "Jusuly Z",
+    "Ủy ban Giáo dục thanh thiếu niên và nhi đồng của Quốc hội (để giám sát); Ban Dân nguyện của Uỷ ban Thường vụ Vo1 Nguýên Hòa Bình Quốc hội (để giám sát); Ban Nội chính Trung ương (để báo cáo); Văn phòng Trung ương Đảng (để báo cáo); Văn phòng Chủ tịch nước (để báo cáo); Văn phòng Chính phủ 02 bản (để dăng Công báo); Viện kiểm sát nhân dân tối cao (để phối hợp); Bộ Tư pháp (để phối hợp); Bộ Công an (để phối hợp); Các TAND và TAQS các cấp (để thực hiện); Các Thẩm phán và các đơn vị TANDTC (để thực hiện); Cổng = thông tin điện tử TANDTC (để đăng tải); Lưu: VT, Vụ PC&QLKH TANDTC."
+  ],
+  "searchKey": "nq 06/2019/nq-hdtp nghi quyet 06/2019/nq-hdtp huong dan ap dung cac dieu 141, 142, 143, 144, 145, 146, 147 bo luat hinh su va viec xet xu vu an xam hai tinh duc nguoi duoi 18 tuoi hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 05/11/2019 · ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) · lien ket 39 noi dung huong dan toi 8 dieu khoan",
+  "bodySearch": "nq 06/2019/nq-hdtp nghi quyet 06/2019/nq-hdtp huong dan ap dung cac dieu 141, 142, 143, 144, 145, 146, 147 bo luat hinh su va viec xet xu vu an xam hai tinh duc nguoi duoi 18 tuoi hoi dong tham phan toa an nhan dan toi cao · hieu luc tu 05/11/2019 · ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) · lien ket 39 noi dung huong dan toi 8 dieu khoan toan van van ban ap dung cho dieu 141 blhs 2015 (quy doi tuong ung dieu 123 blhs 2026).  toan van van ban ap dung cho dieu 142 blhs 2015 (quy doi tuong ung dieu 124 blhs 2026).  toan van van ban ap dung cho dieu 143 blhs 2015 (quy doi tuong ung dieu 125 blhs 2026).  toan van van ban ap dung cho dieu 144 blhs 2015 (quy doi tuong ung dieu 126 blhs 2026).  toan van van ban ap dung cho dieu 145 blhs 2015 (quy doi tuong ung dieu 127 blhs 2026).  toan van van ban ap dung cho dieu 146 blhs 2015 (quy doi tuong ung dieu 128 blhs 2026).  toan van van ban ap dung cho dieu 147 blhs 2015 (quy doi tuong ung dieu 129 blhs 2026).  dieu 1 (pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh ta) ap dung cho dieu 141 blhs 2015 (quy doi tuong ung dieu 123 blhs 2026).  dieu 1 (pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh ta) ap dung cho dieu 142 blhs 2015 (quy doi tuong ung dieu 124 blhs 2026).  dieu 1 (pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh ta) ap dung cho dieu 143 blhs 2015 (quy doi tuong ung dieu 125 blhs 2026).  dieu 1 (pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh ta) ap dung cho dieu 144 blhs 2015 (quy doi tuong ung dieu 126 blhs 2026).  dieu 1 (pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh ta) ap dung cho dieu 145 blhs 2015 (quy doi tuong ung dieu 127 blhs 2026).  dieu 1 (pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh ta) ap dung cho dieu 146 blhs 2015 (quy doi tuong ung dieu 128 blhs 2026).  dieu 1 (pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh ta) ap dung cho dieu 147 blhs 2015 (quy doi tuong ung dieu 129 blhs 2026).  dieu 3 (ve mot so tinh tiet dinh toi 1 giao cau quy dinh tai khoan 1 dieu 141,) ap dung cho dieu 141 blhs 2015 (quy doi tuong ung dieu 123 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet dinh toi 1 giao cau quy dinh tai khoan 1 dieu 141,) ap dung cho dieu 142 blhs 2015 (quy doi tuong ung dieu 124 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet dinh toi 1 giao cau quy dinh tai khoan 1 dieu 141,) ap dung cho dieu 143 blhs 2015 (quy doi tuong ung dieu 125 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet dinh toi 1 giao cau quy dinh tai khoan 1 dieu 141,) ap dung cho dieu 144 blhs 2015 (quy doi tuong ung dieu 126 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet dinh toi 1 giao cau quy dinh tai khoan 1 dieu 141,) ap dung cho dieu 145 blhs 2015 (quy doi tuong ung dieu 127 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet dinh toi 1 giao cau quy dinh tai khoan 1 dieu 141,) ap dung cho dieu 146 blhs 2015 (quy doi tuong ung dieu 128 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet dinh toi 1 giao cau quy dinh tai khoan 1 dieu 141,) ap dung cho dieu 147 blhs 2015 (quy doi tuong ung dieu 129 blhs 2026). khoan 1 dieu 3 (ve mot so tinh tiet dinh toi 1 giao cau quy dinh tai khoan 1 dieu 141,) ap dung cho dieu 142 blhs 2015 (quy doi tuong ung dieu 124 blhs 2026). diem a khoan 1 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 141 blhs 2015 (quy doi tuong ung dieu 123 blhs 2026). diem e khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 142 blhs 2015 (quy doi tuong ung dieu 124 blhs 2026). diem a khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 143 blhs 2015 (quy doi tuong ung dieu 125 blhs 2026). diem d khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 144 blhs 2015 (quy doi tuong ung dieu 126 blhs 2026). diem a khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 141 blhs 2015 (quy doi tuong ung dieu 123 blhs 2026). diem c khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 142 blhs 2015 (quy doi tuong ung dieu 124 blhs 2026). diem d khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 143 blhs 2015 (quy doi tuong ung dieu 125 blhs 2026). diem b khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 144 blhs 2015 (quy doi tuong ung dieu 126 blhs 2026). diem d khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 145 blhs 2015 (quy doi tuong ung dieu 127 blhs 2026). diem a khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 146 blhs 2015 (quy doi tuong ung dieu 128 blhs 2026). diem b khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 147 blhs 2015 (quy doi tuong ung dieu 129 blhs 2026). diem b khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 142 blhs 2015 (quy doi tuong ung dieu 124 blhs 2026). diem b khoan 3 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 143 blhs 2015 (quy doi tuong ung dieu 125 blhs 2026). diem a khoan 2 dieu 4 (ve mot so tinh tiet dinh khung) ap dung cho dieu 144 blhs 2015 (quy doi tuong ung dieu 126 blhs 2026). diem a khoan 3 dieu 5 (cac truong hop loai tru xu ly hinh su 1. khong xu ly hinh su theo quy ) ap dung cho dieu 146 blhs 2015 (quy doi tuong ung dieu 128 blhs 2026).  dieu 5 (cac truong hop loai tru xu ly hinh su 1. khong xu ly hinh su theo quy ) ap dung cho dieu 147 blhs 2015 (quy doi tuong ung dieu 129 blhs 2026).  dieu 7 (to chuc xet xu vu an xam hai tinh duc co bi hai la nguoi duoi 18 tuoi) ap dung cho dieu 327 bltths 2015 (quy doi tuong ung dieu 344 bltths 2026).  hoi dong tham phan cong hoa xa hoi chu nghia viet nam toa an nhan dan toi cao doc lap tu do hanh phuc so: 06/2019/nq-hdtp ha noi, ngay 01 thang 10 nam 2019 nghi quyet huong dan ap dung mot so quy dinh tai cac dieu 141,142, 143, 144, 145, 146,147 cua bo luat hinh su va viec xet xu vu an xam hai tinh duc nguoi duoi 18 tuoi hoi dong tham phan toa an nhan dan toi cao can cu luat to chuc toa an nhan dan ngay 24 thang 11 nam 2014; de ap dung dung, thong nhat mot so quy dinh tai cac dieu 141, 142, 143, 144, 145, 146, 147 cua bo luat hinh su va viec xet xu vu an xam hai tinh duc nguoi duoi 18 tuoi; sau khi co y kien cua vien truong vien kiem sat nhan dan toi cao va bo truong bo tu phap; quyet nghi: dieu 1. pham vi dieu chinh nghi quyet nay huong dan ap dung mot so quy dinh tai cac dieu 141, 142, 143 144, 145, 146, 147 cua bo luat hinh su, huong dan giai quyet cac vuong mac trong thuc tien xet xu va viec to chuc xet xu vu an xam hai tinh duc nguoi duoi 18 tuoi. dieu 2. giai thich tu ngu 1 xam hai tinh duc nguoi duoi 16 tuoi la viec dung vu luc, de doa dung vu luc, ep buoc, loi keo, du do nguoi duoi 16 tuoi tham gia vao cac hanh vi lien quan den tinh duc, bao gom hiep dam, cuong dam, giao cau;, dam o voi nguoi duoi 16 tuoi va su dung nguoi duoi 16 tuoi vao muc dich mai dam; khieu dam duoi moi hinh thuc (vi du: hoat dong xam hai tinh duc duoc thuc hien do dong thuan voi nguoi duoi 13 tuoi); do cuong buc, do hua hen cac loi ich vat chat (tien, tai san) hay cac loi ich phi vat chat (vi du: cho diem cao, danh gia tot, tao co hoi tien bo..) 2. bo phan sinh duc bao gom bo phan sinh duc nam va bo phan sinh duc nu. bo phan sinh duc nam la duong vat; bo phan sinh duc nu bao gom am ho, am dao. 3. bo phan nhay cam bao gom biu mu, hau mon, hang dui, mong; vu. 4. bo phan khac tren co the la bat ky bo phan nao tren co the khong phai la bo phan sinh duc va bo phan nhay cam (vi du: tay, chan, mieng, luoi, mui, gay, co, bung.) 5. dung cu tinh duc la nhung dung cu duoc san xuat chuyen dung cho hoat dong tinh duc (vi du: duong vat gia, am ho gia, am dao gia...) hoac nhung do vat khac nhung duoc su dung cho hoat dong tinh duc. dieu 3. ve mot so tinh tiet dinh toi 1 giao cau quy dinh tai khoan 1 dieu 141, khoan 1 dieu 142, khoan 1 dieu 143, khoan 1 dieu 144 va khoan 1 dieu 145 cua bo luat hinh su la hanh vi xam nhap cua bo phan sinh duc nam vao bo phan sinh duc nu; voi bat ky muc do xam nhap nao. giao cau voi nguoi duoi 10 tuoi duoc xac dinh la da thuc hien khong phu thuoc vao viec da xam nhap hay chua xam nhap. 2. hanh vi quan he tinh duc khac quy dinh tai khoan 1 dieu 141, khoan 1 dieu 142, khoan 1 dieu 143, khoan 1 dieu 144 va khoan 1 dieu 145 cua bo luat hinh su la hanh vi cua nhung nguoi cung gioi tinh hay khac gioi tinh su dung bo phan sinh duc nam, bo phan khac tren co the (vi du: ngon tay, ngon chan, luoi_), dung cu tinh duc xam nhap vao bo phan sinh duc nu, mieng, hau mon cua nguoi khac voi bat ky muc do xam nhap nao, bao gom mot trong cac hanh vi sau day: a) dua bo phan sinh duc nam xam nhap vao mieng, hau mon cua nguoi khac; b) dung bo phan khac tren co the (vi du: ngon tay, ngon chan, luoi.) dung cu tinh duc xam nhap vao bo phan sinh duc nu, hau mon cua nguoi khac. 3. dam o quy dinh tai khoan 1 dieu 146 cua bo luat hinh su la hanh vi cua nhung nguoi cung gioi tinh hoac khac gioi tinh tiep xuc ve the chat truc tiep hoac gian tiep qua lop quan a0 vao bo phan sinh duc, bo phan nhay cam, bo phan khac tren co the cua nguoi duoi 16 tuoi co tinh chat tinh duc nhung khong nham quan he tinh duc, gom mot trong cac hanh vi sau day: a) dung bo phan sinh duc, bo phan nhay cam tiep xuc (vi du: dung cham; co xat, cha xat..) voi bo phan sinh duc, bo phan nhay cam, bo phan khac cua nguoi duoi 16 tuoi; b) dung bo phan khac tren co the (vi du: tay, chan, mieng, luoi_) tiep xuc (vi du: vuot ve; so, bop, cau veo, hon; liem) voi bo phan sinh duc, bo phan nhay cam cua nguoi duoi 16 tuoi; dung dung cu tinh duc tiep xuc (vi du: dung cham co xat; cha xat.. voi bo phan sinh duc, bo phan nhay cam cua nguoi duoi 16 tuoi; d) du do, ep buoc nguoi duoi 16 tuoi dung bo phan khac tren co the cua ho tiep xuc (vi du: vuot ve, so, bop, cau veo, hon, liem) voi bo phan nhay cam cua nguoi pham toi hoac cua nguoi khac; cac hanh vi khac co tinh chat tinh duc nhung khong nham quan he tinh duc (vi du: hon vao mieng, co, tai; gay - cua nguoi duoi 16 tuoi). 4. trinh dien khieu dam quy dinh tai khoan 1 dieu 147 cua bo luat hinh su la hanh vi dung cu chi, hanh dong, loi noi, chu viet; ky hieu; hinh anh, am thanh nham kich thich tinh duc nguoi duoi 16 tuoi; pho bay bo phan sinh duc, bo phan nhay cam; khoa than, thoat y hoac thuc hien cac dong tac mo phong hoat dong tinh duc (bao gom giao cau; thu dam va cac hanh vi tinh duc khac) duoi moi hinh thuc. 5. truc tiep chung kien viec trinh dien khieu dam quy dinh tai khoan 1 dieu 147 cua bo luat hinh su la truong hop nguoi duoi 16 tuoi truc tiep chung kien nguoi khac trinh dien khieu dam duoi moi hinh thuc. 6. cac hinh thuc bieu hien trinh dien khieu dam hoac truc tiep chung kien viec trinh dien khieu dam quy dinh tai khoan 1 dieu 147 cua bo luat hinh su: a) truc tiep trinh dien khieu dam truoc mat nguoi duoi 16 tuoi hoac du do nguoi duoi 16 tuoi truc tiep trinh dien khieu dam; b) chieu truc tiep canh trinh dien khieu dam co su tham gia cua nguoi duoi 16 tuoi; du do, loi keo, ep buoc nguoi duoi 16 tuoi tu chup; quay lai canh trinh dien khieu dam cua minh sau do phat tan; du do, loi keo, ep buoc nguoi duoi 16 tuoi khoa than va truyen tai truc tiep am thanh, hinh anh qua internet (livestream); d) trinh chieu cac an pham doi truy co su dung nguoi duoi 16 tuoi hoac hinh anh mo phong nguoi duoi 16 tuoi (hoat hinh, nhan vat duoc tao ra bang cong nghe so); mo ta bo phan sinh duc, bo phan nhay cam cua con nguoi, tru truong hop huong dan tai khoan 2 dieu 5 cua nghi quyet nay; g) cac hinh thuc bieu hien khac cua trinh dien khieu dam hoac truc tiep chung kien viec trinh dien khieu dam. 7 loi dung tinh trang khong the tu ve duoc cua nan nhan quy dinh tai khoan 1 dieu 141 va khoan 1 dieu 142 cua bo luat hinh su la viec nguoi pham toi loi dung tinh trang nguoi bi hai lam vao mot trong nhung hoan canh sau day de giao cau hoac thuc hien hanh vi quan he tinh duc khac: a) nguoi bi hai khong the chong cu duoc (vi du: nguoi bi hai bi tai nan, bi ngat, bi troi, bi khuyet tat.. dan den khong the chong cu duoc); b) nguoi bi hai bi han che hoac bi mat kha nang nhan thuc, kha nang dieu khien hanh vi (vi du: nguoi bi hai bi say ruou, bia, thuoc ngu, thuoc gay me, ma tuy, thuoc an than, thuoc kich thich; cac chat kich thich khac, bi benh tam than hoac bi benh khac.. dan den han che hoac mat kha nang nhan thuc, kha nang dieu khien hanh vi). 8. thu doan khac quy dinh tai khoan 1 dieu 141 va khoan 1 dieu 142 cua bo luat hinh su bao gom cac thu doan nhu dau doc nan nhan; cho nan nhan uong thuoc ngu, thuoc gay me, uong ruou; bia hoac cac chat kich thich manh khac lam nan nhan lam vao tinh trang mat kha nang nhan thuc, kha nang dieu khien hanh vi de giao cau hoac thuc hien hanh vi quan he tinh duc khac; hua hen cho tot nghiep; cho di hoc, di thi dau, di bieu dien o nuoc ngoai de giao cau hoac thuc hien hanh vi quan he tinh duc khac. 9. trai voi y muon cua nan nhan quy dinh tai khoan 1 dieu 141 va diem a khoan 1 dieu 142 cua bo luat hinh su la nguoi bi hai khong dong y, pho mac hoac khong co kha nang bieu lo y chi cua minh doi voi hanh vi quan he tinh duc co y cua nguoi pham toi. 10. nguoi le thuoc quy dinh tai khoan 1 dieu 143 va dang o trong tinh trang le thuoc minh quy dinh tai khoan 1 dieu 144 cua bo luat hinh su la truong hop nguoi bi hai bi le thuoc vao nguoi pham toi ve vat chat (vi du: nguoi bi hai duoc nguoi pham toi nuoi duong; chu cap chi phi sinh hoat hang ngay. hoac le thuoc ve tinh than; cong viec, giao duc, tin nguong (vi du: nguoi bi hai la nguoi lao dong lam thue cho nguoi pham toi; nguoi bi hai la hoc sinh trong lop do nguoi pham toi la giao vien chu nhiem hoac giao vien bo mon.) 11. nguoi dang o trong tinh trang quan bach quy dinh tai khoan 1 dieu 143, khoan 1 dieu 144 cua bo luat hinh su la truong hop nguoi bi hai dang lam vao hoan canh kho khan, buc bach nhung khong tu minh khac phuc duoc ma can co su ho tro, giup do cua nguoi khac (vi du: khong co tien chua benh hiem ngheo; khong co tien de chuoc con minh dang bi bat coc.) dieu 4. ve mot so tinh tiet dinh khung 1. co tinh chat loan luan quy dinh tai diem e khoan 2 dieu 141, diem a khoan 2 dieu 142, diem d khoan 2 dieu 143 va diem a khoan 2 dieu 144 cua bo luat hinh su la mot trong cac truong hop sau day: a) pham toi doi voi nguoi cung dong mau ve truc he, voi anh chi em cung cha me, anh chi em cung cha khac me hoac cung me khac cha; b) pham toi doi voi co ruot; di ruot; chu ruot, bac ruot; cau ruot; chau ruot; pham toi doi voi con nuoi, bo nuoi; me nuoi; d) pham toi doi voi con rieng cua vo, con rieng cua chong, bo duong me ke; pham toi doi voi con dau, bo chong, me vo, con re. 2. pham toi 02 lan tro len quy dinh tai diem c khoan 2 dieu 141, diem d khoan 2 dieu 142, diem b khoan 2 dieu 143, diem d khoan 2 dieu 144, diem a khoan 2 dieu 145, diem b khoan 2 dieu 146 va diem b khoan 2 dieu 147 cua bo luat hinh su la truong hop nguoi pham toi da thuc hien hanh vi pham toi tu 02 1an tro len nhung chua bi truy cuu trach nhiem hinh su va chua het thoi hieu truy cuu trach nhiem hinh su. 3. nhieu nguoi hiep mot nguoi quy dinh tai diem c khoan 2 dieu 141 va diem b khoan 3 dieu 142 cua bo luat hinh su la truong hop 02 nguoi tro len hiep dam 01 nguoi. cung duoc coi la 'nhieu nguoi hiep mot nguoi neu co tu 02 nguoi tro len cung ban bac, thong nhat se thay nhau hiep dam 01 nguoi, nhung vi ly do ngoai y muon moi co 01 nguoi thuc hien duoc hanh vi hiep dam. khong coi la 'nhieu nguoi hiep mot nguoi neu co tu 02 nguoi tro len cau ket voi nhau to chuc, giup suc cho 01 nguoi hiep dam (truong hop nay la dong pham) 4. nhieu nguoi cuong dam mot nguoi quy dinh tai diem a khoan 2 dieu 143 va diem a khoan 3 dieu 144 cua bo luat hinh su la truong hop 02 nguoi tro len cuong dam 01 nguoi. cung duoc coi la \"nhieu nguoi cuong dam mot nguoi neu co tu 02 nguoi tro len cung ban bac, thong nhat se thay nhau cuong dam 01 nguoi, nhung vi ly do ngoai y muon moi co 01 nguoi thuc hien duoc hanh vi cuong dam. khong coi la \"nhieu nguoi cuong dam mot nguoi neu co tu 02 nguoi tro len cau ket voi nhau to chuc; giup suc cho 01 nguoi cuong dam (truong hop nay la dong pham) dieu 5. cac truong hop loai tru xu ly hinh su 1. khong xu ly hinh su theo quy dinh tai dieu 146 cua bo luat hinh su neu thuoc mot trong cac truong hop sau day: a) nguoi truc tiep cham soc, giao duc nguoi duoi 10 tuoi, nguoi benh, nguoi tan tat, co hanh vi tiep xuc voi bo phan sinh duc, bo phan nhay cam cua ho nhung khong co tinh chat tinh duc (vi du: cha; me tam rua, ve sinh cho con duoi 10 tuoi; giao vien mam non tam rua, ve sinh cho tre mam non.); b) nguoi lam cong viec kham; chua benh, cham soc y te; nguoi cap cuu; so cuu nguoi bi nan co hanh vi tiep xuc voi bo phan sinh duc, bo phan nhay cam, bo phan khac cua nguoi duoi 16 tuoi nhung khong co tinh chat tinh duc (vi du: bac si kham; chua benh cho benh nhan; so cuu, cap cuu nguoi bi tai nan, nguoi bi duoi nuoc). 2 khong xu ly hinh su theo quy dinh tai dieu 147 cua bo luat hinh su doi voi truong hop nguoi lam cong tac giao duc, kham; chua benh, cham soc y te mo ta bo phan sinh duc, bo phan nhay cam cua con nguoi vi muc dich giao duc, kham; chua benh, cham soc y te. dieu 6. nguyen tac xu ly doi voi nguoi pham toi xam hai tinh duc 1. tuan thu cac nguyen tac co ban cua phap luat hinh su va to tung hinh su. 2. ap dung hinh phat nghiem khac doi voi cac hanh vi vi pham luan thuong, dao duc; loi dung chuc vu; quyen han; loi dung nghe nghieps cong viec; xam hai nguoi duoi 13 tuoi. 3 ap dung cac hinh phat bo sung cao nhat theo quy dinh cua bo luat hinh su va cac dao luat khac co lien quan. trong truong hop can thiet co the cam dam nhiem chuc vu; hanh nghe lien quan den nguoi duoi 16 tuoi. dieu 7. to chuc xet xu vu an xam hai tinh duc co bi hai la nguoi duoi 18 tuoi 1. thoi han xet xu vu an xam hai tinh duc co bi hai la nguoi duoi 18 tuoi duoc thuc hien nhu sau: a) ap dung thu tuc rut gon doi voi cac truong hop du dieu kien theo quy dinh cua phap luat to tung hinh su; b) dua cac vu an khac ra xet xu trong thoi han khong qua ' thoi han phap luat cho phep doi voi cac truong hop tuong ung. 2. khi xet xu vu an xam hai tinh duc nguoi duoi 18 tuoi, toa an phai thuc hien: a) xet xu kin, tuyen an cong khai theo dung quy dinh tai dieu 327 cua bo luat to tung hinh su. khi tuyen an, hoi dong xet xu chi doc phan quyet dinh trong ban an; b) phan cong tham phan co kien thuc hoac kinh nghiem xet xu cac vu an lien quan den nguoi duoi 18 tuoi; c khi tham gia xet xu, tham phan mac trang phuc lam viec hanh chinh cua toa an nhan dan, khong mac a0 choang; d) xu an tai phong xet xu than thien theo dung quy dinh tai thong tu so 01/2017/tt-tandtc ngay 28 thang 7 nam 2017 va thong tu so 02/2018/tt- tandtc ngay 21 thang 9 nam 2018 cua chanh an toa an nhan dan toi cao; co su tham gia cua nguoi dai dien, nguoi giam ho, nguoi bao ve quyen va loi ich hop phap cua nguoi duoi 18 tuoi. 3. khi xet xu vu an xam hai tinh duc nguoi duoi 18 tuoi, can cu vao dieu kien va hoan canh cu the, toa an can thuc hien: a) han che trieu tap bi hai la nguoi duoi 18 tuoi den phien toa neu van giai quyet duoc vu an bang viec ap dung cac bien phap thay 7 the khac (vi du: su dung loi khai cua ho o giai doan dieu tra, truy to; moi ho den toa an hoac dia diem hop phap khac de lay loi khai truoc bang van ban; bang ghi am, ghi hinh co am thanh. b) truong hop phai trieu tap bi hai la nguoi duoi 18 tuoi den phien toa, toa an can tao dieu kien de ho lam quen, tiep xuc voi moi truong toa an, voi quy trinh va thu tuc xet xu; bo tri cho ho ngoi o phong cach ly va su dung cac thiet bi dien tu (vi du: micro; loa, ti vi, camera..) de khong lam anh huong den tam ly cua ho khi ho khai bao, tham gia to tung tai phien toa; truong hop khong bo tri duoc phong cach ly thi de ho ngoi o phong xu an nhung phai co man che ngan cach voi khu vuc cua bi cao va khoang cach giua hoi dong xet xu voi nguoi bi hai la nguoi duoi 18 tuoi khong qua 03 met. cau hoi doi voi bi hai la nguoi duoi 18 tuoi phai phu hop voi iua tuoi, muc do phat trien, trinh do van hoa, hieu biet cua ho. cau hoi can ngan gon; ro rang don gian; de hieu; khong hoi nhieu van de cung mot luc; chi dat cau hoi lam ro tinh tiet vu an; khong dat cau hoi chi de tranh luan. cau hoi doi voi bi hai duoi 10 tuoi khong qua 10 tu va thoi gian hoi khong lien tuc qua 01 gio. su dung so do hoac mo hinh co the co danh so thu tu cac bo phan de nguoi bi hai la nguoi duoi 18 tuoi xac dinh cac bo phan bi xam hai. khi bi cao de nghi duoc hoi bi hai la nguoi duoi 18 tuoi thi phai chuyen cau hoi cho nguoi bao chua hoac hoi dong xet xu hoi. 4. khi xet xu vu an xam hai tinh duc nguoi duoi 18 tuoi, toa an khong ~ duoc: a) yeu cau bi hai la nguoi duoi 18 tuoi tuong thuat lai chi tiet qua trinh pham toi; b) su dung cau hoi co tinh chat cong kich; de doa, gay xau ho, xuc pham bi hai; doi chat giua bi hai voi nguoi pham toi tai phien toa; d) xac dinh bo phan bi xam hai bang cach de bi hai la nguoi duoi 18 tuoi chi truc tiep vao bo phan co the cua minh hoac cua nguoi khac; d) de bi cao hoi truc tiep bi hai la nguoi duoi 18 tuoi; buoc bi hai la nguoi duoi 18 tuoi phai dung khi tham gia to tung tai phien toa; g cong khai ban an, quyet dinh cua toa an lien quan den vu an tren cong thong tin dien tu cua toa an. 5. toa an phai xem xet va de nghi co quan; nguoi co tham quyen ap dung cac bien phap bao ve phu hop theo quy dinh tai chuong xxxiv cua bo luat to tung hinh su khi bi hai, nguoi than thich cua bi hai yeu cau hoac co quan; to chuc co tham quyen kien nghi bao ve tinh mang, suc khoe, danh du, nhan pham; tai san, quyen va loi ich hop phap khac cua bi hai, nguoi than thich cua ho 6. tuan thu cac quy dinh khac tai chuong xxviii cua bo luat to tung hinh su; huong dan tai thong tu so 02/2018/tt-tandtc ngay 21 thang 9 nam 2018 cua chanh an toa an nhan dan toi cao; thong tu lien tich so 06/2018/ttlt- vksndtc-tandtc-bca-btp-bldtbxh ngay 21 thang 12 nam 2018 cua vien kiem sat nhan dan toi cao; toa an nhan dan toi cao, bo cong an, bo tu phaps bo lao dong thuong binh va xa hoi va cac van ban huong dan thi hanh khac co lien quan. dieu 8. hieu luc thi hanh 1. nghi quyet nay da duoc hoi dong tham phan toa an nhan dan toi cao thong qua ngay 20 thang 9 nam 2019 va co hieu luc thi hanh ke tu ngay 05 thang 11 nam 2019. 2. truong hop nguoi pham toi da bi xet xu truoc ngay nghi quyet nay co hieu luc theo dung cac quy dinh, huong dan truoc day va ban an da co hieu luc phap luat thi khong can cu vao nghi quyet nay de khang nghi theo thu tuc giam doc tham; tai tham noi nhan:8 tm. hoi dong tham phan uy ban thuong vu quoc hoi (de giam sat); d chanh an uy ban phap luat cua quoc hoi (de giam sat); hav n uy ban tu phap cua quoc hoi (de giam sat); uy ban ve cac van de xa hoi cua quoc hoi (de giam sat); jusuly z uy ban giao duc thanh thieu nien va nhi dong cua quoc hoi (de giam sat); ban dan nguyen cua uy ban thuong vu vo1 nguyen hoa binh quoc hoi (de giam sat); ban noi chinh trung uong (de bao cao); van phong trung uong dang (de bao cao); van phong chu tich nuoc (de bao cao); van phong chinh phu 02 ban (de dang cong bao); vien kiem sat nhan dan toi cao (de phoi hop); bo tu phap (de phoi hop); bo cong an (de phoi hop); cac tand va taqs cac cap (de thuc hien); cac tham phan va cac don vi tandtc (de thuc hien); cong = thong tin dien tu tandtc (de dang tai); luu: vt, vu pc&qlkh tandtc.",
+  "contentSha256": "77a6a1f8e12d74784bf3e4dd6cd0c7e714edd627f1f3723bd9ab6ae9356c04c5"
+}

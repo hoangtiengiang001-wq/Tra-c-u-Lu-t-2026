@@ -1,0 +1,191 @@
+{
+  "id": "cv-01-tandtc-pc",
+  "code": "CV 01/TANDTC-PC",
+  "category": "nghi_quyet",
+  "docType": "cong_van_hd",
+  "docTypeLabel": "Công văn hướng dẫn",
+  "issuingBody": "Tòa án nhân dân tối cao",
+  "issuedDate": "2026-01-05",
+  "effectiveDate": "2026-01-05",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 05/01/2026",
+  "title": "Công văn 01/TANDTC-PC V/v hướng dẫn áp dụng một số quy định của Bộ luật Hình sự (Điều 51, 134, 190, 191, 304)",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015"
+  },
+  "subtitle": "Tòa án nhân dân tối cao · Hiệu lực từ 05/01/2026 · Áp dụng cho BLHS 2015 (đối chiếu Luật 2026) · Liên kết 7 nội dung hướng dẫn tới 5 điều khoản",
+  "sourceUrl": "local://CV số 01-TANDTC-PC ngày 05-01-2026.pdf",
+  "targetCodes": [
+    "blhs"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "116",
+      "citedEdition": "2015",
+      "citedArticleNum": "134",
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 1.2",
+      "sourceRef": "Mục 1.2 (Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 134 BLHS 2015 (quy đổi tương ứng Điều 116 BLHS 2026).",
+      "excerpt": "1.2. Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của \"gười khác\na) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác dưới 11% và không có tình tiết định tội khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự thì bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng', phương tiện kỹ thuật quân sự quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm mà không bị truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự. Trường hợp này, xác định tư cách tham gia tố tụng của người bị gây thương tích hoặc bị gây tổn hại cho sức khỏe là nguyên dơn dân sự. Nếu người thực hiện hành vi phạm tội đã tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả thì được áp dụng tình tiết giảm nhẹ trách nhiệm hình sự quy định tại điểm b khoản 1 Điều 51 của Bộ luật Hình sự.\nb) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác từ 11% trở lên thì bị truy cứu trách nhiệm hình sự về 02 tội: Tội chế tạo, tàng trữ, vận chuyên; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự (Điều 304) và Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác (Điều 134) của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm. Trường hợp này, không xác định hành vi sử dụ...",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "295",
+      "citedEdition": "2015",
+      "citedArticleNum": "304",
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 1.2",
+      "sourceRef": "Mục 1.2 (Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 304 BLHS 2015 (quy đổi tương ứng Điều 295 BLHS 2026).",
+      "excerpt": "1.2. Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của \"gười khác\na) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác dưới 11% và không có tình tiết định tội khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự thì bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng', phương tiện kỹ thuật quân sự quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm mà không bị truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự. Trường hợp này, xác định tư cách tham gia tố tụng của người bị gây thương tích hoặc bị gây tổn hại cho sức khỏe là nguyên dơn dân sự. Nếu người thực hiện hành vi phạm tội đã tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả thì được áp dụng tình tiết giảm nhẹ trách nhiệm hình sự quy định tại điểm b khoản 1 Điều 51 của Bộ luật Hình sự.\nb) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác từ 11% trở lên thì bị truy cứu trách nhiệm hình sự về 02 tội: Tội chế tạo, tàng trữ, vận chuyên; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự (Điều 304) và Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác (Điều 134) của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm. Trường hợp này, không xác định hành vi sử dụ..."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "54",
+      "citedEdition": "2015",
+      "citedArticleNum": "51",
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 1.2",
+      "sourceRef": "Mục 1.2 (Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 51 BLHS 2015 (quy đổi tương ứng Điều 54 BLHS 2026).",
+      "excerpt": "1.2. Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của \"gười khác\na) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác dưới 11% và không có tình tiết định tội khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự thì bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng', phương tiện kỹ thuật quân sự quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm mà không bị truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự. Trường hợp này, xác định tư cách tham gia tố tụng của người bị gây thương tích hoặc bị gây tổn hại cho sức khỏe là nguyên dơn dân sự. Nếu người thực hiện hành vi phạm tội đã tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả thì được áp dụng tình tiết giảm nhẹ trách nhiệm hình sự quy định tại điểm b khoản 1 Điều 51 của Bộ luật Hình sự.\nb) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác từ 11% trở lên thì bị truy cứu trách nhiệm hình sự về 02 tội: Tội chế tạo, tàng trữ, vận chuyên; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự (Điều 304) và Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác (Điều 134) của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm. Trường hợp này, không xác định hành vi sử dụ...",
+      "citedClause": "điểm b khoản 1",
+      "clause2026": "điểm b khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "116",
+      "citedEdition": "2015",
+      "citedArticleNum": "134",
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 1.2",
+      "sourceRef": "Mục 1.2 (Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 134 BLHS 2015 (quy đổi tương ứng Điều 116 BLHS 2026).",
+      "excerpt": "1.2. Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của \"gười khác\na) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác dưới 11% và không có tình tiết định tội khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự thì bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng', phương tiện kỹ thuật quân sự quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm mà không bị truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự. Trường hợp này, xác định tư cách tham gia tố tụng của người bị gây thương tích hoặc bị gây tổn hại cho sức khỏe là nguyên dơn dân sự. Nếu người thực hiện hành vi phạm tội đã tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả thì được áp dụng tình tiết giảm nhẹ trách nhiệm hình sự quy định tại điểm b khoản 1 Điều 51 của Bộ luật Hình sự.\nb) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác từ 11% trở lên thì bị truy cứu trách nhiệm hình sự về 02 tội: Tội chế tạo, tàng trữ, vận chuyên; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự (Điều 304) và Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác (Điều 134) của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm. Trường hợp này, không xác định hành vi sử dụ...",
+      "citedClause": "điểm b khoản 5",
+      "clause2026": "điểm b khoản 5",
+      "clauseMatchNums": [
+        "5"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "116",
+      "citedEdition": "2015",
+      "citedArticleNum": "134",
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 1.2",
+      "sourceRef": "Mục 1.2 (Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 134 BLHS 2015 (quy đổi tương ứng Điều 116 BLHS 2026).",
+      "excerpt": "1.2. Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của \"gười khác\na) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác dưới 11% và không có tình tiết định tội khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự thì bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng', phương tiện kỹ thuật quân sự quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm mà không bị truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự. Trường hợp này, xác định tư cách tham gia tố tụng của người bị gây thương tích hoặc bị gây tổn hại cho sức khỏe là nguyên dơn dân sự. Nếu người thực hiện hành vi phạm tội đã tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả thì được áp dụng tình tiết giảm nhẹ trách nhiệm hình sự quy định tại điểm b khoản 1 Điều 51 của Bộ luật Hình sự.\nb) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác từ 11% trở lên thì bị truy cứu trách nhiệm hình sự về 02 tội: Tội chế tạo, tàng trữ, vận chuyên; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự (Điều 304) và Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác (Điều 134) của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm. Trường hợp này, không xác định hành vi sử dụ...",
+      "citedClause": "khoản 6",
+      "clause2026": "khoản 6",
+      "clauseMatchNums": [
+        "6"
+      ]
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "172",
+      "citedEdition": "2015",
+      "citedArticleNum": "190",
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2",
+      "sourceRef": "Mục 2 (Về truy cứu trách nhiệm hình sự đối với người có hành vi buôn bán, tàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 190 BLHS 2015 (quy đổi tương ứng Điều 172 BLHS 2026).",
+      "excerpt": "2. Về truy cứu trách nhiệm hình sự đối với người có hành vi buôn bán, tàng trữ, vận chuyển thuốc lá điếu nhập lậu Điều 190, Điều 191 của Bộ luật Hình sự và Điều 8 Nghị định số 98/2020/NĐ-CP ngày 26/8/2020 được sửa dổi, bổ sung một số điều bởi Nghị định số 24/2025/NĐ-CP ngày 21/02/2025 đều quy định thuốc lá điếu nhập lậu là hàng cấm. Do dó, người có hành vi buôn bán, tàng trữ, vận chuyển thuốc lá điếu nhập lậu bị truy cứu trách nhiệm hình sự về Tội sản xuất, buôn bán hàng cấm quy dinh tại Điều 190 hoặc Tội tàng trữ, vận chuyển hàng cấm quy định tại Điều 191 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm.\nQuá trình thực hiện nếu phát sinh vướng mắc, bất cập thì Chánh án Tòa án nhân dân và Tòa án quân sự các cấp, Thủ trưởng các đơn vị thuộc Tòa án nhân dân tối cao báo cáo ngay Tòa án nhân dân tối cao (qua Vụ Pháp chế và Quản lý khoa học) để hướng dẫn kịp thời-4Yze>\nNơi nhận: KT. CHÁNH ÁN Như kính gửi; PHÓ CHÁNH ÁN Đlc Chánh án TANDTC ((để b/c)); DẨN HaN Các Phó Chánh án TANDTC (dế phối hợp chi dao); Viện kiểm sát nhân dân tối cao; Vz Bộ Công an; Cơ quan Cảnh sát điều tra Bộ Công an; Cơ quan An ninh điều tra Bộ Công an; Các Thẩm phán TANDTC; Nguyễn Văn Tiến Cổng \" TTĐT TANDTC (đê (để đăng tải)); Luu: VT, Vụ PC&QLKH-PI."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "173",
+      "citedEdition": "2015",
+      "citedArticleNum": "191",
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2",
+      "sourceRef": "Mục 2 (Về truy cứu trách nhiệm hình sự đối với người có hành vi buôn bán, tàn)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Áp dụng cho Điều 191 BLHS 2015 (quy đổi tương ứng Điều 173 BLHS 2026).",
+      "excerpt": "2. Về truy cứu trách nhiệm hình sự đối với người có hành vi buôn bán, tàng trữ, vận chuyển thuốc lá điếu nhập lậu Điều 190, Điều 191 của Bộ luật Hình sự và Điều 8 Nghị định số 98/2020/NĐ-CP ngày 26/8/2020 được sửa dổi, bổ sung một số điều bởi Nghị định số 24/2025/NĐ-CP ngày 21/02/2025 đều quy định thuốc lá điếu nhập lậu là hàng cấm. Do dó, người có hành vi buôn bán, tàng trữ, vận chuyển thuốc lá điếu nhập lậu bị truy cứu trách nhiệm hình sự về Tội sản xuất, buôn bán hàng cấm quy dinh tại Điều 190 hoặc Tội tàng trữ, vận chuyển hàng cấm quy định tại Điều 191 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm.\nQuá trình thực hiện nếu phát sinh vướng mắc, bất cập thì Chánh án Tòa án nhân dân và Tòa án quân sự các cấp, Thủ trưởng các đơn vị thuộc Tòa án nhân dân tối cao báo cáo ngay Tòa án nhân dân tối cao (qua Vụ Pháp chế và Quản lý khoa học) để hướng dẫn kịp thời-4Yze>\nNơi nhận: KT. CHÁNH ÁN Như kính gửi; PHÓ CHÁNH ÁN Đlc Chánh án TANDTC ((để b/c)); DẨN HaN Các Phó Chánh án TANDTC (dế phối hợp chi dao); Viện kiểm sát nhân dân tối cao; Vz Bộ Công an; Cơ quan Cảnh sát điều tra Bộ Công an; Cơ quan An ninh điều tra Bộ Công an; Các Thẩm phán TANDTC; Nguyễn Văn Tiến Cổng \" TTĐT TANDTC (đê (để đăng tải)); Luu: VT, Vụ PC&QLKH-PI."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "116",
+      "citedNum": "134",
+      "citedEdition": "2015",
+      "label": "Đ.134 (2015) → Đ.116 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "295",
+      "citedNum": "304",
+      "citedEdition": "2015",
+      "label": "Đ.304 (2015) → Đ.295 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "54",
+      "citedNum": "51",
+      "citedEdition": "2015",
+      "label": "Đ.51 (2015) → Đ.54 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "172",
+      "citedNum": "190",
+      "citedEdition": "2015",
+      "label": "Đ.190 (2015) → Đ.172 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "173",
+      "citedNum": "191",
+      "citedEdition": "2015",
+      "label": "Đ.191 (2015) → Đ.173 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "TÒA ÁN NHÂN DÂN TỐI CAO Số: 01 /TANDTC-PC V/v hướng dẫn áp dụng một số quy định của Bộ luật Hình sự",
+    "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập Tự do Hạnh phúc Hà Nội, ngày 05 tháng 01 năm 2026",
+    "Kính gửi: Chánh án Tòa án nhân dân và Tòa án quân sự các cấp; Thủ trưởng các đơn vị thuộc Tòa án nhân dân tối cao",
+    "Tòa án nhân dân tối cao nhận được phản ánh khó khăn, vướng mắc của một số Tòa án về việc truy cứu trách nhiệm hình sự đối với người có hành vi sử dụng dao có tính sát thương cao xâm phạm tính mạng, sức khỏe người khác và truy cứu trách nhiệm hình sự đối với người có hành vi buôn bán, tàng trữ, vận chuyển thuốc lá diếu nhập lậu. Để việc áp dụng thống nhất quy định pháp luật về nội dung này, Tòa án nhân dân tối cao có ý kiến như sau:",
+    "1. Về truy cứu trách nhiệm hình sự đối với người có hành vi sử dụng dao có tính sát thương cao xâm phạm tính mạng, sức khỏe người khác",
+    "1.1. Về thời điểm truy cứu trách nhiệm hình sự Theo quy định tại điểm d khoản 2 và khoản 6 Điều 2 của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ số 42/2024/QH15 ngày 29/6/2024 thì dao sắc, dao nhọn thuộc danh mục do Bộ trưởng Bộ Công an ban hành được sử dụng với mục dích xâm phạm tính mạng, sức khỏe con người trái pháp luật là vũ khí quân dụng: Luật này có hiệu lực thi hành kể từ ngày 01/01/2025. Ngày 15/11/2024, Bộ trưởng Bộ Công an đã ban hành Thông tư số 75/2024/TT-BCA quy định chi tiết một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ; trong đó Phụ lục số 05 dã xác định danh mục dao có tính sát thương cao. Thông tư này có hiệu lực thi hành kê từ ngày 01/01/2025. Do vậy, kể từ ngày 01/01/2025, người thực hiện hành vi phạm tội sử dụng dao có tính sát thương cao xâm phạm tính mạng, sức khỏe của người khác thì bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyên; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng; phương tiện kỹ thuật quân sự (Điều 304) và tội phạm tương ứng xâm phạm đến tính mạng, sức khỏe của con người theo quy định của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm.",
+    "1.2. Về hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của \"gười khác",
+    "a) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác dưới 11% và không có tình tiết định tội khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự thì bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng', phương tiện kỹ thuật quân sự quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm mà không bị truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác quy định tại khoản 1 Điều 134 của Bộ luật Hình sự. Trường hợp này, xác định tư cách tham gia tố tụng của người bị gây thương tích hoặc bị gây tổn hại cho sức khỏe là nguyên dơn dân sự. Nếu người thực hiện hành vi phạm tội đã tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả thì được áp dụng tình tiết giảm nhẹ trách nhiệm hình sự quy định tại điểm b khoản 1 Điều 51 của Bộ luật Hình sự.",
+    "b) Người thực hiện hành vi sử dụng dao có tính sát thương cao gây thương tích hoặc gây tổn hại cho sức khỏe của người khác từ 11% trở lên thì bị truy cứu trách nhiệm hình sự về 02 tội: Tội chế tạo, tàng trữ, vận chuyên; sử dụng, mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự (Điều 304) và Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác (Điều 134) của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm. Trường hợp này, không xác định hành vi sử dụng dao có tính sát thương cao là tình tiết dùng vũ khí để định khung hình phạt đối với trường hợp quy định tại điểm đ khoản 2, điểm c và d khoản 3, điểm d và đ khoản 4, điểm b khoản 5 Điều 134 của Bộ luật Hình sự.",
+    "c) Người thực hiện hành vi chuẩn bị dao có tính sát thương cao nhằm mục đích gây thương tích, tổn hại sức khỏe của người khác thì bị truy cứu trách nhiệm hình sự về Tội chế tạo, tàng trữ, vận chuyển; sử dụng mua bán trái phép hoặc chiếm đoạt vũ khí quân dụng, phương tiện kỹ thuật quân sự quy định tại Điều 304 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm mà không truy cứu trách nhiệm hình sự về Tội cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác quy định tại khoản 6 Điều 134 của Bộ luật Hình sự.",
+    "2. Về truy cứu trách nhiệm hình sự đối với người có hành vi buôn bán, tàng trữ, vận chuyển thuốc lá điếu nhập lậu Điều 190, Điều 191 của Bộ luật Hình sự và Điều 8 Nghị định số 98/2020/NĐ-CP ngày 26/8/2020 được sửa dổi, bổ sung một số điều bởi Nghị định số 24/2025/NĐ-CP ngày 21/02/2025 đều quy định thuốc lá điếu nhập lậu là hàng cấm. Do dó, người có hành vi buôn bán, tàng trữ, vận chuyển thuốc lá điếu nhập lậu bị truy cứu trách nhiệm hình sự về Tội sản xuất, buôn bán hàng cấm quy dinh tại Điều 190 hoặc Tội tàng trữ, vận chuyển hàng cấm quy định tại Điều 191 của Bộ luật Hình sự, nếu có đủ yếu tố cấu thành tội phạm.",
+    "Quá trình thực hiện nếu phát sinh vướng mắc, bất cập thì Chánh án Tòa án nhân dân và Tòa án quân sự các cấp, Thủ trưởng các đơn vị thuộc Tòa án nhân dân tối cao báo cáo ngay Tòa án nhân dân tối cao (qua Vụ Pháp chế và Quản lý khoa học) để hướng dẫn kịp thời-4Yze>",
+    "Nơi nhận: KT. CHÁNH ÁN Như kính gửi; PHÓ CHÁNH ÁN Đlc Chánh án TANDTC ((để b/c)); DẨN HaN Các Phó Chánh án TANDTC (dế phối hợp chi dao); Viện kiểm sát nhân dân tối cao; Vz Bộ Công an; Cơ quan Cảnh sát điều tra Bộ Công an; Cơ quan An ninh điều tra Bộ Công an; Các Thẩm phán TANDTC; Nguyễn Văn Tiến Cổng \" TTĐT TANDTC (đê (để đăng tải)); Luu: VT, Vụ PC&QLKH-PI."
+  ],
+  "searchKey": "cv 01/tandtc-pc cong van 01/tandtc-pc v/v huong dan ap dung mot so quy dinh cua bo luat hinh su (dieu 51, 134, 190, 191, 304) toa an nhan dan toi cao · hieu luc tu 05/01/2026 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 7 noi dung huong dan toi 5 dieu khoan",
+  "bodySearch": "cv 01/tandtc-pc cong van 01/tandtc-pc v/v huong dan ap dung mot so quy dinh cua bo luat hinh su (dieu 51, 134, 190, 191, 304) toa an nhan dan toi cao · hieu luc tu 05/01/2026 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 7 noi dung huong dan toi 5 dieu khoan muc 1.2 (ve hanh vi su dung dao co tinh sat thuong cao gay thuong tich hoac gay) ap dung cho dieu 134 blhs 2015 (quy doi tuong ung dieu 116 blhs 2026). khoan 1 muc 1.2 (ve hanh vi su dung dao co tinh sat thuong cao gay thuong tich hoac gay) ap dung cho dieu 304 blhs 2015 (quy doi tuong ung dieu 295 blhs 2026).  muc 1.2 (ve hanh vi su dung dao co tinh sat thuong cao gay thuong tich hoac gay) ap dung cho dieu 51 blhs 2015 (quy doi tuong ung dieu 54 blhs 2026). diem b khoan 1 muc 1.2 (ve hanh vi su dung dao co tinh sat thuong cao gay thuong tich hoac gay) ap dung cho dieu 134 blhs 2015 (quy doi tuong ung dieu 116 blhs 2026). diem b khoan 5 muc 1.2 (ve hanh vi su dung dao co tinh sat thuong cao gay thuong tich hoac gay) ap dung cho dieu 134 blhs 2015 (quy doi tuong ung dieu 116 blhs 2026). khoan 6 muc 2 (ve truy cuu trach nhiem hinh su doi voi nguoi co hanh vi buon ban, tan) ap dung cho dieu 190 blhs 2015 (quy doi tuong ung dieu 172 blhs 2026).  muc 2 (ve truy cuu trach nhiem hinh su doi voi nguoi co hanh vi buon ban, tan) ap dung cho dieu 191 blhs 2015 (quy doi tuong ung dieu 173 blhs 2026).  toa an nhan dan toi cao so: 01 /tandtc-pc v/v huong dan ap dung mot so quy dinh cua bo luat hinh su cong hoa xa hoi chu nghia viet nam doc lap tu do hanh phuc ha noi, ngay 05 thang 01 nam 2026 kinh gui: chanh an toa an nhan dan va toa an quan su cac cap; thu truong cac don vi thuoc toa an nhan dan toi cao toa an nhan dan toi cao nhan duoc phan anh kho khan, vuong mac cua mot so toa an ve viec truy cuu trach nhiem hinh su doi voi nguoi co hanh vi su dung dao co tinh sat thuong cao xam pham tinh mang, suc khoe nguoi khac va truy cuu trach nhiem hinh su doi voi nguoi co hanh vi buon ban, tang tru, van chuyen thuoc la dieu nhap lau. de viec ap dung thong nhat quy dinh phap luat ve noi dung nay, toa an nhan dan toi cao co y kien nhu sau: 1. ve truy cuu trach nhiem hinh su doi voi nguoi co hanh vi su dung dao co tinh sat thuong cao xam pham tinh mang, suc khoe nguoi khac 1.1. ve thoi diem truy cuu trach nhiem hinh su theo quy dinh tai diem d khoan 2 va khoan 6 dieu 2 cua luat quan ly, su dung vu khi, vat lieu no va cong cu ho tro so 42/2024/qh15 ngay 29/6/2024 thi dao sac, dao nhon thuoc danh muc do bo truong bo cong an ban hanh duoc su dung voi muc dich xam pham tinh mang, suc khoe con nguoi trai phap luat la vu khi quan dung: luat nay co hieu luc thi hanh ke tu ngay 01/01/2025. ngay 15/11/2024, bo truong bo cong an da ban hanh thong tu so 75/2024/tt-bca quy dinh chi tiet mot so dieu cua luat quan ly, su dung vu khi, vat lieu no va cong cu ho tro; trong do phu luc so 05 da xac dinh danh muc dao co tinh sat thuong cao. thong tu nay co hieu luc thi hanh ke tu ngay 01/01/2025. do vay, ke tu ngay 01/01/2025, nguoi thuc hien hanh vi pham toi su dung dao co tinh sat thuong cao xam pham tinh mang, suc khoe cua nguoi khac thi bi truy cuu trach nhiem hinh su ve toi che tao, tang tru, van chuyen; su dung, mua ban trai phep hoac chiem doat vu khi quan dung; phuong tien ky thuat quan su (dieu 304) va toi pham tuong ung xam pham den tinh mang, suc khoe cua con nguoi theo quy dinh cua bo luat hinh su, neu co du yeu to cau thanh toi pham. 1.2. ve hanh vi su dung dao co tinh sat thuong cao gay thuong tich hoac gay ton hai cho suc khoe cua \"guoi khac a) nguoi thuc hien hanh vi su dung dao co tinh sat thuong cao gay thuong tich hoac gay ton hai cho suc khoe cua nguoi khac duoi 11% va khong co tinh tiet dinh toi khac quy dinh tai khoan 1 dieu 134 cua bo luat hinh su thi bi truy cuu trach nhiem hinh su ve toi che tao, tang tru, van chuyen; su dung, mua ban trai phep hoac chiem doat vu khi quan dung', phuong tien ky thuat quan su quy dinh tai dieu 304 cua bo luat hinh su, neu co du yeu to cau thanh toi pham ma khong bi truy cuu trach nhiem hinh su ve toi co y gay thuong tich hoac gay ton hai cho suc khoe cua nguoi khac quy dinh tai khoan 1 dieu 134 cua bo luat hinh su. truong hop nay, xac dinh tu cach tham gia to tung cua nguoi bi gay thuong tich hoac bi gay ton hai cho suc khoe la nguyen don dan su. neu nguoi thuc hien hanh vi pham toi da tu nguyen sua chua, boi thuong thiet hai hoac khac phuc hau qua thi duoc ap dung tinh tiet giam nhe trach nhiem hinh su quy dinh tai diem b khoan 1 dieu 51 cua bo luat hinh su. b) nguoi thuc hien hanh vi su dung dao co tinh sat thuong cao gay thuong tich hoac gay ton hai cho suc khoe cua nguoi khac tu 11% tro len thi bi truy cuu trach nhiem hinh su ve 02 toi: toi che tao, tang tru, van chuyen; su dung, mua ban trai phep hoac chiem doat vu khi quan dung, phuong tien ky thuat quan su (dieu 304) va toi co y gay thuong tich hoac gay ton hai cho suc khoe cua nguoi khac (dieu 134) cua bo luat hinh su, neu co du yeu to cau thanh toi pham. truong hop nay, khong xac dinh hanh vi su dung dao co tinh sat thuong cao la tinh tiet dung vu khi de dinh khung hinh phat doi voi truong hop quy dinh tai diem d khoan 2, diem c va d khoan 3, diem d va d khoan 4, diem b khoan 5 dieu 134 cua bo luat hinh su. c) nguoi thuc hien hanh vi chuan bi dao co tinh sat thuong cao nham muc dich gay thuong tich, ton hai suc khoe cua nguoi khac thi bi truy cuu trach nhiem hinh su ve toi che tao, tang tru, van chuyen; su dung mua ban trai phep hoac chiem doat vu khi quan dung, phuong tien ky thuat quan su quy dinh tai dieu 304 cua bo luat hinh su, neu co du yeu to cau thanh toi pham ma khong truy cuu trach nhiem hinh su ve toi co y gay thuong tich hoac gay ton hai cho suc khoe cua nguoi khac quy dinh tai khoan 6 dieu 134 cua bo luat hinh su. 2. ve truy cuu trach nhiem hinh su doi voi nguoi co hanh vi buon ban, tang tru, van chuyen thuoc la dieu nhap lau dieu 190, dieu 191 cua bo luat hinh su va dieu 8 nghi dinh so 98/2020/nd-cp ngay 26/8/2020 duoc sua doi, bo sung mot so dieu boi nghi dinh so 24/2025/nd-cp ngay 21/02/2025 deu quy dinh thuoc la dieu nhap lau la hang cam. do do, nguoi co hanh vi buon ban, tang tru, van chuyen thuoc la dieu nhap lau bi truy cuu trach nhiem hinh su ve toi san xuat, buon ban hang cam quy dinh tai dieu 190 hoac toi tang tru, van chuyen hang cam quy dinh tai dieu 191 cua bo luat hinh su, neu co du yeu to cau thanh toi pham. qua trinh thuc hien neu phat sinh vuong mac, bat cap thi chanh an toa an nhan dan va toa an quan su cac cap, thu truong cac don vi thuoc toa an nhan dan toi cao bao cao ngay toa an nhan dan toi cao (qua vu phap che va quan ly khoa hoc) de huong dan kip thoi-4yze> noi nhan: kt. chanh an nhu kinh gui; pho chanh an dlc chanh an tandtc ((de b/c)); dan han cac pho chanh an tandtc (de phoi hop chi dao); vien kiem sat nhan dan toi cao; vz bo cong an; co quan canh sat dieu tra bo cong an; co quan an ninh dieu tra bo cong an; cac tham phan tandtc; nguyen van tien cong \" ttdt tandtc (de (de dang tai)); luu: vt, vu pc&qlkh-pi.",
+  "contentSha256": "f7eaa055675a47c1df4f7f6dd7e332caa1b449af1fc1696074e53d2c8139e2e1"
+}
