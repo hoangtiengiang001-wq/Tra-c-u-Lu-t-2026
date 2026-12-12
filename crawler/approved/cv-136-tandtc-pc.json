@@ -1,0 +1,110 @@
+{
+  "id": "cv-136-tandtc-pc",
+  "code": "CV 136/TANDTC-PC",
+  "category": "nghi_quyet",
+  "docType": "cong_van_hd",
+  "docTypeLabel": "Công văn hướng dẫn",
+  "issuingBody": "Tòa án nhân dân tối cao",
+  "issuedDate": "2020-08-25",
+  "effectiveDate": "2020-08-25",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 25/08/2020",
+  "title": "Công văn số 136/TANDTC-PC ngày 25/8/2020 về việc đính chính Công văn số 89/TANDTC-PC ngày 30/6/2020 của TANDTC",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015, BLTTHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015",
+    "bltths": "2015"
+  },
+  "subtitle": "Tòa án nhân dân tối cao · Hiệu lực từ 25/08/2020 · Áp dụng cho BLHS 2015, BLTTHS 2015 (đối chiếu Luật 2026) · Liên kết 2 nội dung hướng dẫn tới 2 điều khoản BLHS/BLTTHS",
+  "sourceUrl": "local://136_TANDTC-PC_451379.doc",
+  "targetCodes": [
+    "blhs",
+    "bltths"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "313",
+      "citedEdition": "2015",
+      "citedArticleNum": "321",
+      "citedClause": "khoản 1, khoản 2",
+      "clause2026": "khoản 1, khoản 2",
+      "clauseMatchNums": [
+        "1",
+        "2"
+      ],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Đính chính Mục 13 Phần I CV 89/TANDTC-PC — Tội đánh bạc (bỏ cụm từ \"xóc đĩa\")",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Đính chính bỏ cụm từ \"xóc đĩa\" tại ví dụ con bạc đánh với chủ bạc ở Mục 13 Phần I CV 89; khẳng định đánh bạc với nhau (phỏm, chắn, liêng, sâm...) tính tổng tiền trên chiếu bạc, còn đánh với chủ bạc (lô đề, cá độ bóng đá, đua ngựa...) tính số tiền từng bị cáo dùng đánh bạc.",
+      "excerpt": "Ngày 30/6/2020, Tòa án nhân dân tối cao đã ban hành Công văn số 89/TANDTC-PC về việc thông báo kết quả giải đáp trực tuyến một số vướng mắc trong xét xử. Tuy nhiên, do sơ suất trong khâu rà soát văn bản nên đã có sai sót tại ví dụ ở mục 13 Phần I của Công văn.\nNay Tòa án nhân dân tối cao đính chính bỏ cụm từ “xóc đĩa” tại ví dụ ở mục 13 Phần I của Công văn và thể hiện lại như sau:\n“13. Đối với vụ án đánh bạc, Tòa án căn cứ vào tổng số tiền thu được hay số tiền mỗi bị cáo dùng đánh bạc để xem xét trách nhiệm hình sự và quyết định hình phạt đối với mỗi bị cáo.\nTrường hợp này, tùy vào vụ việc cụ thể mà xác định trách nhiệm hình sự và mức hình phạt của các bị cáo. Cụ thể: đối với trường hợp các bị cáo cùng đánh bạc với nhau (như đánh phỏm, đánh chắn, đánh liêng, đánh sâm...) thì căn cứ vào tổng số tiền thu trên chiếu bạc (tổng số tiền dùng vào việc đánh bạc) để xem xét trách nhiệm hình sự; số tiền mỗi bị cáo dùng vào việc đánh bạc là một trong những căn cứ để Tòa án xem xét, đánh giá tính chất và mức độ nguy hiểm của tội phạm khi quyết định hình phạt đối với mỗi bị cáo; đối với trường hợp con bạc đánh với chủ bạc (như lô đề, cá độ bóng đá, đua ngựa...) thì việc xác định khung hình phạt và mức hình phạt phải căn cứ vào số tiền từng bị cáo dùng vào việc đánh bạc. Theo quy định của Bộ luật Tố tụng hình sự thì việc chứng minh số tiền các bị cáo dùng vào việc đánh bạc là trách nhiệm của cơ quan tiến hành tố tụng”."
+    },
+    {
+      "targetCode": "bltths",
+      "articleId": "16",
+      "citedEdition": "2015",
+      "citedArticleNum": "15",
+      "citedClause": "Toàn điều",
+      "clause2026": "Toàn điều",
+      "clauseMatchNums": [],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Toàn văn",
+      "sourceRef": "Đính chính Mục 13 Phần I CV 89 — Trách nhiệm chứng minh số tiền đánh bạc",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Theo quy định của Bộ luật Tố tụng hình sự (Đ.15 BLTTHS 2015, nay là Đ.16 BLTTHS 2026), việc chứng minh số tiền các bị cáo dùng vào việc đánh bạc là trách nhiệm của cơ quan tiến hành tố tụng.",
+      "excerpt": "Ngày 30/6/2020, Tòa án nhân dân tối cao đã ban hành Công văn số 89/TANDTC-PC về việc thông báo kết quả giải đáp trực tuyến một số vướng mắc trong xét xử. Tuy nhiên, do sơ suất trong khâu rà soát văn bản nên đã có sai sót tại ví dụ ở mục 13 Phần I của Công văn.\nNay Tòa án nhân dân tối cao đính chính bỏ cụm từ “xóc đĩa” tại ví dụ ở mục 13 Phần I của Công văn và thể hiện lại như sau:\n“13. Đối với vụ án đánh bạc, Tòa án căn cứ vào tổng số tiền thu được hay số tiền mỗi bị cáo dùng đánh bạc để xem xét trách nhiệm hình sự và quyết định hình phạt đối với mỗi bị cáo.\nTrường hợp này, tùy vào vụ việc cụ thể mà xác định trách nhiệm hình sự và mức hình phạt của các bị cáo. Cụ thể: đối với trường hợp các bị cáo cùng đánh bạc với nhau (như đánh phỏm, đánh chắn, đánh liêng, đánh sâm...) thì căn cứ vào tổng số tiền thu trên chiếu bạc (tổng số tiền dùng vào việc đánh bạc) để xem xét trách nhiệm hình sự; số tiền mỗi bị cáo dùng vào việc đánh bạc là một trong những căn cứ để Tòa án xem xét, đánh giá tính chất và mức độ nguy hiểm của tội phạm khi quyết định hình phạt đối với mỗi bị cáo; đối với trường hợp con bạc đánh với chủ bạc (như lô đề, cá độ bóng đá, đua ngựa...) thì việc xác định khung hình phạt và mức hình phạt phải căn cứ vào số tiền từng bị cáo dùng vào việc đánh bạc. Theo quy định của Bộ luật Tố tụng hình sự thì việc chứng minh số tiền các bị cáo dùng vào việc đánh bạc là trách nhiệm của cơ quan tiến hành tố tụng”."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "313",
+      "citedNum": "321",
+      "citedEdition": "2015",
+      "label": "Đ.321 (2015) → Đ.313 (BLHS 2026)"
+    },
+    {
+      "code": "bltths",
+      "num": "16",
+      "citedNum": "15",
+      "citedEdition": "2015",
+      "label": "Đ.15 (2015) → Đ.16 (BLTTHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "--------",
+    "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "Độc lập - Tự do - Hạnh phúc",
+    "---------------",
+    "Số: 136/TANDTC-PC",
+    "V/v: Đính chính Công văn số 89/TANDTC-PC ngày 30/6/2020 của TANDTC",
+    "Hà Nội, ngày 25 tháng 8 năm 2020",
+    "Kính gửi:",
+    "- Các Tòa án nhân dân và Tòa án quân sự;",
+    "- Các đơn vị thuộc Tòa án nhân dân tối cao.",
+    "Ngày 30/6/2020, Tòa án nhân dân tối cao đã ban hành Công văn số 89/TANDTC-PC về việc thông báo kết quả giải đáp trực tuyến một số vướng mắc trong xét xử. Tuy nhiên, do sơ suất trong khâu rà soát văn bản nên đã có sai sót tại ví dụ ở mục 13 Phần I của Công văn.",
+    "Nay Tòa án nhân dân tối cao đính chính bỏ cụm từ “xóc đĩa” tại ví dụ ở mục 13 Phần I của Công văn và thể hiện lại như sau:",
+    "“13. Đối với vụ án đánh bạc, Tòa án căn cứ vào tổng số tiền thu được hay số tiền mỗi bị cáo dùng đánh bạc để xem xét trách nhiệm hình sự và quyết định hình phạt đối với mỗi bị cáo.",
+    "Trường hợp này, tùy vào vụ việc cụ thể mà xác định trách nhiệm hình sự và mức hình phạt của các bị cáo. Cụ thể: đối với trường hợp các bị cáo cùng đánh bạc với nhau (như đánh phỏm, đánh chắn, đánh liêng, đánh sâm...) thì căn cứ vào tổng số tiền thu trên chiếu bạc (tổng số tiền dùng vào việc đánh bạc) để xem xét trách nhiệm hình sự; số tiền mỗi bị cáo dùng vào việc đánh bạc là một trong những căn cứ để Tòa án xem xét, đánh giá tính chất và mức độ nguy hiểm của tội phạm khi quyết định hình phạt đối với mỗi bị cáo; đối với trường hợp con bạc đánh với chủ bạc (như lô đề, cá độ bóng đá, đua ngựa...) thì việc xác định khung hình phạt và mức hình phạt phải căn cứ vào số tiền từng bị cáo dùng vào việc đánh bạc. Theo quy định của Bộ luật Tố tụng hình sự thì việc chứng minh số tiền các bị cáo dùng vào việc đánh bạc là trách nhiệm của cơ quan tiến hành tố tụng”.",
+    "Tòa án nhân dân tối cao thông báo để các Tòa án biết, nghiên cứu, tham khảo trong quá trình giải quyết các vụ việc thuộc thẩm quyền.",
+    "TL. CHÁNH ÁN",
+    "VỤ TRƯỞNG",
+    "VỤ PHÁP CHẾ VÀ QUẢN LÝ KHOA HỌC",
+    "Nguyễn Chí Công",
+    "Nơi nhận:",
+    "- Như trên;",
+    "- Đ/c Chánh án TANDTC (để báo cáo);",
+    "- Đ/c Nguyễn Trí Tuệ, PC ATANDTC (để b/c);",
+    "- Cổng TTĐT TANDTC (để đăng tải);",
+    "- Lưu: VT (PC, VP TANDTC)."
+  ],
+  "searchKey": "cv 136/tandtc-pc cong van so 136/tandtc-pc ngay 25/8/2020 ve viec dinh chinh cong van so 89/tandtc-pc ngay 30/6/2020 cua tandtc toa an nhan dan toi cao · hieu luc tu 25/08/2020 · ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) · lien ket 2 noi dung huong dan toi 2 dieu khoan blhs/bltths",
+  "bodySearch": "cv 136/tandtc-pc cong van so 136/tandtc-pc ngay 25/8/2020 ve viec dinh chinh cong van so 89/tandtc-pc ngay 30/6/2020 cua tandtc toa an nhan dan toi cao · hieu luc tu 25/08/2020 · ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) · lien ket 2 noi dung huong dan toi 2 dieu khoan blhs/bltths cong van huong dan ap dung cho blhs 2015, bltths 2015 (doi chieu luat 2026) toa an nhan dan toi cao -------- cong hoa xa hoi chu nghia viet nam doc lap - tu do - hanh phuc --------------- so: 136/tandtc-pc v/v: dinh chinh cong van so 89/tandtc-pc ngay 30/6/2020 cua tandtc ha noi, ngay 25 thang 8 nam 2020 kinh gui: - cac toa an nhan dan va toa an quan su; - cac don vi thuoc toa an nhan dan toi cao. ngay 30/6/2020, toa an nhan dan toi cao da ban hanh cong van so 89/tandtc-pc ve viec thong bao ket qua giai dap truc tuyen mot so vuong mac trong xet xu. tuy nhien, do so suat trong khau ra soat van ban nen da co sai sot tai vi du o muc 13 phan i cua cong van. nay toa an nhan dan toi cao dinh chinh bo cum tu “xoc dia” tai vi du o muc 13 phan i cua cong van va the hien lai nhu sau: “13. doi voi vu an danh bac, toa an can cu vao tong so tien thu duoc hay so tien moi bi cao dung danh bac de xem xet trach nhiem hinh su va quyet dinh hinh phat doi voi moi bi cao. truong hop nay, tuy vao vu viec cu the ma xac dinh trach nhiem hinh su va muc hinh phat cua cac bi cao. cu the: doi voi truong hop cac bi cao cung danh bac voi nhau (nhu danh phom, danh chan, danh lieng, danh sam...) thi can cu vao tong so tien thu tren chieu bac (tong so tien dung vao viec danh bac) de xem xet trach nhiem hinh su; so tien moi bi cao dung vao viec danh bac la mot trong nhung can cu de toa an xem xet, danh gia tinh chat va muc do nguy hiem cua toi pham khi quyet dinh hinh phat doi voi moi bi cao; doi voi truong hop con bac danh voi chu bac (nhu lo de, ca do bong da, dua ngua...) thi viec xac dinh khung hinh phat va muc hinh phat phai can cu vao so tien tung bi cao dung vao viec danh bac. theo quy dinh cua bo luat to tung hinh su thi viec chung minh so tien cac bi cao dung vao viec danh bac la trach nhiem cua co quan tien hanh to tung”. toa an nhan dan toi cao thong bao de cac toa an biet, nghien cuu, tham khao trong qua trinh giai quyet cac vu viec thuoc tham quyen. tl. chanh an vu truong vu phap che va quan ly khoa hoc nguyen chi cong noi nhan: - nhu tren; - d/c chanh an tandtc (de bao cao); - d/c nguyen tri tue, pc atandtc (de b/c); - cong ttdt tandtc (de dang tai); - luu: vt (pc, vp tandtc). dinh chinh muc 13 phan i cv 89/tandtc-pc — toi danh bac (bo cum tu \"xoc dia\") dinh chinh bo cum tu \"xoc dia\" tai vi du con bac danh voi chu bac o muc 13 phan i cv 89; khang dinh danh bac voi nhau (phom, chan, lieng, sam...) tinh tong tien tren chieu bac, con danh voi chu bac (lo de, ca do bong da, dua ngua...) tinh so tien tung bi cao dung danh bac. khoan 1, khoan 2 dinh chinh muc 13 phan i cv 89 — trach nhiem chung minh so tien danh bac theo quy dinh cua bo luat to tung hinh su (d.15 bltths 2015, nay la d.16 bltths 2026), viec chung minh so tien cac bi cao dung vao viec danh bac la trach nhiem cua co quan tien hanh to tung. toan dieu",
+  "contentSha256": "8a835ec7a2de0d8d8b760e3a2cceb27e6b0e10a2f74911b94d7be9ddee8ee7d1"
+}

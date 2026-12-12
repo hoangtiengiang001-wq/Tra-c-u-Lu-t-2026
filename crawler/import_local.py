@@ -19,7 +19,7 @@ from citation_extractor import extract_text_from_file, parse_legal_document
 from crawl_and_stage import INBOX_DIR, load_seen, refresh_staging_index, save_seen
 from publish_ota import APPROVED_DIR, MANIFEST_PATH, STAGING_DIR, UPDATES_DIR, publish_approved
 
-SUPPORTED_EXTS = {".pdf", ".docx", ".txt", ".html", ".htm"}
+SUPPORTED_EXTS = {".pdf", ".docx", ".doc", ".txt", ".html", ".htm"}
 VALID_CODES = ("blhs", "bltths", "cqdt", "xlvphc")
 DEFAULT_DOCS_JS = ROOT_DIR / "data" / "docs.js"
 

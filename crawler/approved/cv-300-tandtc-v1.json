@@ -1,0 +1,114 @@
+{
+  "id": "cv-300-tandtc-v1",
+  "code": "CV 300/TANDTC-V1",
+  "category": "nghi_quyet",
+  "docType": "cong_van_hd",
+  "docTypeLabel": "Công văn hướng dẫn",
+  "issuingBody": "Tòa án nhân dân tối cao",
+  "issuedDate": "2023-08-10",
+  "effectiveDate": "2023-08-10",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 10/08/2023",
+  "title": "Công văn số 300/TANDTC-V1 ngày 10/8/2023 về việc trả lời kiến nghị của cử tri tỉnh Bình Dương",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015"
+  },
+  "subtitle": "Tòa án nhân dân tối cao · Hiệu lực từ 10/08/2023 · Áp dụng cho BLHS 2015 (đối chiếu Luật 2026) · Liên kết 2 nội dung hướng dẫn tới 2 điều khoản BLHS/BLTTHS",
+  "sourceUrl": "local://300_TANDTC-V1_577955.docx",
+  "targetCodes": [
+    "blhs"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "247",
+      "citedEdition": "2015",
+      "citedArticleNum": "260",
+      "citedClause": "điểm b khoản 2",
+      "clause2026": "điểm b khoản 2",
+      "clauseMatchNums": [
+        "2"
+      ],
+      "clauseMatchPoints": [
+        "b"
+      ],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 1",
+      "sourceRef": "Mục 1 — Căn cứ áp dụng tình tiết nồng độ cồn vượt quá mức quy định (QĐ 320/QĐ-BYT)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Mức dưới 10,9 mmol/lít tại QĐ 320/QĐ-BYT chỉ là phân loại y tế, không có nghĩa người bình thường có cồn tự nhiên. Tuy nhiên, để áp dụng tình tiết định khung (điểm b khoản 2 Đ.260 BLHS 2015, nay là điểm b khoản 2 Đ.247 BLHS 2026) phải có chứng cứ chứng minh người phạm tội sử dụng rượu, bia và nồng độ cồn vượt quá mức quy định.",
+      "excerpt": "“Vấn đề xác định căn cứ áp dụng tình tiết “Trong tình trạng có sử dụng rượu, bia mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định... ” đối với tội “Vi phạm quy định về tham gia giao thông đường bộ” được quy định tại điểm b khoản 2 Điều 260 của Bộ luật Hình sự trong trường hợp người phạm tội khai nhận không sử dụng rượu, bia và không có căn cứ nào khác xác định người phạm tội có sử dụng rượu, bia khi tham gia giao thông nhưng trong kết quả xét nghiệm lại có nồng độ trong máu là 6,674mmol/l (trị số này dưới 10,9mmol/l là trị số xét nghiệm nồng độ cồn trong máu bình thường theo quy định tại Quyết định số 320/QĐ-BYT ngày 23/01/2014 của Bộ Y tế về việc ban hành tài liệu “Hướng dẫn quy trình Kỹ thuật chuyên ngành Hóa sinh”). Trường hợp này có áp dụng tình tiết định khung tăng nặng quy định tại điểm b khoản 2 Điều 260 Bộ luật Hình sự đối với người phạm tội hay không?\nVề nội dung này, Chánh án Tòa án nhân dân tối cao xin trả lời như sau:\nTheo quy định tại khoản 8 Điều 8 Luật Giao thông đường bộ và khoản 6 Điều 5 Luật Phòng chống tác hại của rượu, bia, thì “Hành vi điều khiển phương tiện tham gia giao thông đường bộ mà trong máu hoặc hơi thở có nồng độ cồn” là hành vi bị cấm, là vi phạm pháp luật. Nghị định số 100/2019/NĐ-CP ngày 30/12/2019 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ và đường sắt đã quy định các mức phạt tiền tương ứng với mức độ của nồng độ cồn đo được trong máu hoặc hơi thở."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "69",
+      "citedEdition": "2015",
+      "citedArticleNum": "66",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2",
+      "sourceRef": "Mục 2 — Cơ quan nhận xét điều kiện \"không ảnh hưởng đến ANTT, ATXH\" khi xét tha tù trước thời hạn",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Dù pháp luật chưa chỉ đích danh cơ quan xác minh, theo Điều 36 Luật Tổ chức chính quyền địa phương thì Chủ tịch UBND cấp xã có trách nhiệm bảo đảm ANTT tại địa phương, nên UBND cấp xã là cơ quan phù hợp để nhận xét việc tha tù trước thời hạn có điều kiện có ảnh hưởng đến ANTT, ATXH hay không.",
+      "excerpt": "“Về quy định xét tha tù trước thời hạn có điều kiện “không ảnh hưởng đến an ninh trật tự, an toàn xã hội” theo quy định tại khoản 7 Điều 2 Nghị quyết số 01/2018/NQ-HĐTP hướng dẫn việc áp dụng Điều 66 và Điều 106 của Bộ luật Hình sự. Cử tri cho rằng việc xác định phạm nhân nếu được tha tù trước thời hạn có điều kiện có ảnh hưởng xấu đến tình hình an ninh trật tự hay không khi hiện nay chủ yếu phụ thuộc vào nhận định của chính quyền địa phương, nơi người được tha tù trước thời hạn có điều kiện về cư trú, mà chưa có những căn cứ pháp lý cụ thể gây khó khăn trong việc áp dụng trong thực tiễn. Mặt khác, quy định pháp luật hiện hành cũng chưa có quy định cụ thể đối với cơ quan nào có trách nhiệm và thẩm quyền xác minh các điều kiện theo luật định như “không ảnh hưởng đến an ninh, trật tự an toàn xã hội” điều này gây ra rất nhiều khó khăn khi tiến hành xem xét.”\nVề nội dung này, Chánh án Tòa án nhân dân tối cao xin trả lời như sau:\nTheo quy định tại Điều 66 Bộ luật Hình sự, người đang chấp hành án phạt tù có thể được tha tù trước thời hạn khi có đủ các điều kiện theo quy định tại khoản 1 và khoản 2 Điều này, mà không phải cứ đủ các điều kiện theo quy định nêu trên là được tha tù trước thời hạn.\nTại khoản 7 Điều 2 Nghị quyết số 01/2018/NQ-HĐTP ngày 24/4/2018 của Hội đồng Thẩm phán Tòa án nhân dân tối cao hướng dẫn “7. Khi xét tha tù trước thời hạn có điều kiện phải xem xét thận trọng, chặt chẽ để bảo đảm việc tha tù trước thời hạn có điều kiện không ảnh hưởng đến an ninh, trật tự an toàn xã hội, đặc biệt là đối với các trường hợp phạm tội về ma túy, tham nhũng, phạm tội có tổ chức, các đối tượng chủ mưu, cầm đầu, chỉ huy, ngoan cố, chống đối, côn đồ, tái phạm nguy hiểm”."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "247",
+      "citedNum": "260",
+      "citedEdition": "2015",
+      "label": "Đ.260 (2015) → Đ.247 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "69",
+      "citedNum": "66",
+      "citedEdition": "2015",
+      "label": "Đ.66 (2015) → Đ.69 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "-------",
+    "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "Độc lập - Tự do - Hạnh phúc",
+    "---------------",
+    "Số: 300/TANDTC-V1",
+    "V/v trả lời kiến nghị của cử tri tỉnh Bình Dương",
+    "Hà Nội, ngày 10 tháng 8 năm 2023",
+    "Kính gửi: Đoàn Đại biểu Quốc hội tỉnh Bình Dương",
+    "Chánh án Tòa án nhân dân tối cao nhận được kiến nghị của cử tri tỉnh Bình Dương (do Ban Dân nguyện của Ủy ban Thường vụ Quốc hội chuyển đến tại Công văn số 742/BDN ngày 14/6/2023) với các nội dung:",
+    "1. Nội dung thứ nhất:",
+    "“Vấn đề xác định căn cứ áp dụng tình tiết “Trong tình trạng có sử dụng rượu, bia mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định... ” đối với tội “Vi phạm quy định về tham gia giao thông đường bộ” được quy định tại điểm b khoản 2 Điều 260 của Bộ luật Hình sự trong trường hợp người phạm tội khai nhận không sử dụng rượu, bia và không có căn cứ nào khác xác định người phạm tội có sử dụng rượu, bia khi tham gia giao thông nhưng trong kết quả xét nghiệm lại có nồng độ trong máu là 6,674mmol/l (trị số này dưới 10,9mmol/l là trị số xét nghiệm nồng độ cồn trong máu bình thường theo quy định tại Quyết định số 320/QĐ-BYT ngày 23/01/2014 của Bộ Y tế về việc ban hành tài liệu “Hướng dẫn quy trình Kỹ thuật chuyên ngành Hóa sinh”). Trường hợp này có áp dụng tình tiết định khung tăng nặng quy định tại điểm b khoản 2 Điều 260 Bộ luật Hình sự đối với người phạm tội hay không?",
+    "Về nội dung này, Chánh án Tòa án nhân dân tối cao xin trả lời như sau:",
+    "Theo quy định tại khoản 8 Điều 8 Luật Giao thông đường bộ và khoản 6 Điều 5 Luật Phòng chống tác hại của rượu, bia, thì “Hành vi điều khiển phương tiện tham gia giao thông đường bộ mà trong máu hoặc hơi thở có nồng độ cồn” là hành vi bị cấm, là vi phạm pháp luật. Nghị định số 100/2019/NĐ-CP ngày 30/12/2019 của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ và đường sắt đã quy định các mức phạt tiền tương ứng với mức độ của nồng độ cồn đo được trong máu hoặc hơi thở. Cụ thể, Điều 5 của Nghị định này quy định đối với người điều khiển xe ô tô mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililit máu hoặc chưa vượt quá 0,25 miligam/1 lít khí thở thì bị phạt từ 6.000.000 đồng đến 8.000.000 đồng; vượt quá 50 miligam đến 80 miligam/100 mililit máu hoặc vượt quá 0,25 miligam đến 0,4 miligam/1 lít khí thở thì bị phạt từ 16.000.000 đồng đến 18.000.000 đồng,... Tại Quyết định số 320/QĐ-BYT ngày 23/02/2014 của Bộ Y tế ban hành tài liệu “Hướng dẫn quy trình kỹ thuật chuyên ngành Hóa sinh” quy định về định lượng nồng độ cồn trong máu và có nhận định dưới 10,9mmol/lít là trị số bình thường (tương đương dưới 50 miligam/100mililit máu). Tuy nhiên, đây chỉ là sự phân loại các mức nồng độ cồn tương ứng với mức độ biểu hiện ảnh hưởng đến sức khỏe, tính mạng theo chuyên môn y tế, không đồng nghĩa với cách hiểu dưới mức nêu trên là nồng độ cồn mà người bình thường có trong cơ thể.",
+    "Tình tiết “Trong tình trạng có sử dụng rượu, bia mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định (...)” là tình tiết tăng nặng định khung quy định tại điểm a khoản 2 Điều 260 Bộ luật Hình sự. Để áp dụng tình tiết này thì phải có chứng cứ, tài liệu chứng minh tại thời điểm gây tai nạn người phạm tội có sử dụng rượu, bia và có nồng độ cồn trong máu hoặc hơi thở vượt quá mức quy định. Do đó, mặc dù trong kết quả xét nghiệm có nồng độ cồn trong máu là 6,674mmol/l nhưng người phạm tội khai nhận không sử dụng rượu, bia và không có căn cứ nào khác xác định người phạm tội có sử dụng rượu, bia vượt quá mức quy định khi tham gia giao thông, nên chưa đủ cơ sở áp dụng tình tiết tăng nặng định khung quy định tại điểm a khoản 2 Điều 260 Bộ luật Hình sự đối với người phạm tội.",
+    "2. Nội dung thứ hai:",
+    "“Về quy định xét tha tù trước thời hạn có điều kiện “không ảnh hưởng đến an ninh trật tự, an toàn xã hội” theo quy định tại khoản 7 Điều 2 Nghị quyết số 01/2018/NQ-HĐTP hướng dẫn việc áp dụng Điều 66 và Điều 106 của Bộ luật Hình sự. Cử tri cho rằng việc xác định phạm nhân nếu được tha tù trước thời hạn có điều kiện có ảnh hưởng xấu đến tình hình an ninh trật tự hay không khi hiện nay chủ yếu phụ thuộc vào nhận định của chính quyền địa phương, nơi người được tha tù trước thời hạn có điều kiện về cư trú, mà chưa có những căn cứ pháp lý cụ thể gây khó khăn trong việc áp dụng trong thực tiễn. Mặt khác, quy định pháp luật hiện hành cũng chưa có quy định cụ thể đối với cơ quan nào có trách nhiệm và thẩm quyền xác minh các điều kiện theo luật định như “không ảnh hưởng đến an ninh, trật tự an toàn xã hội” điều này gây ra rất nhiều khó khăn khi tiến hành xem xét.”",
+    "Về nội dung này, Chánh án Tòa án nhân dân tối cao xin trả lời như sau:",
+    "Theo quy định tại Điều 66 Bộ luật Hình sự, người đang chấp hành án phạt tù có thể được tha tù trước thời hạn khi có đủ các điều kiện theo quy định tại khoản 1 và khoản 2 Điều này, mà không phải cứ đủ các điều kiện theo quy định nêu trên là được tha tù trước thời hạn.",
+    "Tại khoản 7 Điều 2 Nghị quyết số 01/2018/NQ-HĐTP ngày 24/4/2018 của Hội đồng Thẩm phán Tòa án nhân dân tối cao hướng dẫn “7. Khi xét tha tù trước thời hạn có điều kiện phải xem xét thận trọng, chặt chẽ để bảo đảm việc tha tù trước thời hạn có điều kiện không ảnh hưởng đến an ninh, trật tự an toàn xã hội, đặc biệt là đối với các trường hợp phạm tội về ma túy, tham nhũng, phạm tội có tổ chức, các đối tượng chủ mưu, cầm đầu, chỉ huy, ngoan cố, chống đối, côn đồ, tái phạm nguy hiểm”. Việc hướng dẫn này là để lưu ý với các cơ quan có thẩm quyền cần phải cẩn trọng, kỹ càng trong việc xem xét từng trường hợp tha tù trước thời hạn có điều kiện. Bởi lẽ sau khi được tha tù, người được tha tù trước thời hạn có điều kiện phải trình diện và chịu sự quản lý, giám sát, giáo dục của chính quyền địa phương (cụ thể là Ủy ban nhân dân cấp xã) nơi người này về cư trú; do đó, ý kiến của chính quyền địa phương về việc người này cư trú tại địa phương có ảnh hưởng như thế nào đến an ninh, trật tự an toàn xã hội có ý nghĩa quan trọng, bảo đảm sự phối hợp hiệu quả giữa các cơ quan tư pháp và chính quyền địa phương trong quá trình thi hành quyết định tha tù trước thời hạn có điều kiện. Mặc dù, pháp luật không quy định cụ thể Ủy ban nhân dân cấp xã là cơ quan có thẩm quyền nhận xét về việc có hay không có ảnh hưởng an ninh, trật tự an toàn xã hội, nhưng theo quy định tại Điều 36 của Luật Tổ chức chính quyền địa phương thì Chủ tịch Ủy ban nhân dân cấp xã có nhiệm vụ, thẩm quyền là bảo đảm trật tự, an toàn xã hội, đấu tranh, phòng, chống tội phạm và các hành vi vi phạm pháp luật khác; bảo hộ tính mạng, tự do, danh dự, nhân phẩm, tài sản, các quyền và lợi ích hợp pháp khác của công dân; thực hiện các biện pháp quản lý dân cư trên địa bàn xã theo quy định của pháp luật. Do đó, Ủy ban nhân dân cấp xã là cơ quan phù hợp để nhận xét về việc tha tù trước thời hạn có điều kiện đối với một trường hợp cụ thể có ảnh hưởng đến an ninh, trật tự an toàn xã hội hay không.",
+    "Chánh án Tòa án nhân dân tối cao xin chân thành cảm ơn ý kiến góp ý của cử tri tỉnh Bình Dương. Đồng thời, mong muốn tiếp tục nhận được sự quan tâm của cử tri và Đoàn Đại biểu Quốc hội tỉnh Bình Dương đối với công tác của Tòa án, qua đó, sẽ giúp Tòa án nhân dân tối cao đề ra các giải pháp để nâng cao hơn nữa hiệu quả hoạt động của toàn hệ thống.",
+    "Trân trọng./",
+    "CHÁNH ÁN",
+    "Nguyễn Hòa Bình",
+    "Nơi nhận:",
+    "- Như kính gửi;",
+    "- Ban Dân nguyện Ủy ban thường vụ Quốc hội (để báo cáo);",
+    "- Cổng thông tin điện tử TANDTC;",
+    "- Lưu: VP, Vụ GĐKT I (2bMTrg)."
+  ],
+  "searchKey": "cv 300/tandtc-v1 cong van so 300/tandtc-v1 ngay 10/8/2023 ve viec tra loi kien nghi cua cu tri tinh binh duong toa an nhan dan toi cao · hieu luc tu 10/08/2023 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 2 noi dung huong dan toi 2 dieu khoan blhs/bltths",
+  "bodySearch": "cv 300/tandtc-v1 cong van so 300/tandtc-v1 ngay 10/8/2023 ve viec tra loi kien nghi cua cu tri tinh binh duong toa an nhan dan toi cao · hieu luc tu 10/08/2023 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 2 noi dung huong dan toi 2 dieu khoan blhs/bltths cong van huong dan ap dung cho blhs 2015 (doi chieu luat 2026) toa an nhan dan toi cao ------- cong hoa xa hoi chu nghia viet nam doc lap - tu do - hanh phuc --------------- so: 300/tandtc-v1 v/v tra loi kien nghi cua cu tri tinh binh duong ha noi, ngay 10 thang 8 nam 2023 kinh gui: doan dai bieu quoc hoi tinh binh duong chanh an toa an nhan dan toi cao nhan duoc kien nghi cua cu tri tinh binh duong (do ban dan nguyen cua uy ban thuong vu quoc hoi chuyen den tai cong van so 742/bdn ngay 14/6/2023) voi cac noi dung: 1. noi dung thu nhat: “van de xac dinh can cu ap dung tinh tiet “trong tinh trang co su dung ruou, bia ma trong mau hoac hoi tho co nong do con vuot qua muc quy dinh... ” doi voi toi “vi pham quy dinh ve tham gia giao thong duong bo” duoc quy dinh tai diem b khoan 2 dieu 260 cua bo luat hinh su trong truong hop nguoi pham toi khai nhan khong su dung ruou, bia va khong co can cu nao khac xac dinh nguoi pham toi co su dung ruou, bia khi tham gia giao thong nhung trong ket qua xet nghiem lai co nong do trong mau la 6,674mmol/l (tri so nay duoi 10,9mmol/l la tri so xet nghiem nong do con trong mau binh thuong theo quy dinh tai quyet dinh so 320/qd-byt ngay 23/01/2014 cua bo y te ve viec ban hanh tai lieu “huong dan quy trinh ky thuat chuyen nganh hoa sinh”). truong hop nay co ap dung tinh tiet dinh khung tang nang quy dinh tai diem b khoan 2 dieu 260 bo luat hinh su doi voi nguoi pham toi hay khong? ve noi dung nay, chanh an toa an nhan dan toi cao xin tra loi nhu sau: theo quy dinh tai khoan 8 dieu 8 luat giao thong duong bo va khoan 6 dieu 5 luat phong chong tac hai cua ruou, bia, thi “hanh vi dieu khien phuong tien tham gia giao thong duong bo ma trong mau hoac hoi tho co nong do con” la hanh vi bi cam, la vi pham phap luat. nghi dinh so 100/2019/nd-cp ngay 30/12/2019 cua chinh phu ve xu phat vi pham hanh chinh trong linh vuc giao thong duong bo va duong sat da quy dinh cac muc phat tien tuong ung voi muc do cua nong do con do duoc trong mau hoac hoi tho. cu the, dieu 5 cua nghi dinh nay quy dinh doi voi nguoi dieu khien xe o to ma trong mau hoac hoi tho co nong do con nhung chua vuot qua 50 miligam/100 mililit mau hoac chua vuot qua 0,25 miligam/1 lit khi tho thi bi phat tu 6.000.000 dong den 8.000.000 dong; vuot qua 50 miligam den 80 miligam/100 mililit mau hoac vuot qua 0,25 miligam den 0,4 miligam/1 lit khi tho thi bi phat tu 16.000.000 dong den 18.000.000 dong,... tai quyet dinh so 320/qd-byt ngay 23/02/2014 cua bo y te ban hanh tai lieu “huong dan quy trinh ky thuat chuyen nganh hoa sinh” quy dinh ve dinh luong nong do con trong mau va co nhan dinh duoi 10,9mmol/lit la tri so binh thuong (tuong duong duoi 50 miligam/100mililit mau). tuy nhien, day chi la su phan loai cac muc nong do con tuong ung voi muc do bieu hien anh huong den suc khoe, tinh mang theo chuyen mon y te, khong dong nghia voi cach hieu duoi muc neu tren la nong do con ma nguoi binh thuong co trong co the. tinh tiet “trong tinh trang co su dung ruou, bia ma trong mau hoac hoi tho co nong do con vuot qua muc quy dinh (...)” la tinh tiet tang nang dinh khung quy dinh tai diem a khoan 2 dieu 260 bo luat hinh su. de ap dung tinh tiet nay thi phai co chung cu, tai lieu chung minh tai thoi diem gay tai nan nguoi pham toi co su dung ruou, bia va co nong do con trong mau hoac hoi tho vuot qua muc quy dinh. do do, mac du trong ket qua xet nghiem co nong do con trong mau la 6,674mmol/l nhung nguoi pham toi khai nhan khong su dung ruou, bia va khong co can cu nao khac xac dinh nguoi pham toi co su dung ruou, bia vuot qua muc quy dinh khi tham gia giao thong, nen chua du co so ap dung tinh tiet tang nang dinh khung quy dinh tai diem a khoan 2 dieu 260 bo luat hinh su doi voi nguoi pham toi. 2. noi dung thu hai: “ve quy dinh xet tha tu truoc thoi han co dieu kien “khong anh huong den an ninh trat tu, an toan xa hoi” theo quy dinh tai khoan 7 dieu 2 nghi quyet so 01/2018/nq-hdtp huong dan viec ap dung dieu 66 va dieu 106 cua bo luat hinh su. cu tri cho rang viec xac dinh pham nhan neu duoc tha tu truoc thoi han co dieu kien co anh huong xau den tinh hinh an ninh trat tu hay khong khi hien nay chu yeu phu thuoc vao nhan dinh cua chinh quyen dia phuong, noi nguoi duoc tha tu truoc thoi han co dieu kien ve cu tru, ma chua co nhung can cu phap ly cu the gay kho khan trong viec ap dung trong thuc tien. mat khac, quy dinh phap luat hien hanh cung chua co quy dinh cu the doi voi co quan nao co trach nhiem va tham quyen xac minh cac dieu kien theo luat dinh nhu “khong anh huong den an ninh, trat tu an toan xa hoi” dieu nay gay ra rat nhieu kho khan khi tien hanh xem xet.” ve noi dung nay, chanh an toa an nhan dan toi cao xin tra loi nhu sau: theo quy dinh tai dieu 66 bo luat hinh su, nguoi dang chap hanh an phat tu co the duoc tha tu truoc thoi han khi co du cac dieu kien theo quy dinh tai khoan 1 va khoan 2 dieu nay, ma khong phai cu du cac dieu kien theo quy dinh neu tren la duoc tha tu truoc thoi han. tai khoan 7 dieu 2 nghi quyet so 01/2018/nq-hdtp ngay 24/4/2018 cua hoi dong tham phan toa an nhan dan toi cao huong dan “7. khi xet tha tu truoc thoi han co dieu kien phai xem xet than trong, chat che de bao dam viec tha tu truoc thoi han co dieu kien khong anh huong den an ninh, trat tu an toan xa hoi, dac biet la doi voi cac truong hop pham toi ve ma tuy, tham nhung, pham toi co to chuc, cac doi tuong chu muu, cam dau, chi huy, ngoan co, chong doi, con do, tai pham nguy hiem”. viec huong dan nay la de luu y voi cac co quan co tham quyen can phai can trong, ky cang trong viec xem xet tung truong hop tha tu truoc thoi han co dieu kien. boi le sau khi duoc tha tu, nguoi duoc tha tu truoc thoi han co dieu kien phai trinh dien va chiu su quan ly, giam sat, giao duc cua chinh quyen dia phuong (cu the la uy ban nhan dan cap xa) noi nguoi nay ve cu tru; do do, y kien cua chinh quyen dia phuong ve viec nguoi nay cu tru tai dia phuong co anh huong nhu the nao den an ninh, trat tu an toan xa hoi co y nghia quan trong, bao dam su phoi hop hieu qua giua cac co quan tu phap va chinh quyen dia phuong trong qua trinh thi hanh quyet dinh tha tu truoc thoi han co dieu kien. mac du, phap luat khong quy dinh cu the uy ban nhan dan cap xa la co quan co tham quyen nhan xet ve viec co hay khong co anh huong an ninh, trat tu an toan xa hoi, nhung theo quy dinh tai dieu 36 cua luat to chuc chinh quyen dia phuong thi chu tich uy ban nhan dan cap xa co nhiem vu, tham quyen la bao dam trat tu, an toan xa hoi, dau tranh, phong, chong toi pham va cac hanh vi vi pham phap luat khac; bao ho tinh mang, tu do, danh du, nhan pham, tai san, cac quyen va loi ich hop phap khac cua cong dan; thuc hien cac bien phap quan ly dan cu tren dia ban xa theo quy dinh cua phap luat. do do, uy ban nhan dan cap xa la co quan phu hop de nhan xet ve viec tha tu truoc thoi han co dieu kien doi voi mot truong hop cu the co anh huong den an ninh, trat tu an toan xa hoi hay khong. chanh an toa an nhan dan toi cao xin chan thanh cam on y kien gop y cua cu tri tinh binh duong. dong thoi, mong muon tiep tuc nhan duoc su quan tam cua cu tri va doan dai bieu quoc hoi tinh binh duong doi voi cong tac cua toa an, qua do, se giup toa an nhan dan toi cao de ra cac giai phap de nang cao hon nua hieu qua hoat dong cua toan he thong. tran trong./ chanh an nguyen hoa binh noi nhan: - nhu kinh gui; - ban dan nguyen uy ban thuong vu quoc hoi (de bao cao); - cong thong tin dien tu tandtc; - luu: vp, vu gdkt i (2bmtrg). muc 1 — can cu ap dung tinh tiet nong do con vuot qua muc quy dinh (qd 320/qd-byt) muc duoi 10,9 mmol/lit tai qd 320/qd-byt chi la phan loai y te, khong co nghia nguoi binh thuong co con tu nhien. tuy nhien, de ap dung tinh tiet dinh khung (diem b khoan 2 d.260 blhs 2015, nay la diem b khoan 2 d.247 blhs 2026) phai co chung cu chung minh nguoi pham toi su dung ruou, bia va nong do con vuot qua muc quy dinh. diem b khoan 2 muc 2 — co quan nhan xet dieu kien \"khong anh huong den antt, atxh\" khi xet tha tu truoc thoi han du phap luat chua chi dich danh co quan xac minh, theo dieu 36 luat to chuc chinh quyen dia phuong thi chu tich ubnd cap xa co trach nhiem bao dam antt tai dia phuong, nen ubnd cap xa la co quan phu hop de nhan xet viec tha tu truoc thoi han co dieu kien co anh huong den antt, atxh hay khong. khoan 1",
+  "contentSha256": "438b517962a63b23ee65cbe54ef9203eb75d0d519205842b005dab0c99650db2"
+}

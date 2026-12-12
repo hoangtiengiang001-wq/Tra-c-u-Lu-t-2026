@@ -1,0 +1,184 @@
+{
+  "ranAt": "2026-12-09T08:33:40.183746+00:00",
+  "sources": [
+    {
+      "id": "congbao_chinhphu",
+      "name": "Công báo điện tử nước CHXHCN Việt Nam (bản .docx chính thức)",
+      "adapter": "congbao",
+      "discovered": 61,
+      "checked": 26,
+      "staged": 8,
+      "skippedIrrelevant": 18,
+      "skippedDuplicate": 9,
+      "skippedNoText": 0,
+      "blockedAntiBot": false,
+      "gatedLinks": [],
+      "errors": []
+    },
+    {
+      "id": "vanban_chinhphu",
+      "name": "Hệ thống Văn bản quy phạm pháp luật — Cổng TTĐT Chính phủ (.pdf ký số)",
+      "adapter": "vanban_chinhphu",
+      "discovered": 50,
+      "checked": 2,
+      "staged": 0,
+      "skippedIrrelevant": 46,
+      "skippedDuplicate": 2,
+      "skippedNoText": 2,
+      "blockedAntiBot": false,
+      "gatedLinks": [],
+      "errors": []
+    },
+    {
+      "id": "vanban_bocongan",
+      "name": "Cổng TTĐT & Cơ sở dữ liệu văn bản Bộ Công an (.docx/.pdf công khai)",
+      "adapter": "bocongan",
+      "discovered": 5,
+      "checked": 3,
+      "staged": 0,
+      "skippedIrrelevant": 0,
+      "skippedDuplicate": 2,
+      "skippedNoText": 4,
+      "blockedAntiBot": false,
+      "gatedLinks": [],
+      "errors": []
+    },
+    {
+      "id": "vksndtc_qppl",
+      "name": "Cổng TTĐT Viện kiểm sát nhân dân tối cao (VBQPPL công khai)",
+      "adapter": "vksndtc",
+      "discovered": 10,
+      "checked": 10,
+      "staged": 0,
+      "skippedIrrelevant": 0,
+      "skippedDuplicate": 0,
+      "skippedNoText": 11,
+      "blockedAntiBot": false,
+      "gatedLinks": [],
+      "errors": []
+    },
+    {
+      "id": "thuvienphapluat",
+      "name": "Thư Viện Pháp Luật (công khai — dừng tự động nếu gặp Cloudflare chống bot)",
+      "adapter": "thuvienphapluat",
+      "discovered": 32,
+      "checked": 1,
+      "staged": 0,
+      "skippedIrrelevant": 30,
+      "skippedDuplicate": 0,
+      "skippedNoText": 0,
+      "blockedAntiBot": true,
+      "gatedLinks": [
+        {
+          "url": "https://thuvienphapluat.vn/van-ban/Trach-nhiem-hinh-su/Bo-luat-Hinh-su-2026-so-36-2026-QH16-713738.aspx",
+          "title": "Bộ luật Hình sự 2026"
+        }
+      ],
+      "errors": [
+        "Nguồn thuvienphapluat yêu cầu xác minh Cloudflare (HTTP 403) tại trang chi tiết — dừng quét tự động nguồn này (không vượt rào chống bot)."
+      ]
+    }
+  ],
+  "newlyStaged": [
+    {
+      "id": "ttlt-14-2026-ttlt-bca-bqp-vksndtc",
+      "code": "TTLT 14/2026/TTLT-BCA-BQP-VKSNDTC",
+      "title": "THÔNG TƯ LIÊN TỊCH Quy định trình tự, thủ tục tố tụng và quan hệ phối hợp trong giải quyết nguồn tin về tội phạm, khởi tố, điều tra, truy tố các vụ án vi phạm pháp luật về đất đai của tổ chức, cá nhân theo quy định tại Nghị quyết số 29/2026/QH16 của Quốc hội",
+      "lawEra": "current_2015",
+      "targetCodes": [
+        "blhs",
+        "bltths"
+      ],
+      "guidingCount": 0,
+      "source": "congbao_chinhphu",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-14-2026-ttlt-bca-bqp-vksndtc-470824.htm"
+    },
+    {
+      "id": "ttlt-13-2026-ttlt-bca-bqp-btp-tandtc-vksndtc",
+      "code": "TTLT 13/2026/TTLT-BCA-BQP-BTP-TANDTC-VKSNDTC",
+      "title": "THÔNG TƯ LIÊN TỊCH Quy định việc phối hợp trong số hóa hồ sơ, ký số, kết nối, chia sẻ dữ liệu trong hoạt động thi hành tạm giữ, tạm giam và cấm đi khỏi nơi cư trú; thi hành án hình sự tại cộng đồng; tái hòa nhập cộng đồng; hỗ trợ tư pháp; quản lý kho vật chứng và tài liệu, đồ vật",
+      "lawEra": "current_2015",
+      "targetCodes": [
+        "bltths"
+      ],
+      "guidingCount": 0,
+      "source": "congbao_chinhphu",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-13-2026-ttlt-bca-bqp-btp-tandtc-vksndtc-470679.htm"
+    },
+    {
+      "id": "ttlt-13-2026-ttlt-vksndtc-tandtc-bca-bqp-btp",
+      "code": "TTLT 13/2026/TTLT-VKSNDTC-TANDTC-BCA-BQP-BTP",
+      "title": "THÔNG TƯ LIÊN TỊCH Quy định phối hợp giữa các cơ quan thực hiện thống kê giám định tư pháp trong tố tụng hình sự",
+      "lawEra": "current_2015",
+      "targetCodes": [
+        "bltths"
+      ],
+      "guidingCount": 0,
+      "source": "congbao_chinhphu",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-13-2026-ttlt-vksndtc-tandtc-bca-bqp-btp-470416.htm"
+    },
+    {
+      "id": "ttlt-11-2026-ttlt-bca-tandtc-vksndtc-bqp-btp",
+      "code": "TTLT 11/2026/TTLT-BCA-TANDTC-VKSNDTC-BQP-BTP",
+      "title": "THÔNG TƯ LIÊN TỊCH Quy định về việc phối hợp tra cứu xác minh, trao đổi, cung cấp thông tin lý lịch tư pháp, thông tin liên quan đến người phạm tội",
+      "lawEra": "current_2015",
+      "targetCodes": [
+        "bltths"
+      ],
+      "guidingCount": 1,
+      "source": "congbao_chinhphu",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-11-2026-ttlt-bca-tandtc-vksndtc-bqp-btp-470075.htm"
+    },
+    {
+      "id": "ttlt-12-2026-ttlt-vksndtc-tandtc-bca-bqp-btp-bng",
+      "code": "TTLT 12/2026/TTLT-VKSNDTC-TANDTC-BCA-BQP-BTP-BNG",
+      "title": "THÔNG TƯ LIÊN TỊCH Quy định chi tiết một số điều của Luật Tương trợ tư pháp về hình sự và việc phối hợp giữa các cơ quan có thẩm quyền trong xử lý yêu cầu của nước ngoài về truy cứu trách nhiệm hình sự",
+      "lawEra": "current_2015",
+      "targetCodes": [
+        "blhs",
+        "bltths"
+      ],
+      "guidingCount": 1,
+      "source": "congbao_chinhphu",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-12-2026-ttlt-vksndtc-tandtc-bca-bqp-btp-bng-470113.htm"
+    },
+    {
+      "id": "ttlt-09-2026-ttlt-bca-bqp-bng-byt-tandtc-vksndtc",
+      "code": "TTLT 09/2026/TTLT-BCA-BQP-BNG-BYT-TANDTC-VKSNDTC",
+      "title": "THÔNG TƯ LIÊN TỊCH Quy định về việc phối hợp tổ chức thi hành án tử hình bằng tiêm thuốc độc",
+      "lawEra": "current_2015",
+      "targetCodes": [
+        "blhs",
+        "bltths"
+      ],
+      "guidingCount": 1,
+      "source": "congbao_chinhphu",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-09-2026-ttlt-bca-bqp-bng-byt-tandtc-vksndtc-470074.htm"
+    },
+    {
+      "id": "ttlt-08-2026-ttlt-bca-bqp-tandtc-vksndtc",
+      "code": "TTLT 08/2026/TTLT-BCA-BQP-TANDTC-VKSNDTC",
+      "title": "THÔNG TƯ LIÊN TỊCH Quy định phối hợp thực hiện một số quy định về tha tù trước thời hạn có điều kiện",
+      "lawEra": "current_2015",
+      "targetCodes": [
+        "blhs",
+        "bltths"
+      ],
+      "guidingCount": 2,
+      "source": "congbao_chinhphu",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-08-2026-ttlt-bca-bqp-tandtc-vksndtc-470073.htm"
+    },
+    {
+      "id": "nq-01-2024-nq-hdtp",
+      "code": "NQ 01/2024/NQ-HĐTP",
+      "title": "NGHỊ QUYẾT Hướng dẫn áp dụng một số quy định của pháp luật trong giải quyết vụ việcvề hôn nhân và gia đình ——————————",
+      "lawEra": "current_2015",
+      "targetCodes": [
+        "blhs"
+      ],
+      "guidingCount": 1,
+      "source": "congbao_chinhphu",
+      "sourceUrl": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2024-nq-hdtp-41972.htm"
+    }
+  ]
+}

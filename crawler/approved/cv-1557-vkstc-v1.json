@@ -1,0 +1,335 @@
+{
+  "id": "cv-1557-vkstc-v1",
+  "code": "CV 1557/VKSTC-V1",
+  "category": "nghi_quyet",
+  "docType": "cong_van_hd",
+  "docTypeLabel": "Công văn hướng dẫn",
+  "issuingBody": "Viện kiểm sát nhân dân tối cao",
+  "issuedDate": "2021-04-20",
+  "effectiveDate": "2021-04-20",
+  "effectiveStatus": "active",
+  "badge": "Hiệu lực từ 20/04/2021",
+  "title": "Công văn số 1557/VKSTC-V1 ngày 20/4/2021 về việc hướng dẫn nghiệp vụ áp dụng các điều 347, 348 và 349 BLHS",
+  "lawEra": "current_2015",
+  "lawEraLabel": "Áp dụng cho BLHS 2015 (đối chiếu Luật 2026)",
+  "targetLawEditions": {
+    "blhs": "2015"
+  },
+  "subtitle": "Viện kiểm sát nhân dân tối cao · Hiệu lực từ 20/04/2021 · Áp dụng cho BLHS 2015 (đối chiếu Luật 2026) · Liên kết 12 nội dung hướng dẫn tới 4 điều khoản BLHS/BLTTHS",
+  "sourceUrl": "local://1557_VKSTC-V1_471662.doc",
+  "targetCodes": [
+    "blhs"
+  ],
+  "guidingLinks": [
+    {
+      "targetCode": "blhs",
+      "articleId": "340",
+      "citedEdition": "2015",
+      "citedArticleNum": "348",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.1",
+      "sourceRef": "Mục 2.1 — Phân biệt Tội tổ chức, môi giới cho người khác xuất cảnh trái phép (Đ.348→340) với trốn đi nước ngoài",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Tổ chức, môi giới cho người khác xuất cảnh trái phép (Đ.348→340) là vì động cơ vụ lợi đưa người từ Việt Nam ra nước ngoài trái phép chỉ với mục đích đưa người khác qua biên giới (khác với mục đích trốn tránh pháp luật hoặc ở lại lao động, cư trú trái phép ở nước ngoài tại Đ.349→341).",
+      "excerpt": "Hành vi tổ chức, môi giới cho người khác xuất cảnh trái phép quy định tại Điều 348 BLHS là vì động cơ vụ lợi mà tổ chức, môi giới cho người khác từ Việt Nam ra nước ngoài trái phép chỉ với mục đích đưa người khác qua biên giới. Ví dụ: A được trả tiền để dẫn 03 người qua đường mòn khu vực biên giới Việt Nam sang Trung Quốc.\nCòn hành vi tổ chức, môi giới cho người khác trốn đi nước ngoài quy định tại Điều 349 BLHS là tổ chức, môi giới cho người khác ra khỏi lãnh thổ Việt Nam với mục đích để người đó trốn ra nước ngoài hoặc ở lại nước ngoài trái phép. Tổng kết thực tiễn thấy, người trốn đi nước ngoài chủ yếu nhằm trốn tránh pháp luật Việt Nam (trốn truy nã, trốn nợ,...) hoặc để lao động, cư trú trái phép ở nước ngoài...; người phạm tội thường thực hiện một chuỗi hành vi, như: Thỏa thuận với khách (chi phí, thời gian, địa điểm đi, đến, phương tiện, thủ đoạn trốn,...).\nVí dụ 1: A biết B đang bị cấm xuất cảnh, đã thuê người dẫn B qua đường mòn, lối mở để trốn sang Trung Quốc.\nVí dụ 2: C có mục đích đưa D đi Hàn Quốc để lao động bất hợp pháp nên đã làm thủ tục (thành lập Công ty, làm hồ sơ để D là nhân viên của Công ty, làm Visa cho D,...) để D đi Hàn Quốc và ở lại lao động bất hợp pháp."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "341",
+      "citedEdition": "2015",
+      "citedArticleNum": "349",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.1",
+      "sourceRef": "Mục 2.1 — Phân biệt Tội tổ chức, môi giới cho người khác trốn đi nước ngoài (Đ.349→341)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Tổ chức, môi giới cho người khác trốn đi nước ngoài (Đ.349→341) là đưa ra khỏi lãnh thổ VN với mục đích để người đó trốn ra nước ngoài hoặc ở lại nước ngoài trái phép (trốn truy nã, trốn nợ, lao động/cư trú bất hợp pháp...), thường có chuỗi hành vi thỏa thuận chi phí, phương tiện, thủ đoạn.",
+      "excerpt": "Hành vi tổ chức, môi giới cho người khác xuất cảnh trái phép quy định tại Điều 348 BLHS là vì động cơ vụ lợi mà tổ chức, môi giới cho người khác từ Việt Nam ra nước ngoài trái phép chỉ với mục đích đưa người khác qua biên giới. Ví dụ: A được trả tiền để dẫn 03 người qua đường mòn khu vực biên giới Việt Nam sang Trung Quốc.\nCòn hành vi tổ chức, môi giới cho người khác trốn đi nước ngoài quy định tại Điều 349 BLHS là tổ chức, môi giới cho người khác ra khỏi lãnh thổ Việt Nam với mục đích để người đó trốn ra nước ngoài hoặc ở lại nước ngoài trái phép. Tổng kết thực tiễn thấy, người trốn đi nước ngoài chủ yếu nhằm trốn tránh pháp luật Việt Nam (trốn truy nã, trốn nợ,...) hoặc để lao động, cư trú trái phép ở nước ngoài...; người phạm tội thường thực hiện một chuỗi hành vi, như: Thỏa thuận với khách (chi phí, thời gian, địa điểm đi, đến, phương tiện, thủ đoạn trốn,...).\nVí dụ 1: A biết B đang bị cấm xuất cảnh, đã thuê người dẫn B qua đường mòn, lối mở để trốn sang Trung Quốc.\nVí dụ 2: C có mục đích đưa D đi Hàn Quốc để lao động bất hợp pháp nên đã làm thủ tục (thành lập Công ty, làm hồ sơ để D là nhân viên của Công ty, làm Visa cho D,...) để D đi Hàn Quốc và ở lại lao động bất hợp pháp."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "339",
+      "citedEdition": "2015",
+      "citedArticleNum": "347",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.2",
+      "sourceRef": "Mục 2.2 — Tình tiết \"đã bị xử phạt hành chính về hành vi này\" tại Điều 347 (nay là Đ.339)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Điều 347 BLHS 2015 (nay là Đ.339 BLHS 2026) quy định 03 hành vi độc lập (xuất cảnh trái phép, nhập cảnh trái phép, ở lại Việt Nam trái phép), nên tình tiết \"đã bị xử phạt hành chính về hành vi này\" được hiểu là đã bị xử phạt hành chính về hành vi tương ứng.",
+      "excerpt": "Điều 347 BLHS quy định: “Người nào xuất cảnh, nhập cảnh trái phép hoặc ở lại Việt Nam trái phép, đã bị xử phạt hành chính về hành vi này mà còn vi phạm...”. Do Điều luật quy định 03 hành vi phạm tội độc lập (xuất cảnh trái phép, nhập cảnh trái phép, ở lại Việt Nam trái phép), nên tình tiết “đã bị xử phạt hành chính về hành vi này” được hiểu là đã bị xử phạt hành chính về hành vi tương ứng."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "340",
+      "citedEdition": "2015",
+      "citedArticleNum": "348",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.3",
+      "sourceRef": "Mục 2.3 — Thực hiện nhiều hành vi phạm tội quy định tại Điều 348 (nay là Đ.340)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Thực hiện nhiều hành vi độc lập mà mỗi hành vi đủ yếu tố cấu thành tội độc lập (VD: tổ chức xuất cảnh trái phép rồi lại tổ chức nhập cảnh trái phép) thì xử lý về nhiều tội; tổ chức nhập cảnh trái phép làm điều kiện để ở lại VN trái phép thì xử lý về \"Tội tổ chức cho người khác ở lại Việt Nam trái phép\".",
+      "excerpt": "Điều 348 BLHS quy định nhiều hành vi phạm tội khác nhau (tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại Việt Nam trái phép). Trường hợp thực hiện nhiều hành vi phạm tội độc lập mà mỗi hành vi đều cấu thành một tội độc lập thì xử lý về nhiều tội. Ví dụ 1: A tổ chức cho B xuất cảnh trái phép, sau đó A lại tổ chức cho B nhập cảnh trái phép, thì bị xử lý về 02 tội.\nTrường hợp người phạm tội có mục đích cho người khác ở lại Việt Nam trái phép nên đã tổ chức cho người đó nhập cảnh trái phép để ở lại Việt Nam (hành vi tổ chức nhập cảnh trái phép là điều kiện để thực hiện hành vi tổ chức ở lại Việt Nam trái phép), thì xem xét xử lý về “Tội tổ chức cho người khác ở lại Việt Nam trái phép”. Ví dụ 2: C có mục đích cho E ở lại Việt Nam trái phép nên đã tổ chức cho E nhập cảnh trái phép để E ở lại Việt Nam, thì C bị xử lý về “Tội tổ chức cho người khác ở lại Việt Nam trái phép” theo Điều 348 BLHS."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "340",
+      "citedEdition": "2015",
+      "citedArticleNum": "348",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.4",
+      "sourceRef": "Mục 2.4 — Tổ chức ở lại VN trái phép đối với người đã nhập cảnh hợp pháp hoặc trái phép",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Việc người được tổ chức đã nhập cảnh hợp pháp hay nhập cảnh trái phép vào Việt Nam không ảnh hưởng đến việc định tội đối với người tổ chức, môi giới cho người khác ở lại Việt Nam trái phép.",
+      "excerpt": "Việc người đã nhập cảnh hợp pháp hoặc nhập cảnh trái phép vào Việt Nam không ảnh hưởng đến việc định tội đối với người tổ chức, môi giới cho người khác ở lại Việt Nam trái phép."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "340",
+      "citedEdition": "2015",
+      "citedArticleNum": "348",
+      "citedClause": "Toàn điều",
+      "clause2026": "Toàn điều",
+      "clauseMatchNums": [],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.5",
+      "sourceRef": "Mục 2.5 — Xử lý phạm tội chưa đạt khi chưa đưa được người qua biên giới",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Tổ chức, môi giới xuất cảnh trái phép nhưng chưa đưa được qua biên giới đã bị phát hiện, bắt giữ: nếu đã thực hiện hành vi khách quan trong cấu thành tội phạm thì vẫn chịu TNHS ở giai đoạn phạm tội chưa đạt.",
+      "excerpt": "2.5. Việc xử lý hành vi tổ chức, môi giới cho người khác xuất cảnh trái phép (Điều 348 BLHS) hoặc tổ chức, môi giới cho người khác trốn đi nước ngoài (Điều 349 BLHS) nhưng chưa đưa được qua biên giới thì bị phát hiện, bắt giữ\nĐối với hành vi tổ chức, môi giới cho người khác xuất cảnh trái phép hoặc trốn đi nước ngoài nhưng chưa đưa được qua biên giới, thì tùy từng vụ việc cụ thể để đánh giá, phân loại, xử lý theo đúng quy định của pháp luật. Trường hợp chưa đưa được qua biên giới mà bị phát hiện, bắt giữ, nhưng người phạm tội đã thực hiện hành vi khách quan trong cấu thành tội phạm, thì vẫn phải chịu trách nhiệm hình sự trong trường hợp phạm tội chưa đạt."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "341",
+      "citedEdition": "2015",
+      "citedArticleNum": "349",
+      "citedClause": "Toàn điều",
+      "clause2026": "Toàn điều",
+      "clauseMatchNums": [],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.5",
+      "sourceRef": "Mục 2.5 — Xử lý phạm tội chưa đạt đối với hành vi tổ chức, môi giới trốn đi nước ngoài",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Chưa đưa được người qua biên giới đã bị phát hiện, bắt giữ nhưng đã thực hiện hành vi khách quan trong cấu thành tội phạm thì vẫn chịu TNHS trong trường hợp phạm tội chưa đạt.",
+      "excerpt": "2.5. Việc xử lý hành vi tổ chức, môi giới cho người khác xuất cảnh trái phép (Điều 348 BLHS) hoặc tổ chức, môi giới cho người khác trốn đi nước ngoài (Điều 349 BLHS) nhưng chưa đưa được qua biên giới thì bị phát hiện, bắt giữ\nĐối với hành vi tổ chức, môi giới cho người khác xuất cảnh trái phép hoặc trốn đi nước ngoài nhưng chưa đưa được qua biên giới, thì tùy từng vụ việc cụ thể để đánh giá, phân loại, xử lý theo đúng quy định của pháp luật. Trường hợp chưa đưa được qua biên giới mà bị phát hiện, bắt giữ, nhưng người phạm tội đã thực hiện hành vi khách quan trong cấu thành tội phạm, thì vẫn phải chịu trách nhiệm hình sự trong trường hợp phạm tội chưa đạt."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "340",
+      "citedEdition": "2015",
+      "citedArticleNum": "348",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.6",
+      "sourceRef": "Mục 2.6 — Đưa dẫn người đã nhập cảnh trái phép vào sâu trong nội địa Việt Nam",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Người được thuê biết trước việc nhập cảnh trái phép và tiếp nhận ý chí vì vụ lợi đưa vào sâu nội địa -> đồng phạm Tội tổ chức, môi giới nhập cảnh trái phép; biết rõ đã nhập cảnh trái phép và chở vào sâu nội địa để lưu trú, tìm việc làm -> Tội tổ chức cho người khác ở lại VN trái phép.",
+      "excerpt": "Trường hợp đưa dẫn người nhập cảnh trái phép đi sâu vào nội địa Việt Nam, thì tùy từng vụ việc cụ thể để đánh giá, phân loại, xử lý theo đúng quy định của pháp luật. Trường hợp người được thuê biết trước việc nhập cảnh trái phép vào Việt Nam, nhưng vì vụ lợi đã thoả thuận hoặc tiếp nhận ý chí của người tổ chức, môi giới, đưa dẫn người vào sâu trong nội địa Việt Nam, thì xử lý về “Tội tổ chức, môi giới cho người khác nhập cảnh trái phép” với vai trò đồng phạm. Trường hợp biết rõ người khác đã nhập cảnh trái phép vào Việt Nam, nhưng vì vụ lợi đã đưa dẫn người đó vào sâu trong nội địa Việt Nam để lưu trú, tìm việc làm, thì xem xét xử lý về “Tội tổ chức cho người khác ở lại Việt Nam trái phép”.\nVí dụ 1: A biết B sẽ tổ chức cho người nước ngoài nhập cảnh trái phép qua biên giới Lạng Sơn để vào Thành phố Hồ Chí Minh, nhưng vì vụ lợi vẫn giúp B đưa người nước ngoài từ Lạng Sơn vào Thành phố Hồ Chí Minh. Trường hợp này, A bị xử lý về “Tội tổ chức cho người khác nhập cảnh trái phép” với vai trò đồng phạm.\nVí dụ 2: C hành nghề lái xe ô tô Grab, biết rõ một số người Trung Quốc đã nhập cảnh trái phép vào Việt Nam và đang có nhu cầu đi từ khu vực biên giới vào TP. Hà Nội để tìm việc làm. Vì vụ lợi, C đồng ý chở các đối tượng này và bị bắt giữ trên đường. Trường hợp này, xem xét xử lý C về “Tội tổ chức cho người khác ở lại Việt Nam trái phép”."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "333",
+      "citedEdition": "2015",
+      "citedArticleNum": "341",
+      "citedClause": "Toàn điều",
+      "clause2026": "Toàn điều",
+      "clauseMatchNums": [],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.7",
+      "sourceRef": "Mục 2.7 — Làm giả, sử dụng tài liệu giả để tổ chức xuất, nhập cảnh trái phép xử lý nhiều tội",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Làm giả hoặc sử dụng con dấu, tài liệu giả để tổ chức, môi giới xuất/nhập cảnh/trốn đi nước ngoài xâm phạm nhiều khách thể khác nhau thì xử lý về nhiều tội (Đ.341→333 cùng Đ.348→340 hoặc Đ.349→341), vận dụng Mục I.10 CV 212/TANDTC-PC.",
+      "excerpt": "2.7. Về việc xử lý hành vi “Làm giả con dấu, tài liệu của cơ quan, tổ chức; sử dụng con dấu, tài liệu giả của cơ quan, tổ chức” (Điều 341 BLHS) của người tổ chức, môi giới cho người khác xuất, nhập cảnh hoặc ở lại Việt Nam trái phép, trốn đi nước ngoài hoặc ở lại nước ngoài trái phép\nTrường hợp người có hành vi làm giả con dấu, tài liệu hoặc giấy tờ khác của cơ quan, tổ chức hoặc sử dụng con dấu, tài liệu hoặc giấy tờ giả để tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại Việt Nam trái phép, trốn đi nước ngoài hoặc ở lại nước ngoài trái phép, thì tùy trường hợp cụ thể để phân loại, xử lý. Nếu hành vi xâm phạm nhiều khách thể khác nhau và cấu thành các tội phạm cụ thể thì xử lý về nhiều tội (vận dụng điểm 10 mục 1 phần I Công văn số 212/TANDTC-PC ngày 13/9/2019 của TAND tối cao về việc thông báo kết quả giải đáp trực tuyến một số vướng mắc trong xét xử)."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "340",
+      "citedEdition": "2015",
+      "citedArticleNum": "348",
+      "citedClause": "khoản 1",
+      "clause2026": "khoản 1",
+      "clauseMatchNums": [
+        "1"
+      ],
+      "clauseMatchPoints": [],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.8",
+      "sourceRef": "Mục 2.8 — Xác định yếu tố \"vụ lợi\" quy định tại khoản 1 Điều 348 (nay là Đ.340)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Yếu tố \"vụ lợi\" tại khoản 1 Điều 348 (nay là Đ.340) là động cơ nhằm đạt được lợi ích vật chất hoặc phi vật chất không chính đáng cho mình hoặc cơ quan, tổ chức, cá nhân khác (trường hợp phi vật chất phải chứng minh rõ để bảo đảm căn cứ buộc tội).",
+      "excerpt": "Yếu tố “vụ lợi” quy định tại khoản 1 Điều 348 BLHS là động cơ người phạm tội nhằm đạt được lợi ích vật chất hoặc phi vật chất không chính đáng cho mình hoặc cho cơ quan, tổ chức, cá nhân khác. Qua thực tiễn thấy, động cơ của người phạm tội chủ yếu vì lợi ích vật chất; trường hợp người phạm tội vì lợi ích phi vật chất thì cần phải chứng minh rõ lợi ích phi vật chất đó để bảo đảm việc buộc tội có căn cứ."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "340",
+      "citedEdition": "2015",
+      "citedArticleNum": "348",
+      "citedClause": "điểm đ khoản 2, điểm b khoản 3",
+      "clause2026": "điểm đ khoản 2, điểm b khoản 3",
+      "clauseMatchNums": [
+        "2",
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "đ",
+        "b"
+      ],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.9",
+      "sourceRef": "Mục 2.9 — Cách tính số tiền \"thu lợi bất chính\" tại Điều 348 (nay là Đ.340)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Số tiền đã chi thực tế và hợp lý cho việc tổ chức, môi giới như chi phí làm visa, mua vé máy bay, thuê dịch vụ vận tải... thì không tính vào số tiền đã thu lợi bất chính tại điểm đ khoản 2, điểm b khoản 3 Điều 348 (nay là Đ.340).",
+      "excerpt": "Trường hợp người phạm tội thu tiền để tổ chức, môi giới cho người khác xuất cảnh trái phép, nhập cảnh trái phép, ở lại Việt Nam trái phép hoặc trốn đi nước ngoài, đã chi phí một số khoản tiền thì tùy trường hợp cụ thể để xem xét, xác định là thu lợi bất chính quy định tại các điều 348 và 349 BLHS. Đối với số tiền đã chi thực tế và hợp lý cho việc tổ chức, môi giới như: Chi phí làm visa, mua vé máy bay, thuê dịch vụ vận tải,... thì không tính vào số tiền đã thu lợi bất chính."
+    },
+    {
+      "targetCode": "blhs",
+      "articleId": "341",
+      "citedEdition": "2015",
+      "citedArticleNum": "349",
+      "citedClause": "điểm đ khoản 2, điểm b khoản 3",
+      "clause2026": "điểm đ khoản 2, điểm b khoản 3",
+      "clauseMatchNums": [
+        "2",
+        "3"
+      ],
+      "clauseMatchPoints": [
+        "đ",
+        "b"
+      ],
+      "mappedFromOld": true,
+      "sectionAnchor": "Mục 2.9",
+      "sourceRef": "Mục 2.9 — Cách tính số tiền \"thu lợi bất chính\" tại Điều 349 (nay là Đ.341)",
+      "relation": "huong_dan_luat_hien_hanh",
+      "summary": "Các khoản chi thực tế và hợp lý như làm visa, mua vé máy bay, thuê dịch vụ vận tải... không tính vào số tiền đã thu lợi bất chính quy định tại điểm đ khoản 2, điểm b khoản 3 Điều 349 (nay là Đ.341).",
+      "excerpt": "Trường hợp người phạm tội thu tiền để tổ chức, môi giới cho người khác xuất cảnh trái phép, nhập cảnh trái phép, ở lại Việt Nam trái phép hoặc trốn đi nước ngoài, đã chi phí một số khoản tiền thì tùy trường hợp cụ thể để xem xét, xác định là thu lợi bất chính quy định tại các điều 348 và 349 BLHS. Đối với số tiền đã chi thực tế và hợp lý cho việc tổ chức, môi giới như: Chi phí làm visa, mua vé máy bay, thuê dịch vụ vận tải,... thì không tính vào số tiền đã thu lợi bất chính."
+    }
+  ],
+  "linkedArticles": [
+    {
+      "code": "blhs",
+      "num": "340",
+      "citedNum": "348",
+      "citedEdition": "2015",
+      "label": "Đ.348 (2015) → Đ.340 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "341",
+      "citedNum": "349",
+      "citedEdition": "2015",
+      "label": "Đ.349 (2015) → Đ.341 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "339",
+      "citedNum": "347",
+      "citedEdition": "2015",
+      "label": "Đ.347 (2015) → Đ.339 (BLHS 2026)"
+    },
+    {
+      "code": "blhs",
+      "num": "333",
+      "citedNum": "341",
+      "citedEdition": "2015",
+      "label": "Đ.341 (2015) → Đ.333 (BLHS 2026)"
+    }
+  ],
+  "tableRows": [],
+  "body": [
+    "VIỆN KIỂM SÁT NHÂN DÂN",
+    "TỐI CAO",
+    "-------",
+    "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "Độc lập - Tự do - Hạnh phúc",
+    "---------------",
+    "Số: 1557/VKSTC-V1",
+    "V/v Hướng dẫn nghiệp vụ áp dụng các điều 347, 348 và 349 BLHS",
+    "Hà Nội, ngày 20 tháng 4 năm 2021",
+    "Kính gửi: Viện kiểm sát nhân dân tỉnh, thành phố trực thuộc Trung ương",
+    "Thời gian qua, Viện kiểm sát nhân dân các cấp (VKSND) đã tích cực phối hợp với các cơ quan chức năng đấu tranh, phòng chống tội phạm trong lĩnh vực xuất cảnh, nhập cảnh, góp phần phòng chống dịch Covid-19 có hiệu quả. Tuy nhiên, quá trình áp dụng pháp luật để xử lý các tội phạm trong lĩnh vực này gặp một số khó khăn, vướng mắc.",
+    "Trên cơ sở báo cáo của VKSND địa phương, ý kiến tham gia của các đơn vị có liên quan thuộc VKSND tối cao (Vụ 1, Vụ 14), Bộ Công an (A09) và Tòa án nhân dân tối cao (Vụ Pháp chế và Quản lý khoa học), VKSND tối cao hướng dẫn nghiệp vụ như sau:",
+    "1. Đối với một số vấn đề chung",
+    "Tổng kết thực tiễn thấy, quá trình áp dụng xử lý tội phạm quy định tại các điều 347, 348 và 349 BLHS gặp một số khó khăn, vướng mắc, như: Cùng một hành vi đưa người từ Việt Nam ra nước ngoài trái phép, có địa phương khởi tố, xử lý về “Tội tổ chức, môi giới cho người khác xuất cảnh trái phép” theo Điều 348 BLHS, nhưng có địa phương lại khởi tố, xử lý về “Tội tổ chức, môi giới cho người khác trốn đi nước ngoài” theo Điều 349 BLHS; việc áp dụng tình tiết “đã bị xử phạt hành chính” trong “Tội vi phạm quy định về xuất cảnh, nhập cảnh; tội ở lại Việt Nam trái phép” (Điều 347 BLHS), việc xác định yếu tố “vụ lợi” (khoản 1 Điều 348 BLHS), “thu lợi bất chính” (điểm đ khoản 2, điểm b khoản 3 Điều 348 và điểm đ khoản 2, điểm b khoản 3 Điều 349 BLHS) hoặc việc áp dụng, xử lý trong trường hợp thực hiện nhiều hành vi phạm tội,... trong các điều luật trên chưa được nhận thức, áp dụng thống nhất.",
+    "Để áp dụng pháp luật thống nhất, căn cứ Nghị quyết số 41/2017/QH14 ngày 20/6/2017 của Quốc hội, Luật ban hành văn bản quy phạm pháp luật năm 2015, Viện kiểm sát nhân dân tối cao có văn bản kiến nghị Hội đồng thẩm phán Tòa án nhân dân tối cao hướng dẫn áp dụng theo thẩm quyền.",
+    "Trong khi chờ hướng dẫn của Hội đồng thẩm phán Tòa án nhân dân tối cao, để kịp thời tháo gỡ những khó khăn, vướng mắc, Viện kiểm sát nhân dân tối cao yêu cầu Viện kiểm sát nhân dân địa phương tăng cường công tác thực hành quyền công tố, kiểm sát việc giải quyết nguồn tin về tội phạm và các vụ án hình sự trong lĩnh vực xuất cảnh, nhập cảnh; kiên quyết xử lý hình sự những vụ việc có dấu hiệu tội phạm để răn đe và phòng ngừa vi phạm, tội phạm trong lĩnh vực này, góp phần phòng chống dịch Covid-19. Đối với các vụ việc phức tạp, có quan điểm khác nhau về đường lối xử lý, cần tổ chức họp liên ngành tố tụng để thống nhất hoặc thỉnh thị cấp trên, bảo đảm không làm oan người vô tội, không bỏ lọt tội phạm.",
+    "2. Một số vấn đề cụ thể",
+    "2.1. Phân biệt hành vi “tổ chức, môi giới cho người khác xuất cảnh trái phép” (Điều 348 BLHS) với hành vi “tổ chức, môi giới cho người khác trốn đi nước ngoài” (Điều 349 BLHS)",
+    "Hành vi tổ chức, môi giới cho người khác xuất cảnh trái phép quy định tại Điều 348 BLHS là vì động cơ vụ lợi mà tổ chức, môi giới cho người khác từ Việt Nam ra nước ngoài trái phép chỉ với mục đích đưa người khác qua biên giới. Ví dụ: A được trả tiền để dẫn 03 người qua đường mòn khu vực biên giới Việt Nam sang Trung Quốc.",
+    "Còn hành vi tổ chức, môi giới cho người khác trốn đi nước ngoài quy định tại Điều 349 BLHS là tổ chức, môi giới cho người khác ra khỏi lãnh thổ Việt Nam với mục đích để người đó trốn ra nước ngoài hoặc ở lại nước ngoài trái phép. Tổng kết thực tiễn thấy, người trốn đi nước ngoài chủ yếu nhằm trốn tránh pháp luật Việt Nam (trốn truy nã, trốn nợ,...) hoặc để lao động, cư trú trái phép ở nước ngoài...; người phạm tội thường thực hiện một chuỗi hành vi, như: Thỏa thuận với khách (chi phí, thời gian, địa điểm đi, đến, phương tiện, thủ đoạn trốn,...).",
+    "Ví dụ 1: A biết B đang bị cấm xuất cảnh, đã thuê người dẫn B qua đường mòn, lối mở để trốn sang Trung Quốc.",
+    "Ví dụ 2: C có mục đích đưa D đi Hàn Quốc để lao động bất hợp pháp nên đã làm thủ tục (thành lập Công ty, làm hồ sơ để D là nhân viên của Công ty, làm Visa cho D,...) để D đi Hàn Quốc và ở lại lao động bất hợp pháp.",
+    "2.2. Việc áp dụng tình tiết “đã bị xử phạt hành chính” trong “Tội vi phạm quy định về xuất cảnh, nhập cảnh; tội ở lại Việt Nam trái phép” (Điều 347 BLHS)",
+    "Điều 347 BLHS quy định: “Người nào xuất cảnh, nhập cảnh trái phép hoặc ở lại Việt Nam trái phép, đã bị xử phạt hành chính về hành vi này mà còn vi phạm...”. Do Điều luật quy định 03 hành vi phạm tội độc lập (xuất cảnh trái phép, nhập cảnh trái phép, ở lại Việt Nam trái phép), nên tình tiết “đã bị xử phạt hành chính về hành vi này” được hiểu là đã bị xử phạt hành chính về hành vi tương ứng.",
+    "2.3. Việc xử lý trong trường hợp thực hiện nhiều hành vi phạm tội quy định tại Điều 348 BLHS",
+    "Điều 348 BLHS quy định nhiều hành vi phạm tội khác nhau (tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại Việt Nam trái phép). Trường hợp thực hiện nhiều hành vi phạm tội độc lập mà mỗi hành vi đều cấu thành một tội độc lập thì xử lý về nhiều tội. Ví dụ 1: A tổ chức cho B xuất cảnh trái phép, sau đó A lại tổ chức cho B nhập cảnh trái phép, thì bị xử lý về 02 tội.",
+    "Trường hợp người phạm tội có mục đích cho người khác ở lại Việt Nam trái phép nên đã tổ chức cho người đó nhập cảnh trái phép để ở lại Việt Nam (hành vi tổ chức nhập cảnh trái phép là điều kiện để thực hiện hành vi tổ chức ở lại Việt Nam trái phép), thì xem xét xử lý về “Tội tổ chức cho người khác ở lại Việt Nam trái phép”. Ví dụ 2: C có mục đích cho E ở lại Việt Nam trái phép nên đã tổ chức cho E nhập cảnh trái phép để E ở lại Việt Nam, thì C bị xử lý về “Tội tổ chức cho người khác ở lại Việt Nam trái phép” theo Điều 348 BLHS.",
+    "2.4. Việc xử lý hành vi tổ chức, môi giới cho người khác ở lại Việt Nam trái phép (Điều 348 BLHS) đối với người đã nhập cảnh hợp pháp hoặc nhập cảnh trái phép",
+    "Việc người đã nhập cảnh hợp pháp hoặc nhập cảnh trái phép vào Việt Nam không ảnh hưởng đến việc định tội đối với người tổ chức, môi giới cho người khác ở lại Việt Nam trái phép.",
+    "2.5. Việc xử lý hành vi tổ chức, môi giới cho người khác xuất cảnh trái phép (Điều 348 BLHS) hoặc tổ chức, môi giới cho người khác trốn đi nước ngoài (Điều 349 BLHS) nhưng chưa đưa được qua biên giới thì bị phát hiện, bắt giữ",
+    "Đối với hành vi tổ chức, môi giới cho người khác xuất cảnh trái phép hoặc trốn đi nước ngoài nhưng chưa đưa được qua biên giới, thì tùy từng vụ việc cụ thể để đánh giá, phân loại, xử lý theo đúng quy định của pháp luật. Trường hợp chưa đưa được qua biên giới mà bị phát hiện, bắt giữ, nhưng người phạm tội đã thực hiện hành vi khách quan trong cấu thành tội phạm, thì vẫn phải chịu trách nhiệm hình sự trong trường hợp phạm tội chưa đạt.",
+    "2.6. Việc xử lý đối với trường hợp đưa người đã nhập cảnh trái phép vào sâu trong nội địa Việt Nam",
+    "Trường hợp đưa dẫn người nhập cảnh trái phép đi sâu vào nội địa Việt Nam, thì tùy từng vụ việc cụ thể để đánh giá, phân loại, xử lý theo đúng quy định của pháp luật. Trường hợp người được thuê biết trước việc nhập cảnh trái phép vào Việt Nam, nhưng vì vụ lợi đã thoả thuận hoặc tiếp nhận ý chí của người tổ chức, môi giới, đưa dẫn người vào sâu trong nội địa Việt Nam, thì xử lý về “Tội tổ chức, môi giới cho người khác nhập cảnh trái phép” với vai trò đồng phạm. Trường hợp biết rõ người khác đã nhập cảnh trái phép vào Việt Nam, nhưng vì vụ lợi đã đưa dẫn người đó vào sâu trong nội địa Việt Nam để lưu trú, tìm việc làm, thì xem xét xử lý về “Tội tổ chức cho người khác ở lại Việt Nam trái phép”.",
+    "Ví dụ 1: A biết B sẽ tổ chức cho người nước ngoài nhập cảnh trái phép qua biên giới Lạng Sơn để vào Thành phố Hồ Chí Minh, nhưng vì vụ lợi vẫn giúp B đưa người nước ngoài từ Lạng Sơn vào Thành phố Hồ Chí Minh. Trường hợp này, A bị xử lý về “Tội tổ chức cho người khác nhập cảnh trái phép” với vai trò đồng phạm.",
+    "Ví dụ 2: C hành nghề lái xe ô tô Grab, biết rõ một số người Trung Quốc đã nhập cảnh trái phép vào Việt Nam và đang có nhu cầu đi từ khu vực biên giới vào TP. Hà Nội để tìm việc làm. Vì vụ lợi, C đồng ý chở các đối tượng này và bị bắt giữ trên đường. Trường hợp này, xem xét xử lý C về “Tội tổ chức cho người khác ở lại Việt Nam trái phép”.",
+    "2.7. Về việc xử lý hành vi “Làm giả con dấu, tài liệu của cơ quan, tổ chức; sử dụng con dấu, tài liệu giả của cơ quan, tổ chức” (Điều 341 BLHS) của người tổ chức, môi giới cho người khác xuất, nhập cảnh hoặc ở lại Việt Nam trái phép, trốn đi nước ngoài hoặc ở lại nước ngoài trái phép",
+    "Trường hợp người có hành vi làm giả con dấu, tài liệu hoặc giấy tờ khác của cơ quan, tổ chức hoặc sử dụng con dấu, tài liệu hoặc giấy tờ giả để tổ chức, môi giới cho người khác xuất cảnh, nhập cảnh hoặc ở lại Việt Nam trái phép, trốn đi nước ngoài hoặc ở lại nước ngoài trái phép, thì tùy trường hợp cụ thể để phân loại, xử lý. Nếu hành vi xâm phạm nhiều khách thể khác nhau và cấu thành các tội phạm cụ thể thì xử lý về nhiều tội (vận dụng điểm 10 mục 1 phần I Công văn số 212/TANDTC-PC ngày 13/9/2019 của TAND tối cao về việc thông báo kết quả giải đáp trực tuyến một số vướng mắc trong xét xử).",
+    "2.8. Việc xác định yếu tố “vụ lợi” quy định tại Điều 348 BLHS",
+    "Yếu tố “vụ lợi” quy định tại khoản 1 Điều 348 BLHS là động cơ người phạm tội nhằm đạt được lợi ích vật chất hoặc phi vật chất không chính đáng cho mình hoặc cho cơ quan, tổ chức, cá nhân khác. Qua thực tiễn thấy, động cơ của người phạm tội chủ yếu vì lợi ích vật chất; trường hợp người phạm tội vì lợi ích phi vật chất thì cần phải chứng minh rõ lợi ích phi vật chất đó để bảo đảm việc buộc tội có căn cứ.",
+    "2.9. Việc xác định số tiền thu lợi bất chính quy định tại các điều 348 và 349 BLHS",
+    "Trường hợp người phạm tội thu tiền để tổ chức, môi giới cho người khác xuất cảnh trái phép, nhập cảnh trái phép, ở lại Việt Nam trái phép hoặc trốn đi nước ngoài, đã chi phí một số khoản tiền thì tùy trường hợp cụ thể để xem xét, xác định là thu lợi bất chính quy định tại các điều 348 và 349 BLHS. Đối với số tiền đã chi thực tế và hợp lý cho việc tổ chức, môi giới như: Chi phí làm visa, mua vé máy bay, thuê dịch vụ vận tải,... thì không tính vào số tiền đã thu lợi bất chính.",
+    "Trên đây là hướng dẫn nghiệp vụ của VKSND tối cao về xử lý tội phạm quy định tại các điều 347, 348 và 349 BLHS, đề nghị Viện kiểm sát nhân dân tỉnh thành phố trực thuộc Trung ương nghiên cứu, vận dụng thực hiện./.",
+    "TL.VIỆN TRƯỞNG",
+    "VỤ TRƯỞNG",
+    "VỤ THỰC HÀNH QUYỀN CÔNG TỐ",
+    "VÀ KIỂM SÁT ĐIỀU TRA ÁN AN NINH",
+    "Nguyễn Tiến Sơn",
+    "Nơi nhận:",
+    "- Như trên;",
+    "- Đ/c Viện trưởng VKSTC (để báo cáo);",
+    "- Đ/c Nguyễn Quang Dũng, PVT VKSTC (để báo cáo);",
+    "- A09 Bộ Công an;",
+    "- Vụ 1, Vụ PC& QLKH (TAND tối cao);",
+    "- Vụ 14, VP(VKSTC);",
+    "- Các phòng thuộc Vụ 1 VKSTC;",
+    "- Lưu: VT; P1, P3 (Vụ 1)."
+  ],
+  "searchKey": "cv 1557/vkstc-v1 cong van so 1557/vkstc-v1 ngay 20/4/2021 ve viec huong dan nghiep vu ap dung cac dieu 347, 348 va 349 blhs vien kiem sat nhan dan toi cao · hieu luc tu 20/04/2021 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 12 noi dung huong dan toi 4 dieu khoan blhs/bltths",
+  "bodySearch": "cv 1557/vkstc-v1 cong van so 1557/vkstc-v1 ngay 20/4/2021 ve viec huong dan nghiep vu ap dung cac dieu 347, 348 va 349 blhs vien kiem sat nhan dan toi cao · hieu luc tu 20/04/2021 · ap dung cho blhs 2015 (doi chieu luat 2026) · lien ket 12 noi dung huong dan toi 4 dieu khoan blhs/bltths cong van huong dan ap dung cho blhs 2015 (doi chieu luat 2026) vien kiem sat nhan dan toi cao ------- cong hoa xa hoi chu nghia viet nam doc lap - tu do - hanh phuc --------------- so: 1557/vkstc-v1 v/v huong dan nghiep vu ap dung cac dieu 347, 348 va 349 blhs ha noi, ngay 20 thang 4 nam 2021 kinh gui: vien kiem sat nhan dan tinh, thanh pho truc thuoc trung uong thoi gian qua, vien kiem sat nhan dan cac cap (vksnd) da tich cuc phoi hop voi cac co quan chuc nang dau tranh, phong chong toi pham trong linh vuc xuat canh, nhap canh, gop phan phong chong dich covid-19 co hieu qua. tuy nhien, qua trinh ap dung phap luat de xu ly cac toi pham trong linh vuc nay gap mot so kho khan, vuong mac. tren co so bao cao cua vksnd dia phuong, y kien tham gia cua cac don vi co lien quan thuoc vksnd toi cao (vu 1, vu 14), bo cong an (a09) va toa an nhan dan toi cao (vu phap che va quan ly khoa hoc), vksnd toi cao huong dan nghiep vu nhu sau: 1. doi voi mot so van de chung tong ket thuc tien thay, qua trinh ap dung xu ly toi pham quy dinh tai cac dieu 347, 348 va 349 blhs gap mot so kho khan, vuong mac, nhu: cung mot hanh vi dua nguoi tu viet nam ra nuoc ngoai trai phep, co dia phuong khoi to, xu ly ve “toi to chuc, moi gioi cho nguoi khac xuat canh trai phep” theo dieu 348 blhs, nhung co dia phuong lai khoi to, xu ly ve “toi to chuc, moi gioi cho nguoi khac tron di nuoc ngoai” theo dieu 349 blhs; viec ap dung tinh tiet “da bi xu phat hanh chinh” trong “toi vi pham quy dinh ve xuat canh, nhap canh; toi o lai viet nam trai phep” (dieu 347 blhs), viec xac dinh yeu to “vu loi” (khoan 1 dieu 348 blhs), “thu loi bat chinh” (diem d khoan 2, diem b khoan 3 dieu 348 va diem d khoan 2, diem b khoan 3 dieu 349 blhs) hoac viec ap dung, xu ly trong truong hop thuc hien nhieu hanh vi pham toi,... trong cac dieu luat tren chua duoc nhan thuc, ap dung thong nhat. de ap dung phap luat thong nhat, can cu nghi quyet so 41/2017/qh14 ngay 20/6/2017 cua quoc hoi, luat ban hanh van ban quy pham phap luat nam 2015, vien kiem sat nhan dan toi cao co van ban kien nghi hoi dong tham phan toa an nhan dan toi cao huong dan ap dung theo tham quyen. trong khi cho huong dan cua hoi dong tham phan toa an nhan dan toi cao, de kip thoi thao go nhung kho khan, vuong mac, vien kiem sat nhan dan toi cao yeu cau vien kiem sat nhan dan dia phuong tang cuong cong tac thuc hanh quyen cong to, kiem sat viec giai quyet nguon tin ve toi pham va cac vu an hinh su trong linh vuc xuat canh, nhap canh; kien quyet xu ly hinh su nhung vu viec co dau hieu toi pham de ran de va phong ngua vi pham, toi pham trong linh vuc nay, gop phan phong chong dich covid-19. doi voi cac vu viec phuc tap, co quan diem khac nhau ve duong loi xu ly, can to chuc hop lien nganh to tung de thong nhat hoac thinh thi cap tren, bao dam khong lam oan nguoi vo toi, khong bo lot toi pham. 2. mot so van de cu the 2.1. phan biet hanh vi “to chuc, moi gioi cho nguoi khac xuat canh trai phep” (dieu 348 blhs) voi hanh vi “to chuc, moi gioi cho nguoi khac tron di nuoc ngoai” (dieu 349 blhs) hanh vi to chuc, moi gioi cho nguoi khac xuat canh trai phep quy dinh tai dieu 348 blhs la vi dong co vu loi ma to chuc, moi gioi cho nguoi khac tu viet nam ra nuoc ngoai trai phep chi voi muc dich dua nguoi khac qua bien gioi. vi du: a duoc tra tien de dan 03 nguoi qua duong mon khu vuc bien gioi viet nam sang trung quoc. con hanh vi to chuc, moi gioi cho nguoi khac tron di nuoc ngoai quy dinh tai dieu 349 blhs la to chuc, moi gioi cho nguoi khac ra khoi lanh tho viet nam voi muc dich de nguoi do tron ra nuoc ngoai hoac o lai nuoc ngoai trai phep. tong ket thuc tien thay, nguoi tron di nuoc ngoai chu yeu nham tron tranh phap luat viet nam (tron truy na, tron no,...) hoac de lao dong, cu tru trai phep o nuoc ngoai...; nguoi pham toi thuong thuc hien mot chuoi hanh vi, nhu: thoa thuan voi khach (chi phi, thoi gian, dia diem di, den, phuong tien, thu doan tron,...). vi du 1: a biet b dang bi cam xuat canh, da thue nguoi dan b qua duong mon, loi mo de tron sang trung quoc. vi du 2: c co muc dich dua d di han quoc de lao dong bat hop phap nen da lam thu tuc (thanh lap cong ty, lam ho so de d la nhan vien cua cong ty, lam visa cho d,...) de d di han quoc va o lai lao dong bat hop phap. 2.2. viec ap dung tinh tiet “da bi xu phat hanh chinh” trong “toi vi pham quy dinh ve xuat canh, nhap canh; toi o lai viet nam trai phep” (dieu 347 blhs) dieu 347 blhs quy dinh: “nguoi nao xuat canh, nhap canh trai phep hoac o lai viet nam trai phep, da bi xu phat hanh chinh ve hanh vi nay ma con vi pham...”. do dieu luat quy dinh 03 hanh vi pham toi doc lap (xuat canh trai phep, nhap canh trai phep, o lai viet nam trai phep), nen tinh tiet “da bi xu phat hanh chinh ve hanh vi nay” duoc hieu la da bi xu phat hanh chinh ve hanh vi tuong ung. 2.3. viec xu ly trong truong hop thuc hien nhieu hanh vi pham toi quy dinh tai dieu 348 blhs dieu 348 blhs quy dinh nhieu hanh vi pham toi khac nhau (to chuc, moi gioi cho nguoi khac xuat canh, nhap canh hoac o lai viet nam trai phep). truong hop thuc hien nhieu hanh vi pham toi doc lap ma moi hanh vi deu cau thanh mot toi doc lap thi xu ly ve nhieu toi. vi du 1: a to chuc cho b xuat canh trai phep, sau do a lai to chuc cho b nhap canh trai phep, thi bi xu ly ve 02 toi. truong hop nguoi pham toi co muc dich cho nguoi khac o lai viet nam trai phep nen da to chuc cho nguoi do nhap canh trai phep de o lai viet nam (hanh vi to chuc nhap canh trai phep la dieu kien de thuc hien hanh vi to chuc o lai viet nam trai phep), thi xem xet xu ly ve “toi to chuc cho nguoi khac o lai viet nam trai phep”. vi du 2: c co muc dich cho e o lai viet nam trai phep nen da to chuc cho e nhap canh trai phep de e o lai viet nam, thi c bi xu ly ve “toi to chuc cho nguoi khac o lai viet nam trai phep” theo dieu 348 blhs. 2.4. viec xu ly hanh vi to chuc, moi gioi cho nguoi khac o lai viet nam trai phep (dieu 348 blhs) doi voi nguoi da nhap canh hop phap hoac nhap canh trai phep viec nguoi da nhap canh hop phap hoac nhap canh trai phep vao viet nam khong anh huong den viec dinh toi doi voi nguoi to chuc, moi gioi cho nguoi khac o lai viet nam trai phep. 2.5. viec xu ly hanh vi to chuc, moi gioi cho nguoi khac xuat canh trai phep (dieu 348 blhs) hoac to chuc, moi gioi cho nguoi khac tron di nuoc ngoai (dieu 349 blhs) nhung chua dua duoc qua bien gioi thi bi phat hien, bat giu doi voi hanh vi to chuc, moi gioi cho nguoi khac xuat canh trai phep hoac tron di nuoc ngoai nhung chua dua duoc qua bien gioi, thi tuy tung vu viec cu the de danh gia, phan loai, xu ly theo dung quy dinh cua phap luat. truong hop chua dua duoc qua bien gioi ma bi phat hien, bat giu, nhung nguoi pham toi da thuc hien hanh vi khach quan trong cau thanh toi pham, thi van phai chiu trach nhiem hinh su trong truong hop pham toi chua dat. 2.6. viec xu ly doi voi truong hop dua nguoi da nhap canh trai phep vao sau trong noi dia viet nam truong hop dua dan nguoi nhap canh trai phep di sau vao noi dia viet nam, thi tuy tung vu viec cu the de danh gia, phan loai, xu ly theo dung quy dinh cua phap luat. truong hop nguoi duoc thue biet truoc viec nhap canh trai phep vao viet nam, nhung vi vu loi da thoa thuan hoac tiep nhan y chi cua nguoi to chuc, moi gioi, dua dan nguoi vao sau trong noi dia viet nam, thi xu ly ve “toi to chuc, moi gioi cho nguoi khac nhap canh trai phep” voi vai tro dong pham. truong hop biet ro nguoi khac da nhap canh trai phep vao viet nam, nhung vi vu loi da dua dan nguoi do vao sau trong noi dia viet nam de luu tru, tim viec lam, thi xem xet xu ly ve “toi to chuc cho nguoi khac o lai viet nam trai phep”. vi du 1: a biet b se to chuc cho nguoi nuoc ngoai nhap canh trai phep qua bien gioi lang son de vao thanh pho ho chi minh, nhung vi vu loi van giup b dua nguoi nuoc ngoai tu lang son vao thanh pho ho chi minh. truong hop nay, a bi xu ly ve “toi to chuc cho nguoi khac nhap canh trai phep” voi vai tro dong pham. vi du 2: c hanh nghe lai xe o to grab, biet ro mot so nguoi trung quoc da nhap canh trai phep vao viet nam va dang co nhu cau di tu khu vuc bien gioi vao tp. ha noi de tim viec lam. vi vu loi, c dong y cho cac doi tuong nay va bi bat giu tren duong. truong hop nay, xem xet xu ly c ve “toi to chuc cho nguoi khac o lai viet nam trai phep”. 2.7. ve viec xu ly hanh vi “lam gia con dau, tai lieu cua co quan, to chuc; su dung con dau, tai lieu gia cua co quan, to chuc” (dieu 341 blhs) cua nguoi to chuc, moi gioi cho nguoi khac xuat, nhap canh hoac o lai viet nam trai phep, tron di nuoc ngoai hoac o lai nuoc ngoai trai phep truong hop nguoi co hanh vi lam gia con dau, tai lieu hoac giay to khac cua co quan, to chuc hoac su dung con dau, tai lieu hoac giay to gia de to chuc, moi gioi cho nguoi khac xuat canh, nhap canh hoac o lai viet nam trai phep, tron di nuoc ngoai hoac o lai nuoc ngoai trai phep, thi tuy truong hop cu the de phan loai, xu ly. neu hanh vi xam pham nhieu khach the khac nhau va cau thanh cac toi pham cu the thi xu ly ve nhieu toi (van dung diem 10 muc 1 phan i cong van so 212/tandtc-pc ngay 13/9/2019 cua tand toi cao ve viec thong bao ket qua giai dap truc tuyen mot so vuong mac trong xet xu). 2.8. viec xac dinh yeu to “vu loi” quy dinh tai dieu 348 blhs yeu to “vu loi” quy dinh tai khoan 1 dieu 348 blhs la dong co nguoi pham toi nham dat duoc loi ich vat chat hoac phi vat chat khong chinh dang cho minh hoac cho co quan, to chuc, ca nhan khac. qua thuc tien thay, dong co cua nguoi pham toi chu yeu vi loi ich vat chat; truong hop nguoi pham toi vi loi ich phi vat chat thi can phai chung minh ro loi ich phi vat chat do de bao dam viec buoc toi co can cu. 2.9. viec xac dinh so tien thu loi bat chinh quy dinh tai cac dieu 348 va 349 blhs truong hop nguoi pham toi thu tien de to chuc, moi gioi cho nguoi khac xuat canh trai phep, nhap canh trai phep, o lai viet nam trai phep hoac tron di nuoc ngoai, da chi phi mot so khoan tien thi tuy truong hop cu the de xem xet, xac dinh la thu loi bat chinh quy dinh tai cac dieu 348 va 349 blhs. doi voi so tien da chi thuc te va hop ly cho viec to chuc, moi gioi nhu: chi phi lam visa, mua ve may bay, thue dich vu van tai,... thi khong tinh vao so tien da thu loi bat chinh. tren day la huong dan nghiep vu cua vksnd toi cao ve xu ly toi pham quy dinh tai cac dieu 347, 348 va 349 blhs, de nghi vien kiem sat nhan dan tinh thanh pho truc thuoc trung uong nghien cuu, van dung thuc hien./. tl.vien truong vu truong vu thuc hanh quyen cong to va kiem sat dieu tra an an ninh nguyen tien son noi nhan: - nhu tren; - d/c vien truong vkstc (de bao cao); - d/c nguyen quang dung, pvt vkstc (de bao cao); - a09 bo cong an; - vu 1, vu pc& qlkh (tand toi cao); - vu 14, vp(vkstc); - cac phong thuoc vu 1 vkstc; - luu: vt; p1, p3 (vu 1). muc 2.1 — phan biet toi to chuc, moi gioi cho nguoi khac xuat canh trai phep (d.348→340) voi tron di nuoc ngoai to chuc, moi gioi cho nguoi khac xuat canh trai phep (d.348→340) la vi dong co vu loi dua nguoi tu viet nam ra nuoc ngoai trai phep chi voi muc dich dua nguoi khac qua bien gioi (khac voi muc dich tron tranh phap luat hoac o lai lao dong, cu tru trai phep o nuoc ngoai tai d.349→341). khoan 1 muc 2.1 — phan biet toi to chuc, moi gioi cho nguoi khac tron di nuoc ngoai (d.349→341) to chuc, moi gioi cho nguoi khac tron di nuoc ngoai (d.349→341) la dua ra khoi lanh tho vn voi muc dich de nguoi do tron ra nuoc ngoai hoac o lai nuoc ngoai trai phep (tron truy na, tron no, lao dong/cu tru bat hop phap...), thuong co chuoi hanh vi thoa thuan chi phi, phuong tien, thu doan. khoan 1 muc 2.2 — tinh tiet \"da bi xu phat hanh chinh ve hanh vi nay\" tai dieu 347 (nay la d.339) dieu 347 blhs 2015 (nay la d.339 blhs 2026) quy dinh 03 hanh vi doc lap (xuat canh trai phep, nhap canh trai phep, o lai viet nam trai phep), nen tinh tiet \"da bi xu phat hanh chinh ve hanh vi nay\" duoc hieu la da bi xu phat hanh chinh ve hanh vi tuong ung. khoan 1 muc 2.3 — thuc hien nhieu hanh vi pham toi quy dinh tai dieu 348 (nay la d.340) thuc hien nhieu hanh vi doc lap ma moi hanh vi du yeu to cau thanh toi doc lap (vd: to chuc xuat canh trai phep roi lai to chuc nhap canh trai phep) thi xu ly ve nhieu toi; to chuc nhap canh trai phep lam dieu kien de o lai vn trai phep thi xu ly ve \"toi to chuc cho nguoi khac o lai viet nam trai phep\". khoan 1 muc 2.4 — to chuc o lai vn trai phep doi voi nguoi da nhap canh hop phap hoac trai phep viec nguoi duoc to chuc da nhap canh hop phap hay nhap canh trai phep vao viet nam khong anh huong den viec dinh toi doi voi nguoi to chuc, moi gioi cho nguoi khac o lai viet nam trai phep. khoan 1 muc 2.5 — xu ly pham toi chua dat khi chua dua duoc nguoi qua bien gioi to chuc, moi gioi xuat canh trai phep nhung chua dua duoc qua bien gioi da bi phat hien, bat giu: neu da thuc hien hanh vi khach quan trong cau thanh toi pham thi van chiu tnhs o giai doan pham toi chua dat. toan dieu muc 2.5 — xu ly pham toi chua dat doi voi hanh vi to chuc, moi gioi tron di nuoc ngoai chua dua duoc nguoi qua bien gioi da bi phat hien, bat giu nhung da thuc hien hanh vi khach quan trong cau thanh toi pham thi van chiu tnhs trong truong hop pham toi chua dat. toan dieu muc 2.6 — dua dan nguoi da nhap canh trai phep vao sau trong noi dia viet nam nguoi duoc thue biet truoc viec nhap canh trai phep va tiep nhan y chi vi vu loi dua vao sau noi dia -> dong pham toi to chuc, moi gioi nhap canh trai phep; biet ro da nhap canh trai phep va cho vao sau noi dia de luu tru, tim viec lam -> toi to chuc cho nguoi khac o lai vn trai phep. khoan 1 muc 2.7 — lam gia, su dung tai lieu gia de to chuc xuat, nhap canh trai phep xu ly nhieu toi lam gia hoac su dung con dau, tai lieu gia de to chuc, moi gioi xuat/nhap canh/tron di nuoc ngoai xam pham nhieu khach the khac nhau thi xu ly ve nhieu toi (d.341→333 cung d.348→340 hoac d.349→341), van dung muc i.10 cv 212/tandtc-pc. toan dieu muc 2.8 — xac dinh yeu to \"vu loi\" quy dinh tai khoan 1 dieu 348 (nay la d.340) yeu to \"vu loi\" tai khoan 1 dieu 348 (nay la d.340) la dong co nham dat duoc loi ich vat chat hoac phi vat chat khong chinh dang cho minh hoac co quan, to chuc, ca nhan khac (truong hop phi vat chat phai chung minh ro de bao dam can cu buoc toi). khoan 1 muc 2.9 — cach tinh so tien \"thu loi bat chinh\" tai dieu 348 (nay la d.340) so tien da chi thuc te va hop ly cho viec to chuc, moi gioi nhu chi phi lam visa, mua ve may bay, thue dich vu van tai... thi khong tinh vao so tien da thu loi bat chinh tai diem d khoan 2, diem b khoan 3 dieu 348 (nay la d.340). diem d khoan 2, diem b khoan 3 muc 2.9 — cach tinh so tien \"thu loi bat chinh\" tai dieu 349 (nay la d.341) cac khoan chi thuc te va hop ly nhu lam visa, mua ve may bay, thue dich vu van tai... khong tinh vao so tien da thu loi bat chinh quy dinh tai diem d khoan 2, diem b khoan 3 dieu 349 (nay la d.341). diem d khoan 2, diem b khoan 3",
+  "contentSha256": "79bd7073cec2561aaa35d0c19705a035e2ed8c826a2a796921bff6e1051f246b"
+}

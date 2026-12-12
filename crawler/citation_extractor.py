@@ -9,6 +9,7 @@ import hashlib
 import html
 import json
 import re
+import struct
 import unicodedata
 import xml.etree.ElementTree as ET
 import zipfile
@@ -74,7 +75,8 @@ def load_valid_article_ids() -> dict:
     return {code: set(info["by_id"].keys()) | set(info["by_num"].keys()) for code, info in reg.items()}
 
 
-def _extract_docx_paragraph(p, ns: dict) -> str:
+def _extract_docx_paragraph_lines(p, ns: dict) -> list:
+    lines = []
     runs = []
     for r in p.findall(".//w:r", ns):
         va = r.find("./w:rPr/w:vertAlign", ns)
@@ -87,14 +89,50 @@ def _extract_docx_paragraph(p, ns: dict) -> str:
             elif tag == "tab":
                 parts.append(" ")
             elif tag == "br":
-                parts.append(" ")
+                parts.append("\n")
         txt = "".join(parts)
         if not txt:
             continue
         if is_sup and re.fullmatch(r"[\[\]\d,\s]+", txt.strip()):
             continue
         runs.append(txt)
-    return norm_viet("".join(runs))
+    joined = "".join(runs)
+    for ln in joined.splitlines():
+        cleaned = norm_viet(ln)
+        if cleaned:
+            lines.append(cleaned)
+    return lines
+
+
+def _extract_docx_paragraph(p, ns: dict) -> str:
+    return norm_viet(" ".join(_extract_docx_paragraph_lines(p, ns)))
+
+
+def _emit_table_row_paragraphs(cells_lines: list, paras: list) -> None:
+    """Emit structured letterhead/signature table rows cleanly as separate lines, or data rows joined by ' · '."""
+    non_empty = [c for c in cells_lines if c]
+    if not non_empty:
+        return
+    flat = " ".join(" ".join(c) for c in non_empty)
+    is_letterhead = bool(
+        re.search(r"CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM|Độc lập\s*-\s*Tự do|^\s*Số\s*:|^\s*Kính\s+gửi\s*:", flat, flags=re.I)
+    )
+    is_footer_sig = bool(re.search(r"\bNơi\s+nhận\s*:", flat, flags=re.I))
+    if is_footer_sig and len(non_empty) >= 2:
+        # Put signature cell(s) before "Nơi nhận:" so footer parser cleanly separates signLines & recipients
+        noi_cells = [c for c in non_empty if any(re.match(r"^Nơi\s+nhận\s*:", ln, flags=re.I) for ln in c)]
+        sig_cells = [c for c in non_empty if c not in noi_cells]
+        for c in sig_cells:
+            paras.extend(c)
+        for c in noi_cells:
+            paras.extend(c)
+        return
+    if is_letterhead:
+        for c in non_empty:
+            paras.extend(c)
+        return
+    row_cells = [" ".join(c) for c in non_empty]
+    paras.append(" · ".join(row_cells))
 
 
 def _iter_docx_blocks(container, ns: dict, paras: list) -> None:
@@ -106,19 +144,133 @@ def _iter_docx_blocks(container, ns: dict, paras: list) -> None:
                 paras.append(line)
         elif tag == "tbl":
             for tr in child.findall("./w:tr", ns):
-                row_cells = []
+                cells_lines = []
                 for tc in tr.findall("./w:tc", ns):
-                    cell_parts = [
-                        _extract_docx_paragraph(cp, ns)
-                        for cp in tc.findall(".//w:p", ns)
-                    ]
-                    cell_txt = " ".join(c for c in cell_parts if c)
-                    if cell_txt:
-                        row_cells.append(cell_txt)
-                if row_cells:
-                    paras.append(" · ".join(row_cells))
+                    cp_lines = []
+                    for cp in tc.findall(".//w:p", ns):
+                        cp_lines.extend(_extract_docx_paragraph_lines(cp, ns))
+                    if cp_lines:
+                        cells_lines.append(cp_lines)
+                _emit_table_row_paragraphs(cells_lines, paras)
         else:
             _iter_docx_blocks(child, ns, paras)
+
+
+def _clean_doc_fields(raw_text: str) -> str:
+    """Resolve Word binary field codes (\x13 instr \x14 display \x15) cleanly."""
+    # Footnote link fields -> keep clean [num] marker (with a leading space if inline)
+    def _repl_field(m):
+        instr = m.group(1) or ""
+        disp = (m.group(2) or "").strip()
+        if re.search(r"_ftnref\d+", instr, flags=re.I):
+            num = disp.strip("[] ")
+            return f"[{num}] " if num else ""
+        if re.search(r"_ftn\d+", instr, flags=re.I):
+            num = disp.strip("[] ")
+            return f" [{num}]" if num else ""
+        if re.search(r"\bHYPERLINK\b", instr, flags=re.I):
+            return disp
+        return disp
+
+    out = re.sub(r"\x13([^\x14\x15]*)\x14([^\x15]*)\x15", _repl_field, raw_text)
+    out = re.sub(r"\x13[^\x15]*\x15", "", out)
+    out = re.sub(r"[\x01-\x06\x08\x0c\x0e-\x1f]", "", out)
+    return out
+
+
+def _extract_doc_ole_paragraphs(path: Path) -> list:
+    """Extract clean paragraphs from a Word 97-2003 OLE binary (.doc) file (or HTML/text .doc fallback)."""
+    try:
+        import olefile
+    except ImportError as exc:
+        raise RuntimeError("Thiếu thư viện 'olefile' để đọc tệp .doc nhị phân.") from exc
+
+    if not olefile.isOleFile(str(path)):
+        raw = path.read_text(encoding="utf-8", errors="ignore")
+        if "<html" in raw.lower() or "<p" in raw.lower():
+            raw = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", " ", raw, flags=re.I)
+            raw = re.sub(r"</(p|div|li|tr|h[1-6]|br)\s*>", "\n", raw, flags=re.I)
+            raw = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+        return [norm_viet(ln) for ln in raw.splitlines() if norm_viet(ln)]
+
+    ole = olefile.OleFileIO(str(path))
+    try:
+        ws = ole.openstream("WordDocument").read()
+        flags = struct.unpack_from("<H", ws, 0x000A)[0]
+        tbl_name = "1Table" if (flags & 0x0200) else "0Table"
+        tbl = ole.openstream(tbl_name).read()
+        fc_clx, lcb_clx = struct.unpack_from("<II", ws, 0x01A2)
+        clx = tbl[fc_clx:fc_clx + lcb_clx]
+
+        idx = 0
+        plc = b""
+        while idx < len(clx):
+            clxt = clx[idx]
+            if clxt == 0x01:
+                cb_grpprl = struct.unpack_from("<H", clx, idx + 1)[0]
+                idx += 3 + cb_grpprl
+            elif clxt == 0x02:
+                lcb = struct.unpack_from("<I", clx, idx + 1)[0]
+                plc = clx[idx + 5:idx + 5 + lcb]
+                break
+            else:
+                break
+        if not plc:
+            raise ValueError(f"Không đọc được PieceTable trong tệp .doc '{path.name}'.")
+
+        n = (len(plc) - 4) // 12
+        cps = struct.unpack_from(f"<{n + 1}I", plc, 0)
+        pcds_off = (n + 1) * 4
+        chunks = []
+        for i in range(n):
+            cnt = cps[i + 1] - cps[i]
+            _, fc_raw, _ = struct.unpack_from("<HIH", plc, pcds_off + i * 8)
+            fc = fc_raw & 0x3FFFFFFF
+            if fc_raw & 0x40000000:
+                chunks.append(ws[fc // 2:fc // 2 + cnt].decode("cp1252", errors="replace"))
+            else:
+                chunks.append(ws[fc:fc + cnt * 2].decode("utf-16-le", errors="replace"))
+
+        ccp_text = struct.unpack_from("<I", ws, 0x004C)[0]
+        main_raw = "".join(chunks)[:ccp_text]
+    finally:
+        ole.close()
+
+    cleaned = _clean_doc_fields(main_raw)
+    paras = []
+    # In MS-DOC, table rows end with \x07\r?\x07 (or end-of-cell \x07 followed by row-end \x07).
+    # Split lines carefully on \r while preserving table row boundaries.
+    row_cells = []
+    for block in cleaned.split("\r"):
+        if "\x07" in block:
+            parts = block.split("\x07")
+            for idx_p, part in enumerate(parts):
+                sub_lines = [norm_viet(ln) for ln in part.replace("\x0b", "\n").splitlines()]
+                sub_lines = [ln for ln in sub_lines if ln]
+                if idx_p < len(parts) - 1:
+                    if sub_lines:
+                        row_cells.append(sub_lines)
+                    elif idx_p == len(parts) - 2 and row_cells:
+                        # Row terminator \x07\x07
+                        _emit_table_row_paragraphs(row_cells, paras)
+                        row_cells = []
+                else:
+                    if sub_lines:
+                        row_cells.append(sub_lines)
+            if block.endswith("\x07\x07") or (len(parts) >= 2 and parts[-1] == "" and parts[-2] == ""):
+                _emit_table_row_paragraphs(row_cells, paras)
+                row_cells = []
+        else:
+            if row_cells:
+                _emit_table_row_paragraphs(row_cells, paras)
+                row_cells = []
+            for sub in block.replace("\x0b", "\n").splitlines():
+                ln = norm_viet(sub)
+                if ln:
+                    paras.append(ln)
+    if row_cells:
+        _emit_table_row_paragraphs(row_cells, paras)
+    return paras
 
 
 _PDF_STRUCTURAL_START_RE = re.compile(
@@ -212,6 +364,8 @@ def _ocr_pdf_if_available(path: Path) -> list:
 
 def extract_text_from_file(path: Path) -> list:
     ext = path.suffix.lower()
+    if ext == ".doc":
+        return _extract_doc_ole_paragraphs(path)
     if ext == ".docx":
         with zipfile.ZipFile(path) as zf:
             doc = ET.fromstring(zf.read("word/document.xml"))
@@ -271,13 +425,14 @@ def _parse_vn_date(text: str, prefix_regex: str = "") -> tuple:
 
 def detect_doc_metadata(paragraphs: list) -> dict:
     top = "\n".join(paragraphs[:45])
-    # Extract official number (Số: 12/2027/NĐ-CP, Số: 14/2026/TTLT-BCA- BQP -VKSNDTC, etc.)
+    # Extract official number (Số: 12/2027/NĐ-CP, Số: 14/2026/TTLT-BCA- BQP -VKSNDTC, Số: 300/TANDTC-V1, etc.)
     m_num = re.search(
-        r"(?:Số|Nghị quyết số|Nghị định số|Thông tư(?:\s+liên\s+tịch)?\s+số|Quyết định số|Công văn số|Chỉ thị số)\s*:?\s*([0-9]+(?:/[0-9]{4})?/[A-ZĐ0-9](?:[A-ZĐ0-9/&]|\s*-\s*[A-ZĐ0-9/&])*)",
+        r"(?:Số|Nghị quyết số|Nghị định số|Thông tư(?:\s+liên\s+tịch)?\s+số|Quyết định số|Công văn số|Chỉ thị số)\s*:?\s*([0-9]+(?:/[0-9]{4})?/[A-ZĐ0-9](?:[A-ZĐ0-9&]|\s*-\s*[A-ZĐ0-9&])*)",
         top,
         flags=re.I,
     )
     doc_code = re.sub(r"\s*-\s*", "-", m_num.group(1)).strip().rstrip("/-") if m_num else ""
+    doc_code = re.sub(r"\s+(?:V/v|Về)\b.*$", "", doc_code, flags=re.I).strip()
 
     doc_type = "van_ban_hd"
     doc_type_label = "Văn bản hướng dẫn thi hành"
@@ -305,6 +460,7 @@ def detect_doc_metadata(paragraphs: list) -> dict:
         doc_type, doc_type_label = "an_le", "Án lệ TANDTC"
 
     preamble_pre_art1 = []
+    letterhead_lines = []
     for p in paragraphs[:25]:
         if re.match(r"^(?:Chương\s+[IVXLCDM]+|Điều\s+1\b)", p, flags=re.I):
             break
@@ -312,9 +468,12 @@ def detect_doc_metadata(paragraphs: list) -> dict:
             break
         if not re.match(r"^(?:căn cứ|theo đề nghị)\b", p, flags=re.I):
             preamble_pre_art1.append(p)
+        if not letterhead_lines or not re.match(r"^(?:Số|Kính gửi|V/v|Về việc|Ngày|1\.)\b", p, flags=re.I):
+            if len(letterhead_lines) < 5 and not re.match(r"^(?:CỘNG HÒA|Độc lập|[-–—]{3,})", p, flags=re.I):
+                letterhead_lines.append(p)
     issuing_scope = "\n".join(preamble_pre_art1 or paragraphs[:10]).lower()
-    matched_bodies = []
-    for body_cand in [
+    letterhead_scope = "\n".join(letterhead_lines).lower()
+    body_cands = [
         "Hội đồng Thẩm phán Tòa án nhân dân tối cao",
         "Tòa án nhân dân tối cao",
         "Viện kiểm sát nhân dân tối cao",
@@ -326,13 +485,25 @@ def detect_doc_metadata(paragraphs: list) -> dict:
         "Bộ Quốc phòng",
         "Bộ Tài chính",
         "Bộ Nông nghiệp và Phát triển nông thôn",
-    ]:
-        if body_cand.lower() in issuing_scope:
-            if body_cand == "Tòa án nhân dân tối cao" and "Hội đồng Thẩm phán Tòa án nhân dân tối cao" in matched_bodies:
-                continue
-            if body_cand == "Quốc hội" and "Ủy ban Thường vụ Quốc hội" in matched_bodies:
-                continue
-            matched_bodies.append(body_cand)
+    ]
+    def _find_bodies(scope_str: str) -> list:
+        norm_scope = re.sub(r"\s+", " ", scope_str)
+        hits = []
+        for bc in body_cands:
+            pos = norm_scope.find(bc.lower())
+            if pos >= 0:
+                hits.append((pos, bc))
+        hits.sort(key=lambda t: t[0])
+        out = [bc for _, bc in hits]
+        if "Hội đồng Thẩm phán Tòa án nhân dân tối cao" in out and "Tòa án nhân dân tối cao" in out:
+            out = [b for b in out if b != "Tòa án nhân dân tối cao"]
+        if "Ủy ban Thường vụ Quốc hội" in out and "Quốc hội" in out:
+            out = [b for b in out if b != "Quốc hội"]
+        return out
+
+    matched_bodies = _find_bodies(letterhead_scope) if doc_type == "cong_van_hd" else []
+    if not matched_bodies:
+        matched_bodies = _find_bodies(issuing_scope)
     if doc_type == "thong_tu_lt" and len(matched_bodies) >= 2:
         issuing_body = "Liên ngành: " + " - ".join(matched_bodies[:5])
     elif matched_bodies:
@@ -390,7 +561,13 @@ def detect_doc_metadata(paragraphs: list) -> dict:
                 title = f"{title}{amend_note}"
             break
         if re.match(r"^(v/v|về việc)\b", p, flags=re.I):
-            title = (f"Công văn {doc_code} " if doc_code else "") + p
+            sub_clean = re.sub(r"\s+·\s+.*$", "", p).strip()
+            title = (f"Công văn {doc_code} " if doc_code else "") + sub_clean
+            break
+        m_inline_vv = re.search(r"\b(V/v\b[:\s].+|Về việc\b\s+.+)$", p, flags=re.I)
+        if doc_type == "cong_van_hd" and m_inline_vv:
+            sub_clean = re.sub(r"\s+·\s+.*$", "", m_inline_vv.group(1)).strip()
+            title = (f"Công văn {doc_code} " if doc_code else "") + sub_clean
             break
     if not title:
         title = paragraphs[0][:180] if paragraphs else "Văn bản hướng dẫn thi hành"
@@ -512,29 +689,41 @@ def extract_targets_and_links(
     seen = set()
 
     law_scan_re = re.compile(
-        r"(Luật\s+Tổ\s+chức\s+cơ\s+quan\s+điều\s+tra\s+hình\s+sự(?:\s+năm\s+\d{4})?|Luật\s+(?:TC)?CQĐT(?:HS)?|"
+        r"(Luật\s+Tổ\s+chức\s+cơ\s+quan\s+điều\s+tra\s+hình\s+sự(?:\s+năm\s+(?!1999|2003)\d{4})?|Luật\s+(?:TC)?CQĐT(?:HS)?|"
         r"Bộ\s+luật\s+Tố\s+tụng\s+hình\s+sự(?:\s+năm\s+\d{4})?|\bBLTTHS\b|"
         r"Bộ\s+luật\s+Hình\s+sự(?:\s+năm\s+\d{4})?|\bBLHS\b|"
         r"Luật\s+Xử\s+lý\s+vi\s+phạm\s+hành\s+chính(?:\s+năm\s+\d{4})?|Luật\s+XLVPHC)",
         flags=re.I,
     )
     ref_chunk_re = re.compile(
-        r"((?:(?:các\s+điều|điểm\s+[a-zđ]|khoản\s+\d+[a-z]?|chương\s+[ivxlcdm]+|mục\s+\d+|điều|và|[–\-]|,|\d+[a-z]?|[a-zđ](?=\s*(?:,|và\b)))\s*)+)$",
+        r"((?:(?:các\s+điều|điểm\s+[a-zđ]|khoản\s+\d+[a-z]?|chương\s+[ivxlcdm]+|mục\s+\d+|điều|và|hoặc|[–\-]|,|\d+[a-z]?|[a-zđ](?=\s*(?:,|và\b|hoặc\b)))\s*)+)$",
         flags=re.I,
     )
 
+    cur_roman = ""
     for p in paragraphs:
+        m_roman = re.match(r"^([IVX]{1,4})\.\s+(.+)$", p)
+        if m_roman and len(p) <= 130 and not p.endswith("."):
+            cur_roman = m_roman.group(1)
+        m_sub = re.match(r"^(\d+(?:\.\d+)?)\.\s+(.*)$", p)
         m_head = re.match(r"^(Điều\s+\d+[a-z]?)\.\s*(.*)$", p)
         scan_p = p
         if m_head:
             cur_src_ref = f"{m_head.group(1)} ({m_head.group(2)[:70]})".strip()
             scan_p = m_head.group(2).strip()
+        elif m_sub and len(p) <= 360 and (p.endswith(("?", ":")) or len(m_sub.group(2)) <= 160):
+            prefix_sec = f"{cur_roman}." if cur_roman else ""
+            cur_src_ref = f"Mục {prefix_sec}{m_sub.group(1)} ({m_sub.group(2)[:70]})".strip()
         if not scan_p or scan_p.lower().startswith("căn cứ "):
             continue
 
         prev_law_end = 0
         for m_law in law_scan_re.finditer(scan_p):
             law_str = m_law.group(1)
+            law_str_low = law_str.lower()
+            if "năm 1999" in law_str_low or "năm 2003" in law_str_low:
+                prev_law_end = m_law.end()
+                continue
             prefix = re.sub(r"\s+của\s*$", "", scan_p[prev_law_end:m_law.start()], flags=re.I)
             prev_law_end = m_law.end()
             m_ref = ref_chunk_re.search(prefix)
@@ -558,7 +747,6 @@ def extract_targets_and_links(
                 )
 
             # Determine which edition this specific citation refers to
-            law_str_low = law_str.lower()
             if "năm 2026" in law_str_low:
                 cited_edition = "2026"
             elif "năm 2015" in law_str_low:
@@ -568,10 +756,15 @@ def extract_targets_and_links(
             else:
                 cited_edition = target_editions.get(t_code, "2026")
 
+            # Extract clause/point prefix before "Điều" for clause-level specificity
+            m_clause_part = re.match(r"^(.*?)\b(?:các\s+)?điều\b", cite_phrase, flags=re.I)
+            cited_clause = m_clause_part.group(1).strip(" ,;-") if m_clause_part else ""
+            clause_match_nums = re.findall(r"\bkhoản\s+(\d+[a-z]?)", cited_clause, flags=re.I) if cited_clause else []
+
             # Strip clause/point/chapter markers before extracting article IDs and ranges
             clean_nums = re.sub(
-                r"\bkhoản\s+\d+[a-z]?(?:\s*(?:,|và)\s*(?:khoản\s+)?\d+[a-z]?)*|"
-                r"\bđiểm\s+[a-zđ](?:\s*(?:,|và)\s*(?:điểm\s+)?[a-zđ])*|"
+                r"\bkhoản\s+\d+[a-z]?(?:\s*(?:,|và|hoặc)\s*(?:khoản\s+)?\d+[a-z]?)*|"
+                r"\bđiểm\s+[a-zđ](?:\s*(?:,|và|hoặc)\s*(?:điểm\s+)?[a-zđ])*|"
                 r"\bchương\s+[ivxlcdm]+\b|\bmục\s+\d+\b",
                 " ",
                 cite_phrase,
@@ -614,11 +807,11 @@ def extract_targets_and_links(
                     else:
                         summary = f"Áp dụng cho Điều {anum} {old_lbl} (giữ nguyên số Điều {new_num} {new_lbl})."
 
-                key = (t_code, resolved_id, cur_src_ref, cited_edition, anum)
+                key = (t_code, resolved_id, cur_src_ref, cited_edition, anum, cited_clause)
                 if key in seen:
                     continue
                 seen.add(key)
-                links.append({
+                link_obj = {
                     "targetCode": t_code,
                     "articleId": resolved_id,
                     "citedEdition": cited_edition,
@@ -628,7 +821,12 @@ def extract_targets_and_links(
                     "relation": relation,
                     "summary": summary,
                     "excerpt": p[:380]
-                })
+                }
+                if cited_clause:
+                    link_obj["citedClause"] = cited_clause
+                if clause_match_nums:
+                    link_obj["clauseMatchNums"] = clause_match_nums
+                links.append(link_obj)
 
     if return_editions:
         return target_codes, links, target_editions
