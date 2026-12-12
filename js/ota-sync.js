@@ -6,10 +6,10 @@
   const ENDPOINT_KEY = 'tcl2026_ota_endpoint';
   const FALLBACK_DOCS_KEY = 'tcl2026_ota_docs_fallback';
   const FALLBACK_META_KEY = 'tcl2026_ota_meta_fallback';
-  const BASE_VERSION = '2026.12.3';
+  const BASE_VERSION = '2026.12.5';
   const BUNDLED_VERSION = BASE_VERSION;
-  const APP_VERSION = '2.3.0';
-  const APP_VERSION_CODE = 13;
+  const APP_VERSION = '2.3.1';
+  const APP_VERSION_CODE = 14;
   const OFFICIAL_OTA_URL = 'https://hoangtiengiang001-wq.github.io/Tra-c-u-Lu-t-2026/updates/manifest.json';
   const GITHUB_REPO = 'hoangtiengiang001-wq/Tra-c-u-Lu-t-2026';
   const GITHUB_RELEASE_API = `https://api.github.com/repos/${GITHUB_REPO}/releases/latest`;
@@ -110,18 +110,39 @@
         reject(new Error('IndexedDB unavailable'));
         return;
       }
-      const req = indexedDB.open(DB_NAME, DB_VER);
-      req.onupgradeneeded = (e) => {
-        const db = e.target.result;
-        if (!db.objectStoreNames.contains('docs')) {
-          db.createObjectStore('docs', { keyPath: 'id' });
-        }
-        if (!db.objectStoreNames.contains('meta')) {
-          db.createObjectStore('meta', { keyPath: 'key' });
-        }
+      let settled = false;
+      const fail = (err) => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        reject(err || new Error('IndexedDB open failed'));
       };
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => reject(req.error);
+      const timer = setTimeout(() => fail(new Error('IndexedDB open timed out')), 1500);
+      try {
+        const req = indexedDB.open(DB_NAME, DB_VER);
+        req.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains('docs')) {
+            db.createObjectStore('docs', { keyPath: 'id' });
+          }
+          if (!db.objectStoreNames.contains('meta')) {
+            db.createObjectStore('meta', { keyPath: 'key' });
+          }
+        };
+        req.onsuccess = () => {
+          if (settled) {
+            try { req.result.close(); } catch (_) {}
+            return;
+          }
+          settled = true;
+          clearTimeout(timer);
+          resolve(req.result);
+        };
+        req.onerror = () => fail(req.error);
+        req.onblocked = () => fail(new Error('IndexedDB open blocked'));
+      } catch (err) {
+        fail(err);
+      }
     });
     return dbPromise;
   }

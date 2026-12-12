@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
   "appName": "Tra cứu Luật 2026",
-  "version": "2026.12.3",
-  "publishedAt": "2026-12-09T08:38:07.345372+00:00",
+  "version": "2026.12.5",
+  "publishedAt": "2026-12-12T04:00:01.245684+00:00",
   "packs": [
     {
       "version": "2026.12.2",
@@ -43,6 +43,29 @@
       "targetCodes": [
         "blhs",
         "bltths"
+      ]
+    },
+    {
+      "version": "2026.12.4",
+      "url": "./updates/delta-2026.12.4.json",
+      "sha256": "475ea6f558cf1bb062bc1b4db170228352b44e69d24a23c49364b5f90ccbb6c8",
+      "sizeBytes": 1074084,
+      "docCount": 9,
+      "docCodes": [
+        "CV 45/TANDTC-PC",
+        "CV 64/TANDTC-PC",
+        "CV 212/TANDTC-PC",
+        "CV 233/TANDTC-PC",
+        "CV 89/TANDTC-PC",
+        "CV 136/TANDTC-PC",
+        "CV 1557/VKSTC-V1",
+        "CV 300/TANDTC-V1",
+        "CV 196/TANDTC-PC"
+      ],
+      "targetCodes": [
+        "blhs",
+        "bltths",
+        "xlvphc"
       ]
     }
   ],

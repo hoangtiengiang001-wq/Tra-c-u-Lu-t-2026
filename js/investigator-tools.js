@@ -842,25 +842,26 @@
       const ds = ctx.getDataset(it.code) || [];
       const full = ds.find((x) => x.id === it.id);
       const meta = ctx.CODE_META[it.code] || { pill: it.code, oldLabel: 'Bản cũ' };
-      const titleStr = full ? (it.code === 'docs' ? full.title : `${full.label}. ${full.title}`) : `${it.label}. ${it.title}`;
+      const isDocLike = it.code === 'docs' || it.code === 'anle';
+      const titleStr = full ? (isDocLike ? full.title : `${full.label}. ${full.title}`) : `${it.label}. ${it.title}`;
       const bodyParas = full ? (full.body || []).map((p) => `<p style="margin:0 0 5pt;text-align:justify;">${esc(p)}</p>`).join('') : '';
       const oldParas = full && full.oldBody ? full.oldBody.map((p) => `<p style="margin:0 0 5pt;text-align:justify;">${esc(p)}</p>`).join('') : '';
-      const compareHtml = (full && it.code !== 'docs' && full.oldBody && full.oldBody.length)
+      const compareHtml = (full && !isDocLike && full.oldBody && full.oldBody.length)
         ? `<table border="1" cellspacing="0" cellpadding="6" style="width:100%;border-collapse:collapse;font-size:11.5pt;margin-bottom:8pt;">
-            <tr style="background:#EAF4F0;font-weight:bold;">
+            <tr style="background:#FDF2F2;color:#8C0D14;font-weight:bold;">
               <td style="width:50%;">${esc(meta.oldLabel)} (Điều ${esc(full.oldNum || full.num)})</td>
               <td style="width:50%;">${esc(meta.pill)} (${esc(full.label)})</td>
             </tr>
             <tr><td valign="top">${oldParas}</td><td valign="top">${bodyParas || '<em>(Đã bãi bỏ)</em>'}</td></tr>
           </table>`
         : bodyParas;
-      const gEntries = (full && it.code !== 'docs') ? ctx.getArticleGuidingEntries(it.code, full.id) : [];
+      const gEntries = (full && !isDocLike) ? ctx.getArticleGuidingEntries(it.code, full.id) : [];
       const gHtml = gEntries.length
         ? `<p style="margin:4pt 0 2pt;"><strong>Văn bản hướng dẫn liên quan:</strong></p><ul>${gEntries.map((ge) => `<li><strong>${esc(ge.doc.code)}</strong> (${esc(ge.link.sourceRef)}): ${esc(ge.link.summary)}</li>`).join('')}</ul>`
         : '';
       const noteHtml = it.note ? `<p style="background:#FFFBEB;padding:6pt;border-left:3pt solid #D97706;"><strong>Ghi chú Điều tra viên:</strong> ${esc(it.note)}</p>` : '';
       return `
-        <h3 style="margin:14pt 0 4pt;color:#0F2634;">${idx + 1}. [${esc(meta.pill)}] ${esc(titleStr)}</h3>
+        <h3 style="margin:14pt 0 4pt;color:#8C0D14;">${idx + 1}. [${esc(meta.pill)}] ${esc(titleStr)}</h3>
         ${noteHtml}
         ${compareHtml}
         ${gHtml}
@@ -886,7 +887,7 @@
         <p style="color:#555;font-size:11pt;margin:0;">HỒ SƠ TRA CỨU &amp; ĐỐI CHIẾU PHÁP LUẬT — TRA CỨU LUẬT 2026</p>
         <h2 style="margin:6pt 0 4pt;">${esc(cf.name)}</h2>
         <p style="margin:0 0 8pt;"><strong>Ngày hành vi:</strong> ${esc(cf.actDate || 'Chưa ghi')} · <strong>Số mục đính kèm:</strong> ${(cf.items || []).length}</p>
-        ${cf.summary ? `<p style="background:#F3F7F5;padding:8pt;border-left:3pt solid #0D7A5F;"><strong>Tóm tắt nghiệp vụ:</strong> ${esc(cf.summary)}</p>` : ''}
+        ${cf.summary ? `<p style="background:#FDF2F2;padding:8pt;border-left:3pt solid #8C0D14;"><strong>Tóm tắt nghiệp vụ:</strong> ${esc(cf.summary)}</p>` : ''}
         ${sectionsHtml || '<p><em>Chưa có điều luật nào được ghim trong hồ sơ.</em></p>'}
       </body></html>`;
 

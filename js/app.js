@@ -41,6 +41,14 @@
       oldLabel: 'Triển khai thi hành',
       listHeading: 'Danh sách văn bản & phụ lục',
       suggestions: ['03/12/2026', 'tử hình', 'Điều 156', 'tài sản số']
+    },
+    anle: {
+      title: 'Án lệ TANDTC',
+      subtitle: '90 Án lệ hiện hành (01/2016/AL → 90/2026/AL) · QĐ 162/QĐ-CA',
+      pill: 'Án lệ TANDTC',
+      oldLabel: 'Án lệ trước 2026',
+      listHeading: 'Danh sách 90 Án lệ hiện hành',
+      suggestions: ['giả mạo', 'cướp tài sản', 'chuyển nhượng đất', 'thừa kế']
     }
   };
 
@@ -185,22 +193,76 @@
     if (state.bookmarksOnly) renderList();
   }
 
+  const ANLE_CRIMINAL_FIELD = 'Hình sự & Tố tụng hình sự';
+  const ANLE_CIVIL_FIELDS = new Set([
+    'Dân sự & Tố tụng dân sự',
+    'Hôn nhân & Gia đình',
+    'Dân sự · Đất đai & Nhà ở',
+    'Dân sự · Thừa kế'
+  ]);
+
+  function isDocLikeCode(code) {
+    return code === 'docs' || code === 'anle';
+  }
+
+  function getAnLeFieldGroup(item) {
+    if (!item || !item.field) return 'other';
+    if (item.field === ANLE_CRIMINAL_FIELD) return 'criminal';
+    if (ANLE_CIVIL_FIELDS.has(item.field)) return 'civil';
+    return 'other';
+  }
+
+  function hydrateAnLeList() {
+    const list = window.LUAT_DATA_ANLE;
+    if (!Array.isArray(list)) return [];
+    for (let i = 0; i < list.length; i++) {
+      const it = list[i];
+      if (!Array.isArray(it.body) || !it.body.length) {
+        it.body = [
+          'I. Khái quát nội dung của án lệ',
+          ...(Array.isArray(it.overview) ? it.overview : []),
+          'II. Quy định pháp luật liên quan đến án lệ',
+          ...(Array.isArray(it.provisions) ? it.provisions : []),
+          'III. Nội dung vụ án',
+          ...(Array.isArray(it.case) ? it.case : []),
+          'IV. Nội dung án lệ',
+          ...(Array.isArray(it.holding) ? it.holding : [])
+        ];
+      }
+    }
+    const anleCountEl = document.getElementById('count-anle');
+    if (anleCountEl) anleCountEl.textContent = `${list.length} án lệ`;
+    return list;
+  }
+
+  function clearExtraSearchCache(codes) {
+    const targets = Array.isArray(codes) ? codes : ['blhs', 'bltths', 'cqdt', 'xlvphc', 'docs', 'anle'];
+    targets.forEach((c) => {
+      getDataset(c).forEach((it) => {
+        delete it._extraSearch;
+      });
+    });
+  }
+
   function rebuildGuidingIndex() {
     guidingIndex.byCode = { blhs: [], bltths: [], cqdt: [], xlvphc: [] };
     guidingIndex.byArticle = {};
     const docs = window.LUAT_DATA_DOCS || [];
-    docs.forEach((doc) => {
-      const targets = Array.isArray(doc.targetCodes) ? doc.targetCodes : [];
-      targets.forEach((c) => {
-        if (guidingIndex.byCode[c] && !guidingIndex.byCode[c].some((d) => d.id === doc.id)) {
-          guidingIndex.byCode[c].push(doc);
-        }
-      });
-      const glinks = Array.isArray(doc.guidingLinks) ? doc.guidingLinks : [];
-      glinks.forEach((gl) => {
-        const k = `${gl.targetCode}:${gl.articleId}`;
-        if (!guidingIndex.byArticle[k]) guidingIndex.byArticle[k] = [];
-        guidingIndex.byArticle[k].push({ doc, link: gl });
+    const anle = hydrateAnLeList();
+    [docs, anle].forEach((list) => {
+      list.forEach((doc) => {
+        const targets = Array.isArray(doc.targetCodes) ? doc.targetCodes : [];
+        targets.forEach((c) => {
+          if (guidingIndex.byCode[c] && !guidingIndex.byCode[c].some((d) => d.id === doc.id)) {
+            guidingIndex.byCode[c].push(doc);
+          }
+        });
+        const glinks = Array.isArray(doc.guidingLinks) ? doc.guidingLinks : [];
+        glinks.forEach((gl) => {
+          const k = `${gl.targetCode}:${gl.articleId}`;
+          if (!guidingIndex.byArticle[k]) guidingIndex.byArticle[k] = [];
+          guidingIndex.byArticle[k].push({ doc, link: gl });
+        });
       });
     });
     const docsCountEl = document.getElementById('count-docs');
@@ -373,6 +435,7 @@
     if (code === 'cqdt') return window.LUAT_DATA_CQDT || [];
     if (code === 'xlvphc') return window.LUAT_DATA_XLVPHC || [];
     if (code === 'docs') return window.LUAT_DATA_DOCS || [];
+    if (code === 'anle') return hydrateAnLeList();
     return [];
   }
 
@@ -386,6 +449,12 @@
     } else if (code === 'xlvphc' && !window.LUAT_DATA_XLVPHC) {
       showToast('Đang tải dữ liệu đối chiếu Luật XLVPHC 2026...');
       await loadScriptOnce('./data/xlvphc.js');
+    } else if (code === 'anle' && !window.LUAT_DATA_ANLE) {
+      showToast('Đang tải 90 Án lệ TANDTC...');
+      await loadScriptOnce('./data/anle.js');
+      hydrateAnLeList();
+      clearExtraSearchCache();
+      rebuildGuidingIndex();
     }
   }
 
@@ -393,7 +462,8 @@
     await Promise.all([
       ensureCodeLoaded('bltths'),
       ensureCodeLoaded('cqdt'),
-      ensureCodeLoaded('xlvphc')
+      ensureCodeLoaded('xlvphc'),
+      ensureCodeLoaded('anle')
     ]);
   }
 
@@ -401,6 +471,12 @@
     if (item._extraSearch !== undefined) return item._extraSearch;
     const parts = [];
     if (item.code) parts.push(item.code);
+    if (item.officialCode) parts.push(item.officialCode);
+    if (item.field) parts.push(item.field);
+    if (item.decisionRef) parts.push(item.decisionRef);
+    if (item.decisionText) parts.push(item.decisionText);
+    if (item.caseSource) parts.push(item.caseSource);
+    if (item.keywords) parts.push(item.keywords);
     if (item.docTypeLabel) parts.push(item.docTypeLabel);
     if (item.issuingBody) parts.push(item.issuingBody);
     if (item.subtitle) parts.push(item.subtitle);
@@ -419,7 +495,7 @@
     if (Array.isArray(item.tableRows)) {
       item.tableRows.forEach((r) => parts.push((r.ref || '') + ' ' + (r.content || '').replace(/[*~]/g, '')));
     }
-    if (code && code !== 'docs') {
+    if (code && !isDocLikeCode(code)) {
       const gEntries = getArticleGuidingEntries(code, item.id);
       gEntries.forEach((ge) => parts.push(ge.doc.code + ' ' + ge.link.sourceRef + ' ' + ge.link.summary));
     }
@@ -473,7 +549,7 @@
     }
     const titleNorm = stripAccents(item.title || '');
     const sk = item.searchKey || '';
-    const bs = item.bodySearch || '';
+    const bs = item.bodySearch || getExtraSearch(item, code);
     const primary = phrases[0] || restNorm || qNorm;
     if (primary) {
       if (titleNorm.includes(primary)) score += 500;
@@ -507,6 +583,11 @@
       if (state.filter === 'added' && item.lawEra === 'current_2015') return false;
       if (state.filter === 'major' && item.lawEra !== 'current_2015') return false;
       if (state.filter === 'abolished' && item.category !== 'phu_luc_1' && item.category !== 'phu_luc_2') return false;
+    } else if (code === 'anle') {
+      const grp = getAnLeFieldGroup(item);
+      if (state.filter === 'added' && grp !== 'criminal') return false;
+      if (state.filter === 'major' && grp !== 'civil') return false;
+      if (state.filter === 'abolished' && grp !== 'other') return false;
     } else if (code === 'cqdt') {
       if (state.filter === 'added' && item.group !== 'p1') return false;
       if (state.filter === 'major' && item.group !== 'p2') return false;
@@ -518,7 +599,9 @@
       if (state.immediateOnly && !item.immediate) return false;
     }
     if (!ignoreChapter && code !== 'docs' && state.selectedChapter) {
-      if (state.selectedChapter === '__ABOLISHED__') {
+      if (code === 'anle') {
+        if (item.field !== state.selectedChapter) return false;
+      } else if (state.selectedChapter === '__ABOLISHED__') {
         if (item.status !== 'abolished') return false;
       } else if (item.chapter !== state.selectedChapter) {
         return false;
@@ -560,11 +643,11 @@
   function getFilteredItems(ignoreChapter) {
     const parsed = parseSearchQuery(state.query);
 
-    if (state.lawGuidingOnly && state.code !== 'docs') {
+    if (state.lawGuidingOnly && !isDocLikeCode(state.code)) {
       const gDocs = guidingIndex.byCode[state.code] || [];
       if (!parsed.qNorm) return gDocs;
       const proxRe = buildProxRegex(parsed.restNorm || parsed.qNorm, parsed.numMatch);
-      return gDocs.filter((d) => matchesQueryItem(d, 'docs', parsed, proxRe));
+      return gDocs.filter((d) => matchesQueryItem(d, d.docType === 'an_le' ? 'anle' : 'docs', parsed, proxRe));
     }
 
     return filterDatasetForCode(state.code, parsed, ignoreChapter);
@@ -573,7 +656,7 @@
   function getGlobalFilteredGroups() {
     const parsed = parseSearchQuery(state.query);
     const proxRe = buildProxRegex(parsed.restNorm || parsed.qNorm, parsed.numMatch);
-    const codes = ['blhs', 'bltths', 'cqdt', 'xlvphc', 'docs'];
+    const codes = ['blhs', 'bltths', 'cqdt', 'xlvphc', 'docs', 'anle'];
     const groups = [];
     codes.forEach((c) => {
       const data = getDataset(c);
@@ -615,6 +698,24 @@
         added: 'Thi hành Luật mới 2026',
         major: 'Luật hiện hành 2015/2025',
         abolished: 'Phụ lục CV 732 (I & II)'
+      };
+      btns.forEach((btn) => {
+        const f = btn.dataset.filter;
+        btn.classList.toggle('is-active', state.filter === f);
+        btn.innerHTML = `<span>${labels[f]}</span><span class="filter-count">${counts[f]}</span>`;
+      });
+    } else if (state.code === 'anle') {
+      const counts = {
+        all: data.length,
+        added: data.filter((x) => getAnLeFieldGroup(x) === 'criminal').length,
+        major: data.filter((x) => getAnLeFieldGroup(x) === 'civil').length,
+        abolished: data.filter((x) => getAnLeFieldGroup(x) === 'other').length
+      };
+      const labels = {
+        all: 'Tất cả Án lệ',
+        added: 'Hình sự & Tố tụng hình sự',
+        major: 'Dân sự · Đất đai · Thừa kế · HN&GĐ',
+        abolished: 'Kinh doanh - TM · Hành chính · LĐ'
       };
       btns.forEach((btn) => {
         const f = btn.dataset.filter;
@@ -717,28 +818,45 @@
   }
 
   function renderDocRowHtml(doc, codeContext) {
+    const isAnLe = doc.docType === 'an_le';
+    const docCode = isAnLe ? 'anle' : 'docs';
     const activeCode = state.selectedCodeOverride || state.code;
-    const sel = activeCode === 'docs' && state.selectedId === doc.id ? ' is-selected' : '';
+    const sel = activeCode === docCode && state.selectedId === doc.id ? ' is-selected' : '';
     const isLegacy = doc.lawEra === 'current_2015';
     const targetPills = (doc.targetCodes || [])
       .map((tc) => {
         const lbl = getDocCodeEditionLabel(doc, tc);
-        return isLegacy
+        return (isLegacy && !isAnLe)
           ? `<span class="badge badge-legacy">Theo ${escapeHtml(lbl)}</span>`
           : `<span class="badge badge-guiding">${escapeHtml(lbl)}</span>`;
       })
       .join('');
-    const ctxAttr = codeContext ? ` data-item-code="docs"` : '';
+    const ctxAttr = codeContext ? ` data-item-code="${docCode}"` : '';
+    const leftMain = isAnLe ? (doc.code || doc.officialCode) : doc.code;
+    const leftSub = isAnLe
+      ? (doc.decisionRef ? `QĐ ${doc.decisionRef}` : (doc.issuingBody || ''))
+      : (doc.issuingBody || '');
+    const primaryBadge = isAnLe
+      ? `<span class="badge badge-anle">${escapeHtml(doc.field || 'Án lệ')}</span>`
+      : `<span class="badge badge-immediate">${escapeHtml(doc.badge || 'Văn bản hướng dẫn')}</span>`;
+    const dateBadge = isAnLe && doc.applyDate
+      ? `<span class="badge badge-immediate">Từ ${escapeHtml(doc.applyDate)}</span>`
+      : '';
+    const snippetHtml = isAnLe && state.query.trim()
+      ? buildSearchSnippetHtml(doc, parseSearchQuery(state.query))
+      : '';
     return `
       <button type="button" class="article-row${sel}" data-id="${escapeHtml(doc.id)}"${ctxAttr}>
-        <div class="article-num-col" style="width: 108px;">
-          <span class="article-num">${escapeHtml(doc.code)}</span>
-          ${doc.issuingBody ? `<span class="article-old-num">${escapeHtml(doc.issuingBody)}</span>` : ''}
+        <div class="article-num-col" style="width: ${isAnLe ? '118px' : '108px'};">
+          <span class="article-num${isAnLe ? ' article-num-anle' : ''}">${escapeHtml(leftMain)}</span>
+          ${leftSub ? `<span class="article-old-num">${escapeHtml(leftSub)}</span>` : ''}
         </div>
         <div class="article-main-col">
           <div class="article-row-title">${highlightQueryHtml(doc.title)}</div>
+          ${snippetHtml}
           <div class="article-row-badges">
-            <span class="badge badge-immediate">${escapeHtml(doc.badge || 'Văn bản hướng dẫn')}</span>
+            ${primaryBadge}
+            ${dateBadge}
             ${targetPills}
           </div>
         </div>
@@ -764,7 +882,7 @@
         ? 'Điều luật đã đánh dấu sao'
         : 'Kết quả trên toàn hệ thống';
       document.getElementById('listCountPill').textContent = `${totalHits} kết quả`;
-      document.getElementById('listSubtitle').textContent = 'BLHS · BLTTHS · Luật CQĐT · Luật XLVPHC · VB hướng dẫn';
+      document.getElementById('listSubtitle').textContent = 'BLHS · BLTTHS · Luật CQĐT · Luật XLVPHC · Văn bản · 90 Án lệ';
       immBtn.hidden = true;
       guideBtn.hidden = true;
       chapRow.hidden = true;
@@ -782,7 +900,7 @@
           <div class="group-part-title">${escapeHtml(gMeta.title)} (${g.total} mục)</div>
         </div>`;
         g.items.forEach((item) => {
-          if (g.code === 'docs') {
+          if (isDocLikeCode(g.code)) {
             html += renderDocRowHtml(item, true);
           } else {
             const isSel = (state.selectedCodeOverride || state.code) === g.code && state.selectedId === item.id ? ' is-selected' : '';
@@ -813,14 +931,14 @@
       return;
     }
 
-    const lawDocs = state.code !== 'docs' ? guidingIndex.byCode[state.code] || [] : [];
-    guideBtn.hidden = state.code === 'docs';
-    if (state.code !== 'docs') {
+    const lawDocs = !isDocLikeCode(state.code) ? guidingIndex.byCode[state.code] || [] : [];
+    guideBtn.hidden = isDocLikeCode(state.code);
+    if (!isDocLikeCode(state.code)) {
       guideBtn.textContent = `📜 Hướng dẫn (${lawDocs.length})`;
       guideBtn.classList.toggle('is-active', state.lawGuidingOnly);
     }
 
-    immBtn.hidden = state.code === 'docs' || state.code === 'cqdt' || state.lawGuidingOnly;
+    immBtn.hidden = isDocLikeCode(state.code) || state.code === 'cqdt' || state.lawGuidingOnly;
     immBtn.textContent = state.code === 'xlvphc' ? '⚡ Từ ngày công bố' : '⚡ Từ 03/12/2026';
     immBtn.title =
       state.code === 'xlvphc'
@@ -830,9 +948,9 @@
 
     const items = getFilteredItems();
 
-    if (state.lawGuidingOnly && state.code !== 'docs') {
-      document.getElementById('listHeading').textContent = `VB hướng dẫn ${meta.title}`;
-      document.getElementById('listCountPill').textContent = `${items.length} văn bản`;
+    if (state.lawGuidingOnly && !isDocLikeCode(state.code)) {
+      document.getElementById('listHeading').textContent = `VB hướng dẫn & Án lệ ${meta.title}`;
+      document.getElementById('listCountPill').textContent = `${items.length} mục`;
       document.getElementById('listSubtitle').textContent = `Gắn trực tiếp với ${meta.title}`;
       chapRow.hidden = true;
 
@@ -862,19 +980,35 @@
 
     document.getElementById('listHeading').textContent = meta.listHeading;
     document.getElementById('listCountPill').textContent =
-      state.code === 'docs'
-        ? `${items.length} văn bản`
-        : state.code === 'cqdt'
-          ? `${items.length} điều`
-          : `${items.length} mục`;
+      state.code === 'anle'
+        ? `${items.length} án lệ`
+        : state.code === 'docs'
+          ? `${items.length} văn bản`
+          : state.code === 'cqdt'
+            ? `${items.length} điều`
+            : `${items.length} mục`;
     document.getElementById('listSubtitle').textContent = meta.subtitle;
     chapRow.hidden = state.code === 'docs';
 
     const parsedQ = parseSearchQuery(state.query);
     const isRelevanceRanked = Boolean(parsedQ.qNorm && !parsedQ.numMatch);
 
-    // Populate chapter filter options from all items passing non-chapter filters
-    if (state.code !== 'docs') {
+    // Populate chapter / field filter options from all items passing non-chapter filters
+    if (state.code === 'anle') {
+      const chapPool = getFilteredItems(true);
+      const fieldMap = new Map();
+      chapPool.forEach((it) => {
+        if (it.field) fieldMap.set(it.field, (fieldMap.get(it.field) || 0) + 1);
+      });
+      const chapSel = document.getElementById('chapterJumpSelect');
+      const opts = ['<option value="">Tất cả các Lĩnh vực (' + chapPool.length + ')</option>'];
+      fieldMap.forEach((cnt, fld) => {
+        opts.push(`<option value="${escapeHtml(fld)}"${state.selectedChapter === fld ? ' selected' : ''}>${escapeHtml(fld)} (${cnt})</option>`);
+      });
+      chapSel.innerHTML = opts.join('');
+      const clrChapBtn = document.getElementById('chapterFilterClearBtn');
+      if (clrChapBtn) clrChapBtn.hidden = !state.selectedChapter;
+    } else if (state.code !== 'docs') {
       const chapPool = getFilteredItems(true);
       const chapMap = new Map();
       let abCount = 0;
@@ -903,13 +1037,13 @@
     if (!items.length) {
       const suggestGlobal =
         state.query.trim() && !state.globalSearch
-          ? `<div style="margin-top:10px;"><button type="button" class="tool-chip" id="emptyTryGlobalBtn">🌐 Tìm "${escapeHtml(state.query.trim())}" trên toàn bộ 4 Bộ luật &amp; Văn bản</button></div>`
+          ? `<div style="margin-top:10px;"><button type="button" class="tool-chip" id="emptyTryGlobalBtn">🌐 Tìm "${escapeHtml(state.query.trim())}" trên toàn bộ 4 Bộ luật, Văn bản &amp; 90 Án lệ</button></div>`
           : '';
       listEl.innerHTML = `<div class="empty-list-msg">Không tìm thấy mục nào phù hợp với từ khóa hoặc bộ lọc hiện tại.${suggestGlobal}</div>`;
       return;
     }
 
-    if (state.code === 'docs') {
+    if (isDocLikeCode(state.code)) {
       listEl.innerHTML = items.map((doc) => renderDocRowHtml(doc, false)).join('');
       return;
     }
@@ -989,7 +1123,7 @@
   }
 
   function linkifyLegalCrossRefs(escapedHtml, currentCode) {
-    if (!currentCode || currentCode === 'docs') return escapedHtml;
+    if (!currentCode || isDocLikeCode(currentCode)) return escapedHtml;
     return escapedHtml
       .replace(
         /(^|[^0-9A-Za-zÀ-ỹĐđ])(Điều\s+(\d+[a-z]?)\s+(?:của\s+)?(?:Bộ\s+luật|Luật)\s+này)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/g,
@@ -1006,6 +1140,10 @@
       .replace(
         /(^|[^0-9A-Za-zÀ-ỹĐđ])(Công\s+văn\s+(?:số\s+)?732\/TANDTC-PC)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/g,
         (full, sep, phrase) => `${sep}<button type="button" class="xref-link" data-xref-code="docs" data-xref-id="cv732">${phrase}</button>`
+      )
+      .replace(
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])(Án\s+lệ\s+(?:số\s+)?(\d{1,2})\/(\d{4})\/AL)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
+        (full, sep, phrase, num, yr) => `${sep}<button type="button" class="xref-link" data-xref-code="anle" data-xref-id="al-${String(num).padStart(2, '0')}-${yr}">${phrase}</button>`
       );
   }
 
@@ -1013,6 +1151,24 @@
     if (!paragraphs || !paragraphs.length) {
       return '<p class="legal-para" style="color:var(--muted);"><em>(Không có nội dung chi tiết)</em></p>';
     }
+    const gEntries = (opts.withClauseAnchors && opts.code && opts.articleId)
+      ? getArticleGuidingEntries(opts.code, opts.articleId)
+      : [];
+    const byClauseNum = new Map();
+    const generalEntries = [];
+    gEntries.forEach((entry) => {
+      const nums = Array.isArray(entry.link && entry.link.clauseMatchNums) ? entry.link.clauseMatchNums : [];
+      if (nums.length) {
+        nums.forEach((cn) => {
+          const k = String(cn);
+          if (!byClauseNum.has(k)) byClauseNum.set(k, []);
+          byClauseNum.get(k).push(entry);
+        });
+      } else {
+        generalEntries.push(entry);
+      }
+    });
+
     const clauses = [];
     const parasHtml = paragraphs
       .map((p) => {
@@ -1020,32 +1176,57 @@
         const cls = isPoint ? 'legal-para legal-para-point' : 'legal-para';
         const clauseMatch = opts.withClauseAnchors ? p.match(/^(\d+)\.\s/) : null;
         let idAttr = '';
+        let inlineGuideHtml = '';
         if (clauseMatch) {
           const cNum = clauseMatch[1];
           const anchorId = `clause_anchor_${cNum}`;
           if (!clauses.some((c) => c.num === cNum)) {
             clauses.push({ num: cNum, id: anchorId });
             idAttr = ` id="${anchorId}" style="scroll-margin-top:68px;"`;
+            const cGuides = byClauseNum.get(cNum) || [];
+            if (cGuides.length) {
+              const docCodes = Array.from(new Set(cGuides.map((g) => g.doc.code)));
+              const previewTxt = docCodes.slice(0, 2).join(', ') + (docCodes.length > 2 ? ` (+${docCodes.length - 2})` : '');
+              inlineGuideHtml = `<div class="clause-guide-inline"><button type="button" class="clause-guide-pill" data-open-guide-clause="${escapeHtml(cNum)}">📎 Hướng dẫn Khoản ${escapeHtml(cNum)}: ${escapeHtml(previewTxt)} (${cGuides.length}) →</button></div>`;
+            }
           }
         }
         let escaped = escapeHtml(p).replace(/^(\d+\.|[a-zđ]\))/i, '<strong>$1</strong>');
         if (opts.code) {
           escaped = linkifyLegalCrossRefs(escaped, opts.code);
         }
-        return `<p class="${cls}"${idAttr}>${escaped}</p>`;
+        return `<p class="${cls}"${idAttr}>${escaped}</p>${inlineGuideHtml}`;
       })
       .join('');
 
+    let topBars = '';
+    if (gEntries.length) {
+      const clauseChips = Array.from(byClauseNum.keys())
+        .sort((a, b) => parseInt(a, 10) - parseInt(b, 10))
+        .map((cn) => `<button type="button" class="clause-guide-pill" data-open-guide-clause="${escapeHtml(cn)}">Khoản ${escapeHtml(cn)} (${byClauseNum.get(cn).length})</button>`)
+        .join('');
+      const genChip = generalEntries.length
+        ? `<button type="button" class="clause-guide-pill" data-open-guide-clause="all">Toàn điều (${generalEntries.length})</button>`
+        : '';
+      topBars += `
+        <div class="article-guide-summary-bar" aria-label="Liên kết hướng dẫn áp dụng">
+          <span class="article-guide-summary-lbl">📎 ${gEntries.length} hướng dẫn áp dụng:</span>
+          <div class="article-guide-summary-chips">
+            ${clauseChips}${genChip}
+            <button type="button" class="clause-guide-pill clause-guide-pill-all" data-open-guide-clause="">Xem tất cả →</button>
+          </div>
+        </div>
+      `;
+    }
     if (opts.withClauseAnchors && clauses.length >= 4) {
-      const jumpBar = `
+      topBars += `
         <div class="clause-jump-bar" aria-label="Chuyển nhanh tới khoản">
           <span style="font-size:12px;color:var(--muted);font-weight:600;">Khoản:</span>
           ${clauses.map((c) => `<button type="button" class="clause-pill" data-clause-target="${c.id}">K.${c.num}</button>`).join('')}
         </div>
       `;
-      return jumpBar + parasHtml;
     }
-    return parasHtml;
+    return topBars + parasHtml;
   }
 
   function computeWordDiffOps(oldStr, newStr) {
@@ -1300,38 +1481,112 @@
     return toolbar + outBlocks.join('');
   }
 
+  function formatGuidingExcerptHtml(excerptText, doc) {
+    const lines = String(excerptText || '')
+      .split(/\r?\n/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+    if (!lines.length) return '';
+    return `<div class="pl-quote-box guide-excerpt-box">${lines.map((ln) => formatStructuredDocPara(ln, '', doc)).join('')}</div>`;
+  }
+
   function renderGuidingPanel(item, meta, activeCode) {
     const entries = getArticleGuidingEntries(activeCode, item.id);
     let html = '';
 
     const renderEntryCard = ({ doc, link }) => {
+      const isAnLe = doc.docType === 'an_le';
+      const jumpCode = isAnLe ? 'anle' : 'docs';
       const isLegacy = doc.lawEra === 'current_2015' || (link.citedEdition && link.citedEdition !== '2026');
-      const eraBadge = isLegacy
-        ? `<span class="badge badge-legacy" style="margin-left:4px;">Theo ${escapeHtml(getDocCodeEditionLabel(doc, activeCode))}${link.citedArticleNum ? ` (Đ.${escapeHtml(link.citedArticleNum)} → Đ.${escapeHtml(String(item.num || item.id).replace(/^old_/, ''))})` : ''}</span>`
-        : `<span class="badge badge-guiding" style="margin-left:4px;">Thi hành ${escapeHtml(meta.pill)}</span>`;
+      const citedVerLabel = link.citedEdition === '1999' ? 'BLHS 1999' : getDocCodeEditionLabel(doc, activeCode);
+      const eraBadge = isAnLe
+        ? `<span class="badge badge-anle" style="margin-left:4px;">Án lệ${link.citedArticleNum ? ` (${escapeHtml(citedVerLabel)} Đ.${escapeHtml(link.citedArticleNum)} → Đ.${escapeHtml(String(item.num || item.id).replace(/^old_/, ''))})` : ''}</span>`
+        : isLegacy
+          ? `<span class="badge badge-legacy" style="margin-left:4px;">Theo ${escapeHtml(citedVerLabel)}${link.citedArticleNum ? ` (Đ.${escapeHtml(link.citedArticleNum)} → Đ.${escapeHtml(String(item.num || item.id).replace(/^old_/, ''))})` : ''}</span>`
+          : `<span class="badge badge-guiding" style="margin-left:4px;">Thi hành ${escapeHtml(meta.pill)}</span>`;
+      const clauseLabel = link.clause2026 && link.clause2026 !== 'Toàn điều'
+        ? link.clause2026
+        : (link.citedClause && link.citedClause !== 'Toàn điều' ? link.citedClause : '');
+      const clauseBadge = clauseLabel
+        ? `<span class="badge badge-clause-target" style="margin-left:4px;">Áp dụng: ${escapeHtml(clauseLabel)}</span>`
+        : `<span class="badge badge-minor" style="margin-left:4px;">Toàn điều</span>`;
+      const clauseNumsAttr = Array.isArray(link.clauseMatchNums) && link.clauseMatchNums.length
+        ? link.clauseMatchNums.join(',')
+        : 'all';
+      const anchorAttr = link.sectionAnchor && link.sectionAnchor !== 'Toàn văn'
+        ? ` data-jump-doc-anchor="${escapeHtml(link.sectionAnchor)}"`
+        : '';
+      const jumpLabel = link.sectionAnchor && link.sectionAnchor !== 'Toàn văn'
+        ? `Mở ${link.sectionAnchor} →`
+        : 'Mở toàn văn →';
+      const hasClauseShift = Boolean(link.citedClause && link.clause2026 && link.citedClause !== link.clause2026);
+      const shiftBar = hasClauseShift
+        ? `<div class="guide-clause-shift">⚖️ <strong>Đối chiếu khoản/điểm:</strong> ${escapeHtml(citedVerLabel)}: <em>${escapeHtml(link.citedClause)} Đ.${escapeHtml(link.citedArticleNum || '')}</em> → ${escapeHtml(meta.pill)}: <strong>${escapeHtml(link.clause2026)} Đ.${escapeHtml(String(item.num || item.id).replace(/^old_/, ''))}</strong></div>`
+        : '';
+      const correctionBar = doc.id === 'cv-89-tandtc-pc' && link.sectionAnchor === 'Mục I.13'
+        ? `<div class="guide-correction-note">📌 <strong>Lưu ý đính chính:</strong> Ví dụ tại Mục I.13 CV 89/TANDTC-PC đã được đính chính bỏ cụm từ "xóc đĩa" bởi <button type="button" class="xref-link" data-xref-code="docs" data-xref-id="cv-136-tandtc-pc">Công văn số 136/TANDTC-PC</button>.</div>`
+        : '';
+
       return `
-        <div class="note-card${isLegacy ? ' note-card-legacy' : ''}">
+        <div class="note-card guide-entry-card${isLegacy && !isAnLe ? ' note-card-legacy' : ''}" data-guide-clauses="${escapeHtml(clauseNumsAttr)}">
           <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
-            <div>
-              <span class="code-pill-green">${escapeHtml(doc.code)}</span>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:4px;">
+              <span class="code-pill-green">${escapeHtml(doc.officialCode || doc.code)}</span>
               ${eraBadge}
+              ${clauseBadge}
             </div>
-            <button type="button" class="jump-art-btn" data-jump-code="docs" data-jump-id="${escapeHtml(doc.id)}">Mở toàn văn →</button>
+            <button type="button" class="jump-art-btn" data-jump-code="${jumpCode}" data-jump-id="${escapeHtml(doc.id)}"${anchorAttr}>${escapeHtml(jumpLabel)}</button>
           </div>
           <h4 style="margin-top:4px;">${escapeHtml(link.sourceRef)}</h4>
-          <p style="margin:0;font-size:14px;">${escapeHtml(link.summary)}</p>
-          ${link.excerpt ? `<div class="pl-quote-box">${escapeHtml(link.excerpt)}</div>` : ''}
+          ${shiftBar}
+          ${correctionBar}
+          <p class="guide-summary-lead">${escapeHtml(link.summary)}</p>
+          ${link.excerpt ? formatGuidingExcerptHtml(link.excerpt, doc) : ''}
         </div>
       `;
     };
 
     if (entries.length) {
-      const direct2026 = entries.filter(({ doc, link }) => doc.lawEra !== 'current_2015' && (!link.citedEdition || link.citedEdition === '2026'));
-      const legacyMapped = entries.filter(({ doc, link }) => doc.lawEra === 'current_2015' || (link.citedEdition && link.citedEdition !== '2026'));
+      const clauseSet = new Set();
+      let hasGeneral = false;
+      entries.forEach(({ link }) => {
+        const nums = Array.isArray(link && link.clauseMatchNums) ? link.clauseMatchNums : [];
+        if (nums.length) nums.forEach((n) => clauseSet.add(String(n)));
+        else hasGeneral = true;
+      });
+      if (entries.length >= 2 && clauseSet.size > 0) {
+        const sortedClauses = Array.from(clauseSet).sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
+        html += `
+          <div class="guide-clause-filter-bar" id="guideClauseFilterBar" aria-label="Lọc hướng dẫn theo khoản">
+            <span class="guide-filter-lbl">Lọc theo khoản:</span>
+            <button type="button" class="guide-filter-chip is-active" data-filter-guide-clause="">Tất cả (${entries.length})</button>
+            ${sortedClauses.map((cn) => {
+              const cnt = entries.filter(({ link }) => Array.isArray(link.clauseMatchNums) && link.clauseMatchNums.includes(cn)).length;
+              return `<button type="button" class="guide-filter-chip" data-filter-guide-clause="${escapeHtml(cn)}">Khoản ${escapeHtml(cn)} (${cnt})</button>`;
+            }).join('')}
+            ${hasGeneral ? `<button type="button" class="guide-filter-chip" data-filter-guide-clause="all">Toàn điều (${entries.filter(({ link }) => !Array.isArray(link.clauseMatchNums) || !link.clauseMatchNums.length).length})</button>` : ''}
+          </div>
+        `;
+      }
+
+      const anLeEntries = entries.filter(({ doc }) => doc.docType === 'an_le');
+      const docEntries = entries.filter(({ doc }) => doc.docType !== 'an_le');
+      const direct2026 = docEntries.filter(({ doc, link }) => doc.lawEra !== 'current_2015' && (!link.citedEdition || link.citedEdition === '2026'));
+      const legacyMapped = docEntries.filter(({ doc, link }) => doc.lawEra === 'current_2015' || (link.citedEdition && link.citedEdition !== '2026'));
+
+      if (anLeEntries.length) {
+        html += `
+          <div class="note-card guide-group-banner" style="border-left:4px solid #9F1239;">
+            <h4>⚖️ Án lệ Tòa án nhân dân tối cao (${anLeEntries.length} án lệ)</h4>
+            <p style="margin:0;font-size:13.6px;">Án lệ do Hội đồng Thẩm phán TANDTC thông qua, Chánh án TANDTC công bố; đã đối chiếu quy đổi từ điều khoản BLHS/BLTTHS trước đây sang <strong>${escapeHtml(item.label || `Điều ${item.num}`)} ${escapeHtml(meta.pill)}</strong>.</p>
+          </div>
+        `;
+        html += anLeEntries.map(renderEntryCard).join('');
+      }
 
       if (direct2026.length) {
         html += `
-          <div class="note-card note-card-emerald">
+          <div class="note-card note-card-emerald guide-group-banner">
             <h4>📎 Văn bản triển khai trực tiếp ${escapeHtml(meta.pill)} (${direct2026.length} mục)</h4>
             <p style="margin:0;font-size:13.8px;">Các Nghị quyết của Quốc hội, Công văn hướng dẫn và VBQPPL ban hành trực tiếp cho <strong>${escapeHtml(item.label || `Điều ${item.num}`)} ${escapeHtml(meta.pill)}</strong>.</p>
           </div>
@@ -1341,9 +1596,9 @@
 
       if (legacyMapped.length) {
         html += `
-          <div class="note-card note-card-urgent">
+          <div class="note-card note-card-urgent guide-group-banner">
             <h4>⚖️ Văn bản hướng dẫn ${escapeHtml(meta.oldLabel)} — Quy đổi đối chiếu (${legacyMapped.length} mục)</h4>
-            <p style="margin:0;font-size:13.6px;">Các văn bản dưới đây ban hành căn cứ <strong>${escapeHtml(meta.oldLabel)}</strong> (hiện hành trước 01/3/2027), đã được hệ thống quy đổi tự động từ <strong>${item.oldNum ? `Điều ${escapeHtml(item.oldNum)} ${escapeHtml(meta.oldLabel)}` : 'số điều cũ'}</strong> sang điều tương ứng này để phục vụ đối chiếu chuyển tiếp.</p>
+            <p style="margin:0;font-size:13.6px;">Các văn bản dưới đây ban hành căn cứ <strong>${escapeHtml(meta.oldLabel)}</strong> (hiện hành trước 01/3/2027), đã được hệ thống quy đổi tự động từ <strong>${item.oldNum ? `Điều ${escapeHtml(item.oldNum)} ${escapeHtml(meta.oldLabel)}` : 'số điều cũ'}</strong> sang điều tương ứng này để phục vụ đối chiếu chuyển tiếp và tham khảo áp dụng pháp luật.</p>
           </div>
         `;
         html += legacyMapped.map(renderEntryCard).join('');
@@ -1357,7 +1612,7 @@
             Điều luật này áp dụng theo quy tắc hiệu lực chung của <strong>${escapeHtml(meta.pill)}</strong>. Khi Chính phủ, Hội đồng Thẩm phán TANDTC, VKSNDTC hoặc Bộ Công an ban hành Nghị định, Thông tư, Án lệ hướng dẫn mới có viện dẫn điều này, hệ thống cập nhật tự động sẽ gắn trực tiếp vào đây.
           </p>
           <div style="display:flex;flex-wrap:wrap;gap:8px;">
-            ${codeDocs.map((d) => `<button type="button" class="jump-art-btn" data-jump-code="docs" data-jump-id="${escapeHtml(d.id)}">Xem ${escapeHtml(d.code)} →</button>`).join('')}
+            ${codeDocs.map((d) => `<button type="button" class="jump-art-btn" data-jump-code="${d.docType === 'an_le' ? 'anle' : 'docs'}" data-jump-id="${escapeHtml(d.id)}">Xem ${escapeHtml(d.code)} →</button>`).join('')}
             <button type="button" class="tool-chip" data-open-ota="1">🔄 Kiểm tra VBQPPL mới</button>
           </div>
         </div>
@@ -1458,17 +1713,37 @@
       if (/năm\s+2012/i.test(phrase)) return '2012_2025';
       return getDocEditionForCode(doc, code);
     };
-    return escapedHtml
+    const cvMap = [
+      [/Công\s+văn\s+(?:số\s+)?732\/TANDTC-PC/g, 'cv732'],
+      [/Công\s+văn\s+(?:số\s+)?45\/TANDTC-PC/g, 'cv-45-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?64\/TANDTC-PC/g, 'cv-64-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?89\/TANDTC-PC/g, 'cv-89-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?136\/TANDTC-PC/g, 'cv-136-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?196\/TANDTC-PC/g, 'cv-196-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?212\/TANDTC-PC/g, 'cv-212-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?233\/TANDTC-PC/g, 'cv-233-tandtc-pc'],
+      [/Công\s+văn\s+(?:số\s+)?300\/TANDTC-V1/g, 'cv-300-tandtc-v1'],
+      [/Công\s+văn\s+(?:số\s+)?1557\/VKSTC-V1/g, 'cv-1557-vkstc-v1']
+    ];
+    let out = escapedHtml
       .replace(
-        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?Bộ\s+luật\s+Hình\s+sự(?:\s+năm\s+(?:2015|2026))?(?!\s+năm\s+1999))(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?(?:Bộ\s+luật\s+Hình\s+sự|BLHS)(?:\s+năm\s+(?:2015|2026))?(?!\s+năm\s+1999))(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
         (full, sep, phrase, num) => `${sep}<button type="button" class="xref-link" data-xref-code="blhs" data-xref-id="${num}" data-xref-edition="${pickEd('blhs', phrase)}">${phrase}</button>`
       )
       .replace(
-        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?Bộ\s+luật\s+Tố\s+tụng\s+hình\s+sự(?:\s+năm\s+(?:2015|2026))?(?!\s+năm\s+2003))(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:các\s+)?điều\s+(\d+[a-z]?(?:\s*,\s*\d+[a-z]?)*(?:\s*(?:,|và|hoặc)\s*\d+[a-z]?)+)\s+(?:của\s+)?(?:Bộ\s+luật\s+Hình\s+sự|BLHS)(?:\s+năm\s+(?:2015|2026))?(?!\s+năm\s+1999))(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
+        (full, sep, phrase) => {
+          const ed = pickEd('blhs', phrase);
+          const linkedNums = phrase.replace(/\b(\d+[a-z]?)\b/g, (n) => `<button type="button" class="xref-link" data-xref-code="blhs" data-xref-id="${n}" data-xref-edition="${ed}">${n}</button>`);
+          return `${sep}${linkedNums}`;
+        }
+      )
+      .replace(
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?(?:Bộ\s+luật\s+Tố\s+tụng\s+hình\s+sự|BLTTHS)(?:\s+năm\s+(?:2015|2026))?(?!\s+năm\s+2003))(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
         (full, sep, phrase, num) => `${sep}<button type="button" class="xref-link" data-xref-code="bltths" data-xref-id="${num}" data-xref-edition="${pickEd('bltths', phrase)}">${phrase}</button>`
       )
       .replace(
-        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?Luật\s+Xử\s+lý\s+vi\s+phạm\s+hành\s+chính(?:\s+năm\s+(?:2012|2026))?)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
+        /(^|[^0-9A-Za-zÀ-ỹĐđ])((?:điểm\s+[a-zđ]\s+)?(?:khoản\s+\d+[a-z]?\s+)?Điều\s+(\d+[a-z]?)\s+(?:của\s+)?(?:Luật\s+Xử\s+lý\s+vi\s+phạm\s+hành\s+chính|Luật\s+XLVPHC)(?:\s+năm\s+(?:2012|2026))?)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
         (full, sep, phrase, num) => `${sep}<button type="button" class="xref-link" data-xref-code="xlvphc" data-xref-id="${num}" data-xref-edition="${pickEd('xlvphc', phrase)}">${phrase}</button>`
       )
       .replace(
@@ -1482,15 +1757,27 @@
       .replace(
         /(^|[^0-9A-Za-zÀ-ỹĐđ])(Nghị\s+quyết\s+(?:số\s+)?60\/2026\/QH16)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/g,
         (full, sep, phrase) => `${sep}<button type="button" class="xref-link" data-xref-code="docs" data-xref-id="nq60">${phrase}</button>`
-      )
-      .replace(
-        /(^|[^0-9A-Za-zÀ-ỹĐđ])(Công\s+văn\s+(?:số\s+)?732\/TANDTC-PC)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/g,
-        (full, sep, phrase) => `${sep}<button type="button" class="xref-link" data-xref-code="docs" data-xref-id="cv732">${phrase}</button>`
-      )
-      .replace(
-        /(\((?:được\s+)?(?:sửa\s+đổi|bổ\s+sung|bãi\s+bỏ|thay\s+thế)[^()]{3,160}\))/gi,
-        '<span class="doc-amend-tag">$1</span>'
       );
+
+    cvMap.forEach(([rx, targetDocId]) => {
+      if (doc && doc.id === targetDocId) return;
+      const safeRx = new RegExp(`(^|[^0-9A-Za-zÀ-ỹĐđ])(${rx.source})(?=[^0-9A-Za-zÀ-ỹĐđ]|$)`, 'g');
+      out = out.replace(safeRx, (full, sep, phrase) => `${sep}<button type="button" class="xref-link" data-xref-code="docs" data-xref-id="${targetDocId}">${phrase}</button>`);
+    });
+
+    out = out.replace(
+      /(^|[^0-9A-Za-zÀ-ỹĐđ])(Án\s+lệ\s+(?:số\s+)?(\d{1,2})\/(\d{4})\/AL)(?=[^0-9A-Za-zÀ-ỹĐđ]|$)/gi,
+      (full, sep, phrase, num, yr) => {
+        const tid = `al-${String(num).padStart(2, '0')}-${yr}`;
+        if (doc && doc.id === tid) return full;
+        return `${sep}<button type="button" class="xref-link" data-xref-code="anle" data-xref-id="${tid}">${phrase}</button>`;
+      }
+    );
+
+    return out.replace(
+      /(\((?:được\s+)?(?:sửa\s+đổi|bổ\s+sung|bãi\s+bỏ|thay\s+thế)[^()]{3,160}\))/gi,
+      '<span class="doc-amend-tag">$1</span>'
+    );
   }
 
   function highlightDocTextHtml(rawText, query, doc) {
@@ -1550,8 +1837,36 @@
       adoptionLines: [],
       signLines: [],
       recipients: [],
+      footnotes: [],
       articles: []
     };
+
+    if (doc && doc.docType === 'an_le') {
+      const secDefs = [
+        { code: 'Mục I', title: 'Khái quát nội dung của án lệ', paras: doc.overview || [] },
+        { code: 'Mục II', title: 'Quy định pháp luật liên quan đến án lệ', paras: doc.provisions || [] },
+        { code: 'Mục III', title: 'Nội dung vụ án', paras: doc.case || [] },
+        { code: 'Mục IV', title: 'Nội dung án lệ', paras: doc.holding || [], isHolding: true }
+      ];
+      secDefs.forEach((sec, idx) => {
+        const cleanParas = (sec.paras || []).map((x) => String(x || '').trim()).filter(Boolean);
+        if (!cleanParas.length) return;
+        const card = {
+          type: 'article',
+          id: `doc_art_${idx + 1}`,
+          idx: out.articles.length,
+          numLabel: sec.code,
+          anchorKey: sec.code,
+          title: sec.title,
+          chapter: '',
+          isHolding: Boolean(sec.isHolding),
+          paragraphs: cleanParas
+        };
+        out.nodes.push(card);
+        out.articles.push(card);
+      });
+      return out;
+    }
 
     if (!lines.length) return out;
 
@@ -1576,9 +1891,15 @@
       }
     }
 
-    // 2. Detect trailing footer (Nơi nhận, Signature block, Adoption sentence)
+    // 2. Detect trailing footnotes (e.g. "[1] ..."), Nơi nhận, Signature block, Adoption sentence
     let endIdx = lines.length;
-    const noiNhanIdx = lines.findIndex((ln, idx) => idx >= Math.max(startIdx, lines.length - 28) && /^Nơi\s+nhận\s*:/i.test(ln));
+    const firstFootnoteIdx = lines.findIndex((ln, idx) => idx >= Math.max(startIdx, lines.length - 30) && /^\[\d+\]\s+/.test(ln));
+    if (firstFootnoteIdx >= 0) {
+      out.footnotes = lines.slice(firstFootnoteIdx);
+      endIdx = firstFootnoteIdx;
+    }
+
+    const noiNhanIdx = lines.findIndex((ln, idx) => idx < endIdx && idx >= Math.max(startIdx, endIdx - 28) && /^Nơi\s+nhận\s*:/i.test(ln));
     if (noiNhanIdx >= 0) {
       const firstRec = lines[noiNhanIdx].replace(/^Nơi\s+nhận\s*:\s*/i, '').trim();
       if (firstRec) {
@@ -1587,7 +1908,7 @@
           if (clean) out.recipients.push(clean);
         });
       }
-      for (let i = noiNhanIdx + 1; i < lines.length; i++) {
+      for (let i = noiNhanIdx + 1; i < endIdx; i++) {
         const clean = lines[i].replace(/^[-–]\s*/, '').replace(/[;.]\s*$/, '').trim();
         if (clean) out.recipients.push(clean);
       }
@@ -1601,7 +1922,7 @@
       if (/^(?:Điều\s+\d+|Chương\s+|1\.|2\.|3\.|a\)|b\))/.test(ln)) break;
       const isSigLine =
         /^(?:KT\.|TM\.|Q\.|TL\.|THỨ\s+TRƯỞNG|PHÓ\s+CHÁNH\s+ÁN|PHÓ\s+VIỆN\s+TRƯỞNG|CHỦ\s+TỊCH|BỘ\s+TRƯỞNG|CHÁNH\s+ÁN|VIỆN\s+TRƯỞNG|TOÀ\s+ÁN|TÒA\s+ÁN|BỘ\s+CÔNG\s+AN|BỘ\s+QUỐC\s+PHÒNG|BỘ\s+TÀI\s+CHÍNH|BỘ\s+NÔNG\s+NGHIỆP|Thượng\s+tướng|Trung\s+tướng|Thiếu\s+tướng|Đại\s+tướng)/i.test(ln) ||
-        (sigStart < endIdx && ln.length <= 65 && !/[.;]$/.test(ln) && !/^(?:Trong\s+quá\s+trình|Nghị\s+quyết\s+này)/i.test(ln));
+        (sigStart < endIdx && ln.length <= 65 && !/[.;]$/.test(ln) && !/^(?:Trong\s+quá\s+trình|Nghị\s+quyết\s+này|Chánh\s+án\s+Tòa\s+án|Trên\s+đây)/i.test(ln));
       if (isSigLine) {
         sigStart = i;
       } else {
@@ -1613,48 +1934,83 @@
       endIdx = sigStart;
     }
 
-    // Check adoption sentence right before signatures (e.g. "Nghị quyết này được Quốc hội ... thông qua ...")
-    if (endIdx > startIdx && /^Nghị\s+quyết\s+này\s+được\s+Quốc\s+hội/i.test(lines[endIdx - 1])) {
-      out.adoptionLines.push(lines[endIdx - 1]);
+    // Check adoption / closing sentence right before signatures
+    if (endIdx > startIdx && /^(?:Nghị\s+quyết\s+này\s+được\s+Quốc\s+hội|Trân\s+trọng\.)/i.test(lines[endIdx - 1])) {
+      if (!/^Trân\s+trọng\./i.test(lines[endIdx - 1])) {
+        out.adoptionLines.push(lines[endIdx - 1]);
+      }
       endIdx -= 1;
     }
 
-    // 3. Collect Legal Basis & Enacting preamble before first Chương / Điều / I.
+    const isGuidingNotice = doc.docType === 'cong_van_hd';
+    const hasStatuteArticles = lines.slice(startIdx, endIdx).some((ln) => /^Điều\s+\d+[a-z]?\s*[.:]/i.test(ln));
+
+    // 3. Collect Legal Basis & Enacting preamble before first Chương / Điều / I. / 1.
     let i = startIdx;
     let inSecondaryHeader = false;
+    let inRecipientBullets = false;
     while (i < endIdx) {
       const ln = lines[i];
-      if (/^(?:Chương\s+[IVXLCDM\d]+\b|Phần\s+[IVXLCDM\d]+\b|Mục\s+\d+\b|Điều\s+\d+[a-z]?\s*[.:]|[IVX]+\.\s)/i.test(ln)) {
+      if (/^(?:Chương\s+[IVXLCDM\d]+\b|Phần\s+[IVXLCDM\d]+\b|Mục\s+\d+\b|Điều\s+\d+[a-z]?\s*[.:]|[IVX]{1,4}\.\s)/i.test(ln)) {
+        break;
+      }
+      if (isGuidingNotice && !hasStatuteArticles && /^1\.\s+/.test(ln)) {
         break;
       }
       if (/^Kính\s+gửi\s*:/i.test(ln)) {
         out.recipientLine = ln;
-      } else if (/CỘNG\s+HÒA\s+XÃ\s+HỘI|Độc\s+lập\s*-\s*Tự\s+do|-{4,}/i.test(ln)) {
-        // Skip secondary consolidated letterhead divider lines
-        inSecondaryHeader = true;
-      } else if (out.basisLines.length > 0 && /^(?:Số\s*:?\s*\d+\/|NGHỊ\s+ĐỊNH|THÔNG\s+TƯ|QUYẾT\s+ĐỊNH|NGHỊ\s+QUYẾT)/i.test(ln)) {
-        inSecondaryHeader = true;
-        out.basisLines.push(ln);
-      } else if (/^(?:Căn\s+cứ\s|Theo\s+đề\s+nghị\s)/i.test(ln)) {
-        inSecondaryHeader = false;
-        out.basisLines.push(ln);
-      } else if (/^QUYẾT\s+NGHỊ\s*:?$/i.test(ln) || (/^(?:Viện\s+trưởng|Bộ\s+trưởng|Chánh\s+án|Thủ\s+tướng|Chính\s+phủ)\b/i.test(ln) && /(?:ban\s+hành|quy\s+định)\b/i.test(ln))) {
-        inSecondaryHeader = false;
-        out.enactingLine = out.enactingLine ? `${out.enactingLine} · ${ln}` : ln;
-      } else if (inSecondaryHeader) {
-        out.basisLines.push(ln);
+        inRecipientBullets = true;
+      } else if (inRecipientBullets && /^[-–]\s/.test(ln) && ln.length <= 130) {
+        out.recipientLine += ` ${ln}`;
       } else {
-        out.introLines.push(ln);
+        inRecipientBullets = false;
+        if (/CỘNG\s+HÒA\s+XÃ\s+HỘI|Độc\s+lập\s*-\s*Tự\s+do|-{4,}/i.test(ln)) {
+          inSecondaryHeader = true;
+        } else if (out.basisLines.length > 0 && /^(?:Số\s*:?\s*\d+\/|NGHỊ\s+ĐỊNH|THÔNG\s+TƯ|QUYẾT\s+ĐỊNH|NGHỊ\s+QUYẾT)/i.test(ln)) {
+          inSecondaryHeader = true;
+          out.basisLines.push(ln);
+        } else if (/^(?:Căn\s+cứ\s|Theo\s+đề\s+nghị\s)/i.test(ln)) {
+          inSecondaryHeader = false;
+          out.basisLines.push(ln);
+        } else if (/^QUYẾT\s+NGHỊ\s*:?$/i.test(ln) || (/^(?:Viện\s+trưởng|Bộ\s+trưởng|Chánh\s+án|Thủ\s+tướng|Chính\s+phủ)\b/i.test(ln) && /(?:ban\s+hành|quy\s+định)\b/i.test(ln))) {
+          inSecondaryHeader = false;
+          out.enactingLine = out.enactingLine ? `${out.enactingLine} · ${ln}` : ln;
+        } else if (inSecondaryHeader) {
+          out.basisLines.push(ln);
+        } else {
+          out.introLines.push(ln);
+        }
       }
       i++;
     }
 
-    // 4. Parse structured Chapters, Sections & Articles / Roman Parts
+    // 4. Parse structured Chapters, Sections & Articles / Roman Parts / Công văn Q&A Items
     let curChapter = '';
+    let curRoman = '';
     let curArticle = null;
     let chapSeq = 0;
     let artSeq = 0;
+    let quoteDepth = 0;
+    let expectedNum = 1;
     const isAllCapsHeading = (s) => s && s.length >= 4 && s.length <= 150 && s === s.toUpperCase() && /[A-ZÀ-ỸĐ]/.test(s) && !/^ĐIỀU\s+\d+/.test(s);
+
+    const romanSectionHasItems = (fromIdx) => {
+      for (let k = fromIdx + 1; k < endIdx; k++) {
+        const probe = lines[k];
+        if (/^([IVX]{1,4})\.\s+/.test(probe) && probe.length <= 130 && !probe.endsWith('.')) return false;
+        if (/^1\.\s+/.test(probe)) return true;
+      }
+      return false;
+    };
+    const topNumHasSubItems = (fromIdx, numVal) => {
+      const subRx = new RegExp(`^${numVal}\\.\\d+\\.\\s+`);
+      const nextTopRx = new RegExp(`^${numVal + 1}\\.\\s+`);
+      for (let k = fromIdx + 1; k < Math.min(endIdx, fromIdx + 8); k++) {
+        if (subRx.test(lines[k])) return true;
+        if (nextTopRx.test(lines[k])) return false;
+      }
+      return false;
+    };
 
     for (; i < endIdx; i++) {
       const ln = lines[i];
@@ -1666,6 +2022,7 @@
         }
         curChapter = title ? `${mChap[1]} — ${title}` : mChap[1];
         curArticle = null;
+        quoteDepth = 0;
         out.nodes.push({ type: 'chapter', id: `doc_chap_${++chapSeq}`, code: mChap[1], title });
         continue;
       }
@@ -1677,6 +2034,7 @@
           title = lines[++i];
         }
         curArticle = null;
+        quoteDepth = 0;
         out.nodes.push({ type: 'section', code: mSec[1], title });
         continue;
       }
@@ -1686,7 +2044,6 @@
         let rest = mArt[2].trim();
         let artTitle = rest;
         let leadText = '';
-        // If inline article starts with title + sentence separated by ". " and is long (>125 chars)
         if (rest.length > 125) {
           const splitM = rest.match(/^([^.]{5,115})\.\s+(.+)$/);
           if (splitM) {
@@ -1699,34 +2056,126 @@
           id: `doc_art_${++artSeq}`,
           idx: artSeq - 1,
           numLabel: mArt[1],
+          anchorKey: mArt[1],
           title: artTitle,
           chapter: curChapter,
           paragraphs: leadText ? [leadText] : []
         };
         out.nodes.push(curArticle);
         out.articles.push(curArticle);
+        quoteDepth = 0;
         continue;
       }
 
-      // Roman numeral top sections (e.g. CV 732: "I. BỘ LUẬT HÌNH SỰ NĂM 2026")
-      const mRoman = ln.match(/^([IVX]{1,4})\.\s+([A-ZÀ-ỸĐ0-9\s,./-]{4,140})$/);
-      if (mRoman && ln === ln.toUpperCase()) {
-        curArticle = {
-          type: 'article',
-          id: `doc_art_${++artSeq}`,
-          idx: artSeq - 1,
-          numLabel: `Mục ${mRoman[1]}`,
-          title: mRoman[2].trim(),
-          chapter: '',
-          paragraphs: []
-        };
-        out.nodes.push(curArticle);
-        out.articles.push(curArticle);
+      // Roman numeral sections: ALL-CAPS (e.g. CV 732) OR Công văn parts (e.g. "I. Về hình sự", "II. TỐ TỤNG HÌNH SỰ")
+      const mRoman = ln.match(/^([IVX]{1,4})\.\s+(.{3,140})$/);
+      if (mRoman && !ln.endsWith('.') && !/^\d/.test(mRoman[2]) && (ln === ln.toUpperCase() || (isGuidingNotice && !hasStatuteArticles))) {
+        const romCode = mRoman[1].toUpperCase();
+        const romTitle = mRoman[2].trim();
+        curRoman = romCode;
+        expectedNum = 1;
+        quoteDepth = 0;
+        if (isGuidingNotice && !hasStatuteArticles && romanSectionHasItems(i)) {
+          curChapter = `${romCode}. ${romTitle}`;
+          curArticle = null;
+          out.nodes.push({ type: 'chapter', id: `doc_chap_${++chapSeq}`, code: `Phần ${romCode}`, title: romTitle });
+        } else {
+          curArticle = {
+            type: 'article',
+            id: `doc_art_${++artSeq}`,
+            idx: artSeq - 1,
+            numLabel: `Mục ${romCode}`,
+            anchorKey: `Mục ${romCode}`,
+            title: romTitle,
+            chapter: curChapter,
+            paragraphs: []
+          };
+          out.nodes.push(curArticle);
+          out.articles.push(curArticle);
+        }
         continue;
+      }
+
+      if (isGuidingNotice && !hasStatuteArticles) {
+        // Decimal sub-items: e.g. "1.1. ...", "2.1. ..."
+        const mSub = ln.match(/^(\d+\.\d+)\.\s+(.*)$/);
+        if (mSub && quoteDepth <= 0) {
+          const subCode = mSub[1];
+          const rest = mSub[2].trim();
+          const isShortTitle = rest.length <= 130 && !rest.endsWith(':');
+          const artTitle = isShortTitle ? rest : (rest.slice(0, 105).replace(/\s+\S*$/, '') + '…');
+          curArticle = {
+            type: 'article',
+            id: `doc_art_${++artSeq}`,
+            idx: artSeq - 1,
+            numLabel: `Mục ${subCode}`,
+            anchorKey: `Mục ${subCode}`,
+            title: artTitle,
+            chapter: curChapter,
+            paragraphs: isShortTitle ? [] : [ln]
+          };
+          out.nodes.push(curArticle);
+          out.articles.push(curArticle);
+          quoteDepth = Math.max(0, (ln.match(/“/g) || []).length - (ln.match(/”/g) || []).length);
+          continue;
+        }
+
+        // Top-level numbered items inside Công văn: "1. ...", "2. ..."
+        const mNum = ln.match(/^(\d+)\.\s+(.*)$/);
+        if (mNum) {
+          const numVal = parseInt(mNum[1], 10);
+          const rest = mNum[2].trim();
+          const prevLine = curArticle && curArticle.paragraphs.length
+            ? curArticle.paragraphs[curArticle.paragraphs.length - 1]
+            : '';
+          const isExplicitItem = /^(?:Nội dung\s+thứ|Về\s+việc|Đối\s+với\s+một\s+số)\b/i.test(rest);
+          const looksQuoted = !isExplicitItem && (
+            quoteDepth > 0 ||
+            ln.startsWith('“') ||
+            /(?:quy\s+định(?:\s+như\s+sau)?|hướng\s+dẫn|như\s+sau)\s*:\s*$/i.test(prevLine)
+          );
+          if (!looksQuoted && (numVal === expectedNum || numVal === 1)) {
+            expectedNum = numVal + 1;
+            quoteDepth = Math.max(0, (ln.match(/“/g) || []).length - (ln.match(/”/g) || []).length);
+            if (topNumHasSubItems(i, numVal)) {
+              curChapter = `${numVal}. ${rest}`;
+              curArticle = null;
+              out.nodes.push({ type: 'chapter', id: `doc_chap_${++chapSeq}`, code: `Mục ${numVal}`, title: rest });
+            } else {
+              const anchor = curRoman ? `Mục ${curRoman}.${numVal}` : `Mục ${numVal}`;
+              let cardTitle = rest;
+              let firstPara = null;
+              if (/^Nội dung thứ\s+/i.test(rest) && i + 1 < endIdx && lines[i + 1].startsWith('“')) {
+                const qPreview = lines[i + 1].replace(/^“/, '');
+                cardTitle = qPreview.length > 130 ? qPreview.slice(0, 125).replace(/\s+\S*$/, '') + '…' : qPreview;
+              } else if (rest.length > 220 && !rest.endsWith('?')) {
+                cardTitle = rest.slice(0, 120).replace(/\s+\S*$/, '') + '…';
+                firstPara = ln;
+              }
+              curArticle = {
+                type: 'article',
+                id: `doc_art_${++artSeq}`,
+                idx: artSeq - 1,
+                numLabel: anchor,
+                anchorKey: anchor,
+                title: cardTitle,
+                chapter: curChapter,
+                paragraphs: firstPara ? [firstPara] : []
+              };
+              out.nodes.push(curArticle);
+              out.articles.push(curArticle);
+            }
+            continue;
+          }
+        }
       }
 
       if (curArticle) {
         curArticle.paragraphs.push(ln);
+        quoteDepth = Math.max(0, quoteDepth + (ln.match(/“/g) || []).length - (ln.match(/”/g) || []).length);
+        if (ln.endsWith('?') || /^Về nội dung này\b/i.test(ln)) {
+          quoteDepth = 0;
+        }
       } else {
         out.introLines.push(ln);
       }
@@ -1737,6 +2186,37 @@
 
   function renderStructuredDocHeader(doc, parsed) {
     let html = '';
+    if (doc && doc.docType === 'an_le') {
+      const targetNames = (doc.targetCodes || []).map((c) => getDocCodeEditionLabel(doc, c)).join(', ');
+      html += `
+        <div class="doc-meta-grid" aria-label="Thông tin pháp lý án lệ">
+          <div class="doc-meta-cell">
+            <div class="doc-meta-label">Số hiệu Án lệ</div>
+            <div class="doc-meta-val">${escapeHtml(doc.officialCode || doc.code || '—')}</div>
+          </div>
+          <div class="doc-meta-cell">
+            <div class="doc-meta-label">Lĩnh vực</div>
+            <div class="doc-meta-val">${escapeHtml(doc.field || 'Án lệ TANDTC')}</div>
+          </div>
+          <div class="doc-meta-cell">
+            <div class="doc-meta-label">Công bố &amp; Áp dụng</div>
+            <div class="doc-meta-val doc-meta-val-accent">${escapeHtml(doc.decisionRef ? `QĐ ${doc.decisionRef}` : (doc.decisionText || 'QĐ TANDTC'))}${doc.applyDate ? ` · Từ ${escapeHtml(doc.applyDate)}` : ''}</div>
+          </div>
+          <div class="doc-meta-cell">
+            <div class="doc-meta-label">Nguồn / Đối chiếu</div>
+            <div class="doc-meta-val">${escapeHtml(targetNames || doc.caseSource || 'Án lệ TANDTC')}</div>
+          </div>
+        </div>
+        <div class="anle-holding-cta-banner">
+          <div style="flex:1 1 260px;min-width:0;">
+            <div><strong>Nguồn án lệ:</strong> ${escapeHtml(doc.caseSource || doc.decisionText || 'Hội đồng Thẩm phán TANDTC')}</div>
+            ${doc.keywords ? `<div class="anle-keywords-line"><strong>Từ khóa:</strong> ${escapeHtml(doc.keywords)}</div>` : ''}
+          </div>
+          <button type="button" class="search-submit-btn" data-doc-jump-in-self="Mục IV">⚖️ Mở thẳng IV. Nội dung án lệ ↓</button>
+        </div>
+      `;
+      return html;
+    }
     const isLegacy = doc.lawEra === 'current_2015';
     const targetNames = (doc.targetCodes || [])
       .map((c) => getDocCodeEditionLabel(doc, c))
@@ -1855,8 +2335,34 @@
             pendingSectionHtml = '';
           }
         }
+        const anchorKey = node.anchorKey || node.numLabel;
+        const cardLinks = (doc.guidingLinks || []).filter((gl) => gl.sectionAnchor && gl.sectionAnchor === anchorKey);
+        const cardChipsMap = new Map();
+        cardLinks.forEach((gl) => {
+          const ck = `${gl.targetCode}:${gl.articleId}`;
+          if (!cardChipsMap.has(ck)) {
+            cardChipsMap.set(ck, { code: gl.targetCode, id: gl.articleId, citedNum: gl.citedArticleNum, clauses: [] });
+          }
+          if (gl.citedClause && gl.citedClause !== 'Toàn điều') {
+            cardChipsMap.get(ck).clauses.push(gl.clause2026 || gl.citedClause);
+          }
+        });
+        const cardLinksHtml = cardChipsMap.size
+          ? `<div class="doc-art-links-bar">
+              <span class="doc-art-links-lbl">📎 Liên kết điều luật:</span>
+              ${Array.from(cardChipsMap.values()).map((c) => {
+                const cTag = c.code.toUpperCase();
+                const oldPart = c.citedNum && c.citedNum !== c.id ? ` (cũ Đ.${c.citedNum})` : '';
+                const clPart = c.clauses.length ? ` · ${c.clauses[0]}` : '';
+                return `<button type="button" class="doc-art-link-chip jump-art-btn" data-jump-code="${escapeHtml(c.code)}" data-jump-id="${escapeHtml(c.id)}" data-jump-tab="guiding">${escapeHtml(cTag)} Đ.${escapeHtml(c.id)}${escapeHtml(oldPart)}${escapeHtml(clPart)} →</button>`;
+              }).join('')}
+            </div>`
+          : '';
+        const cv89CorrectionHtml = doc.id === 'cv-89-tandtc-pc' && anchorKey === 'Mục I.13'
+          ? `<div class="guide-correction-note" style="margin:0 0 10px;">📌 <strong>Đính chính:</strong> Ví dụ tại mục này đã được <button type="button" class="xref-link" data-xref-code="docs" data-xref-id="cv-136-tandtc-pc">Công văn số 136/TANDTC-PC</button> ngày 25/8/2020 đính chính bỏ cụm từ "xóc đĩa".</div>`
+          : '';
         html += `
-          <article class="doc-article-card" id="${node.id}" data-doc-art-idx="${node.idx}">
+          <article class="doc-article-card${node.isHolding ? ' doc-article-card-holding' : ''}" id="${node.id}" data-doc-art-idx="${node.idx}" data-doc-anchor="${escapeHtml(anchorKey)}">
             <div class="doc-art-head" data-doc-toggle-art="${node.id}">
               <div class="doc-art-head-main">
                 <span class="doc-art-badge">${escapeHtml(node.numLabel)}</span>
@@ -1868,7 +2374,9 @@
               </div>
             </div>
             <div class="doc-art-body">
+              ${cv89CorrectionHtml}
               ${node.paragraphs.length ? node.paragraphs.map((p) => formatStructuredDocPara(p, query, doc)).join('') : '<p class="doc-lead-para" style="color:var(--muted);"><em>(Nội dung nêu tại tiêu đề điều)</em></p>'}
+              ${cardLinksHtml}
             </div>
           </article>
         `;
@@ -1879,8 +2387,8 @@
       html += `<div class="note-card" style="text-align:center;color:var(--muted);">Không tìm thấy điều, khoản nào khớp từ khóa "<strong>${escapeHtml(query)}</strong>" trong văn bản này.</div>`;
     }
 
-    // 3. Render Signature & Recipients footer when not filtering
-    if (!qNorm && (parsed.adoptionLines.length || parsed.signLines.length || parsed.recipients.length)) {
+    // 3. Render Signature, Recipients & Footnotes footer when not filtering
+    if (!qNorm && (parsed.adoptionLines.length || parsed.signLines.length || parsed.recipients.length || (parsed.footnotes && parsed.footnotes.length))) {
       const signBlocks = [];
       let curSig = [];
       parsed.signLines.forEach((ln) => {
@@ -1921,11 +2429,21 @@
         `
         : '';
 
+      const fnHtml = parsed.footnotes && parsed.footnotes.length
+        ? `
+          <details class="doc-recipients-details" open>
+            <summary>Chú thích cuối trang (${parsed.footnotes.length})</summary>
+            <div class="doc-footnotes-list">${parsed.footnotes.map((f) => `<p style="margin:4px 0;font-size:12.5px;line-height:1.5;">${highlightDocTextHtml(f, '', doc)}</p>`).join('')}</div>
+          </details>
+        `
+        : '';
+
       html += `
         <footer class="doc-sign-card">
           ${parsed.adoptionLines.map((a) => `<p class="doc-sign-adoption">${escapeHtml(a)}</p>`).join('')}
           ${signGridHtml}
           ${recHtml}
+          ${fnHtml}
         </footer>
       `;
     }
@@ -1937,7 +2455,8 @@
     const parsed = parseStructuredLegalDoc(doc);
     state._currentParsedDoc = { doc, parsed };
 
-    const isLegacyDoc = doc.lawEra === 'current_2015';
+    const isAnLeDoc = doc.docType === 'an_le';
+    const isLegacyDoc = !isAnLeDoc && doc.lawEra === 'current_2015';
     const targetBadges = (doc.targetCodes || [])
       .map((tc) => {
         const lbl = getDocCodeEditionLabel(doc, tc);
@@ -1947,13 +2466,16 @@
       })
       .join('');
     document.getElementById('detailBadges').innerHTML = `
-      <span class="code-pill-green">${escapeHtml(doc.code)}</span>
+      ${isAnLeDoc ? `<span class="badge badge-anle">${escapeHtml(doc.field || 'Án lệ')}</span>` : ''}
+      <span class="code-pill-green">${escapeHtml(doc.officialCode || doc.code)}</span>
       <span class="badge badge-immediate">${escapeHtml(doc.badge || 'Đang có hiệu lực')}</span>
       ${targetBadges}
     `;
-    document.getElementById('detailBreadcrumb').textContent = `${doc.docTypeLabel || 'Văn bản triển khai thi hành'} · ${doc.issuingBody || 'Năm 2026'}`;
+    document.getElementById('detailBreadcrumb').textContent = isAnLeDoc
+      ? `${doc.officialCode || doc.code} · ${doc.field || 'Án lệ TANDTC'} · ${doc.issuingBody || 'Hội đồng Thẩm phán TANDTC'}`
+      : `${doc.docTypeLabel || 'Văn bản triển khai thi hành'} · ${doc.issuingBody || 'Năm 2026'}`;
     document.getElementById('detailTitle').textContent = doc.title;
-    document.getElementById('detailCompareBox').innerHTML = `<div class="compare-label">Tóm tắt văn bản</div><div>${escapeHtml(doc.subtitle || '')}</div>`;
+    document.getElementById('detailCompareBox').innerHTML = `<div class="compare-label">${isAnLeDoc ? 'Khái quát nội dung án lệ' : 'Tóm tắt văn bản'}</div><div>${escapeHtml(doc.subtitle || '')}</div>`;
 
     const uniqLinksMap = new Map();
     const rawLinks = Array.isArray(doc.guidingLinks) && doc.guidingLinks.length
@@ -1962,6 +2484,8 @@
           num: gl.articleId,
           citedNum: gl.citedArticleNum || '',
           citedEdition: gl.citedEdition || (isLegacyDoc ? getDocEditionForCode(doc, gl.targetCode) : '2026'),
+          citedClause: gl.clause2026 || gl.citedClause || '',
+          sectionAnchor: gl.sectionAnchor || '',
           mappedFromOld: Boolean(gl.mappedFromOld),
           sourceRef: gl.sourceRef || '',
           summary: gl.summary || ''
@@ -1971,6 +2495,8 @@
           num: la.num,
           citedNum: la.citedNum || '',
           citedEdition: la.citedEdition || '2026',
+          citedClause: '',
+          sectionAnchor: '',
           mappedFromOld: false,
           sourceRef: la.label || '',
           summary: ''
@@ -1985,11 +2511,16 @@
           citedNum: lnk.citedNum,
           citedEdition: lnk.citedEdition,
           mappedFromOld: lnk.mappedFromOld,
+          clauses: lnk.citedClause && lnk.citedClause !== 'Toàn điều' ? [lnk.citedClause] : [],
+          anchors: lnk.sectionAnchor && lnk.sectionAnchor !== 'Toàn văn' ? [lnk.sectionAnchor] : [],
           refs: lnk.sourceRef ? [lnk.sourceRef] : [],
           summary: lnk.summary
         });
-      } else if (lnk.sourceRef && !uniqLinksMap.get(k).refs.includes(lnk.sourceRef)) {
-        uniqLinksMap.get(k).refs.push(lnk.sourceRef);
+      } else {
+        const cur = uniqLinksMap.get(k);
+        if (lnk.sourceRef && !cur.refs.includes(lnk.sourceRef)) cur.refs.push(lnk.sourceRef);
+        if (lnk.citedClause && lnk.citedClause !== 'Toàn điều' && !cur.clauses.includes(lnk.citedClause)) cur.clauses.push(lnk.citedClause);
+        if (lnk.sectionAnchor && lnk.sectionAnchor !== 'Toàn văn' && !cur.anchors.includes(lnk.sectionAnchor)) cur.anchors.push(lnk.sectionAnchor);
       }
     });
     const uniqLinks = Array.from(uniqLinksMap.values());
@@ -2184,15 +2715,22 @@
                   const titleText = artObj ? `${artObj.label}. ${artObj.title}` : `Điều ${cleanNum}`;
                   titleHtml = `<div class="doc-linked-item-title">${escapeHtml(titleText)}</div>`;
                 }
-                const refsText = lnk.refs.length ? `Quy định tại: ${lnk.refs.slice(0, 3).join(' · ')}${lnk.refs.length > 3 ? ` (+${lnk.refs.length - 3})` : ''}` : '';
+                const refsText = lnk.refs.length ? `Hướng dẫn tại: ${lnk.refs.slice(0, 3).join(' · ')}${lnk.refs.length > 3 ? ` (+${lnk.refs.length - 3})` : ''}` : '';
+                const clausesBadge = lnk.clauses && lnk.clauses.length
+                  ? `<div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px;">${lnk.clauses.slice(0, 4).map((cl) => `<span class="badge badge-clause-target">${escapeHtml(cl)}</span>`).join('')}</div>`
+                  : '';
                 const btnLabel = lnk.citedEdition && lnk.citedEdition !== '2026' ? `Đối chiếu Đ.${cleanNum} →` : 'Xem điều luật →';
                 return `
                   <div class="doc-linked-item">
                     <div class="doc-linked-item-main">
                       ${titleHtml}
+                      ${clausesBadge}
                       ${refsText ? `<div class="doc-linked-item-ref">${escapeHtml(refsText)}</div>` : ''}
                     </div>
-                    <button type="button" class="jump-art-btn" data-jump-code="${escapeHtml(lnk.code)}" data-jump-id="${escapeHtml(lnk.num)}">${escapeHtml(btnLabel)}</button>
+                    <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                      ${lnk.anchors && lnk.anchors.length ? `<button type="button" class="tool-chip" data-doc-jump-in-self="${escapeHtml(lnk.anchors[0])}" style="padding:5px 9px;font-size:12px;">Xem ${escapeHtml(lnk.anchors[0])}</button>` : ''}
+                      <button type="button" class="jump-art-btn" data-jump-code="${escapeHtml(lnk.code)}" data-jump-id="${escapeHtml(lnk.num)}" data-jump-tab="guiding">${escapeHtml(btnLabel)}</button>
+                    </div>
                   </div>
                 `;
               })
@@ -2227,22 +2765,35 @@
     // Tab 3: Structured Legal Properties Table + Practical Application Note
     const effDisplay = doc.effectiveDate
       ? doc.effectiveDate.split('-').reverse().join('/')
-      : (doc.badge || 'Đang có hiệu lực');
+      : (doc.applyDate || doc.badge || 'Đang có hiệu lực');
     const issuedDisplay = doc.issuedDate
       ? doc.issuedDate.split('-').reverse().join('/')
       : parsed.issuedPlaceDate || '—';
-    const statusLabel = doc.effectiveStatus === 'upcoming' ? 'Sắp có hiệu lực' : 'Đang có hiệu lực thi hành';
+    const statusLabel = doc.effectiveStatus === 'upcoming' ? 'Sắp có hiệu lực' : 'Đang có hiệu lực áp dụng';
     const targetsDisplay = (doc.targetCodes || [])
       .map((c) => getDocCodeEditionLabel(doc, c))
-      .join('; ') || '—';
-    const eraDisplay = isLegacyDoc
-      ? 'Luật hiện hành (trước 01/3/2027) · Đã quy đổi số điều sang Luật 2026'
-      : 'Triển khai trực tiếp Luật mới 2026';
-    const citeStr = `${doc.code} — ${doc.title} (${doc.issuingBody || 'Cơ quan có thẩm quyền'}, ${doc.badge || 'hiệu lực ' + effDisplay})`;
+      .join('; ') || (isAnLeDoc ? doc.field || 'Án lệ chuyên ngành' : '—');
+    const eraDisplay = isAnLeDoc
+      ? 'Án lệ TANDTC hiện hành (Nghị quyết 04/2019/NQ-HĐTP)'
+      : isLegacyDoc
+        ? 'Luật hiện hành (trước 01/3/2027) · Đã quy đổi số điều sang Luật 2026'
+        : 'Triển khai trực tiếp Luật mới 2026';
+    const citeStr = isAnLeDoc
+      ? `${doc.officialCode || doc.code} — ${doc.title} (${doc.decisionText || doc.badge || 'Hội đồng Thẩm phán TANDTC'})`
+      : `${doc.code} — ${doc.title} (${doc.issuingBody || 'Cơ quan có thẩm quyền'}, ${doc.badge || 'hiệu lực ' + effDisplay})`;
 
-    document.getElementById('panel-notes').innerHTML = `
-      <table class="doc-props-table" aria-label="Thuộc tính văn bản quy phạm pháp luật">
-        <tbody>
+    const propsRowsHtml = isAnLeDoc
+      ? `
+          <tr><th>Số hiệu Án lệ</th><td><strong>${escapeHtml(doc.officialCode || doc.code || '—')}</strong></td></tr>
+          <tr><th>Lĩnh vực pháp luật</th><td>${escapeHtml(doc.field || '—')}</td></tr>
+          <tr><th>Cơ quan thông qua / công bố</th><td>${escapeHtml(doc.issuingBody || 'Hội đồng Thẩm phán TANDTC')}</td></tr>
+          <tr><th>Quyết định công bố</th><td>${escapeHtml(doc.decisionText || (doc.decisionRef ? `QĐ ${doc.decisionRef}` : '—'))}</td></tr>
+          <tr><th>Ngày bắt đầu áp dụng</th><td><strong>${escapeHtml(doc.applyDate || effDisplay)}</strong> (${escapeHtml(statusLabel)})</td></tr>
+          <tr><th>Nguồn án lệ</th><td>${escapeHtml(doc.caseSource || '—')}</td></tr>
+          <tr><th>Từ khóa trọng tâm</th><td>${escapeHtml(doc.keywords || '—')}</td></tr>
+          <tr><th>Đối chiếu Bộ luật 2026</th><td>${escapeHtml(uniqLinks.length ? `${targetsDisplay} (${uniqLinks.length} điều liên kết)` : 'Thuộc lĩnh vực Dân sự / Hành chính / KDTM / LĐ')}</td></tr>
+        `
+      : `
           <tr><th>Số hiệu văn bản</th><td><strong>${escapeHtml(doc.code || '—')}</strong></td></tr>
           <tr><th>Loại văn bản</th><td>${escapeHtml(doc.docTypeLabel || 'Văn bản triển khai thi hành')}</td></tr>
           <tr><th>Đời luật áp dụng</th><td><strong>${escapeHtml(eraDisplay)}</strong></td></tr>
@@ -2251,10 +2802,14 @@
           <tr><th>Ngày có hiệu lực</th><td><strong>${escapeHtml(effDisplay)}</strong> (${escapeHtml(statusLabel)})</td></tr>
           <tr><th>Văn bản luật căn cứ</th><td>${escapeHtml(targetsDisplay)}</td></tr>
           <tr><th>Quy mô cấu trúc</th><td>${parsed.articles.length ? `${parsed.articles.length} điều / mục` : `${(doc.body || []).length} đoạn`}${uniqLinks.length ? ` · ${uniqLinks.length} điều luật liên kết` : ''}</td></tr>
-        </tbody>
+        `;
+
+    document.getElementById('panel-notes').innerHTML = `
+      <table class="doc-props-table" aria-label="Thuộc tính văn bản pháp lý">
+        <tbody>${propsRowsHtml}</tbody>
       </table>
       <div class="note-card note-card-urgent">
-        <h4>Lưu ý áp dụng thực tiễn</h4>
+        <h4>${isAnLeDoc ? 'Khái quát tình huống & giải pháp pháp lý' : 'Lưu ý áp dụng thực tiễn'}</h4>
         <p style="margin:0 0 10px;font-size:14px;">${escapeHtml(doc.subtitle || '')}</p>
         <button type="button" class="tool-chip" data-copy-doc-cite="${escapeHtml(citeStr)}">📋 Sao chép trích dẫn chuẩn</button>
       </div>
@@ -2323,7 +2878,7 @@
     }
     state.diffCursor = -1;
 
-    if (activeCode === 'docs') {
+    if (isDocLikeCode(activeCode)) {
       renderDocDetail(item);
       switchDetailTab(state.detailTab);
       return;
@@ -2392,7 +2947,7 @@
         <div class="legal-body">${formatBodyParagraphs(item.oldBody)}</div>
       `;
     } else {
-      document.getElementById('panel-content').innerHTML = `<div class="legal-body">${formatBodyParagraphs(item.body, { code: activeCode, withClauseAnchors: true })}</div>`;
+      document.getElementById('panel-content').innerHTML = `<div class="legal-body">${formatBodyParagraphs(item.body, { code: activeCode, articleId: item.id, withClauseAnchors: true })}</div>`;
     }
 
     document.getElementById('panel-changes').innerHTML = isStandaloneCode ? '' : renderChangesPanel(item, meta, activeCode);
@@ -2519,10 +3074,10 @@
     if (!item) return;
 
     const meta = CODE_META[activeCode];
-    const titleStr = activeCode === 'docs' ? item.title : `${item.label}. ${item.title}`;
+    const titleStr = isDocLikeCode(activeCode) ? item.title : `${item.label}. ${item.title}`;
     const newParas = (item.body || []).map((p) => `<p style="margin:0 0 6pt;text-align:justify;">${escapeHtml(p)}</p>`).join('');
     const oldParas = (item.oldBody || []).map((p) => `<p style="margin:0 0 6pt;text-align:justify;">${escapeHtml(p)}</p>`).join('');
-    const gEntries = activeCode !== 'docs' ? getArticleGuidingEntries(activeCode, item.id) : [];
+    const gEntries = !isDocLikeCode(activeCode) ? getArticleGuidingEntries(activeCode, item.id) : [];
     const gHtml = gEntries.length
       ? `<h3>Văn bản hướng dẫn thi hành liên quan</h3><ul>${gEntries.map((ge) => `<li><strong>${escapeHtml(ge.doc.code)} (${escapeHtml(ge.link.sourceRef)}):</strong> ${escapeHtml(ge.link.summary)}</li>`).join('')}</ul>`
       : '';
@@ -2530,9 +3085,9 @@
     const pNoteHtml = pNote ? `<h3>Ghi chú nghiệp vụ cá nhân</h3><p>${escapeHtml(pNote)}</p>` : '';
 
     const compareSection =
-      activeCode !== 'docs' && item.oldBody && item.oldBody.length
+      !isDocLikeCode(activeCode) && item.oldBody && item.oldBody.length
         ? `<table border="1" cellspacing="0" cellpadding="8" style="width:100%;border-collapse:collapse;font-family:'Times New Roman',serif;font-size:12pt;">
-            <tr style="background:#EAF4F0;font-weight:bold;">
+            <tr style="background:#FDF2F2;color:#8C0D14;font-weight:bold;">
               <td style="width:50%;">${escapeHtml(meta.oldLabel)} (Điều ${escapeHtml(item.oldNum || item.num)})</td>
               <td style="width:50%;">${escapeHtml(meta.pill)} (${escapeHtml(item.label)})</td>
             </tr>
@@ -2751,9 +3306,14 @@
     if (!container) return;
     const rows = ['blhs', 'bltths', 'cqdt', 'xlvphc'].map((c) => {
       const m = CODE_META[c];
-      const docs = guidingIndex.byCode[c] || [];
-      const docNames = docs.length ? docs.map((d) => d.code).join(', ') : 'Theo dõi tự động VBQPPL mới';
-      return `<div class="source-item"><strong>${escapeHtml(m.title)} (${docs.length} VB hướng dẫn):</strong> ${escapeHtml(docNames)}</div>`;
+      const allEntries = guidingIndex.byCode[c] || [];
+      const docsOnly = allEntries.filter((d) => d.docType !== 'an_le');
+      const anLeOnly = allEntries.filter((d) => d.docType === 'an_le');
+      const parts = [];
+      if (docsOnly.length) parts.push(docsOnly.map((d) => d.code).join(', '));
+      if (anLeOnly.length) parts.push(`${anLeOnly.length} Án lệ TANDTC (${anLeOnly.map((a) => a.officialCode || a.code).slice(0, 4).join(', ')}${anLeOnly.length > 4 ? ', …' : ''})`);
+      const summary = parts.length ? parts.join(' + ') : 'Theo dõi tự động VBQPPL mới';
+      return `<div class="source-item"><strong>${escapeHtml(m.title)} (${docsOnly.length} VB, ${anLeOnly.length} Án lệ):</strong> ${escapeHtml(summary)}</div>`;
     });
     container.innerHTML = rows.join('');
   }
@@ -2763,7 +3323,7 @@
     const ds = getDataset(targetCode);
     const meta = CODE_META[targetCode];
     let item = null;
-    let isLegacyLookup = Boolean(edition && edition !== '2026' && targetCode !== 'docs');
+    let isLegacyLookup = Boolean(edition && edition !== '2026' && !isDocLikeCode(targetCode));
 
     if (isLegacyLookup) {
       item =
@@ -2796,9 +3356,12 @@
       `;
       document.getElementById('xrefModalBody').innerHTML = bannerHtml + formatBodyParagraphs((paras || []).slice(0, 18));
     } else {
-      document.getElementById('xrefModalTitle').textContent =
-        targetCode === 'docs' ? `${item.code} — ${item.title}` : `${meta.pill} — ${item.label}. ${item.title}`;
-      const paras = item.status === 'abolished' ? item.oldBody : item.body;
+      document.getElementById('xrefModalTitle').textContent = isDocLikeCode(targetCode)
+        ? `${item.officialCode || item.code} — ${item.title}`
+        : `${meta.pill} — ${item.label}. ${item.title}`;
+      const paras = targetCode === 'anle'
+        ? ['IV. Nội dung án lệ', ...(item.holding || []), 'I. Khái quát nội dung của án lệ', ...(item.overview || [])]
+        : (item.status === 'abolished' ? item.oldBody : item.body);
       document.getElementById('xrefModalBody').innerHTML = formatBodyParagraphs((paras || []).slice(0, 18));
     }
     document.getElementById('xrefModal').hidden = false;
@@ -2862,7 +3425,7 @@
       }
       const items = getFilteredItems();
       if (items.length === 1) {
-        openItem(items[0].id, true, state.lawGuidingOnly ? 'docs' : null);
+        openItem(items[0].id, true, state.lawGuidingOnly ? (items[0].docType === 'an_le' ? 'anle' : 'docs') : null);
       } else if (items.length > 1) {
         const qNorm = stripAccents(state.query.trim());
         const m = qNorm.match(/^(?:dieu\s*)?(\d+[a-z]?)$/i);
@@ -2873,7 +3436,7 @@
             items.find((x) => String(x.num || '').toLowerCase() === target) ||
             items.find((x) => String(x.oldNum || '').toLowerCase() === target) ||
             items.find((x) => x.code && stripAccents(x.code).includes(target));
-          if (hit) openItem(hit.id, true, state.lawGuidingOnly ? 'docs' : null);
+          if (hit) openItem(hit.id, true, state.lawGuidingOnly ? (hit.docType === 'an_le' ? 'anle' : 'docs') : null);
         }
       }
       searchInput.blur();
@@ -3104,13 +3667,82 @@
         document.getElementById('otaModal').hidden = false;
         return;
       }
+      const openGuideClauseBtn = e.target.closest('[data-open-guide-clause]');
+      if (openGuideClauseBtn) {
+        const cNum = openGuideClauseBtn.dataset.openGuideClause;
+        switchDetailTab('guiding');
+        const filterBar = document.getElementById('guideClauseFilterBar');
+        if (filterBar && cNum) {
+          const chip = filterBar.querySelector(`[data-filter-guide-clause="${CSS.escape(cNum)}"]`);
+          if (chip) chip.click();
+        } else {
+          const cards = document.querySelectorAll('#panel-guiding .guide-entry-card');
+          cards.forEach((c) => {
+            c.hidden = false;
+          });
+        }
+        const firstVisible = Array.from(document.querySelectorAll('#panel-guiding .guide-entry-card')).find((c) => !c.hidden);
+        if (firstVisible) {
+          firstVisible.classList.add('is-diff-focus');
+          firstVisible.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          setTimeout(() => firstVisible.classList.remove('is-diff-focus'), 2000);
+        }
+        return;
+      }
+      const guideFilterChip = e.target.closest('[data-filter-guide-clause]');
+      if (guideFilterChip) {
+        const targetClause = guideFilterChip.dataset.filterGuideClause || '';
+        const filterBar = document.getElementById('guideClauseFilterBar');
+        if (filterBar) {
+          filterBar.querySelectorAll('[data-filter-guide-clause]').forEach((b) => {
+            b.classList.toggle('is-active', b === guideFilterChip);
+          });
+        }
+        document.querySelectorAll('#panel-guiding .guide-entry-card').forEach((card) => {
+          if (!targetClause) {
+            card.hidden = false;
+            return;
+          }
+          const cardClauses = (card.dataset.guideClauses || 'all').split(',');
+          card.hidden = !cardClauses.includes(targetClause);
+        });
+        return;
+      }
+      const selfAnchorBtn = e.target.closest('[data-doc-jump-in-self]');
+      if (selfAnchorBtn) {
+        const anchorKey = selfAnchorBtn.dataset.docJumpInSelf;
+        switchDetailTab('content');
+        setTimeout(() => {
+          const card = document.querySelector(`#docStructuredBody [data-doc-anchor="${CSS.escape(anchorKey)}"]`);
+          if (card) {
+            card.classList.remove('is-collapsed');
+            card.classList.add('is-diff-focus');
+            card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            setTimeout(() => card.classList.remove('is-diff-focus'), 2200);
+          }
+        }, 40);
+        return;
+      }
       const jumpBtn = e.target.closest('.jump-art-btn');
       if (jumpBtn) {
         const targetCode = jumpBtn.dataset.jumpCode;
         const targetId = jumpBtn.dataset.jumpId;
-        state.detailTab = 'content';
+        const targetTab = jumpBtn.dataset.jumpTab || 'content';
+        const targetDocAnchor = jumpBtn.dataset.jumpDocAnchor || '';
+        state.detailTab = targetTab;
         await selectCode(targetCode, { selectedId: targetId });
         openItem(targetId);
+        if (targetDocAnchor) {
+          setTimeout(() => {
+            const card = document.querySelector(`#docStructuredBody [data-doc-anchor="${CSS.escape(targetDocAnchor)}"]`);
+            if (card) {
+              card.classList.remove('is-collapsed');
+              card.classList.add('is-diff-focus');
+              card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              setTimeout(() => card.classList.remove('is-diff-focus'), 2400);
+            }
+          }, 80);
+        }
       }
     });
 
@@ -3122,7 +3754,7 @@
         const activeCode = state.selectedCodeOverride || state.code;
         const item = getDataset(activeCode).find((x) => x.id === state.selectedId);
         if (!item) return;
-        const lbl = activeCode === 'docs' ? item.code : (item.label || `Điều ${item.num}`);
+        const lbl = isDocLikeCode(activeCode) ? (item.officialCode || item.code) : (item.label || `Điều ${item.num}`);
         window.LuatInvestigatorTools.openAddToCaseModal(activeCode, item.id, lbl, item.title);
       });
     }
@@ -3139,7 +3771,7 @@
       const item = getDataset(activeCode).find((x) => x.id === state.selectedId);
       if (!item) return;
       const text =
-        activeCode === 'docs'
+        isDocLikeCode(activeCode)
           ? `${item.title}\n\n${(item.body || []).join('\n')}`
           : `${item.label}. ${item.title}\n\n${(item.status === 'abolished' ? item.oldBody : item.body).join('\n')}`;
       copyText(text, 'Đã sao chép toàn văn điều luật');
@@ -3200,7 +3832,7 @@
 
     // Transition Assistant Modal
     document.getElementById('openTransitionToolBtn').addEventListener('click', async () => {
-      document.getElementById('transCodeSelect').value = state.code === 'docs' ? 'blhs' : state.code;
+      document.getElementById('transCodeSelect').value = isDocLikeCode(state.code) ? 'blhs' : state.code;
       await ensureAllCodesLoaded();
       evaluateTransitionRule();
       document.getElementById('transitionModal').hidden = false;
@@ -3262,8 +3894,8 @@
       const bannerTxt = document.getElementById('appReleaseBannerText');
       const statusDot = document.getElementById('otaStatusDot');
 
-      const curVer = info.installedVersion || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersion()) || '2.3.0';
-      const curCode = info.installedVersionCode || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersionCode()) || 13;
+      const curVer = info.installedVersion || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersion()) || '2.3.1';
+      const curCode = info.installedVersionCode || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersionCode()) || 14;
 
       if (info.hasUpdate && info.latest) {
         const sizeMb = info.latest.apkSizeBytes ? ` (${(info.latest.apkSizeBytes / (1024 * 1024)).toFixed(2)} MB)` : '';
@@ -3501,17 +4133,13 @@
       const hasChanges = !info || info.addedCount > 0 || info.dataChanged === true;
       if (hasChanges) {
         // Clear cached _extraSearch on articles so newly attached guidingLinks are searchable immediately
-        ['blhs', 'bltths', 'cqdt', 'xlvphc', 'docs'].forEach((c) => {
-          getDataset(c).forEach((it) => {
-            delete it._extraSearch;
-          });
-        });
+        clearExtraSearchCache();
         rebuildGuidingIndex();
       }
       if (info && info.version) {
         const pill = document.getElementById('otaCurrentVerPill');
         if (pill) {
-          const appVer = info.appVersion || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersion && window.LuatOtaSync.getInstalledAppVersion()) || '2.3.0';
+          const appVer = info.appVersion || (window.LuatOtaSync && window.LuatOtaSync.getInstalledAppVersion && window.LuatOtaSync.getInstalledAppVersion()) || '2.3.1';
           pill.textContent = `Phiên bản ${appVer} · Dữ liệu ${info.version}`;
         }
       }
@@ -3583,26 +4211,41 @@
       navigator.serviceWorker.register('./sw.js').catch(() => {});
     }
 
-    // Handle deep link hash e.g. #blhs/156 or #xlvphc/old_96
+    const scheduleBackgroundPreload = () => {
+      if (window.LUAT_SINGLE_FILE) return;
+      setTimeout(() => {
+        if (!window.LUAT_DATA_BLTTHS) loadScriptOnce('./data/bltths.js').catch(() => {});
+        if (!window.LUAT_DATA_CQDT) loadScriptOnce('./data/cqdt.js').catch(() => {});
+        if (!window.LUAT_DATA_XLVPHC) loadScriptOnce('./data/xlvphc.js').catch(() => {});
+        if (!window.LUAT_DATA_ANLE) {
+          loadScriptOnce('./data/anle.js')
+            .then(() => {
+              hydrateAnLeList();
+              clearExtraSearchCache();
+              rebuildGuidingIndex();
+              renderFilterButtons();
+              renderList();
+              if (state.selectedId) renderDetail();
+            })
+            .catch(() => {});
+        }
+      }, 350);
+    };
+
+    // Handle deep link hash e.g. #blhs/156, #anle/al-90-2026 or #xlvphc/old_96
     const hash = window.location.hash.replace(/^#/, '');
     if (hash.includes('/')) {
       const [c, id] = hash.split('/');
       if (CODE_META[c]) {
         await selectCode(c, { selectedId: id, skipHash: true });
         openItem(id, false);
+        scheduleBackgroundPreload();
         return;
       }
     }
 
     await selectCode('blhs');
-
-    if (!window.LUAT_SINGLE_FILE) {
-      setTimeout(() => {
-        if (!window.LUAT_DATA_BLTTHS) loadScriptOnce('./data/bltths.js').catch(() => {});
-        if (!window.LUAT_DATA_CQDT) loadScriptOnce('./data/cqdt.js').catch(() => {});
-        if (!window.LUAT_DATA_XLVPHC) loadScriptOnce('./data/xlvphc.js').catch(() => {});
-      }, 700);
-    }
+    scheduleBackgroundPreload();
 
     // Quiet background OTA & GitHub Releases APK update check when online
     if (window.LuatOtaSync && navigator.onLine) {
