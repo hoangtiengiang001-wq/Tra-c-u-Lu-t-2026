@@ -368,13 +368,13 @@
   "appRelease": {
     "versionName": "2.3.2",
     "versionCode": 15,
-    "releasedAt": "2026-12-12T15:30:00+00:00",
-    "apkUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/latest/download/TraCuuLuat2026.apk",
+    "releasedAt": "2026-12-12T15:54:26Z",
+    "apkUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/download/v2.3.2/TraCuuLuat2026.apk",
     "apkName": "TraCuuLuat2026.apk",
     "apkSizeBytes": 2651420,
     "apkSha256": "4319ac0bba8719de2348c7e5d1ae6da0c7986ebb23798d114e2dbecd57e34524",
-    "releasePageUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/latest",
-    "notes": "v2.3.2 (dữ liệu 2026.12.6): Rà soát và tích hợp thêm 28 văn bản từ inbox (tổng 55 văn bản thi hành gồm 11 Nghị quyết HĐTP 2016–2022, TTLT 01/2025, TT 22/2019/TT-BYT, 03 Hướng dẫn liên ngành, 03 Giải đáp TANDTC gồm Giải đáp HĐTP 01/4/2026 và 09 Công văn nghiệp vụ VKSNDTC/TANDTC); chuẩn hóa liên kết điều/khoản BLHS & BLTTHS 2026 và nâng cấp bộ phân tích mục/hướng dẫn có đánh số liên tục."
+    "releasePageUrl": "https://github.com/hoangtiengiang001-wq/Tra-c-u-Lu-t-2026/releases/tag/v2.3.2",
+    "notes": "v2.3.2 (dữ liệu 2026.12.6): Bổ sung 28 văn bản hướng dẫn áp dụng pháp luật mới từ kho lưu trữ (tổng 55 văn bản thi hành gồm 11 Nghị quyết HĐTP 2016–2022, TTLT 01/2025, TT 22/2019/TT-BYT, 03 Hướng dẫn liên ngành, 03 Giải đáp TANDTC gồm Giải đáp HĐTP 01/4/2026 và 09 Công văn nghiệp vụ VKSNDTC/TANDTC); chuẩn hóa liên kết điều/khoản BLHS & BLTTHS 2026."
   },
   "generatedAt": "2026-12-12T15:28:56.911271+00:00"
 }
