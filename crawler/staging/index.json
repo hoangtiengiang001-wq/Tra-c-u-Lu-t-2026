@@ -1,3 +1,19 @@
 {
-  "staged": []
+  "staged": [
+    {
+      "id": "nd-466-2026-nd-cp",
+      "code": "NĐ 466/2026/NĐ-CP",
+      "title": "NGHỊ ĐỊNH Quy định xử phạt vi phạm hành chính trong lĩnh vực giáo dục",
+      "issuingBody": "Chính phủ",
+      "issuedDate": "2026-12-30",
+      "effectiveDate": "2027-02-15",
+      "lawEra": "current_2015",
+      "targetCodes": [
+        "xlvphc"
+      ],
+      "guidingCount": 5,
+      "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=221012",
+      "contentSha256": "d0c5d416c35683e77c56aa13cdc04466768b9efc95ed214d3e178aaaeb05932d"
+    }
+  ]
 }
